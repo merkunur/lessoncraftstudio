@@ -263,9 +263,11 @@
     },
     {
      "point": "3:joined-prepositions",
-     "needs": "it-literacy-3",
      "title": "Del, allo, nella: le preposizioni articolate",
-     "line": "ITA.T5 ITA.3.16"
+     "line": "ITA.T5 ITA.3.16",
+     "types": [
+      "G3-250"
+     ]
     }
    ]
   },
@@ -367,11 +369,11 @@
   {
    "id": "it3-ita-frase",
    "slug": "soggetto-predicato-classe-terza",
-   "title": "La frase: soggetto, predicato, espansioni",
+   "title": "La frase: soggetto, predicato e altri pezzi",
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Soggetto e predicato in classe terza: schede e UDA",
-   "metaDescription": "Soggetto, predicato ed espansioni in classe terza: {L} lezioni in {W} settimane per trovare chi fa che cosa, spostare i pezzi della frase e unire due frasi.",
+   "metaDescription": "Soggetto, predicato e sintagmi in classe terza: {L} lezioni in {W} settimane per trovare chi fa che cosa, spostare i pezzi della frase e unire due frasi.",
    "weeks": 2,
    "books": "livello H: Il grande fiume · La regata · Lo scheletro",
    "points": [
@@ -446,9 +448,11 @@
     },
     {
      "point": "3:colon-and-semicolon",
-     "needs": "it-literacy-4",
      "title": "Due punti e punto e virgola",
-     "line": "ITA.3.16"
+     "line": "ITA.3.16",
+     "types": [
+      "G3-251"
+     ]
     },
     {
      "point": "3:dialogue-and-description",
@@ -608,7 +612,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Lessico in classe terza: dizionario e modi di dire",
-   "metaDescription": "Il lessico in classe terza: {L} lezioni in {W} settimane con campi di parole, nomi di mestieri, radice, prefisso e suffisso, dizionario, omonimi e modi di dire.",
+   "metaDescription": "Il lessico in classe terza: {L} lezioni in {W} settimane con campi di parole, nomi di mestieri, radice, prefisso e suffisso, dizionario, omofoni e modi di dire.",
    "weeks": 2,
    "books": "livello I: Marconi e la radio · La ruota · La bicicletta",
    "points": [
@@ -747,8 +751,8 @@
    "title": "Autori: Collodi, Rodari e gli altri",
    "grade": "3",
    "subject": "literacy",
-   "metaTitle": "Pinocchio e gli autori per ragazzi: classe terza UDA",
-   "metaDescription": "Autori per ragazzi in classe terza: {L} lezioni in una settimana su Collodi e Pinocchio, un’intervista impossibile, due libri a confronto e la recensione.",
+   "metaTitle": "Pinocchio e gli autori per ragazzi, classe terza: UDA",
+   "metaDescription": "Autori per ragazzi in classe terza: {L} lezioni in {W} settimane su Collodi e Pinocchio, un’intervista impossibile, due libri a confronto e la recensione.",
    "weeks": 1,
    "books": "livello I: Leonardo e il volo · Maria Montessori",
    "points": [
@@ -831,9 +835,11 @@
     },
     {
      "point": "3:write-a-summary",
-     "needs": "it-literacy-5",
      "title": "Il riassunto: dico in poco le cose importanti",
-     "line": "ITA.T1 ITA.T3"
+     "line": "ITA.T1 ITA.T3",
+     "types": [
+      "G3-252"
+     ]
     },
     {
      "point": "3:take-notes-and-sort",
@@ -927,9 +933,11 @@
    "points": [
     {
      "point": "3:diary-page",
-     "needs": "it-literacy-6",
      "title": "Una pagina di diario",
-     "line": "ITA.3.15 ITA.T3"
+     "line": "ITA.3.15 ITA.T3",
+     "types": [
+      "G3-253"
+     ]
     },
     {
      "point": "3:write-a-letter-or-invitation",
@@ -1034,7 +1042,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Lingue e dialetti in classe terza: attività e schede",
-   "metaDescription": "Lingue, dialetti e fine anno in classe terza: {L} lezioni in una settimana su dialetti, lingue sorelle, parole di ieri e di oggi e ciò che ho imparato.",
+   "metaDescription": "Lingue, dialetti e fine anno in classe terza: {L} lezioni in {W} settimane su dialetti, lingue sorelle, parole di ieri e di oggi e ciò che ho imparato.",
    "weeks": 1,
    "books": "livello I: Parlare con le mani · Leggere con le dita · Nel bosco dei funghi · L’invenzione sbagliata",
    "points": [

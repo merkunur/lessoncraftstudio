@@ -38,6 +38,9 @@
   "G1-042": {
    "family": "science-sort"
   },
+  "G1-043": {
+   "family": "science-match"
+  },
   "G1-044": {
    "family": "science-sequence"
   },
@@ -355,6 +358,9 @@
   },
   "G1-189": {
    "family": "human-body"
+  },
+  "G1-190": {
+   "family": "science-match"
   },
   "G1-191": {
    "family": "story-sequencing"
@@ -1199,6 +1205,12 @@
   "G1-626": {
    "family": "science-sort"
   },
+  "G1-628": {
+   "family": "science-sort"
+  },
+  "G1-629": {
+   "family": "science-sort"
+  },
   "G1-630": {
    "family": "science-sort"
   },
@@ -1561,6 +1573,9 @@
   "G1-870": {
    "family": "science-match"
   },
+  "G1-875": {
+   "family": "science-match"
+  },
   "G1-876": {
    "family": "habitats"
   },
@@ -1718,6 +1733,9 @@
   "G2-016": {
    "family": "plants"
   },
+  "G2-017": {
+   "family": "science-match"
+  },
   "G2-018": {
    "family": "human-body"
   },
@@ -1820,6 +1838,10 @@
   "G2-088": {
    "family": "story-sequencing"
   },
+  "G2-089": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-090": {
    "family": "maps"
   },
@@ -1899,6 +1921,9 @@
   "G2-135": {
    "family": "calendar"
   },
+  "G2-136": {
+   "family": "weather-symbols"
+  },
   "G2-139": {
    "family": "sorting-categories"
   },
@@ -1950,6 +1975,9 @@
   },
   "G2-199": {
    "family": "maps"
+  },
+  "G2-204": {
+   "family": "spelling-rules"
   },
   "G2-207": {
    "family": "number-charts"
@@ -2178,6 +2206,12 @@
   "G2-282": {
    "family": "capitals-punctuation"
   },
+  "G2-283": {
+   "family": "science-match"
+  },
+  "G2-284": {
+   "family": "maps"
+  },
   "G2-285": {
    "family": "word-classes"
   },
@@ -2186,6 +2220,9 @@
   },
   "G2-287": {
    "family": "word-classes"
+  },
+  "G2-288": {
+   "family": "story-sequencing"
   },
   "G2-289": {
    "family": "money"
@@ -2493,6 +2530,9 @@
   },
   "G2-477": {
    "family": "measurement"
+  },
+  "G2-482": {
+   "family": "cursive-writing"
   },
   "G2-486": {
    "family": "word-classes"
@@ -2999,6 +3039,13 @@
   "G2-757": {
    "family": "science-match"
   },
+  "G2-760": {
+   "family": "word-classes"
+  },
+  "G2-763": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-768": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3032,6 +3079,9 @@
   },
   "G2-817": {
    "family": "healthy-habits"
+  },
+  "G2-822": {
+   "family": "family"
   },
   "G2-830": {
    "family": "family"
@@ -3142,6 +3192,9 @@
   "G2-925": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G2-964": {
+   "family": "geometry"
   },
   "G2-971": {
    "family": "graphing-data"
@@ -3553,11 +3606,17 @@
   "G3-166": {
    "family": "graphing-data"
   },
+  "G3-172": {
+   "family": "comparing-numbers"
+  },
   "G3-173": {
    "family": "mental-math"
   },
   "G3-174": {
    "family": "doubles-halves"
+  },
+  "G3-176": {
+   "family": "measurement"
   },
   "G3-178": {
    "family": "measurement"
@@ -3727,6 +3786,9 @@
   },
   "G3-249": {
    "family": "spelling-rules"
+  },
+  "G3-254": {
+   "family": "column-arithmetic"
   },
   "G3-261": {
    "family": "verb-forms"
@@ -4104,6 +4166,9 @@
   "G3-443": {
    "family": "capitals-punctuation"
   },
+  "G3-445": {
+   "family": "syllable-split"
+  },
   "G3-446": {
    "family": "word-parts"
   },
@@ -4135,6 +4200,12 @@
   "G3-468": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-471": {
+   "family": "visual-logic"
+  },
+  "G3-472": {
+   "family": "visual-logic"
   },
   "G3-481": {
    "family": "number-lines"
@@ -4903,6 +4974,9 @@
   },
   "G3-984": {
    "family": "word-parts"
+  },
+  "G3-989": {
+   "family": "column-arithmetic"
   },
   "K-001": {
    "family": "human-body"

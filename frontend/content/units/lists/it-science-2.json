@@ -45,9 +45,11 @@
     },
     {
      "point": "2:three-soils-and-water",
-     "needs": "it-science-4",
      "title": "Sabbia, argilla, terra dell’orto",
-     "line": "SCI.3.6 SCI.3.2"
+     "line": "SCI.3.6 SCI.3.2",
+     "types": [
+      "G2-283"
+     ]
     }
    ]
   },

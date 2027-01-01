@@ -3118,6 +3118,1596 @@
      "reason": "Asked in class 1; the letters come back in every word of this check."
     }
    ]
+  },
+  {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-scienze-classe-seconda",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "it2-sci-costruire",
+     "lesson": "2:describe-materials",
+     "n": 1,
+     "title": "Liscio, ruvido, flessibile: descrivo i materiali",
+     "type": "G2-584",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:best-material",
+       "n": 2,
+       "title": "Il materiale giusto per ogni oggetto",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:tool-safety",
+       "n": 3,
+       "title": "Uso bene gli attrezzi",
+       "type": "G2-699"
+      }
+     ]
+    },
+    {
+     "unit": "it2-sci-costruire",
+     "lesson": "2:simple-machines",
+     "n": 4,
+     "title": "Leva, ruota e piano inclinato",
+     "type": "G2-746",
+     "rank": null,
+     "ruled": "Lever, wheel, inclined plane."
+    },
+    {
+     "unit": "it2-sci-energia",
+     "lesson": "2:battery-or-socket",
+     "n": 2,
+     "title": "Pila o presa?",
+     "type": "G2-073",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:save-water-energy",
+       "n": 3,
+       "title": "Acqua e luce: non spreco",
+       "type": "G2-694"
+      },
+      {
+       "lesson": "2:from-milk-to-cheese",
+       "n": 4,
+       "title": "Dal latte al formaggio",
+       "type": "G2-123"
+      },
+      {
+       "lesson": "2:avoid-waste",
+       "n": 6,
+       "title": "Una merenda senza rifiuti",
+       "type": "G2-693"
+      }
+     ]
+    },
+    {
+     "unit": "it2-sci-piante",
+     "lesson": "2:plants-light-water",
+     "n": 1,
+     "title": "Quattro vasi, un esperimento: luce e acqua",
+     "type": "G2-903",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plant-parts",
+       "n": 2,
+       "title": "Parti della pianta: funzioni e cibo",
+       "type": "G2-363"
+      },
+      {
+       "lesson": "2:be-a-pollinator",
+       "n": 4,
+       "title": "L’ape e il fiore",
+       "type": "G2-601"
+      }
+     ]
+    },
+    {
+     "unit": "it2-sci-piante",
+     "lesson": "2:small-animals-in-the-grass",
+     "n": 5,
+     "title": "Quante zampe? I piccoli animali del prato",
+     "type": "G2-743",
+     "rank": null,
+     "ruled": "To classify by counting legs."
+    },
+    {
+     "unit": "it2-sci-animali",
+     "lesson": "2:food-chains",
+     "n": 6,
+     "title": "Chi mangia chi? La catena alimentare",
+     "type": "G2-698",
+     "rank": null,
+     "ruled": "The chain of food joins plants and animals."
+    },
+    {
+     "unit": "it2-sci-estate",
+     "lesson": "2:sun-heat-cold",
+     "n": 1,
+     "title": "Sole forte, caldo e freddo: mi proteggo",
+     "type": "G2-612",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:safe-near-water",
+       "n": 2,
+       "title": "In acqua con prudenza",
+       "type": "G2-118"
+      },
+      {
+       "lesson": "2:signs-after-a-bite",
+       "n": 3,
+       "title": "Zecche e punture: controllo e lo dico",
+       "type": "G2-802"
+      },
+      {
+       "lesson": "2:stop-think-choose",
+       "n": 4,
+       "title": "Mi fermo, penso, scelgo",
+       "type": "G2-611"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:forest-species-hunt",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:organs-in-my-body",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-acqua",
+     "lesson": "2:water-is-liquid",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:air-takes-space",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-animali",
+     "lesson": "2:life-cycles",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-scienze-classe-seconda",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:what-rots",
+     "n": 4,
+     "title": "Che cosa si decompone sotto terra?",
+     "type": "G2-023",
+     "rank": null,
+     "ruled": "What becomes soil and what stays: the buried packet is dug up in the same weeks."
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:organs-in-my-body",
+     "n": 1,
+     "title": "Cervello, cuore, polmoni, stomaco: dove sono?",
+     "type": "G2-018",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:protect-five-senses",
+       "n": 2,
+       "title": "Proteggo i miei sensi",
+       "type": "G2-884"
+      },
+      {
+       "lesson": "2:milk-teeth-and-adult-teeth",
+       "n": 3,
+       "title": "Denti da latte e denti permanenti",
+       "type": "G2-064"
+      },
+      {
+       "lesson": "2:germs-and-vaccines",
+       "n": 5,
+       "title": "Microbi, mani pulite e vaccini",
+       "type": "G2-800"
+      }
+     ]
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:nutrients-and-healthier-choices",
+     "n": 6,
+     "title": "Che cosa mi dà il cibo?",
+     "type": "G2-803",
+     "rank": null,
+     "ruled": "What food gives the body."
+    },
+    {
+     "unit": "it2-sci-acqua",
+     "lesson": "2:evaporation-diary",
+     "n": 2,
+     "title": "Dove va l’acqua della pozzanghera?",
+     "type": "G2-744",
+     "rank": null,
+     "ruled": "Evaporation carries the work on water and on weather."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:thermometer-celsius",
+     "n": 3,
+     "title": "Leggo il termometro",
+     "type": "G2-902",
+     "rank": null,
+     "ruled": "A scale with a mark every two degrees is read."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:day-and-night",
+     "n": 6,
+     "title": "Perché ci sono il giorno e la notte?",
+     "type": "G2-368",
+     "rank": null,
+     "ruled": "Day and night."
+    }
+   ],
+   "taughtBy": {
+    "half": 51,
+    "of": 102,
+    "units": [
+     {
+      "unit": "it2-sci-autunno",
+      "lastDay": 13
+     },
+     {
+      "unit": "it2-sci-corpo",
+      "lastDay": 27
+     },
+     {
+      "unit": "it2-sci-acqua",
+      "lastDay": 39
+     },
+     {
+      "unit": "it2-sci-aria-cielo",
+      "lastDay": 51
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:forest-species-hunt",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:seeds-on-the-move",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:protect-five-senses",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-acqua",
+     "lesson": "2:water-is-liquid",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:air-takes-space",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-scienze-classe-seconda",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:light-through-materials",
+     "n": 2,
+     "title": "La luce passa oppure no",
+     "type": "G1-630",
+     "rank": null,
+     "ruled": "What a child brings from the classe prima; a unit of the classe seconda builds on it.",
+     "level": 1
+    },
+    {
+     "unit": "it1-sci-animali",
+     "lesson": "1:living-nonliving-or-made-by-living",
+     "n": 1,
+     "title": "Vivente, non vivente o fatto da un vivente?",
+     "type": "G1-072",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:animal-classes-coverings",
+       "n": 2,
+       "title": "Pelo, piume, squame: classifico gli animali",
+       "type": "G1-205"
+      },
+      {
+       "lesson": "1:habitats-needs#che-cosa-mangiano-e-di-che",
+       "n": 4,
+       "title": "Che cosa mangiano e di che cosa hanno bisogno?",
+       "type": "G1-206"
+      },
+      {
+       "lesson": "1:animal-parents",
+       "n": 5,
+       "title": "I genitori si prendono cura dei piccoli",
+       "type": "G1-638"
+      },
+      {
+       "lesson": "1:dog-cat-body-language",
+       "n": 7,
+       "title": "Che cosa mi dicono il cane e il gatto?",
+       "type": "G1-768"
+      }
+     ]
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:plant-parts",
+     "n": 2,
+     "title": "Le parti della pianta",
+     "type": "G1-376",
+     "rank": null,
+     "ruled": "What a child brings from the classe prima; a unit of the classe seconda builds on it.",
+     "level": 1
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:life-cycles",
+     "n": 4,
+     "title": "Cicli di vita: pianta, rana, farfalla",
+     "type": "G1-377",
+     "rank": null,
+     "ruled": "What a child brings from the classe prima; a unit of the classe seconda builds on it.",
+     "level": 1
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "it1-sci-ambiente",
+     "lesson": "1:soil-detectives",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:migrating-birds",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sort-by-property",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:daylight-hours",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:see-with-light",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:sow-and-plant",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-salute",
+     "lesson": "1:healthy-habits",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-storia-e-geografia-classe-seconda",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "it2-soc-sicurezza",
+     "lesson": "2:disaster-ready",
+     "n": 6,
+     "title": "Se la terra trema: che cosa faccio",
+     "type": "G2-619",
+     "rank": null,
+     "ruled": "What to do when the ground shakes."
+    },
+    {
+     "unit": "it2-soc-italia",
+     "lesson": "2:birth-of-italy-1861",
+     "n": 3,
+     "title": "Come è nata l’Italia: 1861",
+     "type": "G2-288",
+     "rank": null,
+     "ruled": "How Italy was born."
+    },
+    {
+     "unit": "it2-soc-italia",
+     "lesson": "1:flag-and-national-symbols#stella-ruota-ulivo-quercia-l-emblema",
+     "n": 5,
+     "title": "Stella, ruota, ulivo, quercia: l’emblema",
+     "type": "G2-083",
+     "rank": null,
+     "ruled": "The emblem of the Republic."
+    },
+    {
+     "unit": "it2-soc-lavoro",
+     "lesson": "2:mayor-governor-president",
+     "n": 1,
+     "title": "Comune, Regione, Stato: chi decide che cosa?",
+     "type": "G2-822",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:community-laws",
+       "n": 4,
+       "title": "Regole e leggi nel nostro Comune",
+       "type": "G2-615"
+      },
+      {
+       "lesson": "2:ad-detective",
+       "n": 6,
+       "title": "Il detective della pubblicità",
+       "type": "G2-677"
+      }
+     ]
+    },
+    {
+     "unit": "it2-soc-lavoro",
+     "lesson": "2:producers-consumers",
+     "n": 5,
+     "title": "Chi produce, chi compra?",
+     "type": "G2-835",
+     "rank": null,
+     "ruled": "To produce and to consume."
+    },
+    {
+     "unit": "it2-soc-costituzione",
+     "lesson": "2:equal-worth",
+     "n": 1,
+     "title": "Diversi e uguali: che cosa faccio davanti a un’ingiustizia?",
+     "type": "G2-748",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:online-safety-requests",
+       "n": 4,
+       "title": "Quello che tengo per me in rete",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "it2-soc-costituzione",
+     "lesson": "2:republic-day-2-june",
+     "n": 7,
+     "title": "2 giugno: è nata la Repubblica",
+     "type": "G2-421",
+     "rank": null,
+     "ruled": "The feast of the Republic."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it2-soc-classe",
+     "lesson": "2:class-agreement",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:map-key-route",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:past-present-future",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-una-volta",
+     "lesson": "2:technology-then-now",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-sicurezza",
+     "lesson": "2:road-signs",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-italia",
+     "lesson": "2:figures-of-history",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-storia-e-geografia-classe-seconda",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "it2-soc-classe",
+     "lesson": "2:majority-decides-vote",
+     "n": 2,
+     "title": "Votiamo: decide la maggioranza, e gli altri?",
+     "type": "G2-747",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:class-agreement",
+       "n": 1,
+       "title": "Il patto della nostra classe",
+       "type": "G2-614"
+      }
+     ]
+    },
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:cardinal-directions",
+     "n": 3,
+     "title": "I punti cardinali e la rosa dei venti",
+     "type": "G2-369",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:map-key-route",
+       "n": 2,
+       "title": "Una mappa con legenda e percorso",
+       "type": "G2-833"
+      },
+      {
+       "lesson": "2:natural-cultural-landscape",
+       "n": 4,
+       "title": "Leggo un paesaggio: vicino, in mezzo, lontano",
+       "type": "G2-753"
+      },
+      {
+       "lesson": "2:places-change",
+       "n": 7,
+       "title": "Come è cambiato un luogo",
+       "type": "G2-618"
+      }
+     ]
+    },
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:river-or-tributary",
+     "n": 6,
+     "title": "Il Po, dalla sorgente alla foce",
+     "type": "G2-096",
+     "rank": null,
+     "ruled": "The words for a river."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:make-a-timeline",
+     "n": 2,
+     "title": "Leggo e completo una linea del tempo",
+     "type": "G2-912",
+     "rank": null,
+     "ruled": "The line of time is the tool of history in the classe seconda."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:dig-layer-by-layer",
+     "n": 6,
+     "title": "Lo scavo: più è profondo, più è antico",
+     "type": "G2-092",
+     "rank": null,
+     "ruled": "Deeper is older."
+    },
+    {
+     "unit": "it2-soc-una-volta",
+     "lesson": "2:home-in-the-1960s",
+     "n": 2,
+     "title": "Una casa degli anni Sessanta",
+     "type": "G2-139",
+     "rank": null,
+     "ruled": "Then and now in a home."
+    }
+   ],
+   "taughtBy": {
+    "half": 51,
+    "of": 102,
+    "units": [
+     {
+      "unit": "it2-soc-classe",
+      "lastDay": 12
+     },
+     {
+      "unit": "it2-soc-carte",
+      "lastDay": 29
+     },
+     {
+      "unit": "it2-soc-tempo",
+      "lastDay": 41
+     },
+     {
+      "unit": "it2-soc-una-volta",
+      "lastDay": 51
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it2-soc-classe",
+     "lesson": "2:class-agreement",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:map-key-route",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:past-present-future",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-soc-una-volta",
+     "lesson": "2:technology-then-now",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-storia-e-geografia-classe-seconda",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:home-hundred-years-ago",
+     "n": 6,
+     "title": "Una casa di cento anni fa",
+     "type": "G1-022",
+     "rank": null,
+     "ruled": "What a child brings from the classe prima; a unit of the classe seconda builds on it.",
+     "level": 1
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:explore-the-neighbourhood",
+     "n": 1,
+     "title": "Passeggiata nel quartiere: annoto quello che vedo",
+     "type": "G1-778",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:our-town-places",
+       "n": 3,
+       "title": "Comune, posta, biblioteca, piazza: a che cosa servono?",
+       "type": "G1-959"
+      },
+      {
+       "lesson": "1:city-suburb-town",
+       "n": 4,
+       "title": "Città o paese? Confronto due luoghi",
+       "type": "G2-679"
+      },
+      {
+       "lesson": "1:leaders-jobs",
+       "n": 7,
+       "title": "Chi decide? Maestra, dirigente, sindaca",
+       "type": "G1-655"
+      }
+     ]
+    },
+    {
+     "unit": "it1-soc-italia",
+     "lesson": "1:italy-first-map",
+     "n": 1,
+     "title": "La carta d’Italia: dove siamo noi?",
+     "type": "G1-196",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:landforms-water-weather",
+       "n": 2,
+       "title": "Montagna, collina, pianura, mare",
+       "type": "G1-854"
+      },
+      {
+       "lesson": "1:work-fits-land",
+       "n": 3,
+       "title": "Un lavoro per ogni paesaggio",
+       "type": "G1-660"
+      },
+      {
+       "lesson": "1:flag-and-national-symbols",
+       "n": 5,
+       "title": "Verde, bianco, rosso: la nostra bandiera",
+       "type": "G1-028"
+      }
+     ]
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:jobs-earning-money",
+     "n": 2,
+     "title": "Lavorare e guadagnare",
+     "type": "G1-667",
+     "rank": null,
+     "ruled": "What a child brings from the classe prima; a unit of the classe seconda builds on it.",
+     "level": 1
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "it1-soc-insieme",
+     "lesson": "1:rights-of-the-child-week",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:many-jobs-one-good",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:before-after-same-time",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:my-way-to-school-map",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-feste",
+     "lesson": "1:festivals-of-the-year",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:my-timeline",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-racconti",
+     "lesson": "1:noah-story",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-terza",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "it3-mat-divisione-colonna",
+     "lesson": "3:written-division",
+     "n": 2,
+     "title": "La divisione in colonna: i passi",
+     "type": "G3-254",
+     "rank": null,
+     "placed": "The division in columns needs the tables, the subtraction and the remainder."
+    },
+    {
+     "unit": "it3-mat-migliaia",
+     "lesson": "3:thousand-bundled#migliaia-centinaia-decine-unita",
+     "n": 1,
+     "title": "Migliaia, centinaia, decine, unità",
+     "type": "G3-170",
+     "rank": null,
+     "placed": "The value of a digit to 9.999."
+    },
+    {
+     "unit": "it3-mat-perimetro-area",
+     "lesson": "3:area-model#l-area-del-rettangolo-moltiplico-i",
+     "n": 5,
+     "title": "L’area del rettangolo: moltiplico i lati",
+     "type": "G3-488",
+     "rank": null,
+     "placed": "The area of a rectangle."
+    },
+    {
+     "unit": "it3-mat-misure",
+     "lesson": "3:convert-and-order-quantities",
+     "n": 2,
+     "title": "Metro, decimetro, centimetro, millimetro",
+     "type": "G3-176",
+     "rank": null,
+     "placed": "Metres, centimetres, millimetres."
+    },
+    {
+     "unit": "it3-mat-tempo-temperatura",
+     "lesson": "3:elapsed-duration",
+     "n": 3,
+     "title": "Quanto tempo è passato?",
+     "type": "G3-475",
+     "rank": null,
+     "placed": "A duration across the hour."
+    },
+    {
+     "unit": "it3-mat-frazioni",
+     "lesson": "3:fraction-unit-build",
+     "n": 2,
+     "title": "Do un nome alla frazione: numeratore e denominatore",
+     "type": "G3-315",
+     "rank": null,
+     "placed": "The name of a fraction."
+    },
+    {
+     "unit": "it3-mat-decimali-euro",
+     "lesson": "3:add-subtract-prices",
+     "n": 3,
+     "title": "Prezzi in colonna: virgola sotto virgola",
+     "type": "G3-181",
+     "rank": null,
+     "placed": "Prices in columns."
+    },
+    {
+     "unit": "it3-mat-dati-probabilita",
+     "lesson": "3:scaled-graphs",
+     "n": 1,
+     "title": "Il grafico a colonne con la scala",
+     "type": "G3-332",
+     "rank": null,
+     "placed": "A chart with a scale."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it3-mat-numeri-1000",
+     "lesson": "3:thousand-bundled",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#addizioni-in-colonna-fino-a-1-000",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-6-e-quella",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-divisione",
+     "lesson": "3:mult-div-relationship",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-moltiplicazione-colonna",
+     "lesson": "3:multiply-multiples-of-10",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-geometria",
+     "lesson": "3:right-angles",
+     "reason": "Angles, lines and figures are asked in their own check and seen in the part the teacher watches."
+    },
+    {
+     "unit": "it3-mat-coordinate-coding",
+     "lesson": "2:grid-coordinates#scrivo-le-coordinate-da-solo",
+     "reason": "The unit runs in the last week of the year, at the same time as the prova finale."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-terza",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "it3-mat-numeri-1000",
+     "lesson": "3:rounding",
+     "n": 6,
+     "title": "Arrotondo al centinaio",
+     "type": "G3-388",
+     "rank": null,
+     "placed": "Rounding to the hundred shows whether the order of the numbers is clear."
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#addizioni-in-colonna-fino-a-1-000",
+     "n": 1,
+     "title": "Addizioni in colonna con il riporto fino a 1.000",
+     "type": "G3-361",
+     "rank": null,
+     "placed": "The addition with three digits."
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#sottrazioni-con-lo-zero-500-236",
+     "n": 4,
+     "title": "Sottrazioni con lo zero: 500 − 236",
+     "type": "G3-362",
+     "rank": null,
+     "ruled": "The subtraction over a zero is the step that slips most.",
+     "level": 2
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lesson": "3:muldiv-word-problems",
+     "n": 8,
+     "title": "Problemi con la moltiplicazione",
+     "type": "G3-371",
+     "rank": null,
+     "placed": "The new tables in a problem."
+    },
+    {
+     "unit": "it3-mat-divisione",
+     "lesson": "3:division-remainder#divisioni-con-il-resto-in-riga",
+     "n": 5,
+     "title": "Divisioni con il resto in riga",
+     "type": "G3-381",
+     "rank": null,
+     "placed": "The remainder."
+    },
+    {
+     "unit": "it3-mat-moltiplicazione-colonna",
+     "lesson": "3:written-multiplication",
+     "n": 3,
+     "title": "La moltiplicazione in colonna",
+     "type": "G3-989",
+     "rank": null,
+     "placed": "The multiplication in columns."
+    },
+    {
+     "unit": "it3-mat-moltiplicazione-colonna",
+     "lesson": "3:two-step-word-problems#due-operazioni-moltiplico-e-divido",
+     "n": 6,
+     "title": "Due operazioni: moltiplico e divido",
+     "type": "G3-486",
+     "rank": null,
+     "ruled": "A problem in two steps.",
+     "level": 2
+    },
+    {
+     "unit": "it3-mat-divisione-colonna",
+     "lesson": "3:divide-in-steps",
+     "n": 1,
+     "title": "Divido un pezzo alla volta: 84 : 4",
+     "type": "G3-637",
+     "rank": null,
+     "placed": "Dividing in steps, the thought behind the column."
+    }
+   ],
+   "taughtBy": {
+    "half": 100,
+    "of": 200,
+    "units": [
+     {
+      "unit": "it3-mat-numeri-1000",
+      "lastDay": 17
+     },
+     {
+      "unit": "it3-mat-colonna-1000",
+      "lastDay": 34
+     },
+     {
+      "unit": "it3-mat-tabelline",
+      "lastDay": 56
+     },
+     {
+      "unit": "it3-mat-divisione",
+      "lastDay": 68
+     },
+     {
+      "unit": "it3-mat-moltiplicazione-colonna",
+      "lastDay": 80
+     },
+     {
+      "unit": "it3-mat-divisione-colonna",
+      "lastDay": 97
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-terza",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "n": 6,
+     "title": "Sottrazioni in colonna con il prestito",
+     "type": "G3-360",
+     "rank": null,
+     "placed": "The subtraction with a loan goes on to three digits."
+    },
+    {
+     "unit": "it2-mat-problemi",
+     "lesson": "2:two-step-word-problems#problemi-con-due-operazioni",
+     "n": 5,
+     "title": "Problemi con due operazioni",
+     "type": "G2-511",
+     "rank": null,
+     "placed": "A problem in two steps."
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lesson": "2:tables-1-to-5-and-10-mixed",
+     "n": 7,
+     "title": "Tabelline mescolate: 2, 3, 4, 5 e 10",
+     "type": "G2-145",
+     "rank": null,
+     "placed": "The tables learnt so far in a problem: 6, 7, 8 and 9 are built on them."
+    },
+    {
+     "unit": "it2-mat-divisione",
+     "lesson": "3:division-sharing",
+     "n": 3,
+     "title": "Il segno : divido tutto",
+     "type": "G3-309",
+     "rank": null,
+     "ruled": "The division as the way back of a table."
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 3,
+     "title": "Scompongo: 347 = 300 + 40 + 7",
+     "type": "G2-401",
+     "rank": null,
+     "ruled": "Hundreds, tens and ones."
+    },
+    {
+     "unit": "it2-mat-misure",
+     "lesson": "2:estimate-lengths",
+     "n": 3,
+     "title": "Metro e centimetro: stimo, poi misuro",
+     "type": "G2-637",
+     "rank": null,
+     "ruled": "Metres and centimetres."
+    },
+    {
+     "unit": "it2-mat-tempo",
+     "lesson": "2:time-5-min-quarter#che-ora-e",
+     "n": 4,
+     "title": "Che ora è?",
+     "type": "G2-249",
+     "rank": null,
+     "ruled": "The clock in steps of five minutes: the minutes follow."
+    },
+    {
+     "unit": "it2-mat-euro",
+     "lesson": "2:shopping-money#pago-con-le-banconote-e-controllo",
+     "n": 5,
+     "title": "Pago con le banconote e controllo il resto",
+     "type": "G2-631",
+     "rank": null,
+     "ruled": "Change."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "it2-mat-divisione",
+     "lesson": "3:division-sharing",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:abacus-hundreds",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-mat-misure",
+     "lesson": "2:estimate-lengths",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-mat-tempo",
+     "lesson": "2:time-5-min-quarter",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-mat-euro",
+     "lesson": "2:shopping-money",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-mat-percorsi",
+     "lesson": "2:routes-on-a-plan",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "1:fluency-within-20#me-lo-ricordo-ancora-calcolo-fino",
+     "reason": "Calculation to 20 and tens stand inside every other part."
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lesson": "1:bonds-to-100",
+     "reason": "The columns and the problems use it."
+    },
+    {
+     "unit": "it2-mat-figure",
+     "lesson": "2:lines-parallel-perpendicular",
+     "reason": "The third class begins its figures in winter and repeats the words there."
+    },
+    {
+     "unit": "it2-mat-dati",
+     "lesson": "2:bar-graphs",
+     "reason": "Tables and charts come back in spring from the start."
+    },
+    {
+     "unit": "it2-mat-moltiplicazione",
+     "lesson": "2:equal-groups-times",
+     "reason": "The tables in a problem show it."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-terza",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "it3-ita-racconto",
+     "lesson": "3:central-message",
+     "n": 4,
+     "title": "Argomento e messaggio: che cosa vuole dirci?",
+     "type": "G3-740",
+     "rank": null,
+     "placed": "What a story wants to tell."
+    },
+    {
+     "unit": "it3-ita-nomi",
+     "lesson": "3:parts-of-speech",
+     "n": 1,
+     "title": "A caccia di parole: nomi, verbi, aggettivi, articoli",
+     "type": "G3-743",
+     "rank": null,
+     "placed": "The kinds of words inside a sentence."
+    },
+    {
+     "unit": "it3-ita-verbi",
+     "lesson": "2:verb-tenses#l-imperfetto-com-era-che-cosa",
+     "n": 4,
+     "title": "L’imperfetto: quello che durava o si ripeteva",
+     "type": "G2-059",
+     "rank": null,
+     "placed": "The past of the stories: what lasted and what happened once."
+    },
+    {
+     "unit": "it3-ita-frase",
+     "lesson": "3:sentence-parts",
+     "n": 3,
+     "title": "Taglio e sposto i pezzi della frase",
+     "type": "G3-659",
+     "rank": null,
+     "placed": "Which question a part of the sentence answers."
+    },
+    {
+     "unit": "it3-ita-lessico",
+     "lesson": "3:prefix-stem-suffix",
+     "n": 4,
+     "title": "Smonto la parola: prefisso, radice, suffisso",
+     "type": "G3-450",
+     "rank": null,
+     "placed": "A word taken to pieces: the key to words never met."
+    },
+    {
+     "unit": "it3-ita-studiare",
+     "lesson": "3:main-idea-key-details",
+     "n": 3,
+     "title": "L’idea principale di ogni paragrafo",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "The main idea: what the child needs to study in class 4."
+    },
+    {
+     "unit": "it3-ita-corrispondenza",
+     "lesson": "3:write-for-a-reader",
+     "n": 3,
+     "title": "A chi scrivo? Cambio il tono",
+     "type": "G3-704",
+     "rank": null,
+     "placed": "For whom one writes."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it3-ita-libri",
+     "lesson": "3:choose-a-book",
+     "reason": "Choosing a book is seen all year in the library."
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "3:spell-common-words",
+     "reason": "Spelling is heard in the dictation of June, which the teacher gives."
+    },
+    {
+     "unit": "it3-ita-punteggiatura",
+     "lesson": "3:end-marks-own-texts",
+     "reason": "Asked in January; in June the texts of the child show it."
+    },
+    {
+     "unit": "it3-ita-scrivere-racconto",
+     "lesson": "3:plan-a-story",
+     "reason": "A story is written, not ticked."
+    },
+    {
+     "unit": "it3-ita-tradizione",
+     "lesson": "3:kinds-of-traditional-tales",
+     "reason": "Asked in the check of the unit."
+    },
+    {
+     "unit": "it3-ita-poesia-teatro",
+     "lesson": "3:chapters-scenes-stanzas",
+     "reason": "Asked in the check of the unit."
+    },
+    {
+     "unit": "it3-ita-autori",
+     "lesson": "3:interview",
+     "reason": "Asked in the check of the unit."
+    },
+    {
+     "unit": "it3-ita-informare",
+     "lesson": "3:write-a-report",
+     "reason": "Writing to inform is seen in the texts of the child."
+    },
+    {
+     "unit": "it3-ita-esporre",
+     "lesson": "3:opinion-and-reason-in-talk",
+     "reason": "Speaking and listening are watched in the group."
+    },
+    {
+     "unit": "it3-ita-lingue-corsivo",
+     "lesson": "3:compare-languages",
+     "reason": "Its unit stands in the same weeks."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-terza",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "it3-ita-racconto",
+     "lesson": "3:story-evidence",
+     "n": 1,
+     "title": "È scritto o lo capisco da solo?",
+     "type": "G3-738",
+     "rank": null,
+     "placed": "Reading between the lines."
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "3:plural-nouns",
+     "n": 3,
+     "title": "I plurali in -cia e -gia",
+     "type": "G3-057",
+     "rank": null,
+     "placed": "The plurals in -cia, -gia, -co and -go in one part."
+    },
+    {
+     "unit": "it3-ita-verbi",
+     "lesson": "2:verb-tenses#l-imperfetto-com-era-che-cosa",
+     "n": 4,
+     "title": "L’imperfetto: quello che durava o si ripeteva",
+     "type": "G2-059",
+     "rank": null,
+     "placed": "The tenses of the autumn: passato prossimo, imperfetto, futuro."
+    },
+    {
+     "unit": "it3-ita-frase",
+     "lesson": "3:subject",
+     "n": 2,
+     "title": "Il soggetto: chi o che cosa?",
+     "type": "G3-661",
+     "rank": null,
+     "placed": "Who does it: the subject."
+    },
+    {
+     "unit": "it3-ita-frase",
+     "lesson": "3:joining-words",
+     "n": 4,
+     "title": "Unisco due frasi: perché, quindi, ma, quando",
+     "type": "G3-971",
+     "rank": null,
+     "ruled": "Two sentences joined by the right word.",
+     "level": 3
+    },
+    {
+     "unit": "it3-ita-punteggiatura",
+     "lesson": "3:dialogue-and-description",
+     "n": 4,
+     "title": "Le virgolette: chi parla?",
+     "type": "G3-663",
+     "rank": null,
+     "placed": "The signs of direct speech, which the stories of January need."
+    }
+   ],
+   "taughtBy": {
+    "half": 127.5,
+    "of": 255,
+    "units": [
+     {
+      "unit": "it3-ita-libri",
+      "lastDay": 15
+     },
+     {
+      "unit": "it3-ita-racconto",
+      "lastDay": 28
+     },
+     {
+      "unit": "it3-ita-ortografia",
+      "lastDay": 45
+     },
+     {
+      "unit": "it3-ita-nomi",
+      "lastDay": 63
+     },
+     {
+      "unit": "it3-ita-verbi",
+      "lastDay": 82
+     },
+     {
+      "unit": "it3-ita-frase",
+      "lastDay": 95
+     },
+     {
+      "unit": "it3-ita-punteggiatura",
+      "lastDay": 108
+     },
+     {
+      "unit": "it3-ita-scrivere-racconto",
+      "lastDay": 127
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it3-ita-scrivere-racconto",
+     "lesson": "3:plan-a-story",
+     "reason": "A story is written, not ticked: the rubric of the unit says how it went."
+    },
+    {
+     "unit": "it3-ita-nomi",
+     "lesson": "3:parts-of-speech",
+     "reason": "The plurals of the noun group stand in the part on spelling; the kinds of words come back in June."
+    },
+    {
+     "unit": "it3-ita-libri",
+     "lesson": "3:choose-a-book",
+     "reason": "Choosing a book is asked in the check of the unit; reading aloud is heard there."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-terza",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:one-sound-several-spellings#qu-cu-o-cqu-quercia-cuoco",
+     "n": 3,
+     "title": "QU, CU o CQU? Quercia, cuoco, acqua",
+     "type": "G2-051",
+     "rank": null,
+     "ruled": "The spelling of class 2 in words one has to know.",
+     "level": 3
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "n": 1,
+     "title": "Hai o ai? Hanno o anno?",
+     "type": "G3-062",
+     "rank": null,
+     "ruled": "The H of avere, c’è and ci sono: the summer loosens them first.",
+     "level": 3
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:read-and-answer",
+     "n": 2,
+     "title": "Leggi e rispondi: il riccio, l’orto",
+     "type": "G2-269",
+     "rank": null,
+     "ruled": "Reading a story alone and finding the answer in it.",
+     "level": 3
+    },
+    {
+     "unit": "it2-ita-verbi",
+     "lesson": "2:verb-forms#coniugo-i-verbi-in-are-ere",
+     "n": 4,
+     "title": "Coniugo i verbi in -are, -ere, -ire",
+     "type": "G2-485",
+     "rank": null,
+     "ruled": "The persons of the present: the past and the future of class 3 stand on them.",
+     "level": 3
+    },
+    {
+     "unit": "it2-ita-aggettivi",
+     "lesson": "2:word-classes",
+     "n": 2,
+     "title": "Nome, verbo o aggettivo?",
+     "type": "G2-275",
+     "rank": null,
+     "ruled": "Noun, verb and adjective told apart.",
+     "level": 3
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "it2-ita-nomi",
+     "lesson": "2:articles-definite-indefinite",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-corsivo",
+     "lesson": "2:read-cursive",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-verbi",
+     "lesson": "2:verb-forms#coniugo-i-verbi-in-are-ere",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-aggettivi",
+     "lesson": "2:word-classes",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-fiabe",
+     "lesson": "2:fairy-tale-features",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-poesie",
+     "lesson": "2:poem-parts",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-parole",
+     "lesson": "2:compound-words#grande-piccolo-o-falso-il-bottone",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-animali",
+     "lesson": "2:draft-facts-closing",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-istruzioni",
+     "lesson": "2:write-an-instruction",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-storie",
+     "lesson": "2:story-beginning-ending",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-dizionario",
+     "lesson": "1:alphabetical-order#ordine-alfabetico-anche-con-la-stessa",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "it2-ita-lingue",
+     "lesson": "2:languages-around-us",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:syllable-rules",
+     "reason": "Syllables are a tool: asked in class when a word goes over the line."
+    },
+    {
+     "unit": "it2-ita-leggere-meglio",
+     "lesson": "1:read-with-punctuation",
+     "reason": "Reading aloud is heard, not printed."
+    },
+    {
+     "unit": "it2-ita-c-g",
+     "lesson": "2:spelling-rules",
+     "reason": "The hard and the soft sounds stand in the part on spelling and come back in the first unit on spelling."
+    },
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:spelling-rules#le-doppie-scrivi-la-parola-intera",
+     "reason": "Double letters are heard in the first dictation, which the teacher gives."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "reason": "Replaced by the part with the copy of class 3."
+    },
+    {
+     "unit": "it2-ita-parlare",
+     "lesson": "2:discussion-roles",
+     "reason": "Speaking and listening are watched in the group."
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:predict-and-check",
+     "reason": "Reading is asked with a story and its questions."
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-types",
+     "reason": "The marks at the end of a sentence come back in the unit on punctuation."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -4722,6 +6312,803 @@
      "unit": "it2-ita-lingue",
      "lesson": "2:languages-around-us",
      "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    }
+   ]
+  },
+  "year-3-math-beginning": {
+   "drop": [
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "1:fluency-within-20#me-lo-ricordo-ancora-calcolo-fino",
+     "reason": "Calculation to 20 and tens stand inside every other part."
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lesson": "1:bonds-to-100",
+     "reason": "The columns and the problems use it."
+    },
+    {
+     "unit": "it2-mat-figure",
+     "lesson": "2:lines-parallel-perpendicular",
+     "reason": "The third class begins its figures in winter and repeats the words there."
+    },
+    {
+     "unit": "it2-mat-dati",
+     "lesson": "2:bar-graphs",
+     "reason": "Tables and charts come back in spring from the start."
+    },
+    {
+     "unit": "it2-mat-moltiplicazione",
+     "lesson": "2:equal-groups-times",
+     "reason": "The tables in a problem show it."
+    }
+   ],
+   "place": [
+    {
+     "unit": "it2-mat-colonna",
+     "lessons": [
+      "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100"
+     ],
+     "reason": "The subtraction with a loan goes on to three digits."
+    },
+    {
+     "unit": "it2-mat-problemi",
+     "lessons": [
+      "2:two-step-word-problems#problemi-con-due-operazioni"
+     ],
+     "reason": "A problem in two steps."
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lessons": [
+      "2:tables-1-to-5-and-10-mixed"
+     ],
+     "reason": "The tables learnt so far in a problem: 6, 7, 8 and 9 are built on them."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-mat-divisione",
+     "lesson": "3:division-sharing",
+     "reason": "The division as the way back of a table."
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:expanded-form-digit-value",
+     "reason": "Hundreds, tens and ones."
+    },
+    {
+     "unit": "it2-mat-misure",
+     "lesson": "2:estimate-lengths",
+     "reason": "Metres and centimetres."
+    },
+    {
+     "unit": "it2-mat-tempo",
+     "lesson": "2:time-5-min-quarter#che-ora-e",
+     "reason": "The clock in steps of five minutes: the minutes follow."
+    },
+    {
+     "unit": "it2-mat-euro",
+     "lesson": "2:shopping-money#pago-con-le-banconote-e-controllo",
+     "reason": "Change."
+    }
+   ]
+  },
+  "year-3-math-middle": {
+   "place": [
+    {
+     "unit": "it3-mat-numeri-1000",
+     "lessons": [
+      "3:rounding"
+     ],
+     "reason": "Rounding to the hundred shows whether the order of the numbers is clear."
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lessons": [
+      "3:column-regrouping#addizioni-in-colonna-fino-a-1-000"
+     ],
+     "reason": "The addition with three digits."
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lessons": [
+      "3:muldiv-word-problems"
+     ],
+     "reason": "The new tables in a problem."
+    },
+    {
+     "unit": "it3-mat-divisione",
+     "lessons": [
+      "3:division-remainder#divisioni-con-il-resto-in-riga"
+     ],
+     "reason": "The remainder."
+    },
+    {
+     "unit": "it3-mat-moltiplicazione-colonna",
+     "lessons": [
+      "3:written-multiplication"
+     ],
+     "reason": "The multiplication in columns."
+    },
+    {
+     "unit": "it3-mat-divisione-colonna",
+     "lessons": [
+      "3:divide-in-steps"
+     ],
+     "reason": "Dividing in steps, the thought behind the column."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#sottrazioni-con-lo-zero-500-236",
+     "level": 2,
+     "reason": "The subtraction over a zero is the step that slips most."
+    },
+    {
+     "unit": "it3-mat-moltiplicazione-colonna",
+     "lesson": "3:two-step-word-problems#due-operazioni-moltiplico-e-divido",
+     "level": 2,
+     "reason": "A problem in two steps."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "drop": [
+    {
+     "unit": "it3-mat-numeri-1000",
+     "lesson": "3:thousand-bundled",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#addizioni-in-colonna-fino-a-1-000",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-6-e-quella",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-divisione",
+     "lesson": "3:mult-div-relationship",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-moltiplicazione-colonna",
+     "lesson": "3:multiply-multiples-of-10",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it3-mat-geometria",
+     "lesson": "3:right-angles",
+     "reason": "Angles, lines and figures are asked in their own check and seen in the part the teacher watches."
+    },
+    {
+     "unit": "it3-mat-coordinate-coding",
+     "lesson": "2:grid-coordinates#scrivo-le-coordinate-da-solo",
+     "reason": "The unit runs in the last week of the year, at the same time as the prova finale."
+    }
+   ],
+   "place": [
+    {
+     "unit": "it3-mat-divisione-colonna",
+     "lessons": [
+      "3:written-division"
+     ],
+     "reason": "The division in columns needs the tables, the subtraction and the remainder."
+    },
+    {
+     "unit": "it3-mat-migliaia",
+     "lessons": [
+      "3:thousand-bundled#migliaia-centinaia-decine-unita"
+     ],
+     "reason": "The value of a digit to 9.999."
+    },
+    {
+     "unit": "it3-mat-perimetro-area",
+     "lessons": [
+      "3:area-model#l-area-del-rettangolo-moltiplico-i"
+     ],
+     "reason": "The area of a rectangle."
+    },
+    {
+     "unit": "it3-mat-misure",
+     "lessons": [
+      "3:convert-and-order-quantities"
+     ],
+     "reason": "Metres, centimetres, millimetres."
+    },
+    {
+     "unit": "it3-mat-tempo-temperatura",
+     "lessons": [
+      "3:elapsed-duration"
+     ],
+     "reason": "A duration across the hour."
+    },
+    {
+     "unit": "it3-mat-frazioni",
+     "lessons": [
+      "3:fraction-unit-build"
+     ],
+     "reason": "The name of a fraction."
+    },
+    {
+     "unit": "it3-mat-decimali-euro",
+     "lessons": [
+      "3:add-subtract-prices"
+     ],
+     "reason": "Prices in columns."
+    },
+    {
+     "unit": "it3-mat-dati-probabilita",
+     "lessons": [
+      "3:scaled-graphs"
+     ],
+     "reason": "A chart with a scale."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:syllable-rules",
+     "reason": "Syllables are a tool: asked in class when a word goes over the line."
+    },
+    {
+     "unit": "it2-ita-leggere-meglio",
+     "lesson": "1:read-with-punctuation",
+     "reason": "Reading aloud is heard, not printed."
+    },
+    {
+     "unit": "it2-ita-c-g",
+     "lesson": "2:spelling-rules",
+     "reason": "The hard and the soft sounds stand in the part on spelling and come back in the first unit on spelling."
+    },
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:spelling-rules#le-doppie-scrivi-la-parola-intera",
+     "reason": "Double letters are heard in the first dictation, which the teacher gives."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "reason": "Replaced by the part with the copy of class 3."
+    },
+    {
+     "unit": "it2-ita-parlare",
+     "lesson": "2:discussion-roles",
+     "reason": "Speaking and listening are watched in the group."
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:predict-and-check",
+     "reason": "Reading is asked with a story and its questions."
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-types",
+     "reason": "The marks at the end of a sentence come back in the unit on punctuation."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:one-sound-several-spellings#qu-cu-o-cqu-quercia-cuoco",
+     "level": 3,
+     "reason": "The spelling of class 2 in words one has to know."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "level": 3,
+     "reason": "The H of avere, c’è and ci sono: the summer loosens them first."
+    },
+    {
+     "unit": "it2-ita-verbi",
+     "lesson": "2:verb-forms#coniugo-i-verbi-in-are-ere",
+     "level": 3,
+     "reason": "The persons of the present: the past and the future of class 3 stand on them."
+    },
+    {
+     "unit": "it2-ita-aggettivi",
+     "lesson": "2:word-classes",
+     "level": 3,
+     "reason": "Noun, verb and adjective told apart."
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:read-and-answer",
+     "level": 3,
+     "reason": "Reading a story alone and finding the answer in it."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "place": [
+    {
+     "unit": "it3-ita-racconto",
+     "lessons": [
+      "3:story-evidence"
+     ],
+     "reason": "Reading between the lines."
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lessons": [
+      "3:plural-nouns"
+     ],
+     "reason": "The plurals in -cia, -gia, -co and -go in one part."
+    },
+    {
+     "unit": "it3-ita-verbi",
+     "lessons": [
+      "2:verb-tenses#l-imperfetto-com-era-che-cosa"
+     ],
+     "reason": "The tenses of the autumn: passato prossimo, imperfetto, futuro."
+    },
+    {
+     "unit": "it3-ita-frase",
+     "lessons": [
+      "3:subject"
+     ],
+     "reason": "Who does it: the subject."
+    },
+    {
+     "unit": "it3-ita-punteggiatura",
+     "lessons": [
+      "3:dialogue-and-description"
+     ],
+     "reason": "The signs of direct speech, which the stories of January need."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it3-ita-frase",
+     "lesson": "3:joining-words",
+     "level": 3,
+     "reason": "Two sentences joined by the right word."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "it3-ita-scrivere-racconto",
+     "lesson": "3:plan-a-story",
+     "reason": "A story is written, not ticked: the rubric of the unit says how it went."
+    },
+    {
+     "unit": "it3-ita-nomi",
+     "lesson": "3:parts-of-speech",
+     "reason": "The plurals of the noun group stand in the part on spelling; the kinds of words come back in June."
+    },
+    {
+     "unit": "it3-ita-libri",
+     "lesson": "3:choose-a-book",
+     "reason": "Choosing a book is asked in the check of the unit; reading aloud is heard there."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "place": [
+    {
+     "unit": "it3-ita-racconto",
+     "lessons": [
+      "3:central-message"
+     ],
+     "reason": "What a story wants to tell."
+    },
+    {
+     "unit": "it3-ita-nomi",
+     "lessons": [
+      "3:parts-of-speech"
+     ],
+     "reason": "The kinds of words inside a sentence."
+    },
+    {
+     "unit": "it3-ita-verbi",
+     "lessons": [
+      "2:verb-tenses#l-imperfetto-com-era-che-cosa"
+     ],
+     "reason": "The past of the stories: what lasted and what happened once."
+    },
+    {
+     "unit": "it3-ita-frase",
+     "lessons": [
+      "3:sentence-parts"
+     ],
+     "reason": "Which question a part of the sentence answers."
+    },
+    {
+     "unit": "it3-ita-lessico",
+     "lessons": [
+      "3:prefix-stem-suffix"
+     ],
+     "reason": "A word taken to pieces: the key to words never met."
+    },
+    {
+     "unit": "it3-ita-studiare",
+     "lessons": [
+      "3:main-idea-key-details"
+     ],
+     "reason": "The main idea: what the child needs to study in class 4."
+    },
+    {
+     "unit": "it3-ita-corrispondenza",
+     "lessons": [
+      "3:write-for-a-reader"
+     ],
+     "reason": "For whom one writes."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "it3-ita-libri",
+     "lesson": "3:choose-a-book",
+     "reason": "Choosing a book is seen all year in the library."
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "3:spell-common-words",
+     "reason": "Spelling is heard in the dictation of June, which the teacher gives."
+    },
+    {
+     "unit": "it3-ita-punteggiatura",
+     "lesson": "3:end-marks-own-texts",
+     "reason": "Asked in January; in June the texts of the child show it."
+    },
+    {
+     "unit": "it3-ita-scrivere-racconto",
+     "lesson": "3:plan-a-story",
+     "reason": "A story is written, not ticked."
+    },
+    {
+     "unit": "it3-ita-tradizione",
+     "lesson": "3:kinds-of-traditional-tales",
+     "reason": "Asked in the check of the unit."
+    },
+    {
+     "unit": "it3-ita-poesia-teatro",
+     "lesson": "3:chapters-scenes-stanzas",
+     "reason": "Asked in the check of the unit."
+    },
+    {
+     "unit": "it3-ita-autori",
+     "lesson": "3:interview",
+     "reason": "Asked in the check of the unit."
+    },
+    {
+     "unit": "it3-ita-informare",
+     "lesson": "3:write-a-report",
+     "reason": "Writing to inform is seen in the texts of the child."
+    },
+    {
+     "unit": "it3-ita-esporre",
+     "lesson": "3:opinion-and-reason-in-talk",
+     "reason": "Speaking and listening are watched in the group."
+    },
+    {
+     "unit": "it3-ita-lingue-corsivo",
+     "lesson": "3:compare-languages",
+     "reason": "Its unit stands in the same weeks."
+    }
+   ]
+  },
+  "year-2-science-beginning": {
+   "drop": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:migrating-birds",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sort-by-property",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:daylight-hours",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:see-with-light",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:sow-and-plant",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-sci-salute",
+     "lesson": "1:healthy-habits",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:light-through-materials",
+     "level": 1,
+     "reason": "What a child brings from the classe prima; a unit of the classe seconda builds on it."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:plant-parts",
+     "level": 1,
+     "reason": "What a child brings from the classe prima; a unit of the classe seconda builds on it."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:life-cycles",
+     "level": 1,
+     "reason": "What a child brings from the classe prima; a unit of the classe seconda builds on it."
+    }
+   ]
+  },
+  "year-2-science-middle": {
+   "drop": [
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:forest-species-hunt",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:seeds-on-the-move",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:protect-five-senses",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-acqua",
+     "lesson": "2:water-is-liquid",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:air-takes-space",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:what-rots",
+     "reason": "What becomes soil and what stays: the buried packet is dug up in the same weeks."
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:nutrients-and-healthier-choices",
+     "reason": "What food gives the body."
+    },
+    {
+     "unit": "it2-sci-acqua",
+     "lesson": "2:evaporation-diary",
+     "reason": "Evaporation carries the work on water and on weather."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:thermometer-celsius",
+     "reason": "A scale with a mark every two degrees is read."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:day-and-night",
+     "reason": "Day and night."
+    }
+   ]
+  },
+  "year-2-science-end": {
+   "drop": [
+    {
+     "unit": "it2-sci-autunno",
+     "lesson": "2:forest-species-hunt",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-corpo",
+     "lesson": "2:organs-in-my-body",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-acqua",
+     "lesson": "2:water-is-liquid",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-aria-cielo",
+     "lesson": "2:air-takes-space",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-sci-animali",
+     "lesson": "2:life-cycles",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-sci-costruire",
+     "lesson": "2:simple-machines",
+     "reason": "Lever, wheel, inclined plane."
+    },
+    {
+     "unit": "it2-sci-piante",
+     "lesson": "2:small-animals-in-the-grass",
+     "reason": "To classify by counting legs."
+    },
+    {
+     "unit": "it2-sci-animali",
+     "lesson": "2:food-chains",
+     "reason": "The chain of food joins plants and animals."
+    }
+   ]
+  },
+  "year-2-social-beginning": {
+   "drop": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:before-after-same-time",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:my-way-to-school-map",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-feste",
+     "lesson": "1:festivals-of-the-year",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:my-timeline",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    },
+    {
+     "unit": "it1-soc-racconti",
+     "lesson": "1:noah-story",
+     "reason": "The prova d’ingresso asks four things a child can know from the classe prima: the first ideas the year builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:home-hundred-years-ago",
+     "level": 1,
+     "reason": "What a child brings from the classe prima; a unit of the classe seconda builds on it."
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:jobs-earning-money",
+     "level": 1,
+     "reason": "What a child brings from the classe prima; a unit of the classe seconda builds on it."
+    }
+   ]
+  },
+  "year-2-social-middle": {
+   "drop": [
+    {
+     "unit": "it2-soc-classe",
+     "lesson": "2:class-agreement",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:map-key-route",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:past-present-future",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it2-soc-una-volta",
+     "lesson": "2:technology-then-now",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:river-or-tributary",
+     "reason": "The words for a river."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:make-a-timeline",
+     "reason": "The line of time is the tool of history in the classe seconda."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:dig-layer-by-layer",
+     "reason": "Deeper is older."
+    },
+    {
+     "unit": "it2-soc-una-volta",
+     "lesson": "2:home-in-the-1960s",
+     "reason": "Then and now in a home."
+    }
+   ]
+  },
+  "year-2-social-end": {
+   "drop": [
+    {
+     "unit": "it2-soc-classe",
+     "lesson": "2:class-agreement",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-carte",
+     "lesson": "2:map-key-route",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-tempo",
+     "lesson": "2:past-present-future",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-una-volta",
+     "lesson": "2:technology-then-now",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-sicurezza",
+     "lesson": "2:road-signs",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it2-soc-italia",
+     "lesson": "2:figures-of-history",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-soc-sicurezza",
+     "lesson": "2:disaster-ready",
+     "reason": "What to do when the ground shakes."
+    },
+    {
+     "unit": "it2-soc-italia",
+     "lesson": "2:birth-of-italy-1861",
+     "reason": "How Italy was born."
+    },
+    {
+     "unit": "it2-soc-italia",
+     "lesson": "1:flag-and-national-symbols#stella-ruota-ulivo-quercia-l-emblema",
+     "reason": "The emblem of the Republic."
+    },
+    {
+     "unit": "it2-soc-lavoro",
+     "lesson": "2:producers-consumers",
+     "reason": "To produce and to consume."
+    },
+    {
+     "unit": "it2-soc-costituzione",
+     "lesson": "2:republic-day-2-june",
+     "reason": "The feast of the Republic."
     }
    ]
   }

@@ -1,3 +1,2078 @@
 {
- "$comment": "Rulings of the lane math-3, Italian (kinds: lists/en.json, lists/fi.math-3.json). Only this lane's team writes here."
+ "$comment": "What the unit checks and the checks of the year in matematica, classe terza, take (it-units-math-3, 2027-01-01). The class reads the questions itself: no mark for reading aloud (listenMark names no check). build-checks.js lays this list over lists/it.json. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it3-senza-ascolto$",
+ "pickCards": {
+  "it3-mat-numeri-1000|G3-282": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*60\\s*decine\\s*=).*→\\s*600$",
+    "^(?=.*Quante\\s*decine\\s*ci\\s*sono\\?)(?=.*820\\s*=).*→\\s*82$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*70\\s*decine\\s*=).*→\\s*700$",
+    "^(?=.*Quante\\s*decine\\s*ci\\s*sono\\?)(?=.*730\\s*=).*→\\s*73$"
+   ]
+  },
+  "it3-mat-numeri-1000|G3-283": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*seicentotré:).*→\\s*603$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*700\\s*\\+\\s*20\\s*\\+\\s*9\\s*=).*→\\s*729$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*cinquecentosette:).*→\\s*507$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*600\\s*\\+\\s*90\\s*\\+\\s*4\\s*=).*→\\s*694$"
+   ]
+  },
+  "it3-mat-numeri-1000|G2-399": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*647\\s*\\s*__\\s*\\s*639).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*508\\s*\\s*__\\s*\\s*580).*→\\s*<$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*859\\s*\\s*__\\s*\\s*864).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*370\\s*\\s*__\\s*\\s*307).*→\\s*>$"
+   ]
+  },
+  "it3-mat-numeri-1000|G3-633": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*360\\s*\\+\\s*200\\s*=).*→\\s*560$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*750\\s*−\\s*40\\s*=).*→\\s*710$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*270\\s*\\+\\s*400\\s*=).*→\\s*670$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*690\\s*−\\s*50\\s*=).*→\\s*640$"
+   ]
+  },
+  "it3-mat-numeri-1000|G3-388": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*368\\s*→).*→\\s*400$",
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*624\\s*→).*→\\s*600$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*323\\s*→).*→\\s*300$",
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*683\\s*→).*→\\s*700$"
+   ]
+  },
+  "it3-mat-numeri-1000|G3-329": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*425,\\s*450,).*→\\s*475$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*880,\\s*860,).*→\\s*840$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*375,\\s*400,).*→\\s*425$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*780,\\s*760,).*→\\s*740$"
+   ]
+  },
+  "it3-mat-colonna-1000|G3-361": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*258\\s*\\+\\s*367\\?).*→\\s*625$",
+    "^(?=.*Quanto\\s*fa\\s*476\\s*\\+\\s*285\\?).*→\\s*761$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*346\\s*\\+\\s*278\\?).*→\\s*624$",
+    "^(?=.*Quanto\\s*fa\\s*587\\s*\\+\\s*165\\?).*→\\s*752$"
+   ]
+  },
+  "it3-mat-colonna-1000|G3-360": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*641\\s*−\\s*275\\?).*→\\s*366$",
+    "^(?=.*Quanto\\s*fa\\s*831\\s*−\\s*456\\?).*→\\s*375$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*753\\s*−\\s*384\\?).*→\\s*369$",
+    "^(?=.*Quanto\\s*fa\\s*914\\s*−\\s*467\\?).*→\\s*447$"
+   ]
+  },
+  "it3-mat-colonna-1000|G3-362": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*600\\s*−\\s*247\\?).*→\\s*353$",
+    "^(?=.*Quanto\\s*fa\\s*504\\s*−\\s*168\\?).*→\\s*336$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*700\\s*−\\s*362\\?).*→\\s*338$",
+    "^(?=.*Quanto\\s*fa\\s*603\\s*−\\s*258\\?).*→\\s*345$"
+   ]
+  },
+  "it3-mat-colonna-1000|G3-291": {
+   "A": [
+    "^(?=.*Che\\s*errore\\s*ha\\s*fatto\\s*Omar\\?)(?=.*347\\s*\\+\\s*285\\s*=\\s*522).*→\\s*Ha\\s*dimenticato\\s*i\\s*riporti\\.$",
+    "^(?=.*Che\\s*errore\\s*ha\\s*fatto\\s*Greta\\?)(?=.*563\\s*\\+\\s*218\\s*=\\s*345).*→\\s*Ha\\s*fatto\\s*una\\s*sottrazione\\.$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*errore\\s*ha\\s*fatto\\s*Leo\\?)(?=.*458\\s*\\+\\s*376\\s*=\\s*724).*→\\s*Ha\\s*dimenticato\\s*i\\s*riporti\\.$",
+    "^(?=.*Che\\s*errore\\s*ha\\s*fatto\\s*Nadia\\?)(?=.*672\\s*\\+\\s*237\\s*=\\s*435).*→\\s*Ha\\s*fatto\\s*una\\s*sottrazione\\.$"
+   ]
+  },
+  "it3-mat-colonna-1000|G3-389": {
+   "A": [
+    "^(?=.*Arrotonda\\s*alla\\s*decina,\\s*poi\\s*somma\\.)(?=.*37\\s*\\+\\s*52\\s*→).*→\\s*90$",
+    "^(?=.*Arrotonda\\s*al\\s*centinaio,\\s*poi\\s*somma\\.)(?=.*289\\s*\\+\\s*412\\s*→).*→\\s*700$"
+   ],
+   "B": [
+    "^(?=.*Arrotonda\\s*alla\\s*decina,\\s*poi\\s*somma\\.)(?=.*29\\s*\\+\\s*53\\s*→).*→\\s*80$",
+    "^(?=.*Arrotonda\\s*al\\s*centinaio,\\s*poi\\s*somma\\.)(?=.*307\\s*\\+\\s*496\\s*→).*→\\s*800$"
+   ]
+  },
+  "it3-mat-colonna-1000|G3-485": {
+   "A": [
+    "^(?=.*Quante\\s*auto\\s*ci\\s*sono\\s*adesso\\?)(?=.*Nel\\s*parcheggio\\s*ci\\s*sono\\s*420\\s*auto\\.\\s*Ne\\s*escono\\s*150\\s*e\\s*ne\\s*entrano\\s*80\\.).*→\\s*350$",
+    "^(?=.*Quanti\\s*libri\\s*sono\\s*sugli\\s*scaffali\\?)(?=.*Una\\s*biblioteca\\s*ha\\s*560\\s*libri\\.\\s*240\\s*sono\\s*in\\s*prestito\\s*e\\s*90\\s*sono\\s*in\\s*restauro\\.).*→\\s*230$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*scatole\\s*ci\\s*sono\\s*adesso\\?)(?=.*In\\s*magazzino\\s*ci\\s*sono\\s*480\\s*scatole\\.\\s*Ne\\s*partono\\s*180\\s*e\\s*ne\\s*arrivano\\s*60\\.).*→\\s*360$",
+    "^(?=.*Quanti\\s*quadri\\s*sono\\s*in\\s*deposito\\?)(?=.*Un\\s*museo\\s*ha\\s*640\\s*quadri\\.\\s*370\\s*sono\\s*esposti\\s*e\\s*60\\s*sono\\s*in\\s*restauro\\.).*→\\s*210$"
+   ]
+  },
+  "it3-mat-tabelline|G3-402": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*7\\s*×\\s*6\\s*=).*→\\s*42$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*5\\s*×\\s*6\\s*=).*→\\s*30$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*6\\s*×\\s*6\\s*=).*→\\s*36$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*4\\s*×\\s*6\\s*=).*→\\s*24$"
+   ]
+  },
+  "it3-mat-tabelline|G3-403": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*7\\s*×\\s*7\\s*=).*→\\s*49$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*5\\s*×\\s*7\\s*=).*→\\s*35$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*6\\s*×\\s*7\\s*=).*→\\s*42$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*4\\s*×\\s*7\\s*=).*→\\s*28$"
+   ]
+  },
+  "it3-mat-tabelline|G3-404": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*9\\s*×\\s*8\\s*=).*→\\s*72$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*5\\s*×\\s*8\\s*=).*→\\s*40$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*8\\s*×\\s*8\\s*=).*→\\s*64$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*4\\s*×\\s*8\\s*=).*→\\s*32$"
+   ]
+  },
+  "it3-mat-tabelline|G3-405": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*9\\s*×\\s*9\\s*=).*→\\s*81$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*5\\s*×\\s*9\\s*=).*→\\s*45$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*8\\s*×\\s*9\\s*=).*→\\s*72$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*4\\s*×\\s*9\\s*=).*→\\s*36$"
+   ]
+  },
+  "it3-mat-tabelline|G3-483": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*8\\s*×\\s*9\\s*=\\s*5\\s*×\\s*9\\s*\\+).*→\\s*3$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*12\\s*×\\s*4\\s*=\\s*10\\s*×\\s*4\\s*\\+).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*7\\s*×\\s*7\\s*=\\s*5\\s*×\\s*7\\s*\\+).*→\\s*2$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*13\\s*×\\s*3\\s*=\\s*10\\s*×\\s*3\\s*\\+).*→\\s*3$"
+   ]
+  },
+  "it3-mat-tabelline|G3-371": {
+   "A": [
+    "^(?=.*Quante\\s*paste\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*In\\s*pasticceria\\s*preparano\\s*5\\s*vassoi\\.\\s*Su\\s*ogni\\s*vassoio\\s*mettono\\s*9\\s*paste\\.).*→\\s*45$",
+    "^(?=.*Quanti\\s*libri\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Lo\\s*scaffale\\s*ha\\s*8\\s*ripiani\\.\\s*Su\\s*ogni\\s*ripiano\\s*ci\\s*sono\\s*8\\s*libri\\.).*→\\s*64$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*tulipani\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Nel\\s*parco\\s*ci\\s*sono\\s*7\\s*aiuole\\.\\s*In\\s*ogni\\s*aiuola\\s*ci\\s*sono\\s*7\\s*tulipani\\.).*→\\s*49$",
+    "^(?=.*Quanti\\s*alberi\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Nel\\s*frutteto\\s*ci\\s*sono\\s*6\\s*file\\s*di\\s*alberi\\.\\s*In\\s*ogni\\s*fila\\s*ci\\s*sono\\s*9\\s*alberi\\.).*→\\s*54$"
+   ]
+  },
+  "it3-mat-divisione|G3-312": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?).*→\\s*8$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*7\\s*×).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?).*→\\s*9$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*8\\s*×).*→\\s*4$"
+   ]
+  },
+  "it3-mat-divisione|G3-372": {
+   "A": [
+    "^(?=.*Quanti\\s*libri\\s*ci\\s*sono\\s*su\\s*ogni\\s*ripiano\\?)(?=.*Greta\\s*mette\\s*42\\s*libri\\s*su\\s*6\\s*ripiani,\\s*lo\\s*stesso\\s*numero\\s*su\\s*ogni\\s*ripiano\\.).*→\\s*7$",
+    "^(?=.*Quante\\s*pagine\\s*riempie\\?)(?=.*Elia\\s*mette\\s*45\\s*foto\\s*in\\s*un\\s*album,\\s*5\\s*in\\s*ogni\\s*pagina\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*fiori\\s*ci\\s*sono\\s*in\\s*ogni\\s*vaso\\?)(?=.*Nadia\\s*mette\\s*48\\s*fiori\\s*in\\s*6\\s*vasi,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*vaso\\.).*→\\s*8$",
+    "^(?=.*Quanti\\s*sacchetti\\s*riempie\\?)(?=.*Omar\\s*mette\\s*36\\s*biscotti\\s*nei\\s*sacchetti,\\s*4\\s*in\\s*ogni\\s*sacchetto\\.).*→\\s*9$"
+   ]
+  },
+  "it3-mat-divisione|G3-381": {
+   "A": [
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*26\\s*:\\s*3\\s*=\\s*8,\\s*resto).*→\\s*2$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*43\\s*:\\s*5\\s*=\\s*8,\\s*resto).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*24\\s*:\\s*5\\s*=\\s*4,\\s*resto).*→\\s*4$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*38\\s*:\\s*4\\s*=\\s*9,\\s*resto).*→\\s*2$"
+   ]
+  },
+  "it3-mat-divisione|G3-383": {
+   "A": [
+    "^(?=.*Quale\\s*divisione\\s*è\\s*giusta\\?).*→\\s*35\\s*:\\s*4\\s*=\\s*8,\\s*resto\\s*3$",
+    "^(?=.*Quale\\s*divisione\\s*è\\s*giusta\\?).*→\\s*47\\s*:\\s*5\\s*=\\s*9,\\s*resto\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*divisione\\s*è\\s*giusta\\?).*→\\s*38\\s*:\\s*5\\s*=\\s*7,\\s*resto\\s*3$",
+    "^(?=.*Quale\\s*divisione\\s*è\\s*giusta\\?).*→\\s*23\\s*:\\s*3\\s*=\\s*7,\\s*resto\\s*2$"
+   ]
+  },
+  "it3-mat-divisione|G3-292": {
+   "A": [
+    "^(?=.*Con\\s*quale\\s*calcolo\\s*fai\\s*la\\s*prova\\?)(?=.*36\\s*:\\s*4\\s*=\\s*9).*→\\s*9\\s*×\\s*4$",
+    "^(?=.*Con\\s*quale\\s*calcolo\\s*fai\\s*la\\s*prova\\?)(?=.*624\\s*−\\s*218\\s*=\\s*406).*→\\s*406\\s*\\+\\s*218$"
+   ],
+   "B": [
+    "^(?=.*Con\\s*quale\\s*calcolo\\s*fai\\s*la\\s*prova\\?)(?=.*45\\s*:\\s*5\\s*=\\s*9).*→\\s*9\\s*×\\s*5$",
+    "^(?=.*Con\\s*quale\\s*calcolo\\s*fai\\s*la\\s*prova\\?)(?=.*715\\s*−\\s*342\\s*=\\s*373).*→\\s*373\\s*\\+\\s*342$"
+   ]
+  },
+  "it3-mat-moltiplicazione-colonna|G3-635": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*7\\s*×\\s*30\\s*=).*→\\s*210$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*24\\s*×\\s*10\\s*=).*→\\s*240$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*4\\s*×\\s*60\\s*=).*→\\s*240$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*28\\s*×\\s*10\\s*=).*→\\s*280$"
+   ]
+  },
+  "it3-mat-moltiplicazione-colonna|G3-636": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*7\\s*×\\s*36\\s*=\\s*7\\s*×\\s*30\\s*\\+\\s*7\\s*×).*→\\s*6$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*4\\s*×\\s*23\\s*=).*→\\s*92$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*6\\s*×\\s*38\\s*=\\s*6\\s*×\\s*30\\s*\\+\\s*6\\s*×).*→\\s*8$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*3\\s*×\\s*29\\s*=).*→\\s*87$"
+   ]
+  },
+  "it3-mat-moltiplicazione-colonna|G3-989": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*127\\s*×\\s*4\\?).*→\\s*508$",
+    "^(?=.*Quanto\\s*fa\\s*238\\s*×\\s*3\\?).*→\\s*714$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*119\\s*×\\s*5\\?).*→\\s*595$",
+    "^(?=.*Quanto\\s*fa\\s*247\\s*×\\s*3\\?).*→\\s*741$"
+   ]
+  },
+  "it3-mat-moltiplicazione-colonna|G3-910": {
+   "A": [
+    "^(?=.*Quanti\\s*adesivi\\s*ha\\s*Omar\\?)(?=.*Amina\\s*ha\\s*9\\s*adesivi\\.\\s*Omar\\s*ne\\s*ha\\s*il\\s*triplo\\.).*→\\s*27$",
+    "^(?=.*Quanto\\s*pesa\\s*il\\s*cane\\?)(?=.*Il\\s*gatto\\s*pesa\\s*5\\s*kg\\.\\s*Il\\s*cane\\s*pesa\\s*4\\s*volte\\s*il\\s*gatto\\.).*→\\s*20$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*conchiglie\\s*ha\\s*Nadia\\?)(?=.*Leo\\s*ha\\s*8\\s*conchiglie\\.\\s*Nadia\\s*ne\\s*ha\\s*il\\s*quadruplo\\.).*→\\s*32$",
+    "^(?=.*Quanto\\s*è\\s*lunga\\s*la\\s*corda\\s*rossa\\?)(?=.*La\\s*corda\\s*blu\\s*è\\s*lunga\\s*7\\s*m\\.\\s*La\\s*corda\\s*rossa\\s*è\\s*lunga\\s*3\\s*volte\\s*la\\s*blu\\.).*→\\s*21$"
+   ]
+  },
+  "it3-mat-moltiplicazione-colonna|G3-990": {
+   "A": [
+    "^(?=.*Basta\\s*una\\s*stima\\?)(?=.*Hai\\s*50\\s*€\\.\\s*Vuoi\\s*sapere\\s*se\\s*bastano\\s*per\\s*una\\s*palla\\s*da\\s*18\\s*€\\s*e\\s*un\\s*libro\\s*da\\s*21\\s*€\\.).*→\\s*sì$",
+    "^(?=.*Basta\\s*una\\s*stima\\?)(?=.*Paghi\\s*37\\s*€\\s*con\\s*una\\s*banconota\\s*da\\s*50\\s*€\\.\\s*Vuoi\\s*controllare\\s*il\\s*resto\\.).*→\\s*no$"
+   ],
+   "B": [
+    "^(?=.*Basta\\s*una\\s*stima\\?)(?=.*In\\s*terza\\s*A\\s*ci\\s*sono\\s*24\\s*alunni,\\s*in\\s*terza\\s*B\\s*22\\.\\s*Vuoi\\s*sapere\\s*quanti\\s*quaderni\\s*servono,\\s*uno\\s*per\\s*ciascuno\\.).*→\\s*no$",
+    "^(?=.*Basta\\s*una\\s*stima\\?)(?=.*Hai\\s*60\\s*minuti\\.\\s*Vuoi\\s*sapere\\s*se\\s*bastano\\s*per\\s*un\\s*compito\\s*di\\s*18\\s*minuti\\s*e\\s*uno\\s*di\\s*29\\.).*→\\s*sì$"
+   ]
+  },
+  "it3-mat-moltiplicazione-colonna|G3-486": {
+   "A": [
+    "^(?=.*Quanti\\s*pennarelli\\s*scrivono\\s*ancora\\?)(?=.*Ci\\s*sono\\s*7\\s*scatole\\s*con\\s*8\\s*pennarelli\\s*ciascuna\\.\\s*9\\s*pennarelli\\s*non\\s*scrivono\\s*più\\.).*→\\s*47$",
+    "^(?=.*Quante\\s*mele\\s*ci\\s*sono\\s*in\\s*ogni\\s*sacchetto\\?)(?=.*Ci\\s*sono\\s*4\\s*cesti\\s*con\\s*6\\s*mele\\s*ciascuno\\.\\s*Le\\s*mele\\s*vanno\\s*in\\s*3\\s*sacchetti,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*sacchetto\\.).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*fiori\\s*sono\\s*ancora\\s*belli\\?)(?=.*Ci\\s*sono\\s*9\\s*vasi\\s*con\\s*5\\s*fiori\\s*ciascuno\\.\\s*6\\s*fiori\\s*sono\\s*appassiti\\.).*→\\s*39$",
+    "^(?=.*Quante\\s*matite\\s*ci\\s*sono\\s*in\\s*ogni\\s*astuccio\\?)(?=.*Ci\\s*sono\\s*3\\s*scatole\\s*con\\s*8\\s*matite\\s*ciascuna\\.\\s*Le\\s*matite\\s*vanno\\s*in\\s*4\\s*astucci,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*astuccio\\.).*→\\s*6$"
+   ]
+  },
+  "it3-mat-divisione-colonna|G3-637": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*93\\s*:\\s*3\\s*=).*→\\s*31$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*72\\s*:\\s*4\\s*=).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*88\\s*:\\s*4\\s*=).*→\\s*22$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*76\\s*:\\s*4\\s*=).*→\\s*19$"
+   ]
+  },
+  "it3-mat-divisione-colonna|G3-254": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*92\\s*:\\s*4\\s*=).*→\\s*23$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*59\\s*:\\s*4\\s*=\\s*14,\\s*resto).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*78\\s*:\\s*3\\s*=).*→\\s*26$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*69\\s*:\\s*5\\s*=\\s*13,\\s*resto).*→\\s*4$"
+   ]
+  },
+  "it3-mat-divisione-colonna|G3-297": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*il\\s*divisore\\?)(?=.*47\\s*:\\s*5\\s*=\\s*9,\\s*resto\\s*2).*→\\s*5$",
+    "^(?=.*Qual\\s*è\\s*il\\s*quoziente\\?)(?=.*61\\s*:\\s*7\\s*=\\s*8,\\s*resto\\s*5).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*il\\s*quoziente\\?)(?=.*52\\s*:\\s*6\\s*=\\s*8,\\s*resto\\s*4).*→\\s*8$",
+    "^(?=.*Qual\\s*è\\s*il\\s*divisore\\?)(?=.*65\\s*:\\s*7\\s*=\\s*9,\\s*resto\\s*2).*→\\s*7$"
+   ]
+  },
+  "it3-mat-divisione-colonna|G3-370": {
+   "A": [
+    "^(?=.*Quale\\s*operazione\\s*serve\\?)(?=.*Pietro\\s*mette\\s*42\\s*uova\\s*nelle\\s*confezioni,\\s*6\\s*in\\s*ogni\\s*confezione\\.\\s*Quante\\s*confezioni\\s*riempie\\?).*→\\s*42\\s*:\\s*6$",
+    "^(?=.*Quale\\s*operazione\\s*serve\\?)(?=.*Ogni\\s*scatola\\s*contiene\\s*14\\s*pastelli\\.\\s*La\\s*scuola\\s*compra\\s*3\\s*scatole\\.\\s*Quanti\\s*pastelli\\s*sono\\?).*→\\s*14\\s*×\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*operazione\\s*serve\\?)(?=.*Sofia\\s*mette\\s*72\\s*perle\\s*in\\s*8\\s*sacchetti,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*sacchetto\\.\\s*Quante\\s*perle\\s*mette\\s*in\\s*un\\s*sacchetto\\?).*→\\s*72\\s*:\\s*8$",
+    "^(?=.*Quale\\s*operazione\\s*serve\\?)(?=.*Ogni\\s*cassa\\s*contiene\\s*24\\s*bottiglie\\.\\s*Arrivano\\s*6\\s*casse\\.\\s*Quante\\s*bottiglie\\s*arrivano\\?).*→\\s*24\\s*×\\s*6$"
+   ]
+  },
+  "it3-mat-divisione-colonna|G3-376": {
+   "A": [
+    "^(?=.*Quanti\\s*posti\\s*ci\\s*sono\\s*in\\s*una\\s*fila\\?)(?=.*In\\s*un\\s*cinema\\s*ci\\s*sono\\s*96\\s*posti\\s*in\\s*8\\s*file,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*fila\\.).*→\\s*12$",
+    "^(?=.*Quante\\s*carte\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Nel\\s*gioco\\s*ci\\s*sono\\s*7\\s*mazzi\\.\\s*Ogni\\s*mazzo\\s*ha\\s*16\\s*carte\\.).*→\\s*112$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*vasetti\\s*ci\\s*sono\\s*su\\s*un\\s*ripiano\\?)(?=.*Ci\\s*sono\\s*84\\s*vasetti\\s*su\\s*6\\s*ripiani,\\s*lo\\s*stesso\\s*numero\\s*su\\s*ogni\\s*ripiano\\.).*→\\s*14$",
+    "^(?=.*Quanti\\s*cartoncini\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Nell’armadio\\s*ci\\s*sono\\s*6\\s*pacchi\\.\\s*Ogni\\s*pacco\\s*ha\\s*18\\s*cartoncini\\.).*→\\s*108$"
+   ]
+  },
+  "it3-mat-migliaia|G3-170": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*3\\s*k\\s*\\+\\s*6\\s*da\\s*\\+\\s*2\\s*u\\s*=).*→\\s*3\\.062$",
+    "^(?=.*Quanto\\s*vale\\s*la\\s*cifra\\s*7\\s*nel\\s*numero\\s*4\\.752\\?).*→\\s*700$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*4\\s*k\\s*\\+\\s*7\\s*da\\s*\\+\\s*1\\s*u\\s*=).*→\\s*4\\.071$",
+    "^(?=.*Quanto\\s*vale\\s*la\\s*cifra\\s*6\\s*nel\\s*numero\\s*5\\.638\\?).*→\\s*600$"
+   ]
+  },
+  "it3-mat-migliaia|G3-325": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*4\\.609\\s*\\s*__\\s*\\s*4\\.690).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*7\\.083\\s*\\s*__\\s*\\s*6\\.999).*→\\s*>$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*5\\.370\\s*\\s*__\\s*\\s*5\\.307).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*7\\.998\\s*\\s*__\\s*\\s*8\\.012).*→\\s*<$"
+   ]
+  },
+  "it3-mat-migliaia|G3-172": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*viene\\s*subito\\s*dopo\\?)(?=.*4\\.599,).*→\\s*4\\.600$",
+    "^(?=.*Quale\\s*numero\\s*viene\\s*subito\\s*prima\\?).*→\\s*6\\.999$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*viene\\s*subito\\s*dopo\\?)(?=.*2\\.699,).*→\\s*2\\.700$",
+    "^(?=.*Quale\\s*numero\\s*viene\\s*subito\\s*prima\\?).*→\\s*4\\.999$"
+   ]
+  },
+  "it3-mat-migliaia|G3-391": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*462\\s*→).*→\\s*500$",
+    "^(?=.*Qual\\s*è\\s*la\\s*decina\\s*più\\s*vicina\\?)(?=.*738\\s*→).*→\\s*740$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*557\\s*→).*→\\s*600$",
+    "^(?=.*Qual\\s*è\\s*la\\s*decina\\s*più\\s*vicina\\?)(?=.*627\\s*→).*→\\s*630$"
+   ]
+  },
+  "it3-mat-migliaia|G3-173": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*364\\s*\\+\\s*38\\s*=).*→\\s*402$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*453\\s*−\\s*29\\s*=).*→\\s*424$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*375\\s*\\+\\s*48\\s*=).*→\\s*423$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*472\\s*−\\s*39\\s*=).*→\\s*433$"
+   ]
+  },
+  "it3-mat-migliaia|G3-175": {
+   "A": [
+    "^(?=.*Quanto\\s*costa\\s*l’armadio\\?)(?=.*Un\\s*divano\\s*costa\\s*640\\s*€\\.\\s*Costa\\s*150\\s*€\\s*in\\s*più\\s*di\\s*un\\s*armadio\\.).*→\\s*490$",
+    "^(?=.*Quante\\s*persone\\s*in\\s*più\\s*ci\\s*sono\\s*alla\\s*partita\\?)(?=.*Al\\s*concerto\\s*ci\\s*sono\\s*1\\.350\\s*persone,\\s*alla\\s*partita\\s*2\\.400\\.).*→\\s*1\\.050$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*costa\\s*il\\s*telefono\\?)(?=.*Un\\s*computer\\s*costa\\s*580\\s*€\\.\\s*Costa\\s*120\\s*€\\s*in\\s*più\\s*di\\s*un\\s*telefono\\.).*→\\s*460$",
+    "^(?=.*Quanti\\s*pini\\s*in\\s*più\\s*ci\\s*sono\\?)(?=.*Nel\\s*bosco\\s*ci\\s*sono\\s*1\\.240\\s*querce\\s*e\\s*3\\.350\\s*pini\\.).*→\\s*2\\.110$"
+   ]
+  },
+  "it3-mat-geometria|G3-341": {
+   "A": [
+    "^(?=.*Quale\\s*angolo\\s*è\\s*retto\\?).*→\\s*un\\s*angolo\\s*di\\s*90\\s*gradi$",
+    "^(?=.*Quale\\s*angolo\\s*è\\s*più\\s*grande\\s*di\\s*un\\s*angolo\\s*retto\\?).*→\\s*un\\s*angolo\\s*di\\s*130\\s*gradi$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*angolo\\s*è\\s*più\\s*piccolo\\s*di\\s*un\\s*angolo\\s*retto\\?).*→\\s*un\\s*angolo\\s*di\\s*50\\s*gradi$",
+    "^(?=.*Quale\\s*di\\s*questi\\s*è\\s*un\\s*angolo\\s*retto\\?).*→\\s*un\\s*angolo\\s*di\\s*90\\s*gradi$"
+   ]
+  },
+  "it3-mat-geometria|G3-299": {
+   "A": [
+    "^(?=.*Quali\\s*rette\\s*sono\\s*parallele\\?).*→\\s*due\\s*rette\\s*parallele$",
+    "^(?=.*Quali\\s*rette\\s*formano\\s*quattro\\s*angoli\\s*retti\\?).*→\\s*due\\s*rette\\s*perpendicolari$"
+   ],
+   "B": [
+    "^(?=.*Quali\\s*rette\\s*sono\\s*perpendicolari\\?).*→\\s*due\\s*rette\\s*perpendicolari$",
+    "^(?=.*Quali\\s*rette\\s*non\\s*si\\s*incontrano\\s*mai\\?).*→\\s*due\\s*rette\\s*parallele$"
+   ]
+  },
+  "it3-mat-geometria|G3-340": {
+   "A": [
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*rettangolo\\?).*→\\s*il\\s*quadrato$",
+    "^(?=.*Quale\\s*figura\\s*non\\s*è\\s*un\\s*rettangolo\\?).*→\\s*il\\s*parallelogramma$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*figura\\s*ha\\s*quattro\\s*angoli\\s*retti\\?).*→\\s*il\\s*quadrato$",
+    "^(?=.*Quale\\s*figura\\s*non\\s*è\\s*un\\s*rettangolo\\?).*→\\s*il\\s*trapezio$"
+   ]
+  },
+  "it3-mat-geometria|G3-342": {
+   "A": [
+    "^(?=.*Quanti\\s*assi\\s*di\\s*simmetria\\s*ha\\s*il\\s*quadrato\\?).*→\\s*4$",
+    "^(?=.*Quanti\\s*assi\\s*di\\s*simmetria\\s*ha\\s*il\\s*cuore\\?).*→\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*assi\\s*di\\s*simmetria\\s*ha\\s*il\\s*rettangolo\\?).*→\\s*2$",
+    "^(?=.*Quanti\\s*assi\\s*di\\s*simmetria\\s*ha\\s*la\\s*freccia\\?).*→\\s*1$"
+   ]
+  },
+  "it3-mat-geometria|G3-994": {
+   "A": [
+    "^(?=.*Quale\\s*faccia\\s*sta\\s*di\\s*fronte\\s*ad\\s*A\\?).*→\\s*C$",
+    "^(?=.*Quale\\s*faccia\\s*sta\\s*di\\s*fronte\\s*a\\s*E\\?).*→\\s*F$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*faccia\\s*sta\\s*di\\s*fronte\\s*a\\s*D\\?).*→\\s*B$",
+    "^(?=.*Quale\\s*faccia\\s*sta\\s*di\\s*fronte\\s*a\\s*F\\?).*→\\s*E$"
+   ]
+  },
+  "it3-mat-perimetro-area|G3-337": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\?).*→\\s*16$",
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\?).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\?).*→\\s*14$",
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\?).*→\\s*20$"
+   ]
+  },
+  "it3-mat-perimetro-area|G3-179": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\s*del\\s*rettangolo\\?).*→\\s*22$",
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\s*del\\s*quadrato\\?).*→\\s*24$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\s*del\\s*rettangolo\\?).*→\\s*26$",
+    "^(?=.*Qual\\s*è\\s*il\\s*perimetro\\s*del\\s*quadrato\\?).*→\\s*28$"
+   ]
+  },
+  "it3-mat-perimetro-area|G3-339": {
+   "A": [
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*lo\\s*stesso\\s*perimetro\\?).*→\\s*2\\s*file\\s*da\\s*5$",
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*lo\\s*stesso\\s*perimetro\\?).*→\\s*4\\s*file\\s*da\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*lo\\s*stesso\\s*perimetro\\?).*→\\s*2\\s*file\\s*da\\s*6$",
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*lo\\s*stesso\\s*perimetro\\?).*→\\s*4\\s*file\\s*da\\s*5$"
+   ]
+  },
+  "it3-mat-perimetro-area|G3-313": {
+   "A": [
+    "^(?=.*Quanti\\s*quadretti\\s*misura\\s*l’area\\?).*→\\s*28$",
+    "^(?=.*Quanti\\s*quadretti\\s*misura\\s*l’area\\?).*→\\s*24$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*quadretti\\s*misura\\s*l’area\\?).*→\\s*32$",
+    "^(?=.*Quanti\\s*quadretti\\s*misura\\s*l’area\\?).*→\\s*21$"
+   ]
+  },
+  "it3-mat-perimetro-area|G3-488": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*48$",
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*27$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*42$",
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*32$"
+   ]
+  },
+  "it3-mat-perimetro-area|G3-338": {
+   "A": [
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*la\\s*stessa\\s*area\\?).*→\\s*3\\s*file\\s*da\\s*4$",
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*la\\s*stessa\\s*area\\?).*→\\s*2\\s*file\\s*da\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*la\\s*stessa\\s*area\\?).*→\\s*3\\s*file\\s*da\\s*6$",
+    "^(?=.*Quale\\s*rettangolo\\s*ha\\s*la\\s*stessa\\s*area\\?).*→\\s*4\\s*file\\s*da\\s*6$"
+   ]
+  },
+  "it3-mat-misure|G3-176": {
+   "A": [
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*5\\s*m\\s*30\\s*cm\\s*=).*→\\s*530$",
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*70\\s*mm\\s*=).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*4\\s*m\\s*60\\s*cm\\s*=).*→\\s*460$",
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*80\\s*mm\\s*=).*→\\s*8$"
+   ]
+  },
+  "it3-mat-misure|G3-639": {
+   "A": [
+    "^(?=.*Quanti\\s*metri\\s*sono\\?)(?=.*3\\s*km\\s*40\\s*m\\s*=).*→\\s*3\\.040$",
+    "^(?=.*Quanti\\s*chilometri\\s*sono\\?)(?=.*7\\.000\\s*m\\s*=).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*metri\\s*sono\\?)(?=.*6\\s*km\\s*45\\s*m\\s*=).*→\\s*6\\.045$",
+    "^(?=.*Quanti\\s*chilometri\\s*sono\\?)(?=.*9\\.000\\s*m\\s*=).*→\\s*9$"
+   ]
+  },
+  "it3-mat-misure|G3-294": {
+   "A": [
+    "^(?=.*Quanti\\s*grammi\\s*sono\\?)(?=.*5\\s*hg\\s*=).*→\\s*500$",
+    "^(?=.*Quanti\\s*grammi\\s*sono\\?)(?=.*1\\s*kg\\s*250\\s*g\\s*=).*→\\s*1\\.250$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*grammi\\s*sono\\?)(?=.*6\\s*hg\\s*=).*→\\s*600$",
+    "^(?=.*Quanti\\s*grammi\\s*sono\\?)(?=.*1\\s*kg\\s*300\\s*g\\s*=).*→\\s*1\\.300$"
+   ]
+  },
+  "it3-mat-misure|G3-180": {
+   "A": [
+    "^(?=.*Quanti\\s*decilitri\\s*sono\\?)(?=.*6\\s*l\\s*=).*→\\s*60$",
+    "^(?=.*Quanti\\s*centilitri\\s*sono\\?)(?=.*5\\s*dl\\s*=).*→\\s*50$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*decilitri\\s*sono\\?)(?=.*7\\s*l\\s*=).*→\\s*70$",
+    "^(?=.*Quanti\\s*centilitri\\s*sono\\?)(?=.*6\\s*dl\\s*=).*→\\s*60$"
+   ]
+  },
+  "it3-mat-misure|G3-346": {
+   "A": [
+    "^(?=.*Il\\s*blocco\\s*è\\s*pieno\\.\\s*Quanti\\s*cubetti\\s*ci\\s*sono\\?).*→\\s*16$",
+    "^(?=.*Il\\s*blocco\\s*è\\s*pieno\\.\\s*Quanti\\s*cubetti\\s*ci\\s*sono\\?).*→\\s*20$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*blocco\\s*è\\s*pieno\\.\\s*Quanti\\s*cubetti\\s*ci\\s*sono\\?).*→\\s*18$",
+    "^(?=.*Il\\s*blocco\\s*è\\s*pieno\\.\\s*Quanti\\s*cubetti\\s*ci\\s*sono\\?).*→\\s*24$"
+   ]
+  },
+  "it3-mat-tempo-temperatura|G3-354": {
+   "A": [
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*4:23$",
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*10:48$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*2:17$",
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*8:41$"
+   ]
+  },
+  "it3-mat-tempo-temperatura|G3-355": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*segna\\s*l’orologio\\s*digitale\\?)(?=.*Sono\\s*le\\s*quattro\\s*e\\s*venti\\s*del\\s*pomeriggio\\.).*→\\s*16$",
+    "^(?=.*Che\\s*cosa\\s*segna\\s*l’orologio\\s*digitale\\?)(?=.*Sono\\s*le\\s*nove\\s*e\\s*cinquanta\\s*di\\s*sera\\.).*→\\s*21$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*segna\\s*l’orologio\\s*digitale\\?)(?=.*Sono\\s*le\\s*sei\\s*e\\s*un\\s*quarto\\s*del\\s*pomeriggio\\.).*→\\s*18$",
+    "^(?=.*Che\\s*cosa\\s*segna\\s*l’orologio\\s*digitale\\?)(?=.*Sono\\s*le\\s*dieci\\s*e\\s*quarantacinque\\s*di\\s*sera\\.).*→\\s*22$"
+   ]
+  },
+  "it3-mat-tempo-temperatura|G3-475": {
+   "A": [
+    "^(?=.*Quanto\\s*dura\\s*il\\s*film\\?)(?=.*Il\\s*film\\s*comincia\\s*alle\\s*17:20\\s*e\\s*finisce\\s*alle\\s*19:05\\.)(?=.*1\\s*ora\\s*e).*→\\s*45$",
+    "^(?=.*Quanto\\s*dura\\s*la\\s*gita\\?)(?=.*La\\s*gita\\s*comincia\\s*alle\\s*9:30\\s*e\\s*finisce\\s*alle\\s*12:10\\.)(?=.*2\\s*ore\\s*e).*→\\s*40$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*dura\\s*lo\\s*spettacolo\\?)(?=.*Lo\\s*spettacolo\\s*comincia\\s*alle\\s*16:40\\s*e\\s*finisce\\s*alle\\s*18:15\\.)(?=.*1\\s*ora\\s*e).*→\\s*35$",
+    "^(?=.*Quanto\\s*dura\\s*la\\s*visita\\?)(?=.*La\\s*visita\\s*comincia\\s*alle\\s*10:25\\s*e\\s*finisce\\s*alle\\s*13:10\\.)(?=.*2\\s*ore\\s*e).*→\\s*45$"
+   ]
+  },
+  "it3-mat-tempo-temperatura|G3-356": {
+   "A": [
+    "^(?=.*A\\s*che\\s*ora\\s*parte\\s*il\\s*treno\\?)(?=.*Sono\\s*le\\s*9:40\\.\\s*Il\\s*treno\\s*parte\\s*tra\\s*35\\s*minuti\\.).*→\\s*10:15$",
+    "^(?=.*A\\s*che\\s*ora\\s*ha\\s*chiuso\\s*il\\s*negozio\\?)(?=.*Sono\\s*le\\s*18:10\\.\\s*Il\\s*negozio\\s*ha\\s*chiuso\\s*25\\s*minuti\\s*fa\\.).*→\\s*17:45$"
+   ],
+   "B": [
+    "^(?=.*A\\s*che\\s*ora\\s*comincia\\s*la\\s*partita\\?)(?=.*Sono\\s*le\\s*8:50\\.\\s*La\\s*partita\\s*comincia\\s*tra\\s*30\\s*minuti\\.).*→\\s*9:20$",
+    "^(?=.*A\\s*che\\s*ora\\s*è\\s*partito\\s*il\\s*pullman\\?)(?=.*Sono\\s*le\\s*15:05\\.\\s*Il\\s*pullman\\s*è\\s*partito\\s*25\\s*minuti\\s*fa\\.).*→\\s*14:40$"
+   ]
+  },
+  "it3-mat-tempo-temperatura|G3-850": {
+   "A": [
+    "^(?=.*Quanti\\s*minuti\\s*dura\\s*il\\s*viaggio\\s*dal\\s*parco\\s*al\\s*museo\\?).*→\\s*16$",
+    "^(?=.*Sei\\s*allo\\s*stadio\\s*alle\\s*14:12\\.\\s*Quanti\\s*minuti\\s*aspetti\\?).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*minuti\\s*dura\\s*il\\s*viaggio\\s*dal\\s*castello\\s*al\\s*mercato\\?).*→\\s*17$",
+    "^(?=.*Sei\\s*al\\s*teatro\\s*alle\\s*16:06\\.\\s*Quanti\\s*minuti\\s*aspetti\\?).*→\\s*14$"
+   ]
+  },
+  "it3-mat-tempo-temperatura|G3-196": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*la\\s*temperatura\\s*più\\s*bassa\\?).*→\\s*−8\\s*°C$",
+    "^(?=.*Qual\\s*è\\s*la\\s*temperatura\\s*più\\s*bassa\\?).*→\\s*−1\\s*°C$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*la\\s*temperatura\\s*più\\s*bassa\\?).*→\\s*−10\\s*°C$",
+    "^(?=.*Qual\\s*è\\s*la\\s*temperatura\\s*più\\s*bassa\\?).*→\\s*−2\\s*°C$"
+   ]
+  },
+  "it3-mat-frazioni|G3-315": {
+   "A": [
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*3[/\\s]*5$",
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*5[/\\s]*8$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*2[/\\s]*5$",
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*7[/\\s]*8$"
+   ]
+  },
+  "it3-mat-frazioni|G3-321": {
+   "A": [
+    "^(?=.*Il\\s*pezzo\\s*arancione\\s*è\\s*un\\s*quarto\\.\\s*Qual\\s*è\\s*l’intero\\?).*→\\s*una\\s*striscia\\s*lunga\\s*4\\s*pezzi$",
+    "^(?=.*Il\\s*pezzo\\s*arancione\\s*è\\s*un\\s*terzo\\.\\s*Qual\\s*è\\s*l’intero\\?).*→\\s*una\\s*striscia\\s*lunga\\s*3\\s*pezzi$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*pezzo\\s*arancione\\s*è\\s*un\\s*quinto\\.\\s*Qual\\s*è\\s*l’intero\\?).*→\\s*una\\s*striscia\\s*lunga\\s*5\\s*pezzi$",
+    "^(?=.*Il\\s*pezzo\\s*arancione\\s*è\\s*un\\s*sesto\\.\\s*Qual\\s*è\\s*l’intero\\?).*→\\s*una\\s*striscia\\s*lunga\\s*6\\s*pezzi$"
+   ]
+  },
+  "it3-mat-frazioni|G3-320": {
+   "A": [
+    "^(?=.*Quante\\s*mele\\s*sono\\s*un\\s*terzo\\s*di\\s*tutte\\?).*→\\s*5$",
+    "^(?=.*Quante\\s*palle\\s*sono\\s*un\\s*quarto\\s*di\\s*tutte\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*pere\\s*sono\\s*un\\s*terzo\\s*di\\s*tutte\\?).*→\\s*4$",
+    "^(?=.*Quante\\s*macchine\\s*sono\\s*un\\s*quarto\\s*di\\s*tutte\\?).*→\\s*5$"
+   ]
+  },
+  "it3-mat-frazioni|G3-481": {
+   "A": [
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*freccia\\?).*→\\s*3[/\\s]*4$",
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*freccia\\?).*→\\s*2[/\\s]*5$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*freccia\\?).*→\\s*2[/\\s]*3$",
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*freccia\\?).*→\\s*4[/\\s]*5$"
+   ]
+  },
+  "it3-mat-frazioni|G3-319": {
+   "A": [
+    "^(?=.*Quale\\s*frazione\\s*è\\s*la\\s*più\\s*grande\\?).*→\\s*1[/\\s]*4$",
+    "^(?=.*Quale\\s*frazione\\s*è\\s*la\\s*più\\s*grande\\?).*→\\s*5[/\\s]*7$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*frazione\\s*è\\s*la\\s*più\\s*grande\\?).*→\\s*1[/\\s]*3$",
+    "^(?=.*Quale\\s*frazione\\s*è\\s*la\\s*più\\s*grande\\?).*→\\s*5[/\\s]*8$"
+   ]
+  },
+  "it3-mat-frazioni|G3-318": {
+   "A": [
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*stessa\\s*parte\\?).*→\\s*1[/\\s]*2$",
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*stessa\\s*parte\\?).*→\\s*1[/\\s]*3$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*stessa\\s*parte\\?).*→\\s*1[/\\s]*4$",
+    "^(?=.*Quale\\s*frazione\\s*indica\\s*la\\s*stessa\\s*parte\\?).*→\\s*2[/\\s]*3$"
+   ]
+  },
+  "it3-mat-decimali-euro|G3-195": {
+   "A": [
+    "^(?=.*Quanta\\s*parte\\s*è\\s*colorata\\?)(?=.*0,).*→\\s*7$",
+    "^(?=.*Quale\\s*numero\\s*è\\s*il\\s*più\\s*grande\\?).*→\\s*2,1$"
+   ],
+   "B": [
+    "^(?=.*Quanta\\s*parte\\s*è\\s*colorata\\?)(?=.*0,).*→\\s*6$",
+    "^(?=.*Quale\\s*numero\\s*è\\s*il\\s*più\\s*grande\\?).*→\\s*1,2$"
+   ]
+  },
+  "it3-mat-decimali-euro|G3-640": {
+   "A": [
+    "^(?=.*Come\\s*si\\s*scrive\\s*4\\s*€\\s*e\\s*6\\s*centesimi\\?).*→\\s*4,06\\s*€$",
+    "^(?=.*Come\\s*si\\s*scrive\\s*2\\s*m\\s*e\\s*35\\s*cm\\?).*→\\s*2,35\\s*m$"
+   ],
+   "B": [
+    "^(?=.*Come\\s*si\\s*scrive\\s*6\\s*€\\s*e\\s*4\\s*centesimi\\?).*→\\s*6,04\\s*€$",
+    "^(?=.*Come\\s*si\\s*scrive\\s*3\\s*m\\s*e\\s*15\\s*cm\\?).*→\\s*3,15\\s*m$"
+   ]
+  },
+  "it3-mat-decimali-euro|G3-181": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*3,85\\s*\\+\\s*2,60\\?).*→\\s*6,45$",
+    "^(?=.*Quanto\\s*fa\\s*7,50\\s*−\\s*2,35\\?).*→\\s*5,15$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*4,95\\s*\\+\\s*1,60\\?).*→\\s*6,55$",
+    "^(?=.*Quanto\\s*fa\\s*8,60\\s*−\\s*3,25\\?).*→\\s*5,35$"
+   ]
+  },
+  "it3-mat-decimali-euro|G3-641": {
+   "A": [
+    "^(?=.*Bastano\\s*i\\s*soldi\\?)(?=.*Hai\\s*10\\s*€\\.\\s*Compri\\s*pane\\s*a\\s*2,65\\s*€,\\s*latte\\s*a\\s*1,95\\s*€\\s*e\\s*miele\\s*a\\s*6,45\\s*€\\.).*→\\s*no$",
+    "^(?=.*Bastano\\s*i\\s*soldi\\?)(?=.*Hai\\s*15\\s*€\\.\\s*Compri\\s*un\\s*libro\\s*a\\s*8,90\\s*€\\s*e\\s*una\\s*penna\\s*a\\s*2,15\\s*€\\.).*→\\s*sì$"
+   ],
+   "B": [
+    "^(?=.*Bastano\\s*i\\s*soldi\\?)(?=.*Hai\\s*20\\s*€\\.\\s*Compri\\s*una\\s*palla\\s*a\\s*9,80\\s*€\\s*e\\s*una\\s*corda\\s*a\\s*6,85\\s*€\\.).*→\\s*sì$",
+    "^(?=.*Bastano\\s*i\\s*soldi\\?)(?=.*Hai\\s*8\\s*€\\.\\s*Compri\\s*succo\\s*a\\s*1,75\\s*€,\\s*riso\\s*a\\s*3,85\\s*€\\s*e\\s*uva\\s*a\\s*3,15\\s*€\\.).*→\\s*no$"
+   ]
+  },
+  "it3-mat-decimali-euro|G3-280": {
+   "A": [
+    "^(?=.*Quanto\\s*costa\\s*un\\s*quaderno\\?)(?=.*4\\s*quaderni\\s*costano\\s*12\\s*€\\.).*→\\s*3$",
+    "^(?=.*Quanto\\s*costano\\s*8\\s*album\\?)(?=.*5\\s*album\\s*costano\\s*20\\s*€\\.).*→\\s*32$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*costa\\s*una\\s*pianta\\?)(?=.*2\\s*piante\\s*costano\\s*14\\s*€\\.).*→\\s*7$",
+    "^(?=.*Quanto\\s*costano\\s*7\\s*tazze\\?)(?=.*3\\s*tazze\\s*costano\\s*15\\s*€\\.).*→\\s*35$"
+   ]
+  },
+  "it3-mat-decimali-euro|G3-908": {
+   "A": [
+    "^(?=.*Quanto\\s*guadagna\\s*la\\s*classe\\?)(?=.*Per\\s*la\\s*limonata\\s*la\\s*classe\\s*spende\\s*14\\s*€\\.\\s*Alla\\s*festa\\s*incassa\\s*35\\s*€\\.).*→\\s*21$",
+    "^(?=.*Dopo\\s*quante\\s*settimane\\s*può\\s*comprarlo\\?)(?=.*Nadia\\s*mette\\s*da\\s*parte\\s*4\\s*€\\s*ogni\\s*settimana\\.\\s*Vuole\\s*un\\s*gioco\\s*da\\s*24\\s*€\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*guadagna\\s*la\\s*classe\\?)(?=.*Per\\s*i\\s*biscotti\\s*la\\s*classe\\s*spende\\s*16\\s*€\\.\\s*Alla\\s*festa\\s*incassa\\s*39\\s*€\\.).*→\\s*23$",
+    "^(?=.*Dopo\\s*quante\\s*settimane\\s*può\\s*comprarlo\\?)(?=.*Leo\\s*mette\\s*da\\s*parte\\s*3\\s*€\\s*ogni\\s*settimana\\.\\s*Vuole\\s*un\\s*libro\\s*da\\s*27\\s*€\\.).*→\\s*9$"
+   ]
+  },
+  "it3-mat-dati-probabilita|G3-332": {
+   "A": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*nuoto\\?).*→\\s*30$",
+    "^(?=.*Quanti\\s*voti\\s*in\\s*più\\s*ha\\s*il\\s*mare\\s*rispetto\\s*al\\s*lago\\?).*→\\s*25$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*la\\s*danza\\?).*→\\s*35$",
+    "^(?=.*Quanti\\s*voti\\s*in\\s*più\\s*ha\\s*il\\s*cane\\s*rispetto\\s*al\\s*gatto\\?).*→\\s*20$"
+   ]
+  },
+  "it3-mat-dati-probabilita|G3-333": {
+   "A": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*bosco\\?).*→\\s*25$",
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*la\\s*pera\\?).*→\\s*35$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*treno\\?).*→\\s*30$",
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*la\\s*pasta\\?).*→\\s*40$"
+   ]
+  },
+  "it3-mat-dati-probabilita|G3-183": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*va\\s*al\\s*posto\\s*del\\s*punto\\s*di\\s*domanda\\?).*→\\s*13$",
+    "^(?=.*Quale\\s*numero\\s*va\\s*al\\s*posto\\s*del\\s*punto\\s*di\\s*domanda\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*va\\s*al\\s*posto\\s*del\\s*punto\\s*di\\s*domanda\\?).*→\\s*14$",
+    "^(?=.*Quale\\s*numero\\s*va\\s*al\\s*posto\\s*del\\s*punto\\s*di\\s*domanda\\?).*→\\s*16$"
+   ]
+  },
+  "it3-mat-dati-probabilita|G3-484": {
+   "A": [
+    "^(?=.*Da\\s*quale\\s*sacchetto\\s*è\\s*più\\s*probabile\\s*estrarre\\s*un\\s*gettone\\s*nero\\?).*→\\s*2\\s*bianchi\\s*e\\s*5\\s*neri$",
+    "^(?=.*Da\\s*quale\\s*sacchetto\\s*è\\s*più\\s*probabile\\s*estrarre\\s*un\\s*gettone\\s*nero\\?).*→\\s*1\\s*bianco\\s*e\\s*3\\s*neri$"
+   ],
+   "B": [
+    "^(?=.*Da\\s*quale\\s*sacchetto\\s*è\\s*più\\s*probabile\\s*estrarre\\s*un\\s*gettone\\s*nero\\?).*→\\s*1\\s*bianco\\s*e\\s*5\\s*neri$",
+    "^(?=.*Da\\s*quale\\s*sacchetto\\s*è\\s*più\\s*probabile\\s*estrarre\\s*un\\s*gettone\\s*nero\\?).*→\\s*1\\s*bianco\\s*e\\s*4\\s*neri$"
+   ]
+  },
+  "it3-mat-dati-probabilita|G3-288": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*prevedi\\?)(?=.*Nel\\s*sacchetto\\s*ci\\s*sono\\s*9\\s*biglie\\s*rosse\\s*e\\s*1\\s*blu\\.\\s*Estrai\\s*20\\s*volte\\s*e\\s*ogni\\s*volta\\s*rimetti\\s*la\\s*biglia\\.).*→\\s*quasi\\s*sempre\\s*rosso$",
+    "^(?=.*Che\\s*cosa\\s*prevedi\\?)(?=.*Nel\\s*sacchetto\\s*ci\\s*sono\\s*5\\s*biglie\\s*gialle\\s*e\\s*5\\s*verdi\\.\\s*Estrai\\s*20\\s*volte\\s*e\\s*ogni\\s*volta\\s*rimetti\\s*la\\s*biglia\\.).*→\\s*giallo\\s*e\\s*verde\\s*circa\\s*alla\\s*pari$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*prevedi\\?)(?=.*Nel\\s*sacchetto\\s*ci\\s*sono\\s*8\\s*biglie\\s*verdi\\s*e\\s*1\\s*rossa\\.\\s*Estrai\\s*20\\s*volte\\s*e\\s*ogni\\s*volta\\s*rimetti\\s*la\\s*biglia\\.).*→\\s*quasi\\s*sempre\\s*verde$",
+    "^(?=.*Che\\s*cosa\\s*prevedi\\?)(?=.*Nel\\s*sacchetto\\s*ci\\s*sono\\s*4\\s*biglie\\s*bianche\\s*e\\s*4\\s*nere\\.\\s*Estrai\\s*20\\s*volte\\s*e\\s*ogni\\s*volta\\s*rimetti\\s*la\\s*biglia\\.).*→\\s*bianco\\s*e\\s*nero\\s*circa\\s*alla\\s*pari$"
+   ]
+  },
+  "it3-mat-dati-probabilita|G3-646": {
+   "A": [
+    "^(?=.*Quante\\s*combinazioni\\s*ci\\s*sono\\?)(?=.*Hai\\s*4\\s*magliette\\s*diverse\\s*e\\s*3\\s*cappelli\\s*diversi\\.\\s*Metti\\s*una\\s*maglietta\\s*e\\s*un\\s*cappello\\.).*→\\s*12$",
+    "^(?=.*Quante\\s*combinazioni\\s*ci\\s*sono\\?)(?=.*Ci\\s*sono\\s*5\\s*gusti\\s*e\\s*3\\s*tipi\\s*di\\s*cono\\.\\s*Scegli\\s*un\\s*gusto\\s*e\\s*un\\s*cono\\.).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*combinazioni\\s*ci\\s*sono\\?)(?=.*Ci\\s*sono\\s*5\\s*tipi\\s*di\\s*panino\\s*e\\s*2\\s*tipi\\s*di\\s*bibita\\.\\s*Scegli\\s*un\\s*panino\\s*e\\s*una\\s*bibita\\.).*→\\s*10$",
+    "^(?=.*Quante\\s*combinazioni\\s*ci\\s*sono\\?)(?=.*Ci\\s*sono\\s*6\\s*torte\\s*diverse\\s*e\\s*3\\s*tipi\\s*di\\s*succo\\.\\s*Scegli\\s*una\\s*torta\\s*e\\s*un\\s*succo\\.).*→\\s*18$"
+   ]
+  },
+  "it3-mat-coordinate-coding|G2-303": {
+   "A": [
+    "^(?=.*Quali\\s*sono\\s*le\\s*coordinate\\s*della\\s*casella\\s*colorata\\?).*→\\s*D6$",
+    "^(?=.*Quali\\s*sono\\s*le\\s*coordinate\\s*della\\s*casella\\s*colorata\\?).*→\\s*B7$"
+   ],
+   "B": [
+    "^(?=.*Quali\\s*sono\\s*le\\s*coordinate\\s*della\\s*casella\\s*colorata\\?).*→\\s*C5$",
+    "^(?=.*Quali\\s*sono\\s*le\\s*coordinate\\s*della\\s*casella\\s*colorata\\?).*→\\s*F2$"
+   ]
+  },
+  "it3-mat-coordinate-coding|G3-998": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*alla\\s*destra\\s*di\\s*Amir\\?).*→\\s*scuola$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*alla\\s*sinistra\\s*di\\s*Greta\\?).*→\\s*mercato$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*alla\\s*destra\\s*di\\s*Chen\\?).*→\\s*stadio$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*alla\\s*sinistra\\s*di\\s*Sofia\\?).*→\\s*farmacia$"
+   ]
+  },
+  "it3-mat-coordinate-coding|G3-210": {
+   "A": [
+    "^(?=.*Dove\\s*arriva\\s*il\\s*robot\\?)(?=.*avanti\\s*2,\\s*gira\\s*a\\s*destra,\\s*avanti\\s*3,\\s*gira\\s*a\\s*destra,\\s*avanti\\s*1\\.).*→\\s*B$",
+    "^(?=.*Dove\\s*arriva\\s*il\\s*robot\\?)(?=.*avanti\\s*3,\\s*gira\\s*a\\s*sinistra,\\s*avanti\\s*2,\\s*gira\\s*a\\s*sinistra,\\s*avanti\\s*2\\.).*→\\s*C$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*arriva\\s*il\\s*robot\\?)(?=.*avanti\\s*2,\\s*gira\\s*a\\s*sinistra,\\s*avanti\\s*3,\\s*gira\\s*a\\s*sinistra,\\s*avanti\\s*1\\.).*→\\s*A$",
+    "^(?=.*Dove\\s*arriva\\s*il\\s*robot\\?)(?=.*avanti\\s*3,\\s*gira\\s*a\\s*destra,\\s*avanti\\s*2,\\s*gira\\s*a\\s*destra,\\s*avanti\\s*2\\.).*→\\s*B$"
+   ]
+  },
+  "it3-mat-coordinate-coding|G3-197": {
+   "A": [
+    "^(?=.*Dove\\s*finisce\\s*il\\s*robot\\?)(?=.*Ripeti\\s*3\\s*volte:\\s*avanti\\s*1,\\s*gira\\s*a\\s*destra,\\s*avanti\\s*1,\\s*gira\\s*a\\s*sinistra\\.).*→\\s*A$",
+    "^(?=.*Dove\\s*finisce\\s*il\\s*robot\\?)(?=.*Ripeti\\s*2\\s*volte:\\s*avanti\\s*2,\\s*gira\\s*a\\s*destra\\.).*→\\s*B$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*finisce\\s*il\\s*robot\\?)(?=.*Ripeti\\s*3\\s*volte:\\s*avanti\\s*1,\\s*gira\\s*a\\s*destra,\\s*avanti\\s*1,\\s*gira\\s*a\\s*sinistra\\.).*→\\s*C$",
+    "^(?=.*Dove\\s*finisce\\s*il\\s*robot\\?)(?=.*Ripeti\\s*2\\s*volte:\\s*avanti\\s*2,\\s*gira\\s*a\\s*sinistra\\.).*→\\s*A$"
+   ]
+  },
+  "year-3-math-beginning|G3-360": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*73\\s*−\\s*28\\?).*→\\s*45$",
+    "^(?=.*Quanto\\s*fa\\s*80\\s*−\\s*43\\?).*→\\s*37$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*75\\s*−\\s*29\\?).*→\\s*46$",
+    "^(?=.*Quanto\\s*fa\\s*90\\s*−\\s*54\\?).*→\\s*36$"
+   ]
+  },
+  "year-3-math-beginning|G2-511": {
+   "A": [
+    "^(?=.*Quanti\\s*libri\\s*di\\s*animali\\s*ci\\s*sono\\s*adesso\\?)(?=.*In\\s*biblioteca\\s*ci\\s*sono\\s*47\\s*libri\\s*di\\s*animali\\.\\s*Ne\\s*escono\\s*18\\s*e\\s*ne\\s*tornano\\s*6\\.).*→\\s*35$",
+    "^(?=.*Quanti\\s*centimetri\\s*restano\\?)(?=.*Un\\s*nastro\\s*è\\s*lungo\\s*80\\s*cm\\.\\s*Greta\\s*ne\\s*usa\\s*24\\s*per\\s*un\\s*biglietto\\s*e\\s*31\\s*per\\s*una\\s*cornice\\.).*→\\s*25$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*palloni\\s*ci\\s*sono\\s*adesso\\?)(?=.*In\\s*palestra\\s*ci\\s*sono\\s*42\\s*palloni\\.\\s*Ne\\s*escono\\s*16\\s*e\\s*ne\\s*tornano\\s*5\\.).*→\\s*31$",
+    "^(?=.*Quanti\\s*centimetri\\s*restano\\?)(?=.*Una\\s*corda\\s*è\\s*lunga\\s*90\\s*cm\\.\\s*Pietro\\s*ne\\s*usa\\s*33\\s*per\\s*un\\s*pacco\\s*e\\s*20\\s*per\\s*un\\s*altro\\.).*→\\s*37$"
+   ]
+  },
+  "year-3-math-beginning|G2-145": {
+   "A": [
+    "^(?=.*Quanti\\s*ferri\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Al\\s*maneggio\\s*ci\\s*sono\\s*8\\s*cavalli\\.\\s*Ogni\\s*cavallo\\s*ha\\s*4\\s*ferri\\.).*→\\s*32$",
+    "^(?=.*Quanti\\s*flauti\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Nell’aula\\s*di\\s*musica\\s*ci\\s*sono\\s*5\\s*pacchi\\.\\s*In\\s*ogni\\s*pacco\\s*ci\\s*sono\\s*6\\s*flauti\\.).*→\\s*30$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*sedie\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*In\\s*mensa\\s*ci\\s*sono\\s*7\\s*tavoli\\.\\s*A\\s*ogni\\s*tavolo\\s*ci\\s*sono\\s*4\\s*sedie\\.).*→\\s*28$",
+    "^(?=.*Quanti\\s*biscotti\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Sul\\s*vassoio\\s*ci\\s*sono\\s*3\\s*file\\s*di\\s*biscotti\\.\\s*In\\s*ogni\\s*fila\\s*ce\\s*ne\\s*sono\\s*9\\.).*→\\s*27$"
+   ]
+  },
+  "year-3-math-beginning|G3-309": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*27\\s*:\\s*3\\s*=).*→\\s*9$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*30\\s*:\\s*5\\s*=).*→\\s*6$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*24\\s*:\\s*4\\s*=).*→\\s*6$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*15\\s*:\\s*3\\s*=).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*28\\s*:\\s*4\\s*=).*→\\s*7$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*30\\s*:\\s*3\\s*=).*→\\s*10$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*25\\s*:\\s*5\\s*=).*→\\s*5$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*15\\s*:\\s*5\\s*=).*→\\s*3$"
+   ]
+  },
+  "year-3-math-beginning|G2-401": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*400\\s*\\+\\s*30\\s*\\+\\s*5\\s*=).*→\\s*435$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*200\\s*\\+\\s*8\\s*=).*→\\s*208$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*400\\s*\\+\\s*60\\s*\\+\\s*2\\s*=).*→\\s*462$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*200\\s*\\+\\s*5\\s*=).*→\\s*205$"
+   ]
+  },
+  "year-3-math-beginning|G2-637": {
+   "A": [
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*1\\s*m\\s*e\\s*35\\s*cm\\s*=).*→\\s*135$",
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*2\\s*m\\s*e\\s*10\\s*cm\\s*=).*→\\s*210$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*1\\s*m\\s*e\\s*55\\s*cm\\s*=).*→\\s*155$",
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*2\\s*m\\s*e\\s*30\\s*cm\\s*=).*→\\s*230$"
+   ]
+  },
+  "year-3-math-beginning|G2-249": {
+   "A": [
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*1:20$",
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*8:40$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*5:10$",
+    "^(?=.*Che\\s*ora\\s*è\\?).*→\\s*4:55$"
+   ]
+  },
+  "year-3-math-beginning|G2-631": {
+   "A": [
+    "^(?=.*Quanto\\s*resto\\s*ricevi\\?)(?=.*La\\s*lampada\\s*costa\\s*34\\s*€\\.\\s*Paghi\\s*con\\s*50\\s*€\\.).*→\\s*16$",
+    "^(?=.*Quanto\\s*resto\\s*ricevi\\?)(?=.*Il\\s*cappello\\s*costa\\s*11\\s*€\\.\\s*Paghi\\s*con\\s*20\\s*€\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*resto\\s*ricevi\\?)(?=.*La\\s*coperta\\s*costa\\s*35\\s*€\\.\\s*Paghi\\s*con\\s*50\\s*€\\.).*→\\s*15$",
+    "^(?=.*Quanto\\s*resto\\s*ricevi\\?)(?=.*Il\\s*puzzle\\s*costa\\s*12\\s*€\\.\\s*Paghi\\s*con\\s*20\\s*€\\.).*→\\s*8$"
+   ]
+  },
+  "year-3-math-middle|G3-388": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*437\\s*→).*→\\s*400$",
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*586\\s*→).*→\\s*600$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*456\\s*→).*→\\s*500$",
+    "^(?=.*Qual\\s*è\\s*il\\s*centinaio\\s*più\\s*vicino\\?)(?=.*642\\s*→).*→\\s*600$"
+   ]
+  },
+  "year-3-math-middle|G3-361": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*375\\s*\\+\\s*268\\?).*→\\s*643$",
+    "^(?=.*Quanto\\s*fa\\s*194\\s*\\+\\s*457\\?).*→\\s*651$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*286\\s*\\+\\s*439\\?).*→\\s*725$",
+    "^(?=.*Quanto\\s*fa\\s*547\\s*\\+\\s*185\\?).*→\\s*732$"
+   ]
+  },
+  "year-3-math-middle|G3-362": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*800\\s*−\\s*356\\?).*→\\s*444$",
+    "^(?=.*Quanto\\s*fa\\s*605\\s*−\\s*278\\?).*→\\s*327$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*900\\s*−\\s*427\\?).*→\\s*473$",
+    "^(?=.*Quanto\\s*fa\\s*706\\s*−\\s*349\\?).*→\\s*357$"
+   ]
+  },
+  "year-3-math-middle|G3-371": {
+   "A": [
+    "^(?=.*Quante\\s*sedie\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Nel\\s*teatrino\\s*ci\\s*sono\\s*7\\s*file\\s*di\\s*sedie\\.\\s*In\\s*ogni\\s*fila\\s*ci\\s*sono\\s*6\\s*sedie\\.).*→\\s*42$",
+    "^(?=.*Quante\\s*candele\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*In\\s*magazzino\\s*ci\\s*sono\\s*9\\s*scatole\\.\\s*In\\s*ogni\\s*scatola\\s*ci\\s*sono\\s*8\\s*candele\\.).*→\\s*72$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*posti\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Alla\\s*festa\\s*ci\\s*sono\\s*6\\s*tavoli\\.\\s*A\\s*ogni\\s*tavolo\\s*ci\\s*sono\\s*8\\s*posti\\.).*→\\s*48$",
+    "^(?=.*Quante\\s*tessere\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Per\\s*il\\s*mosaico\\s*ci\\s*sono\\s*9\\s*sacchetti\\.\\s*In\\s*ogni\\s*sacchetto\\s*ci\\s*sono\\s*7\\s*tessere\\.).*→\\s*63$"
+   ]
+  },
+  "year-3-math-middle|G3-381": {
+   "A": [
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*33\\s*:\\s*4\\s*=\\s*8,\\s*resto).*→\\s*1$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*38\\s*:\\s*5\\s*=\\s*7,\\s*resto).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*30\\s*:\\s*4\\s*=\\s*7,\\s*resto).*→\\s*2$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*31\\s*:\\s*5\\s*=\\s*6,\\s*resto).*→\\s*1$"
+   ]
+  },
+  "year-3-math-middle|G3-989": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*136\\s*×\\s*4\\?).*→\\s*544$",
+    "^(?=.*Quanto\\s*fa\\s*218\\s*×\\s*3\\?).*→\\s*654$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*129\\s*×\\s*4\\?).*→\\s*516$",
+    "^(?=.*Quanto\\s*fa\\s*249\\s*×\\s*3\\?).*→\\s*747$"
+   ]
+  },
+  "year-3-math-middle|G3-486": {
+   "A": [
+    "^(?=.*Quante\\s*tazze\\s*restano\\?)(?=.*Ci\\s*sono\\s*6\\s*vassoi\\s*con\\s*7\\s*tazze\\s*ciascuno\\.\\s*5\\s*tazze\\s*si\\s*rompono\\.).*→\\s*37$",
+    "^(?=.*Quante\\s*gomme\\s*ci\\s*sono\\s*in\\s*ogni\\s*astuccio\\?)(?=.*Ci\\s*sono\\s*5\\s*scatole\\s*con\\s*4\\s*gomme\\s*ciascuna\\.\\s*Le\\s*gomme\\s*vanno\\s*in\\s*2\\s*astucci,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*astuccio\\.).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*tappi\\s*restano\\?)(?=.*Ci\\s*sono\\s*8\\s*sacchi\\s*con\\s*5\\s*tappi\\s*ciascuno\\.\\s*4\\s*tappi\\s*si\\s*perdono\\.).*→\\s*36$",
+    "^(?=.*Quante\\s*pere\\s*ci\\s*sono\\s*in\\s*ogni\\s*sacchetto\\?)(?=.*Ci\\s*sono\\s*3\\s*cesti\\s*con\\s*6\\s*pere\\s*ciascuno\\.\\s*Le\\s*pere\\s*vanno\\s*in\\s*2\\s*sacchetti,\\s*lo\\s*stesso\\s*numero\\s*in\\s*ogni\\s*sacchetto\\.).*→\\s*9$"
+   ]
+  },
+  "year-3-math-middle|G3-637": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*87\\s*:\\s*3\\s*=).*→\\s*29$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*56\\s*:\\s*4\\s*=).*→\\s*14$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*81\\s*:\\s*3\\s*=).*→\\s*27$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*52\\s*:\\s*4\\s*=).*→\\s*13$"
+   ]
+  },
+  "year-3-math-end|G3-254": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*96\\s*:\\s*4\\s*=).*→\\s*24$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*71\\s*:\\s*5\\s*=\\s*14,\\s*resto).*→\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*84\\s*:\\s*3\\s*=).*→\\s*28$",
+    "^(?=.*Quanto\\s*avanza\\?)(?=.*63\\s*:\\s*4\\s*=\\s*15,\\s*resto).*→\\s*3$"
+   ]
+  },
+  "year-3-math-end|G3-170": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*5\\s*k\\s*\\+\\s*4\\s*da\\s*\\+\\s*3\\s*u\\s*=).*→\\s*5\\.043$",
+    "^(?=.*Quanto\\s*vale\\s*la\\s*cifra\\s*6\\s*nel\\s*numero\\s*8\\.625\\?).*→\\s*600$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*6\\s*k\\s*\\+\\s*3\\s*da\\s*\\+\\s*8\\s*u\\s*=).*→\\s*6\\.038$",
+    "^(?=.*Quanto\\s*vale\\s*la\\s*cifra\\s*5\\s*nel\\s*numero\\s*9\\.537\\?).*→\\s*500$"
+   ]
+  },
+  "year-3-math-end|G3-488": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*40$",
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*21$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*45$",
+    "^(?=.*Qual\\s*è\\s*l’area\\s*del\\s*rettangolo\\?).*→\\s*24$"
+   ]
+  },
+  "year-3-math-end|G3-176": {
+   "A": [
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*3\\s*m\\s*45\\s*cm\\s*=).*→\\s*345$",
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*50\\s*mm\\s*=).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*2\\s*m\\s*85\\s*cm\\s*=).*→\\s*285$",
+    "^(?=.*Quanti\\s*centimetri\\s*sono\\?)(?=.*60\\s*mm\\s*=).*→\\s*6$"
+   ]
+  },
+  "year-3-math-end|G3-475": {
+   "A": [
+    "^(?=.*Quanto\\s*dura\\s*la\\s*lezione\\?)(?=.*La\\s*lezione\\s*di\\s*musica\\s*comincia\\s*alle\\s*15:40\\s*e\\s*finisce\\s*alle\\s*17:15\\.)(?=.*1\\s*ora\\s*e).*→\\s*35$",
+    "^(?=.*Quanto\\s*dura\\s*il\\s*viaggio\\?)(?=.*Il\\s*viaggio\\s*comincia\\s*alle\\s*8:25\\s*e\\s*finisce\\s*alle\\s*11:20\\.)(?=.*2\\s*ore\\s*e).*→\\s*55$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*dura\\s*la\\s*partita\\?)(?=.*La\\s*partita\\s*comincia\\s*alle\\s*14:45\\s*e\\s*finisce\\s*alle\\s*16:25\\.)(?=.*1\\s*ora\\s*e).*→\\s*40$",
+    "^(?=.*Quanto\\s*dura\\s*la\\s*festa\\?)(?=.*La\\s*festa\\s*comincia\\s*alle\\s*10:25\\s*e\\s*finisce\\s*alle\\s*13:15\\.)(?=.*2\\s*ore\\s*e).*→\\s*50$"
+   ]
+  },
+  "year-3-math-end|G3-315": {
+   "A": [
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*4[/\\s]*5$",
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*5[/\\s]*9$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*4[/\\s]*7$",
+    "^(?=.*Quale\\s*parte\\s*è\\s*colorata\\?).*→\\s*7[/\\s]*9$"
+   ]
+  },
+  "year-3-math-end|G3-181": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*5,45\\s*\\+\\s*3,80\\?).*→\\s*9,25$",
+    "^(?=.*Quanto\\s*fa\\s*9,60\\s*−\\s*4,35\\?).*→\\s*5,25$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*6,70\\s*\\+\\s*2,75\\?).*→\\s*9,45$",
+    "^(?=.*Quanto\\s*fa\\s*9,50\\s*−\\s*3,15\\?).*→\\s*6,35$"
+   ]
+  },
+  "year-3-math-end|G3-332": {
+   "A": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*blu\\?).*→\\s*30$",
+    "^(?=.*Quanti\\s*voti\\s*in\\s*più\\s*ha\\s*il\\s*treno\\s*rispetto\\s*alla\\s*bici\\?).*→\\s*25$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*giallo\\?).*→\\s*35$",
+    "^(?=.*Quanti\\s*voti\\s*in\\s*più\\s*ha\\s*la\\s*mela\\s*rispetto\\s*alla\\s*pera\\?).*→\\s*20$"
+   ]
+  }
+ },
+ "units": {
+  "it3-mat-numeri-1000": {
+   "instruction": {
+    "G3-282": "Scrivi il numero.",
+    "G3-283": "Scrivi il numero in cifre.",
+    "G2-399": "Cerchia il segno giusto.",
+    "G3-633": "Calcola a mente.",
+    "G3-388": "Guarda bene il numero, poi scrivi.",
+    "G3-329": "Scrivi il numero che manca."
+   },
+   "take": {
+    "G3-282": 2,
+    "G3-283": 2,
+    "G2-399": 2,
+    "G3-633": 2,
+    "G3-388": 2,
+    "G3-329": 2
+   },
+   "seeds": {
+    "G3-282": 3,
+    "G3-283": 3,
+    "G2-399": 3,
+    "G3-633": 3,
+    "G3-388": 3,
+    "G3-329": 3
+   },
+   "kindOnly": {
+    "G3-282": "fk",
+    "G3-283": "fk",
+    "G2-399": "fk",
+    "G3-633": "fk",
+    "G3-388": "fk",
+    "G3-329": "fk"
+   },
+   "keyAttr": {
+    "G3-282": "mk",
+    "G3-283": "mk",
+    "G2-399": "mk",
+    "G3-633": "mk",
+    "G3-388": "mk",
+    "G3-329": "mk"
+   },
+   "shapesOk": [
+    "G3-282",
+    "G3-283",
+    "G2-399",
+    "G3-633",
+    "G3-388",
+    "G3-329"
+   ],
+   "dropType": {
+    "G2-398": "The part of this lesson takes its cards from its other sheet.",
+    "G3-323": "The part of this lesson takes its cards from its other sheet.",
+    "G3-326": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-colonna-1000": {
+   "instruction": {
+    "G3-361": "Calcola in colonna.",
+    "G3-360": "Calcola in colonna.",
+    "G3-362": "Calcola in colonna.",
+    "G3-291": "Controlla il calcolo e cerchia l’errore.",
+    "G3-389": "Scrivi la tua stima.",
+    "G3-485": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-361": 2,
+    "G3-360": 2,
+    "G3-362": 2,
+    "G3-291": 2,
+    "G3-389": 2,
+    "G3-485": 2
+   },
+   "seeds": {
+    "G3-361": 3,
+    "G3-360": 3,
+    "G3-362": 3,
+    "G3-291": 3,
+    "G3-389": 3,
+    "G3-485": 3
+   },
+   "kindOnly": {
+    "G3-361": "fk",
+    "G3-360": "fk",
+    "G3-362": "fk",
+    "G3-291": "fk",
+    "G3-389": "fk",
+    "G3-485": "fk"
+   },
+   "keyAttr": {
+    "G3-361": "mk",
+    "G3-360": "mk",
+    "G3-362": "mk",
+    "G3-291": "mk",
+    "G3-389": "mk",
+    "G3-485": "mk"
+   },
+   "shapesOk": [
+    "G3-361",
+    "G3-360",
+    "G3-362",
+    "G3-291",
+    "G3-389",
+    "G3-485"
+   ],
+   "dropType": {
+    "G3-359": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-tabelline": {
+   "instruction": {
+    "G3-402": "Calcola.",
+    "G3-403": "Calcola.",
+    "G3-404": "Calcola.",
+    "G3-405": "Calcola.",
+    "G3-483": "Completa. Scrivi il numero che manca.",
+    "G3-371": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-402": 2,
+    "G3-403": 2,
+    "G3-404": 2,
+    "G3-405": 2,
+    "G3-483": 2,
+    "G3-371": 2
+   },
+   "seeds": {
+    "G3-402": 3,
+    "G3-403": 3,
+    "G3-404": 3,
+    "G3-405": 3,
+    "G3-483": 3,
+    "G3-371": 3
+   },
+   "kindOnly": {
+    "G3-402": "fk",
+    "G3-403": "fk",
+    "G3-404": "fk",
+    "G3-405": "fk",
+    "G3-483": "fk",
+    "G3-371": "fk"
+   },
+   "keyAttr": {
+    "G3-402": "mk",
+    "G3-403": "mk",
+    "G3-404": "mk",
+    "G3-405": "mk",
+    "G3-483": "mk",
+    "G3-371": "mk"
+   },
+   "shapesOk": [
+    "G3-402",
+    "G3-403",
+    "G3-404",
+    "G3-405",
+    "G3-483",
+    "G3-371"
+   ],
+   "dropType": {
+    "G3-482": "The part of this lesson takes its cards from its other sheet.",
+    "G3-407": "The part of this lesson takes its cards from its other sheet.",
+    "G3-375": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-divisione": {
+   "instruction": {
+    "G3-312": "Completa. Scrivi il numero che manca.",
+    "G3-372": "Leggi il problema. Scrivi il numero.",
+    "G3-381": "Calcola e scrivi il resto.",
+    "G3-383": "Cerchia la divisione giusta.",
+    "G3-292": "Cerchia il calcolo che serve per la prova."
+   },
+   "take": {
+    "G3-312": 2,
+    "G3-372": 2,
+    "G3-381": 2,
+    "G3-383": 2,
+    "G3-292": 2
+   },
+   "seeds": {
+    "G3-312": 3,
+    "G3-372": 3,
+    "G3-381": 3,
+    "G3-383": 3,
+    "G3-292": 3
+   },
+   "kindOnly": {
+    "G3-312": "fk",
+    "G3-372": "fk",
+    "G3-381": "fk",
+    "G3-383": "fk",
+    "G3-292": "fk"
+   },
+   "keyAttr": {
+    "G3-312": "mk",
+    "G3-372": "mk",
+    "G3-381": "mk",
+    "G3-383": "mk",
+    "G3-292": "mk"
+   },
+   "shapesOk": [
+    "G3-312",
+    "G3-372",
+    "G3-381",
+    "G3-383",
+    "G3-292"
+   ],
+   "dropType": {
+    "G3-369": "The part of this lesson takes its cards from its other sheet.",
+    "G3-373": "The part of this lesson takes its cards from its other sheet.",
+    "G3-384": "The part of this lesson takes its cards from its other sheet.",
+    "G3-382": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-moltiplicazione-colonna": {
+   "instruction": {
+    "G3-635": "Calcola a mente.",
+    "G3-636": "Completa o calcola.",
+    "G3-989": "Calcola in colonna.",
+    "G3-910": "Leggi il problema. Scrivi il numero.",
+    "G3-990": "Cerchia sì o no.",
+    "G3-486": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-635": 2,
+    "G3-636": 2,
+    "G3-989": 2,
+    "G3-910": 2,
+    "G3-990": 2,
+    "G3-486": 2
+   },
+   "seeds": {
+    "G3-635": 3,
+    "G3-636": 3,
+    "G3-989": 3,
+    "G3-910": 3,
+    "G3-990": 3,
+    "G3-486": 3
+   },
+   "kindOnly": {
+    "G3-635": "fk",
+    "G3-636": "fk",
+    "G3-989": "fk",
+    "G3-910": "fk",
+    "G3-990": "fk",
+    "G3-486": "fk"
+   },
+   "keyAttr": {
+    "G3-635": "mk",
+    "G3-636": "mk",
+    "G3-989": "mk",
+    "G3-910": "mk",
+    "G3-990": "mk",
+    "G3-486": "mk"
+   },
+   "shapesOk": [
+    "G3-635",
+    "G3-636",
+    "G3-989",
+    "G3-910",
+    "G3-990",
+    "G3-486"
+   ],
+   "dropType": {}
+  },
+  "it3-mat-divisione-colonna": {
+   "instruction": {
+    "G3-637": "Calcola a mente.",
+    "G3-254": "Calcola in colonna su un foglio a quadretti.",
+    "G3-297": "Guarda la divisione e cerchia.",
+    "G3-370": "Leggi il problema. Cerchia l’operazione.",
+    "G3-376": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-637": 2,
+    "G3-254": 2,
+    "G3-297": 2,
+    "G3-370": 2,
+    "G3-376": 2
+   },
+   "seeds": {
+    "G3-637": 3,
+    "G3-254": 3,
+    "G3-297": 3,
+    "G3-370": 3,
+    "G3-376": 3
+   },
+   "kindOnly": {
+    "G3-637": "fk",
+    "G3-254": "fk",
+    "G3-297": "fk",
+    "G3-370": "fk",
+    "G3-376": "fk"
+   },
+   "keyAttr": {
+    "G3-637": "mk",
+    "G3-254": "mk",
+    "G3-297": "mk",
+    "G3-370": "mk",
+    "G3-376": "mk"
+   },
+   "shapesOk": [
+    "G3-637",
+    "G3-254",
+    "G3-297",
+    "G3-370",
+    "G3-376"
+   ],
+   "dropType": {
+    "G3-374": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-migliaia": {
+   "instruction": {
+    "G3-170": "Scrivi o cerchia.",
+    "G3-325": "Cerchia il segno giusto.",
+    "G3-172": "Scrivi il numero.",
+    "G3-391": "Leggi bene la domanda, poi scrivi.",
+    "G3-173": "Calcola a mente.",
+    "G3-175": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-170": 2,
+    "G3-325": 2,
+    "G3-172": 2,
+    "G3-391": 2,
+    "G3-173": 2,
+    "G3-175": 2
+   },
+   "seeds": {
+    "G3-170": 3,
+    "G3-325": 3,
+    "G3-172": 3,
+    "G3-391": 3,
+    "G3-173": 3,
+    "G3-175": 3
+   },
+   "kindOnly": {
+    "G3-170": "fk",
+    "G3-325": "fk",
+    "G3-172": "fk",
+    "G3-391": "fk",
+    "G3-173": "fk",
+    "G3-175": "fk"
+   },
+   "keyAttr": {
+    "G3-170": "mk",
+    "G3-325": "mk",
+    "G3-172": "mk",
+    "G3-391": "mk",
+    "G3-173": "mk",
+    "G3-175": "mk"
+   },
+   "shapesOk": [
+    "G3-170",
+    "G3-325",
+    "G3-172",
+    "G3-391",
+    "G3-173",
+    "G3-175"
+   ],
+   "dropType": {
+    "G3-390": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-geometria": {
+   "instruction": {
+    "G3-341": "Cerchia l’angolo.",
+    "G3-299": "Cerchia le due rette.",
+    "G3-340": "Cerchia la figura.",
+    "G3-342": "Immagina di piegare la figura. Scrivi il numero.",
+    "G3-994": "Immagina di chiudere il cubo. Cerchia la lettera."
+   },
+   "take": {
+    "G3-341": 2,
+    "G3-299": 2,
+    "G3-340": 2,
+    "G3-342": 2,
+    "G3-994": 2
+   },
+   "seeds": {
+    "G3-341": 3,
+    "G3-299": 3,
+    "G3-340": 3,
+    "G3-342": 3,
+    "G3-994": 3
+   },
+   "kindOnly": {
+    "G3-341": "fk",
+    "G3-299": "fk",
+    "G3-340": "fk",
+    "G3-342": "fk",
+    "G3-994": "fk"
+   },
+   "keyAttr": {
+    "G3-341": "mk",
+    "G3-299": "mk",
+    "G3-340": "mk",
+    "G3-342": "mk",
+    "G3-994": "mk"
+   },
+   "shapesOk": [
+    "G3-341",
+    "G3-299",
+    "G3-340",
+    "G3-342",
+    "G3-994"
+   ],
+   "dropType": {}
+  },
+  "it3-mat-perimetro-area": {
+   "instruction": {
+    "G3-337": "Il lato di un quadretto misura 1. Scrivi il numero.",
+    "G3-179": "Leggi le misure. Scrivi il numero.",
+    "G3-339": "Cerchia il rettangolo.",
+    "G3-313": "Conta e scrivi il numero.",
+    "G3-488": "Leggi le misure. Scrivi il numero.",
+    "G3-338": "Cerchia il rettangolo."
+   },
+   "take": {
+    "G3-337": 2,
+    "G3-179": 2,
+    "G3-339": 2,
+    "G3-313": 2,
+    "G3-488": 2,
+    "G3-338": 2
+   },
+   "seeds": {
+    "G3-337": 3,
+    "G3-179": 3,
+    "G3-339": 3,
+    "G3-313": 3,
+    "G3-488": 3,
+    "G3-338": 3
+   },
+   "kindOnly": {
+    "G3-337": "fk",
+    "G3-179": "fk",
+    "G3-339": "fk",
+    "G3-313": "fk",
+    "G3-488": "fk",
+    "G3-338": "fk"
+   },
+   "keyAttr": {
+    "G3-337": "mk",
+    "G3-179": "mk",
+    "G3-339": "mk",
+    "G3-313": "mk",
+    "G3-488": "mk",
+    "G3-338": "mk"
+   },
+   "shapesOk": [
+    "G3-337",
+    "G3-179",
+    "G3-339",
+    "G3-313",
+    "G3-488",
+    "G3-338"
+   ],
+   "dropType": {
+    "G3-490": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-misure": {
+   "instruction": {
+    "G3-176": "Cambia la misura. Scrivi il numero.",
+    "G3-639": "Cambia la misura. Scrivi il numero.",
+    "G3-294": "Cambia la misura. Scrivi il numero.",
+    "G3-180": "Cambia la misura. Scrivi il numero.",
+    "G3-346": "Guarda il blocco. Scrivi il numero."
+   },
+   "take": {
+    "G3-176": 2,
+    "G3-639": 2,
+    "G3-294": 2,
+    "G3-180": 2,
+    "G3-346": 2
+   },
+   "seeds": {
+    "G3-176": 3,
+    "G3-639": 3,
+    "G3-294": 3,
+    "G3-180": 3,
+    "G3-346": 3
+   },
+   "kindOnly": {
+    "G3-176": "fk",
+    "G3-639": "fk",
+    "G3-294": "fk",
+    "G3-180": "fk",
+    "G3-346": "fk"
+   },
+   "keyAttr": {
+    "G3-176": "mk",
+    "G3-639": "mk",
+    "G3-294": "mk",
+    "G3-180": "mk",
+    "G3-346": "mk"
+   },
+   "shapesOk": [
+    "G3-176",
+    "G3-639",
+    "G3-294",
+    "G3-180",
+    "G3-346"
+   ],
+   "dropType": {}
+  },
+  "it3-mat-tempo-temperatura": {
+   "instruction": {
+    "G3-354": "Guarda bene l’orologio. Cerchia l’ora giusta.",
+    "G3-355": "Scrivi che cosa segna l’orologio digitale.",
+    "G3-475": "Calcola la durata. Scrivi il numero.",
+    "G3-356": "Leggi e cerchia l’ora giusta.",
+    "G3-850": "Leggi l’orario. Scrivi il numero.",
+    "G3-196": "Cerchia la temperatura."
+   },
+   "take": {
+    "G3-354": 2,
+    "G3-355": 2,
+    "G3-475": 2,
+    "G3-356": 2,
+    "G3-850": 2,
+    "G3-196": 2
+   },
+   "seeds": {
+    "G3-354": 3,
+    "G3-355": 3,
+    "G3-475": 3,
+    "G3-356": 3,
+    "G3-850": 3,
+    "G3-196": 3
+   },
+   "kindOnly": {
+    "G3-354": "fk",
+    "G3-355": "fk",
+    "G3-475": "fk",
+    "G3-356": "fk",
+    "G3-850": "fk",
+    "G3-196": "fk"
+   },
+   "keyAttr": {
+    "G3-354": "mk",
+    "G3-355": "mk",
+    "G3-475": "mk",
+    "G3-356": "mk",
+    "G3-850": "mk",
+    "G3-196": "mk"
+   },
+   "shapesOk": [
+    "G3-354",
+    "G3-355",
+    "G3-475",
+    "G3-356",
+    "G3-850",
+    "G3-196"
+   ],
+   "dropType": {
+    "G3-344": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-frazioni": {
+   "instruction": {
+    "G3-315": "Cerchia la frazione.",
+    "G3-321": "Cerchia la striscia intera.",
+    "G3-320": "Guarda il disegno. Scrivi il numero.",
+    "G3-481": "Cerchia la frazione.",
+    "G3-319": "Cerchia la frazione.",
+    "G3-318": "Guarda la striscia. Cerchia la frazione."
+   },
+   "take": {
+    "G3-315": 2,
+    "G3-321": 2,
+    "G3-320": 2,
+    "G3-481": 2,
+    "G3-319": 2,
+    "G3-318": 2
+   },
+   "seeds": {
+    "G3-315": 3,
+    "G3-321": 3,
+    "G3-320": 3,
+    "G3-481": 3,
+    "G3-319": 3,
+    "G3-318": 3
+   },
+   "kindOnly": {
+    "G3-315": "fk",
+    "G3-321": "fk",
+    "G3-320": "fk",
+    "G3-481": "fk",
+    "G3-319": "fk",
+    "G3-318": "fk"
+   },
+   "keyAttr": {
+    "G3-315": "mk",
+    "G3-321": "mk",
+    "G3-320": "mk",
+    "G3-481": "mk",
+    "G3-319": "mk",
+    "G3-318": "mk"
+   },
+   "shapesOk": [
+    "G3-315",
+    "G3-321",
+    "G3-320",
+    "G3-481",
+    "G3-319",
+    "G3-318"
+   ],
+   "dropType": {
+    "G3-316": "The part of this lesson takes its cards from its other sheet.",
+    "G3-317": "The part of this lesson takes its cards from its other sheet.",
+    "G3-322": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-decimali-euro": {
+   "instruction": {
+    "G3-195": "Scrivi o cerchia il numero.",
+    "G3-640": "Cerchia il numero scritto bene.",
+    "G3-181": "Calcola in colonna.",
+    "G3-641": "Fai una stima. Cerchia sì o no.",
+    "G3-280": "Leggi il problema. Scrivi il numero.",
+    "G3-908": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-195": 2,
+    "G3-640": 2,
+    "G3-181": 2,
+    "G3-641": 2,
+    "G3-280": 2,
+    "G3-908": 2
+   },
+   "seeds": {
+    "G3-195": 3,
+    "G3-640": 3,
+    "G3-181": 3,
+    "G3-641": 3,
+    "G3-280": 3,
+    "G3-908": 3
+   },
+   "kindOnly": {
+    "G3-195": "fk",
+    "G3-640": "fk",
+    "G3-181": "fk",
+    "G3-641": "fk",
+    "G3-280": "fk",
+    "G3-908": "fk"
+   },
+   "keyAttr": {
+    "G3-195": "mk",
+    "G3-640": "mk",
+    "G3-181": "mk",
+    "G3-641": "mk",
+    "G3-280": "mk",
+    "G3-908": "mk"
+   },
+   "shapesOk": [
+    "G3-195",
+    "G3-640",
+    "G3-181",
+    "G3-641",
+    "G3-280",
+    "G3-908"
+   ],
+   "dropType": {}
+  },
+  "it3-mat-dati-probabilita": {
+   "instruction": {
+    "G3-332": "Leggi il grafico. Scrivi il numero.",
+    "G3-333": "Leggi l’ideogramma. Scrivi il numero.",
+    "G3-183": "Leggi la tabella. Scrivi il numero.",
+    "G3-484": "Estrai senza guardare. Cerchia il sacchetto.",
+    "G3-288": "Leggi e cerchia la previsione migliore.",
+    "G3-646": "Leggi il problema. Scrivi il numero."
+   },
+   "take": {
+    "G3-332": 2,
+    "G3-333": 2,
+    "G3-183": 2,
+    "G3-484": 2,
+    "G3-288": 2,
+    "G3-646": 2
+   },
+   "seeds": {
+    "G3-332": 3,
+    "G3-333": 3,
+    "G3-183": 3,
+    "G3-484": 3,
+    "G3-288": 3,
+    "G3-646": 3
+   },
+   "kindOnly": {
+    "G3-332": "fk",
+    "G3-333": "fk",
+    "G3-183": "fk",
+    "G3-484": "fk",
+    "G3-288": "fk",
+    "G3-646": "fk"
+   },
+   "keyAttr": {
+    "G3-332": "mk",
+    "G3-333": "mk",
+    "G3-183": "mk",
+    "G3-484": "mk",
+    "G3-288": "mk",
+    "G3-646": "mk"
+   },
+   "shapesOk": [
+    "G3-332",
+    "G3-333",
+    "G3-183",
+    "G3-484",
+    "G3-288",
+    "G3-646"
+   ],
+   "dropType": {
+    "G3-334": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it3-mat-coordinate-coding": {
+   "instruction": {
+    "G2-303": "Guarda la griglia. Cerchia le coordinate.",
+    "G3-998": "I bambini guardano la fontana. Cerchia la risposta.",
+    "G3-210": "La punta della freccia dice dove guarda il robot.",
+    "G3-197": "Segui il ciclo fino alla fine."
+   },
+   "take": {
+    "G2-303": 2,
+    "G3-998": 2,
+    "G3-210": 2,
+    "G3-197": 2
+   },
+   "seeds": {
+    "G2-303": 3,
+    "G3-998": 3,
+    "G3-210": 3,
+    "G3-197": 3
+   },
+   "kindOnly": {
+    "G2-303": "fk",
+    "G3-998": "fk",
+    "G3-210": "fk",
+    "G3-197": "fk"
+   },
+   "keyAttr": {
+    "G2-303": "mk",
+    "G3-998": "mk",
+    "G3-210": "mk",
+    "G3-197": "mk"
+   },
+   "shapesOk": [
+    "G2-303",
+    "G3-998",
+    "G3-210",
+    "G3-197"
+   ],
+   "dropType": {
+    "G2-308": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "year-3-math-beginning": {
+   "instruction": {
+    "G3-360": "Calcola in colonna.",
+    "G2-511": "Leggi tutto il problema. Scrivi il numero.",
+    "G2-145": "Leggi il problema. Scrivi il numero.",
+    "G3-309": "Calcola.",
+    "G2-401": "Componi il numero.",
+    "G2-637": "Cambia la misura. Scrivi il numero.",
+    "G2-249": "Guarda bene l’orologio. Cerchia l’ora giusta.",
+    "G2-631": "Si paga con una banconota sola. Scrivi il resto."
+   },
+   "take": {
+    "G3-360": 2,
+    "G2-511": 2,
+    "G2-145": 2,
+    "G3-309": 4,
+    "G2-401": 2,
+    "G2-637": 2,
+    "G2-249": 2,
+    "G2-631": 2
+   },
+   "seeds": {
+    "G3-360": 3,
+    "G2-511": 3,
+    "G2-145": 3,
+    "G3-309": 3,
+    "G2-401": 3,
+    "G2-637": 3,
+    "G2-249": 3,
+    "G2-631": 3
+   },
+   "kindOnly": {
+    "G3-360": "fk",
+    "G2-511": "fk",
+    "G2-145": "fk",
+    "G3-309": "fk",
+    "G2-401": "fk",
+    "G2-637": "fk",
+    "G2-249": "fk",
+    "G2-631": "fk"
+   },
+   "keyAttr": {
+    "G3-360": "mk",
+    "G2-511": "mk",
+    "G2-145": "mk",
+    "G3-309": "mk",
+    "G2-401": "mk",
+    "G2-637": "mk",
+    "G2-249": "mk",
+    "G2-631": "mk"
+   },
+   "shapesOk": [
+    "G3-360",
+    "G2-511",
+    "G2-145",
+    "G3-309",
+    "G2-401",
+    "G2-637",
+    "G2-249",
+    "G2-631"
+   ]
+  },
+  "year-3-math-middle": {
+   "instruction": {
+    "G3-388": "Guarda bene il numero, poi scrivi.",
+    "G3-361": "Calcola in colonna.",
+    "G3-362": "Calcola in colonna.",
+    "G3-371": "Leggi il problema. Scrivi il numero.",
+    "G3-381": "Calcola e scrivi il resto.",
+    "G3-989": "Calcola in colonna.",
+    "G3-486": "Leggi il problema. Scrivi il numero.",
+    "G3-637": "Calcola a mente."
+   },
+   "take": {
+    "G3-388": 2,
+    "G3-361": 2,
+    "G3-362": 2,
+    "G3-371": 2,
+    "G3-381": 2,
+    "G3-989": 2,
+    "G3-486": 2,
+    "G3-637": 2
+   },
+   "seeds": {
+    "G3-388": 3,
+    "G3-361": 3,
+    "G3-362": 3,
+    "G3-371": 3,
+    "G3-381": 3,
+    "G3-989": 3,
+    "G3-486": 3,
+    "G3-637": 3
+   },
+   "kindOnly": {
+    "G3-388": "fk",
+    "G3-361": "fk",
+    "G3-362": "fk",
+    "G3-371": "fk",
+    "G3-381": "fk",
+    "G3-989": "fk",
+    "G3-486": "fk",
+    "G3-637": "fk"
+   },
+   "keyAttr": {
+    "G3-388": "mk",
+    "G3-361": "mk",
+    "G3-362": "mk",
+    "G3-371": "mk",
+    "G3-381": "mk",
+    "G3-989": "mk",
+    "G3-486": "mk",
+    "G3-637": "mk"
+   },
+   "shapesOk": [
+    "G3-388",
+    "G3-361",
+    "G3-362",
+    "G3-371",
+    "G3-381",
+    "G3-989",
+    "G3-486",
+    "G3-637"
+   ]
+  },
+  "year-3-math-end": {
+   "instruction": {
+    "G3-254": "Calcola in colonna su un foglio a quadretti.",
+    "G3-170": "Scrivi o cerchia.",
+    "G3-488": "Leggi le misure. Scrivi il numero.",
+    "G3-176": "Cambia la misura. Scrivi il numero.",
+    "G3-475": "Calcola la durata. Scrivi il numero.",
+    "G3-315": "Cerchia la frazione.",
+    "G3-181": "Calcola in colonna.",
+    "G3-332": "Leggi il grafico. Scrivi il numero."
+   },
+   "take": {
+    "G3-254": 2,
+    "G3-170": 2,
+    "G3-488": 2,
+    "G3-176": 2,
+    "G3-475": 2,
+    "G3-315": 2,
+    "G3-181": 2,
+    "G3-332": 2
+   },
+   "seeds": {
+    "G3-254": 3,
+    "G3-170": 3,
+    "G3-488": 3,
+    "G3-176": 3,
+    "G3-475": 3,
+    "G3-315": 3,
+    "G3-181": 3,
+    "G3-332": 3
+   },
+   "kindOnly": {
+    "G3-254": "fk",
+    "G3-170": "fk",
+    "G3-488": "fk",
+    "G3-176": "fk",
+    "G3-475": "fk",
+    "G3-315": "fk",
+    "G3-181": "fk",
+    "G3-332": "fk"
+   },
+   "keyAttr": {
+    "G3-254": "mk",
+    "G3-170": "mk",
+    "G3-488": "mk",
+    "G3-176": "mk",
+    "G3-475": "mk",
+    "G3-315": "mk",
+    "G3-181": "mk",
+    "G3-332": "mk"
+   },
+   "shapesOk": [
+    "G3-254",
+    "G3-170",
+    "G3-488",
+    "G3-176",
+    "G3-475",
+    "G3-315",
+    "G3-181",
+    "G3-332"
+   ]
+  }
+ },
+ "drop": {
+  "it3-mat-numeri-1000": {
+   "2:round-to-ten": "[units-math-3] Rounding to the nearest ten is asked with the thousands, together with the hundred."
+  },
+  "it3-mat-colonna-1000": {
+   "3:column-regrouping#mi-alleno-riporto-e-prestito-insieme": "[units-math-3] A lesson of practice: the addition and the subtraction have parts of their own."
+  },
+  "it3-mat-tabelline": {
+   "3:times-tables": "[units-math-3] The tables of classe seconda come back inside the new ones.",
+   "3:commutative": "[units-math-3] The double and the ten are a way to the product; the product itself is asked in the parts on 8 and 9."
+  },
+  "it3-mat-divisione": {
+   "3:division-repeated-subtraction": "[units-math-3] The jumps back lead to the quotient, which the parts on the remainder ask.",
+   "3:division-remainder": "[units-math-3] The first lesson on the remainder works with things in hand; the remainder in a line has a part."
+  },
+  "it3-mat-geometria": {
+   "2:geometry-words": "[units-math-3] The words segment, vertex and angle are used in every part.",
+   "2:draw-with-instruments": "[units-math-3] Seen in the part the teacher watches at the end of this check."
+  },
+  "it3-mat-misure": {
+   "2:measure-with-ruler#i-millimetri-misuro-con-precisione": "[units-math-3] Seen in the part the teacher watches at the end of this check.",
+   "3:weight-word-problems": "[units-math-3] The problems use the steps of the unit before; grams and kilograms are asked in the part on weights."
+  },
+  "it3-mat-tempo-temperatura": {
+   "3:thermometer": "[units-math-3] The thermometer is read in the room, with a real one; the part asks which temperature is colder."
+  },
+  "it3-mat-frazioni": {
+   "3:partition-equal-areas": "[units-math-3] Equal parts are the ground of every picture in the part on naming a fraction."
+  },
+  "it3-mat-dati-probabilita": {
+   "3:scaled-graphs#la-mia-indagine-dalla-domanda-al": "[units-math-3] A question of one’s own, a count and a chart: every class has other numbers; reading a chart has two parts."
+  }
+ },
+ "checks": {
+  "year-3-math-beginning": {
+   "instruction": {
+    "G2-401": "Componi il numero."
+   }
+  }
+ }
 }

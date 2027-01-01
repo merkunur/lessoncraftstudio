@@ -14944,6 +14944,3837 @@
     }
    ],
    "weeks": 1
+  },
+  {
+   "id": "it2-sci-autunno",
+   "slug": "bosco-semi-suolo-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Autunno: semi in viaggio, bosco e suolo",
+   "metaTitle": "Autunno in classe seconda: scienze, UDA e schede",
+   "metaDescription": "L’autunno in classe seconda: {L} lezioni di scienze in {W} settimane su semi che viaggiano, tracce nel bosco, foglie che si decompongono e tipi di suolo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:animal-signs-in-the-forest",
+     "types": [
+      "G2-017"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:what-rots",
+     "types": [
+      "G2-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:three-soils-and-water",
+     "types": [
+      "G2-283"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "it2-sci-corpo",
+   "slug": "corpo-salute-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Dentro il corpo e come lo curo",
+   "metaTitle": "Il corpo umano in classe seconda: schede e UDA",
+   "metaDescription": "Il corpo umano in classe seconda: {L} lezioni in {W} settimane su organi, denti da latte, sensi, sonno, microbi e vaccini, alimentazione e crescita.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:organs-in-my-body",
+     "types": [
+      "G2-018"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "it2-sci-acqua",
+   "slug": "acqua-stati-soluzioni-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Esperimenti con l’acqua",
+   "metaTitle": "L’acqua in classe seconda: esperimenti e schede",
+   "metaDescription": "L’acqua in classe seconda: {L} lezioni con esperimenti in {W} settimane su solidi e liquidi, fusione, evaporazione, soluzioni, filtri e galleggiamento.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:water-is-liquid",
+     "types": [
+      "G2-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:water-on-earth",
+     "types": [
+      "G1-074"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it2-sci-aria-cielo",
+   "slug": "aria-tempo-cielo-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Aria, vento, giorno e notte",
+   "metaTitle": "Aria, tempo e cielo in classe seconda: schede, UDA",
+   "metaDescription": "Aria e cielo in classe seconda: {L} lezioni in {W} settimane con esperimenti su aria e vento, termometro, nuvole e proverbi, giorno e notte e fasi lunari.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "types": [
+      "G2-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:weather-signs",
+     "types": [
+      "G2-136"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:clean-air",
+     "types": [
+      "G2-900"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it2-sci-costruire",
+   "slug": "costruire-attrezzi-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Materiali, attrezzi e costruzioni",
+   "metaTitle": "Materiali e tecnologia in classe seconda: schede",
+   "metaDescription": "Materiali e tecnologia in classe seconda: {L} lezioni in {W} settimane per descrivere i materiali, usare gli attrezzi, conoscere le leve e costruire.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:build-to-plan",
+     "types": [
+      "G2-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it2-sci-energia",
+   "slug": "energia-risorse-rifiuti-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Energia, risorse e rifiuti",
+   "metaTitle": "Energia e rifiuti in classe seconda: schede e UDA",
+   "metaDescription": "Energia e rifiuti in classe seconda: {L} lezioni in {W} settimane su corrente e pile, acqua e luce da non sprecare, dal latte al formaggio, differenziata.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:with-or-without-electricity",
+     "types": [
+      "G2-072"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:battery-or-socket",
+     "types": [
+      "G2-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "types": [
+      "G2-123"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-sci-piante",
+   "slug": "piante-insetti-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Piante e piccoli animali del prato",
+   "metaTitle": "Le piante in classe seconda: esperimenti e schede",
+   "metaDescription": "Le piante in classe seconda: {L} lezioni in {W} settimane su luce e acqua, parti della pianta e loro funzioni, impollinazione, erbe e insetti del prato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363",
+      "G2-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:feel-nature",
+     "types": [
+      "G2-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it2-sci-animali",
+   "slug": "animali-ambienti-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Animali: sensi, cibo, catene",
+   "metaTitle": "Gli animali in classe seconda: schede e UDA",
+   "metaDescription": "Gli animali in classe seconda: {L} lezioni in {W} settimane su metamorfosi, adattamento, sensi, becchi e denti, porcellini di terra e catena alimentare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "types": [
+      "G2-857"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:animal-senses",
+     "types": [
+      "G2-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "types": [
+      "G2-066"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-sci-estate",
+   "slug": "estate-sicura-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Prima dell’estate: sole, acqua, zecche",
+   "metaTitle": "Estate sicura in classe seconda: schede e UDA",
+   "metaDescription": "Estate sicura in classe seconda: {L} lezioni in {W} settimane su sole e caldo, bagno al mare e in piscina, zecche e punture, e su come si pensa prima di agire.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:signs-after-a-bite",
+     "types": [
+      "G2-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-soc-classe",
+   "slug": "classe-regole-amicizia-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "La nostra classe: patti, voti, amicizia",
+   "metaTitle": "Regole e amicizia in classe seconda: schede e UDA",
+   "metaDescription": "Regole e amicizia in classe seconda: {L} lezioni di educazione civica in {W} settimane su patto di classe, voto a maggioranza, emozioni, scuse e aiuto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:in-your-shoes",
+     "types": [
+      "G2-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it2-soc-carte",
+   "slug": "mappe-paesaggi-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Mappe, punti cardinali e paesaggi",
+   "metaTitle": "Geografia in classe seconda: mappe e paesaggi",
+   "metaDescription": "Geografia in classe seconda: {L} lezioni in {W} settimane su mappa mentale, legenda, punti cardinali, paesaggi d’Italia e il Po dalla sorgente alla foce.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:my-mental-map",
+     "types": [
+      "G2-034"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:landscapes-of-italy",
+     "types": [
+      "G2-284"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:river-or-tributary",
+     "types": [
+      "G2-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:people-change-the-land",
+     "types": [
+      "G2-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "it2-soc-tempo",
+   "slug": "linea-del-tempo-fonti-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "La linea del tempo e le fonti",
+   "metaTitle": "Linea del tempo e fonti in classe seconda: schede",
+   "metaDescription": "Linea del tempo e fonti storiche in classe seconda: {L} lezioni in {W} settimane su passato vicino e lontano, ricordi, foto antiche, racconti e scavi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:my-school-memory-book",
+     "types": [
+      "G2-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:dig-layer-by-layer",
+     "types": [
+      "G2-092"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it2-soc-una-volta",
+   "slug": "vita-di-una-volta-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Una volta e oggi: casa, scuola, denaro",
+   "metaTitle": "Ieri e oggi in classe seconda: storia, schede e UDA",
+   "metaDescription": "Ieri e oggi in classe seconda: {L} lezioni di storia in {W} settimane su telefoni e treni, casa degli anni Sessanta, scuola per tutti, castelli e denaro.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:famous-buildings",
+     "types": [
+      "G2-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-soc-sicurezza",
+   "slug": "sicurezza-strada-casa-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Sicuri in strada, a casa, a scuola",
+   "metaTitle": "Sicurezza in classe seconda: strada, fuoco, terremoto",
+   "metaDescription": "Sicurezza in classe seconda: {L} lezioni in {W} settimane su segnali stradali, autobus, bici, chiamata al 112, prova di evacuazione, fuoco e terremoto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:disaster-ready",
+     "types": [
+      "G2-619"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "it2-soc-italia",
+   "slug": "nascita-italia-inno-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Come è nata l’Italia: storie di coraggio",
+   "metaTitle": "Come è nata l’Italia: storia in classe seconda",
+   "metaDescription": "Come è nata l’Italia in classe seconda: {L} lezioni in {W} settimane su Risorgimento, 17 marzo 1861, inno, emblema, 25 aprile e grandi del passato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:figures-of-history",
+     "types": [
+      "G2-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:five-days-of-milan-1848",
+     "types": [
+      "G2-418"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:birth-of-italy-1861",
+     "types": [
+      "G2-288"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:anthem-of-italy",
+     "types": [
+      "G2-301"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "id": "1:flag-and-national-symbols#stella-ruota-ulivo-quercia-l-emblema",
+     "types": [
+      "G2-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tina-anselmi-25-april",
+     "types": [
+      "G2-419"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "it2-soc-lavoro",
+   "slug": "lavori-comune-servizi-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Il Comune, i servizi e il lavoro",
+   "metaTitle": "Il Comune e il lavoro in classe seconda: schede",
+   "metaDescription": "Il Comune e il lavoro in classe seconda: {L} lezioni di educazione civica in {W} settimane su sindaco, servizi, regole e leggi, chi produce e pubblicità.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:mayor-governor-president",
+     "types": [
+      "G2-822"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:government-services",
+     "types": [
+      "G2-617"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-soc-costituzione",
+   "slug": "costituzione-rete-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Costituzione, rispetto e rete",
+   "metaTitle": "La Costituzione in classe seconda: schede e UDA",
+   "metaDescription": "La Costituzione in classe seconda: {L} lezioni in {W} settimane su articoli spiegati ai bambini, 2 giugno, messaggi, dati personali e adulti di fiducia.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:constitution-for-children",
+     "types": [
+      "G2-420"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:choose-the-medium",
+     "types": [
+      "G2-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:republic-day-2-june",
+     "types": [
+      "G2-421"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it3-mat-numeri-1000",
+   "slug": "numeri-fino-a-1000-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "I numeri fino a 1.000",
+   "metaTitle": "I numeri fino a 1000 in classe terza: UDA e schede",
+   "metaDescription": "I numeri fino a 1000 in classe terza: {L} lezioni in {W} settimane con centinaia, decine e unità, numeri in cifre e in parole, calcolo a mente e arrotondamento.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "id": "2:compare-order-3-digit#quale-cifra-decide-confronto-i-numeri",
+     "types": [
+      "G2-398",
+      "G2-399"
+     ],
+     "tool": null,
+     "activity": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
+     "planDays": 2
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:round-to-ten",
+     "types": [
+      "G2-221",
+      "G2-346"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-388",
+      "G3-323"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-326",
+      "G3-329"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-mat-colonna-1000",
+   "slug": "addizioni-sottrazioni-in-colonna-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Addizioni e sottrazioni in colonna fino a 1.000",
+   "metaTitle": "Addizioni e sottrazioni in colonna: classe terza",
+   "metaDescription": "Addizioni e sottrazioni in colonna in classe terza: {L} lezioni in {W} settimane con riporto e prestito, lo zero, la stima e problemi con due operazioni.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#addizioni-in-colonna-fino-a-1-000",
+     "types": [
+      "G3-359",
+      "G3-361"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#sottrazioni-in-colonna-con-il-prestito",
+     "types": [
+      "G3-360"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.subtract-decompose.2-nbt-b-7",
+     "planDays": 3
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#sottrazioni-con-lo-zero-500-236",
+     "types": [
+      "G3-362"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.subtract-decompose-hundred.2-nbt-b-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#mi-alleno-riporto-e-prestito-insieme",
+     "types": [
+      "G3-357",
+      "G3-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-mat-tabelline",
+   "slug": "tabelline-del-6-7-8-9-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Le tabelline del 6, 7, 8 e 9",
+   "metaTitle": "Tabelline del 6, 7, 8 e 9 in classe terza: schede",
+   "metaDescription": "Le tabelline del 6, 7, 8 e 9 in classe terza: {L} lezioni in {W} settimane con trucchi, scomposizioni, tavola pitagorica e i primi problemi con i gruppi uguali.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-358"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-del-6-e-quella",
+     "types": [
+      "G3-402",
+      "G3-482"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#mi-alleno-con-la-tabellina-del",
+     "types": [
+      "G3-403"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-dell-8",
+     "types": [
+      "G3-404"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-del-9",
+     "types": [
+      "G3-405"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-410"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#scompongo-7-8-e-completo-la",
+     "types": [
+      "G3-483",
+      "G3-407"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-375"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "it3-mat-divisione",
+   "slug": "divisione-e-resto-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "La divisione e il resto",
+   "metaTitle": "Divisioni con il resto in classe terza: schede e UDA",
+   "metaDescription": "Divisioni con il resto in classe terza: {L} lezioni in {W} settimane con salti indietro, fattore mancante, resto, la prova e problemi da distinguere.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-312",
+      "G3-369"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#distribuisco-o-raggruppo-due-tipi-di",
+     "types": [
+      "G3-372",
+      "G3-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-380",
+      "G3-377"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:division-remainder",
+     "id": "3:division-remainder#divisioni-con-il-resto-in-riga",
+     "types": [
+      "G3-384",
+      "G3-381"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:division-remainder",
+     "id": "3:division-remainder#il-resto-e-sempre-minore-del",
+     "types": [
+      "G3-382",
+      "G3-383"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-moltiplicazione-colonna",
+   "slug": "moltiplicazioni-in-colonna-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Moltiplicazioni più grandi: a mente e in colonna",
+   "metaTitle": "Moltiplicazioni in colonna: classe terza, schede",
+   "metaDescription": "Moltiplicazioni in colonna in classe terza: {L} lezioni in {W} settimane, da × 10 e × 100 alla scomposizione di 4 × 37, fino al calcolo in colonna con il riporto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:multiply-multiples-of-10",
+     "types": [
+      "G3-635"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:written-multiplication",
+     "types": [
+      "G3-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-as-many",
+     "types": [
+      "G3-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:choose-method-exact-or-estimate",
+     "types": [
+      "G3-990"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "id": "3:two-step-word-problems#due-operazioni-moltiplico-e-divido",
+     "types": [
+      "G3-486"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-divisione-colonna",
+   "slug": "divisioni-in-colonna-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Divisioni in colonna",
+   "metaTitle": "Divisioni in colonna in classe terza: spiegazione e schede",
+   "metaDescription": "Divisioni in colonna in classe terza: {L} lezioni in {W} settimane per scomporre il dividendo, imparare i passi uno alla volta, fare la prova e risolvere problemi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:divide-in-steps",
+     "types": [
+      "G3-637"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:written-division",
+     "types": [
+      "G3-254"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#problemi-moltiplico-o-divido",
+     "types": [
+      "G3-374",
+      "G3-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#tre-problemi-misti-in-un-foglio",
+     "types": [
+      "G3-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-mat-migliaia",
+   "slug": "le-migliaia-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Oltre il mille: le migliaia",
+   "metaTitle": "Le migliaia in classe terza: schede e UDA",
+   "metaDescription": "Le migliaia in classe terza: {L} lezioni in {W} settimane per leggere, comporre e confrontare i numeri fino a 9.999, calcolare a mente e risolvere problemi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:thousand-bundled",
+     "id": "3:thousand-bundled#migliaia-centinaia-decine-unita",
+     "types": [
+      "G3-170"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:compare-4-digit",
+     "types": [
+      "G3-325"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-order-to-10000",
+     "types": [
+      "G3-172"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:rounding",
+     "id": "3:rounding#arrotondo-alla-decina-e-al-centinaio",
+     "types": [
+      "G3-390",
+      "G3-391"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "id": "3:mental-math-hundreds-tens#aggiungo-38-tolgo-29-passo-dalla",
+     "types": [
+      "G3-173"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:word-problems-with-sketch",
+     "types": [
+      "G3-175"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-geometria",
+   "slug": "rette-angoli-e-figure-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Rette, angoli e figure",
+   "metaTitle": "Rette, angoli e figure in classe terza: UDA e schede",
+   "metaDescription": "Geometria in classe terza: {L} lezioni in {W} settimane con rette parallele e perpendicolari, angoli, quadrilateri, assi di simmetria, riga, squadra e compasso.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:geometry-words",
+     "types": [
+      "G2-165"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:right-angles",
+     "types": [
+      "G3-341"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:geodreieck-parallel-perpendicular",
+     "types": [
+      "G3-299"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:draw-with-instruments",
+     "types": [
+      "G2-166"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "types": [
+      "G3-994"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-perimetro-area",
+   "slug": "perimetro-e-area-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Perimetro e area",
+   "metaTitle": "Perimetro e area in classe terza: schede e UDA",
+   "metaDescription": "Perimetro e area in classe terza: {L} lezioni in {W} settimane per camminare sul contorno, misurare i lati, contare i quadretti e confrontare figure diverse.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-337"
+     ],
+     "tool": "unroll-tape",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:perimeter",
+     "id": "3:perimeter#misuro-i-lati-e-calcolo-il",
+     "types": [
+      "G3-179",
+      "G3-490"
+     ],
+     "tool": "unroll-tape",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:same-perimeter",
+     "types": [
+      "G3-339"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-313"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:area-model",
+     "id": "3:area-model#l-area-del-rettangolo-moltiplico-i",
+     "types": [
+      "G3-488"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:same-area",
+     "types": [
+      "G3-338"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-misure",
+   "slug": "misure-di-lunghezza-peso-capacita-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Misure di lunghezza, peso e capacità",
+   "metaTitle": "Le misure in classe terza: metro, chilo e litro, schede",
+   "metaDescription": "Le misure in classe terza: {L} lezioni in {W} settimane dal millimetro al chilometro, dal grammo al chilo, dal centilitro al litro, con equivalenze facili.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:measure-with-ruler",
+     "id": "2:measure-with-ruler#i-millimetri-misuro-con-precisione",
+     "types": [
+      "G3-638"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:kilometres-and-metres",
+     "types": [
+      "G3-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:weight-word-problems",
+     "types": [
+      "G3-295"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:litre-decilitre-centilitre",
+     "types": [
+      "G3-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:volume-cubes",
+     "types": [
+      "G3-346"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-tempo-temperatura",
+   "slug": "orologio-orari-e-temperatura-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Orologio, orari e temperatura",
+   "metaTitle": "L’orologio in classe terza: minuti e 24 ore, schede",
+   "metaDescription": "Tempo e temperatura in classe terza: {L} lezioni in {W} settimane con i minuti, le 24 ore, la durata, l’orario dell’autobus, il termometro e i gradi sotto zero.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ],
+     "tool": null,
+     "activity": "clock-convert.12-24.2-md-c-7",
+     "planDays": 1
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G3-344",
+      "G3-475"
+     ],
+     "tool": null,
+     "activity": "clock-elapsed.what-time.3-md-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "tool": null,
+     "activity": "clock-elapsed.add-subtract.3-md-a-1",
+     "planDays": 1
+    },
+    {
+     "point": "3:timetables",
+     "types": [
+      "G3-850"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:temperatures-below-zero",
+     "types": [
+      "G3-196"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-frazioni",
+   "slug": "frazioni-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Le prime frazioni",
+   "metaTitle": "Le frazioni in classe terza: schede e UDA",
+   "metaDescription": "Le frazioni in classe terza: {L} lezioni in {W} settimane per dividere in parti uguali, leggere, confrontare e trovare la frazione di un gruppo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:whole-from-unit",
+     "types": [
+      "G3-321"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fraction-number-line",
+     "types": [
+      "G3-481",
+      "G3-317"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-fractions",
+     "types": [
+      "G3-319"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:equivalent-fractions",
+     "types": [
+      "G3-318",
+      "G3-322"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-decimali-euro",
+   "slug": "numeri-decimali-ed-euro-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Numeri decimali ed euro",
+   "metaTitle": "Numeri decimali ed euro in classe terza: schede",
+   "metaDescription": "Numeri decimali ed euro in classe terza: {L} lezioni in {W} settimane con decimi e centesimi, prezzi in colonna, stime della spesa e un piano di risparmio.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:tenths-and-decimals",
+     "types": [
+      "G3-195"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comma-notation-money-length",
+     "types": [
+      "G3-640"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "id": "3:estimate-by-rounding#bastano-i-soldi-arrotondo-agli-euro",
+     "types": [
+      "G3-641"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:quantity-and-price",
+     "types": [
+      "G3-280"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:savings-plans-decisions",
+     "types": [
+      "G3-908"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-dati-probabilita",
+   "slug": "dati-e-probabilita-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Dati e probabilità",
+   "metaTitle": "Dati e probabilità in classe terza: schede e UDA",
+   "metaDescription": "Dati e probabilità in classe terza: {L} lezioni in {W} settimane con grafici, tabelle a doppia entrata, un’indagine tua, combinazioni e il gioco dei sacchetti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-334"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "3:scaled-graphs#un-disegno-vale-cinque",
+     "types": [
+      "G3-333"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "3:scaled-graphs#la-mia-indagine-dalla-domanda-al",
+     "types": [
+      "G3-632"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:chance-more-likely",
+     "types": [
+      "G3-484"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:chance-experiments",
+     "types": [
+      "G3-288"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-mat-coordinate-coding",
+   "slug": "coordinate-e-coding-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Coordinate, punti di vista e coding",
+   "metaTitle": "Coordinate e coding in classe terza: UDA e schede",
+   "metaDescription": "Coordinate e coding in classe terza: {L} lezioni per trovare punti, descrivere posizioni, scrivere programmi, correggerli e usare la ripetizione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:grid-coordinates",
+     "id": "2:grid-coordinates#scrivo-le-coordinate-da-solo",
+     "types": [
+      "G2-303",
+      "G2-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:plans-and-perspectives",
+     "types": [
+      "G3-998"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:program-a-sequence",
+     "types": [
+      "G3-210"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:block-program-repeat",
+     "types": [
+      "G3-197"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it3-rag-strategie",
+   "slug": "problem-solving-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Problemi difficili: scelgo una strategia",
+   "metaTitle": "Problem solving in classe terza: logica e strategie, UDA",
+   "metaDescription": "Problem solving in classe terza: {L} lezioni per scegliere una strategia, con cerchi da riempire, indizi, sudoku, quadrati magici e frasi da dimostrare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "tool": "sorting-hoops",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348",
+      "G3-471"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349",
+      "G3-472"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:four-representations",
+     "types": [
+      "G3-008"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-libri",
+   "slug": "scegliere-leggere-libri-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Scelgo, leggo e consiglio un libro",
+   "metaTitle": "Educazione alla lettura in classe terza: schede UDA",
+   "metaDescription": "Educazione alla lettura in classe terza: {L} lezioni in {W} settimane per scegliere un libro, trovarlo sullo scaffale, leggerlo tutto e parlarne in gruppo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-racconto",
+   "slug": "testo-narrativo-comprensione-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Capire un racconto: detto, non detto, messaggio",
+   "metaTitle": "Comprensione del testo narrativo classe terza: UDA",
+   "metaDescription": "Comprensione del testo narrativo in classe terza: {L} lezioni in {W} settimane su informazioni, inferenze, stati d’animo, parole nuove e messaggio.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-ortografia",
+   "slug": "ortografia-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Ortografia: i dubbi di terza",
+   "metaTitle": "Ortografia classe terza: schede, regole e dettati",
+   "metaDescription": "Ortografia in classe terza: {L} lezioni in {W} settimane su cie e gie, zione e gione, i plurali in -cia e -gia, ce n’è e l’ha, il quaderno delle parole e i dettati.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "2:one-sound-several-spellings#zione-e-gione-cie-e-gie",
+     "types": [
+      "G2-051"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g2051-zionegioneciegie",
+      "regole-di-ortografia-g2051-2-zionegioneciegie",
+      "regole-di-ortografia-g2051-3-zionegioneciegie",
+      "regole-di-ortografia-g2051-4-zionegioneciegie",
+      "regole-di-ortografia-g2051-5-zionegioneciegie",
+      "regole-di-ortografia-facile-g2051-6-zionegioneciegie",
+      "regole-di-ortografia-facile-g2051-7-zionegioneciegie",
+      "regole-di-ortografia-facile-g2051-8-zionegioneciegie",
+      "regole-di-ortografia-facile-g2051-9-zionegioneciegie",
+      "regole-di-ortografia-facile-g2051-10-zionegioneciegie",
+      "regole-di-ortografia-difficile-g2051-11-zionegioneciegie",
+      "regole-di-ortografia-difficile-g2051-12-zionegioneciegie",
+      "regole-di-ortografia-difficile-g2051-13-zionegioneciegie",
+      "regole-di-ortografia-difficile-g2051-14-zionegioneciegie",
+      "regole-di-ortografia-difficile-g2051-15-zionegioneciegie"
+     ]
+    },
+    {
+     "point": "3:plural-nouns",
+     "types": [
+      "G3-057"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "singolare-e-plurale-g3057-ciagia",
+      "singolare-e-plurale-g3057-2-ciagia",
+      "singolare-e-plurale-g3057-3-ciagia",
+      "singolare-e-plurale-g3057-4-ciagia",
+      "singolare-e-plurale-g3057-5-ciagia",
+      "singolare-e-plurale-facile-g3057-6-ciagia",
+      "singolare-e-plurale-facile-g3057-7-ciagia",
+      "singolare-e-plurale-facile-g3057-8-ciagia",
+      "singolare-e-plurale-facile-g3057-9-ciagia",
+      "singolare-e-plurale-facile-g3057-10-ciagia",
+      "singolare-e-plurale-difficile-g3057-11-ciagia",
+      "singolare-e-plurale-difficile-g3057-12-ciagia",
+      "singolare-e-plurale-difficile-g3057-13-ciagia",
+      "singolare-e-plurale-difficile-g3057-14-ciagia",
+      "singolare-e-plurale-difficile-g3057-15-ciagia"
+     ]
+    },
+    {
+     "point": "3:homophones",
+     "id": "3:homophones#ce-n-e-l-ha-gliel",
+     "types": [
+      "G3-062"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g3062-ceneha",
+      "regole-di-ortografia-g3062-2-ceneha",
+      "regole-di-ortografia-g3062-3-ceneha",
+      "regole-di-ortografia-g3062-4-ceneha",
+      "regole-di-ortografia-g3062-5-ceneha",
+      "regole-di-ortografia-facile-g3062-6-ceneha",
+      "regole-di-ortografia-facile-g3062-7-ceneha",
+      "regole-di-ortografia-facile-g3062-8-ceneha",
+      "regole-di-ortografia-facile-g3062-9-ceneha",
+      "regole-di-ortografia-facile-g3062-10-ceneha",
+      "regole-di-ortografia-difficile-g3062-11-ceneha",
+      "regole-di-ortografia-difficile-g3062-12-ceneha",
+      "regole-di-ortografia-difficile-g3062-13-ceneha",
+      "regole-di-ortografia-difficile-g3062-14-ceneha",
+      "regole-di-ortografia-difficile-g3062-15-ceneha"
+     ],
+     "titles": {
+      "G3-062": "L’ha o la, l’ho o lo, c’è o ce n’è: classe terza"
+     }
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "types": [
+      "G3-444"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dictation",
+     "types": [
+      "G3-055"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "dettato-muto-g3055-ortografia",
+      "dettato-muto-g3055-2-ortografia",
+      "dettato-muto-g3055-3-ortografia",
+      "dettato-muto-g3055-4-ortografia",
+      "dettato-muto-g3055-5-ortografia",
+      "dettato-muto-facile-g3055-6-ortografia",
+      "dettato-muto-facile-g3055-7-ortografia",
+      "dettato-muto-facile-g3055-8-ortografia",
+      "dettato-muto-facile-g3055-9-ortografia",
+      "dettato-muto-facile-g3055-10-ortografia",
+      "dettato-muto-difficile-g3055-11-ortografia",
+      "dettato-muto-difficile-g3055-12-ortografia",
+      "dettato-muto-difficile-g3055-13-ortografia",
+      "dettato-muto-difficile-g3055-14-ortografia",
+      "dettato-muto-difficile-g3055-15-ortografia"
+     ]
+    },
+    {
+     "point": "3:sentence-dictation",
+     "types": [
+      "G3-103"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-nomi",
+   "slug": "nome-articolo-aggettivo-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Nomi, articoli e aggettivi: analisi grammaticale",
+   "metaTitle": "Analisi grammaticale classe terza: nome e aggettivo",
+   "metaDescription": "Analisi grammaticale in classe terza: {L} lezioni in {W} settimane su nomi concreti e astratti, plurali difficili, preposizioni articolate e aggettivi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:abstract-nouns",
+     "types": [
+      "G3-658"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:plural-nouns",
+     "id": "3:plural-nouns#medici-fuochi-uova-plurali-difficili",
+     "types": [
+      "G3-057"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "singolare-e-plurale-g3057-cogodifficili",
+      "singolare-e-plurale-g3057-2-cogodifficili",
+      "singolare-e-plurale-g3057-3-cogodifficili",
+      "singolare-e-plurale-g3057-4-cogodifficili",
+      "singolare-e-plurale-g3057-5-cogodifficili",
+      "singolare-e-plurale-facile-g3057-6-cogodifficili",
+      "singolare-e-plurale-facile-g3057-7-cogodifficili",
+      "singolare-e-plurale-facile-g3057-8-cogodifficili",
+      "singolare-e-plurale-facile-g3057-9-cogodifficili",
+      "singolare-e-plurale-facile-g3057-10-cogodifficili",
+      "singolare-e-plurale-difficile-g3057-11-cogodifficili",
+      "singolare-e-plurale-difficile-g3057-12-cogodifficili",
+      "singolare-e-plurale-difficile-g3057-13-cogodifficili",
+      "singolare-e-plurale-difficile-g3057-14-cogodifficili",
+      "singolare-e-plurale-difficile-g3057-15-cogodifficili"
+     ],
+     "titles": {
+      "G3-057": "Plurali irregolari e in CO e GO: classe terza"
+     }
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-354"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "pronomi-personali-soggetto-g2354-3",
+      "pronomi-personali-soggetto-g2354-4",
+      "pronomi-personali-soggetto-facile-g2354-9",
+      "pronomi-personali-soggetto-facile-g2354-8",
+      "pronomi-personali-soggetto-difficile-g2354-12",
+      "pronomi-personali-soggetto-difficile-g2354-13",
+      "pronomi-personali-soggetto-difficile-g2354-14"
+     ]
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:joined-prepositions",
+     "types": [
+      "G3-250"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-verbi",
+   "slug": "tempi-verbali-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "I tempi del verbo: passato, presente, futuro",
+   "metaTitle": "Tempi verbali dell’indicativo classe terza: schede",
+   "metaDescription": "I tempi del verbo in classe terza: {L} lezioni in {W} settimane su passato prossimo, imperfetto, futuro e passato remoto, con frasi e un testo da cambiare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-261"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:third-group-verbs",
+     "types": [
+      "G3-054"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "presente-dei-verbi-g3054-presenteirregolare",
+      "presente-dei-verbi-g3054-2-presenteirregolare",
+      "presente-dei-verbi-g3054-3-presenteirregolare",
+      "presente-dei-verbi-g3054-4-presenteirregolare",
+      "presente-dei-verbi-g3054-5-presenteirregolare",
+      "presente-dei-verbi-facile-g3054-6-presenteirregolare",
+      "presente-dei-verbi-facile-g3054-7-presenteirregolare",
+      "presente-dei-verbi-facile-g3054-8-presenteirregolare",
+      "presente-dei-verbi-facile-g3054-9-presenteirregolare",
+      "presente-dei-verbi-facile-g3054-10-presenteirregolare",
+      "presente-dei-verbi-difficile-g3054-11-presenteirregolare",
+      "presente-dei-verbi-difficile-g3054-12-presenteirregolare",
+      "presente-dei-verbi-difficile-g3054-13-presenteirregolare",
+      "presente-dei-verbi-difficile-g3054-14-presenteirregolare",
+      "presente-dei-verbi-difficile-g3054-15-presenteirregolare"
+     ]
+    },
+    {
+     "point": "3:perfect-tense",
+     "types": [
+      "G3-656"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#l-imperfetto-com-era-che-cosa",
+     "types": [
+      "G2-059"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "presente-dei-verbi-g2059-imperfetto",
+      "presente-dei-verbi-g2059-2-imperfetto",
+      "presente-dei-verbi-g2059-3-imperfetto",
+      "presente-dei-verbi-g2059-4-imperfetto",
+      "presente-dei-verbi-g2059-5-imperfetto",
+      "presente-dei-verbi-facile-g2059-6-imperfetto",
+      "presente-dei-verbi-facile-g2059-7-imperfetto",
+      "presente-dei-verbi-facile-g2059-8-imperfetto",
+      "presente-dei-verbi-facile-g2059-9-imperfetto",
+      "presente-dei-verbi-facile-g2059-10-imperfetto",
+      "presente-dei-verbi-difficile-g2059-11-imperfetto",
+      "presente-dei-verbi-difficile-g2059-12-imperfetto",
+      "presente-dei-verbi-difficile-g2059-13-imperfetto",
+      "presente-dei-verbi-difficile-g2059-14-imperfetto",
+      "presente-dei-verbi-difficile-g2059-15-imperfetto"
+     ],
+     "titles": {
+      "G2-059": "L’imperfetto indicativo: schede classe terza"
+     }
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#il-futuro-domani-faro",
+     "types": [
+      "G2-059"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "presente-dei-verbi-g2059-futuro",
+      "presente-dei-verbi-g2059-2-futuro",
+      "presente-dei-verbi-g2059-3-futuro",
+      "presente-dei-verbi-g2059-4-futuro",
+      "presente-dei-verbi-g2059-5-futuro",
+      "presente-dei-verbi-facile-g2059-6-futuro",
+      "presente-dei-verbi-facile-g2059-7-futuro",
+      "presente-dei-verbi-facile-g2059-8-futuro",
+      "presente-dei-verbi-facile-g2059-9-futuro",
+      "presente-dei-verbi-facile-g2059-10-futuro",
+      "presente-dei-verbi-difficile-g2059-11-futuro",
+      "presente-dei-verbi-difficile-g2059-12-futuro",
+      "presente-dei-verbi-difficile-g2059-13-futuro",
+      "presente-dei-verbi-difficile-g2059-14-futuro",
+      "presente-dei-verbi-difficile-g2059-15-futuro"
+     ],
+     "titles": {
+      "G2-059": "Il futuro semplice: schede classe terza"
+     }
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "2:verb-tenses#c-era-una-volta-il-passato",
+     "types": [
+      "G2-059"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "presente-dei-verbi-g2059-passatoremoto",
+      "presente-dei-verbi-g2059-2-passatoremoto",
+      "presente-dei-verbi-g2059-3-passatoremoto",
+      "presente-dei-verbi-g2059-4-passatoremoto",
+      "presente-dei-verbi-g2059-5-passatoremoto",
+      "presente-dei-verbi-facile-g2059-6-passatoremoto",
+      "presente-dei-verbi-facile-g2059-7-passatoremoto",
+      "presente-dei-verbi-facile-g2059-8-passatoremoto",
+      "presente-dei-verbi-facile-g2059-9-passatoremoto",
+      "presente-dei-verbi-facile-g2059-10-passatoremoto",
+      "presente-dei-verbi-difficile-g2059-11-passatoremoto",
+      "presente-dei-verbi-difficile-g2059-12-passatoremoto",
+      "presente-dei-verbi-difficile-g2059-13-passatoremoto",
+      "presente-dei-verbi-difficile-g2059-14-passatoremoto",
+      "presente-dei-verbi-difficile-g2059-15-passatoremoto"
+     ],
+     "titles": {
+      "G2-059": "Il passato remoto nelle fiabe: classe terza"
+     }
+    },
+    {
+     "point": "3:transform-a-text",
+     "types": [
+      "G3-060"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "types": [
+      "G3-061"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "presente-dei-verbi-g3061-base",
+      "presente-dei-verbi-g3061-2-base",
+      "presente-dei-verbi-g3061-3-base",
+      "presente-dei-verbi-g3061-4-base",
+      "presente-dei-verbi-g3061-5-base",
+      "presente-dei-verbi-facile-g3061-6-base",
+      "presente-dei-verbi-facile-g3061-7-base",
+      "presente-dei-verbi-facile-g3061-8-base",
+      "presente-dei-verbi-facile-g3061-9-base",
+      "presente-dei-verbi-facile-g3061-10-base",
+      "presente-dei-verbi-difficile-g3061-11-base",
+      "presente-dei-verbi-difficile-g3061-12-base",
+      "presente-dei-verbi-difficile-g3061-13-base",
+      "presente-dei-verbi-difficile-g3061-14-base",
+      "presente-dei-verbi-difficile-g3061-15-base"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-frase",
+   "slug": "soggetto-predicato-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "La frase: soggetto, predicato e altri pezzi",
+   "metaTitle": "Soggetto e predicato in classe terza: schede e UDA",
+   "metaDescription": "Soggetto, predicato e sintagmi in classe terza: {L} lezioni in {W} settimane per trovare chi fa che cosa, spostare i pezzi della frase e unire due frasi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:predicate",
+     "types": [
+      "G3-660"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:sentence-parts",
+     "types": [
+      "G3-659"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:sentence-types-and-effect",
+     "types": [
+      "G3-443"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-punteggiatura",
+   "slug": "discorso-diretto-punteggiatura-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Punteggiatura e discorso diretto",
+   "metaTitle": "Discorso diretto e punteggiatura in classe terza",
+   "metaDescription": "Discorso diretto e punteggiatura in classe terza: {L} lezioni in {W} settimane su virgola, due punti, punto e virgola, virgolette e discorso indiretto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:colon-and-semicolon",
+     "types": [
+      "G3-251"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-663"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "3:dialogue-and-description#dal-discorso-diretto-all-indiretto",
+     "types": [
+      "G3-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-scrivere-racconto",
+   "slug": "scrivere-racconto-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Scrivo un racconto",
+   "metaTitle": "Scrivere un testo narrativo in classe terza: schede",
+   "metaDescription": "Scrivere un testo narrativo in classe terza: {L} lezioni in {W} settimane, dalle idee al piano, all’inizio che incuriosisce, al luogo e alla revisione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:collect-ideas-before-writing",
+     "types": [
+      "G3-458"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:plan-a-story",
+     "types": [
+      "G3-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749",
+      "G3-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-tradizione",
+   "slug": "fiaba-favola-mito-leggenda-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Fiaba, favola, leggenda e mito",
+   "metaTitle": "Favola, fiaba, mito e leggenda classe terza: UDA",
+   "metaDescription": "Favola, fiaba, leggenda e mito in classe terza: {L} lezioni in {W} settimane con Esopo, i giorni della merla, Colapesce, il mito di Icaro e una fiaba da riscrivere.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:central-message",
+     "id": "3:central-message#la-morale-della-favola-esopo",
+     "types": [
+      "G3-978"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:greek-myth-icarus",
+     "types": [
+      "G3-035"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-lessico",
+   "slug": "lessico-dizionario-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Parole, dizionario e modi di dire",
+   "metaTitle": "Lessico in classe terza: dizionario e modi di dire",
+   "metaDescription": "Il lessico in classe terza: {L} lezioni in {W} settimane con campi di parole, nomi di mestieri, radice, prefisso e suffisso, dizionario, omofoni e modi di dire.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "types": [
+      "G3-450"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "id": "3:dictionary-glossary#cerco-nel-dizionario-quale-significato",
+     "types": [
+      "G3-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-poesia-teatro",
+   "slug": "poesia-teatro-fumetto-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Poesia, teatro e fumetto",
+   "metaTitle": "Poesia, teatro e fumetto in classe terza: schede",
+   "metaDescription": "Poesia, teatro e fumetto in classe terza: {L} lezioni in {W} settimane su versi, rime, similitudini, onomatopee, un copione da recitare e i segreti del fumetto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "3:comics-and-picture-books#i-segreti-del-fumetto",
+     "types": [
+      "G3-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-autori",
+   "slug": "autori-pinocchio-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Autori: Collodi, Rodari e gli altri",
+   "metaTitle": "Pinocchio e gli autori per ragazzi, classe terza: UDA",
+   "metaDescription": "Autori per ragazzi in classe terza: {L} lezioni in {W} settimane su Collodi e Pinocchio, un’intervista impossibile, due libri a confronto e la recensione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:two-books-one-author",
+     "types": [
+      "G3-981"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-studiare",
+   "slug": "testo-informativo-studiare-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Leggo per studiare: mappe e riassunto",
+   "metaTitle": "Riassunto e mappe in classe terza: metodo di studio",
+   "metaDescription": "Riassunto, mappe e metodo di studio in classe terza: {L} lezioni in {W} settimane, dalle parole chiave alla mappa, al riassunto e al controllo delle fonti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-summary",
+     "types": [
+      "G3-252"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-974"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it3-ita-informare",
+   "slug": "scrivere-testo-informativo-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Scrivo per informare e per descrivere",
+   "metaTitle": "Testo informativo e descrittivo classe terza: UDA",
+   "metaDescription": "Testo informativo e descrittivo in classe terza: {L} lezioni in {W} settimane per descrivere un oggetto, fare i paragrafi, scrivere istruzioni e una cronaca.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-corrispondenza",
+   "slug": "lettera-diario-messaggi-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Diario, lettera, messaggi in rete",
+   "metaTitle": "Diario, lettera ed e-mail in classe terza: schede",
+   "metaDescription": "Diario, lettera e messaggi in classe terza: {L} lezioni in {W} settimane per scrivere di sé, chiedere con gentilezza, pensare a chi legge e scrivere in rete.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:diary-page",
+     "types": [
+      "G3-253"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "3:write-for-a-reader#chi-legge-il-mio-messaggio-scrivo",
+     "types": [
+      "G3-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-esporre",
+   "slug": "parlare-esporre-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Discuto, ascolto, presento",
+   "metaTitle": "Esposizione orale in classe terza: UDA e schede",
+   "metaDescription": "Ascolto ed esposizione orale in classe terza: {L} lezioni in {W} settimane per discutere in gruppo, dire perché, riassumere e presentare un argomento.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it3-ita-lingue-corsivo",
+   "slug": "dialetti-lingue-classe-terza",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Lingue, dialetti e il mio percorso",
+   "metaTitle": "Lingue e dialetti in classe terza: attività e schede",
+   "metaDescription": "Lingue, dialetti e fine anno in classe terza: {L} lezioni in {W} settimane su dialetti, lingue sorelle, parole di ieri e di oggi e ciò che ho imparato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:old-and-new-words",
+     "types": [
+      "G3-113"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401",
+      "G2-480"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G2-480": "Frasi in corsivo da copiare: classe terza"
+     }
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
   }
  ],
  "plans": [
@@ -15241,6 +19072,99 @@
     "it2-ita-storie",
     "it2-ita-dizionario",
     "it2-ita-lingue"
+   ]
+  },
+  {
+   "id": "plan-2-science",
+   "slug": "programmazione-annuale-scienze-classe-seconda",
+   "grade": "2",
+   "subject": "science",
+   "title": "Scienze e tecnologia, classe seconda: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di scienze, classe seconda",
+   "metaDescription": "Programmazione annuale di scienze e tecnologia per la classe seconda: {weeks} settimane, {units} unità con lezioni, esperimenti, schede e verifiche pronte.",
+   "units": [
+    "it2-sci-autunno",
+    "it2-sci-corpo",
+    "it2-sci-acqua",
+    "it2-sci-aria-cielo",
+    "it2-sci-costruire",
+    "it2-sci-energia",
+    "it2-sci-piante",
+    "it2-sci-animali",
+    "it2-sci-estate"
+   ]
+  },
+  {
+   "id": "plan-2-social",
+   "slug": "programmazione-annuale-storia-geografia-educazione-civica-classe-seconda",
+   "grade": "2",
+   "subject": "social",
+   "title": "Storia, geografia ed educazione civica, classe seconda: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione di storia e geografia, classe seconda",
+   "metaDescription": "Programmazione annuale di storia, geografia ed educazione civica in classe seconda: {weeks} settimane, {units} unità con lezioni, schede e verifiche pronte.",
+   "units": [
+    "it2-soc-classe",
+    "it2-soc-carte",
+    "it2-soc-tempo",
+    "it2-soc-una-volta",
+    "it2-soc-sicurezza",
+    "it2-soc-italia",
+    "it2-soc-lavoro",
+    "it2-soc-costituzione"
+   ]
+  },
+  {
+   "id": "plan-3-math",
+   "slug": "programmazione-annuale-matematica-classe-terza",
+   "grade": "3",
+   "subject": "math",
+   "title": "Matematica in classe terza: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di matematica, classe terza",
+   "metaDescription": "Programmazione annuale di matematica per la classe terza: {units} unità di apprendimento settimana per settimana, da tabelline e divisioni a frazioni ed euro, con verifiche.",
+   "units": [
+    "it3-mat-numeri-1000",
+    "it3-mat-colonna-1000",
+    "it3-mat-tabelline",
+    "it3-mat-divisione",
+    "it3-mat-moltiplicazione-colonna",
+    "it3-mat-divisione-colonna",
+    "it3-mat-migliaia",
+    "it3-mat-geometria",
+    "it3-mat-perimetro-area",
+    "it3-mat-misure",
+    "it3-mat-tempo-temperatura",
+    "it3-mat-frazioni",
+    "it3-mat-decimali-euro",
+    "it3-mat-dati-probabilita",
+    "it3-mat-coordinate-coding"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "programmazione-annuale-italiano-classe-terza",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Italiano in classe terza: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di italiano, classe terza",
+   "metaDescription": "Programmazione annuale di italiano per la classe terza: {units} unità di apprendimento settimana per settimana, dai tempi verbali al riassunto, con verifiche.",
+   "units": [
+    "it3-ita-libri",
+    "it3-ita-racconto",
+    "it3-ita-ortografia",
+    "it3-ita-nomi",
+    "it3-ita-verbi",
+    "it3-ita-frase",
+    "it3-ita-punteggiatura",
+    "it3-ita-scrivere-racconto",
+    "it3-ita-tradizione",
+    "it3-ita-lessico",
+    "it3-ita-poesia-teatro",
+    "it3-ita-autori",
+    "it3-ita-studiare",
+    "it3-ita-informare",
+    "it3-ita-corrispondenza",
+    "it3-ita-esporre",
+    "it3-ita-lingue-corsivo"
    ]
   }
  ],

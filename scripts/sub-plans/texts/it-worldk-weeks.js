@@ -102,7 +102,7 @@ add('K-207',
   'La domanda giusta è: «Copre tanto o copre poco?» Poi il bambino tira la linea.');
 add('K-690',
   '«Prima di uscire si guarda fuori. Che tempo fa nella figura? E allora, che cosa ci serve?»',
-  'Andate alla finestra, o guardate verso la finestra, e descrivete il tempo di oggi in tre parole. Che cosa avete addosso per questo motivo? Poi guardate il tempo sul foglio e leggi la domanda.',
+  'Dal vostro posto guardate fuori e descrivete il tempo di oggi in tre parole. Che cosa avete addosso per questo motivo? Poi guardate il tempo sul foglio e leggi la domanda.',
   'Metti il bambino dentro la figura: «Sei lì fuori. Che cosa ti dà fastidio: il bagnato, il freddo, il caldo?»');
 add('K-211',
   '«Immaginate di toccare queste cose piano, con un dito solo. Scottano, scaldano o sono fredde?»',

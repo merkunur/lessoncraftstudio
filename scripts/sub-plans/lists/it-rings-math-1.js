@@ -65,7 +65,7 @@ const closing = {
   14: 'Regalo di numeri: pensa a un numero e dai tre indizi, per esempio «è più grande di quattro, più piccolo di otto, non è sei». Quali numeri possono essere? Poi gli indizi li prepara una coppia.',
   15: 'La figura sulla schiena: a coppie, un bambino disegna con il dito un quadrato, un triangolo o un cerchio sulla schiena del compagno, se il compagno è d’accordo. L’altro indovina. In alternativa si disegna sul palmo.',
   16: 'Zero, uno, molti: di’ delle frasi. «Elefanti in questa classe.» «Lavagne in questa classe.» «Matite negli astucci.» I bambini fanno un pugno per zero, un dito per uno, tutte le dita per molti.',
-  17: 'Il percorso segreto: un bambino guarda fuori dalla finestra e gli altri scelgono un oggetto dell’aula. Poi lo guidano con le parole: più a destra, più in alto, ancora un po’ a sinistra. Lui cerca solo con gli occhi.',
+  17: 'Il percorso segreto: un bambino, al suo posto, si copre gli occhi e gli altri scelgono un oggetto dell’aula. Poi lo guidano con le parole: più a destra, più in alto, ancora un po’ a sinistra. Lui cerca solo con gli occhi.',
   18: 'Decina, salta! Di’ dei numeri fino a 20. Se nel numero c’è una decina i bambini si alzano, se ci sono solo unità restano seduti. E con il 10? E con il 20?',
   19: 'Passo da gigante: contate da 0 a 20, ma sui numeri pari battete le mani e sui dispari fate silenzio. Poi al contrario. Quale volta è venuta meglio?',
   20: 'Maschera di numeri: disegna un viso usando solo cifre: un 8 per occhiale, un 1 per naso, un 3 per orecchio. La classe suggerisce che cosa aggiungere. Quanto fanno tutti i numeri insieme?',

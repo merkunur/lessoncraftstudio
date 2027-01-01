@@ -90,7 +90,7 @@ add('1:vibrations-make-sound', 'G1-626',
   'Il bambino fa finta di suonare. Che cosa toccano le dita, o che cosa si muove? Per le frasi del numero 2 immagina la scena e ascolta nella sua testa.');
 add('1:light-through-materials', 'G1-630',
   '«La luce arriva davanti a una cosa. Passa tutta, passa un po’ o si ferma? Mettete la X. Poi finite le due frasi con le parole del foglio.»',
-  'Tieni contro il vetro della finestra una pagina di quaderno e poi la tua mano. Che cosa arriva dall’altra parte? Lascia che tre bambini provino con una cosa del loro astuccio.',
+  'Accendi la luce del telefono, mai verso gli occhi, e mettici davanti una pagina di quaderno, poi la tua mano. Che cosa arriva sul muro? Tre bambini, dal posto, ti dicono quale cosa del loro astuccio provare.',
   'Si pensa di guardare il compagno attraverso quella cosa: lo vedo bene, vedo una macchia o non vedo niente?');
 add('1:shadows-near-far', 'G2-689',
   '«Il giocattolo sta fermo, è la torcia che si sposta. Guardate quanto è lontana e cercate l’ombra che le sta bene.»',
@@ -98,7 +98,7 @@ add('1:shadows-near-far', 'G2-689',
   'Una torcia, un astuccio, il muro: il bambino sposta la torcia e guarda che cosa fa l’ombra. Poi torna al foglio. Senza torcia va bene la luce del telefono.');
 add('1:shadow-through-day', 'G1-634',
   '«Un giorno intero, tre momenti. Metteteli in ordine, poi dite com’è l’ombra ogni volta. In fondo c’è il posto per la vostra.»',
-  'In piedi, rivolti alla finestra: con il braccio indicate dov’è il sole quando entrate a scuola e dov’è quando si va a pranzo. Nessuno guarda il sole con gli occhi, basta ricordare da che parte arriva la luce.',
+  'In piedi al proprio posto, rivolti verso la luce: con il braccio indicate dov’è il sole quando entrate a scuola e dov’è quando si va a pranzo. Nessuno guarda il sole con gli occhi, basta ricordare da che parte arriva la luce.',
   'Metti una matita dritta sul banco e usa la luce del telefono come sole, prima bassa e poi alta. Il bambino guarda l’ombra e sceglie la parola.');
 // --- gli animali, le piante
 add('1:habitats-needs', 'G1-202',
@@ -212,7 +212,7 @@ add('1:seasons-where-i-live', 'G1-089',
   'Si torna alle righe in alto e si rilegge soltanto quello che si sa del bambino o della bambina. La frase va d’accordo con il suo paesaggio?');
 add('1:explore-the-neighbourhood', 'G1-778',
   '«Una strada di Borgo Pino, un paese inventato. Prima si conta, poi si pensa: questa cosa c’era in natura o l’hanno fatta le persone?»',
-  'Dalla finestra si contano tre cose: le automobili ferme, i lampioni, le antenne. I numeri vanno alla lavagna. C’è qualcosa, là fuori, che nessuno ha costruito?',
+  'Ognuno resta al suo posto e guarda fuori. Si contano tre cose: le automobili ferme, i lampioni, le antenne. I numeri vanno alla lavagna. C’è qualcosa, là fuori, che nessuno ha costruito?',
   'Si conta da sinistra a destra, coprendo con la mano il pezzo di strada già guardato.');
 add('1:our-town-places', 'G1-959',
   '«Di che cosa ho bisogno, e dove vado? Leggete la frase e unitela al posto giusto.»',
@@ -225,7 +225,7 @@ add('1:city-suburb-town', 'G2-679',
 add('1:flag-and-national-symbols', 'G1-028',
   '«Ogni Paese ha la sua bandiera, e tutte valgono uguale. Trovate quella d’Italia, poi scegliete i colori e metteteli al posto giusto nelle frasi.»',
   'Piega un foglio in tre parti uguali, in piedi, e aprilo: quante strisce? Molte bandiere sono fatte così. Il lato dell’asta è quello dove la stoffa è attaccata al bastone. I colori li cercate sul foglio.',
-  'Se davanti alla scuola c’è una bandiera, si va a guardarla dalla finestra. Altrimenti il dito parte dall’asta e si sposta di una striscia alla volta.');
+  'Se davanti alla scuola c’è una bandiera e si vede dal posto, la guardate da lì. Altrimenti il dito parte dall’asta e si sposta di una striscia alla volta.');
 add('1:italy-first-map', 'G1-196',
   '«Sulla carta ci sono dei numeri, e ogni numero è una città. Leggete i nomi, guardate le figure e scrivete il numero nella casella.»',
   'Con il braccio disegnate nell’aria la forma dell’Italia, dalle montagne fino alla punta dello stivale. Che cosa c’è intorno, da tre parti? Se in aula c’è una carta grande, due bambini vengono a trovare Roma.',

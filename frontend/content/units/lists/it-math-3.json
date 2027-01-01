@@ -9,7 +9,7 @@
    "subject": "math",
    "metaTitle": "I numeri fino a 1000 in classe terza: UDA e schede",
    "metaDescription": "I numeri fino a 1000 in classe terza: {L} lezioni in {W} settimane con centinaia, decine e unità, numeri in cifre e in parole, calcolo a mente e arrotondamento.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "3:thousand-bundled",
@@ -81,8 +81,8 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Addizioni e sottrazioni in colonna: classe terza",
-   "metaDescription": "Addizioni e sottrazioni in colonna in classe terza: {L} lezioni in {W} settimane con riporto e prestito, la prova, la stima e problemi con due operazioni.",
-   "weeks": 2,
+   "metaDescription": "Addizioni e sottrazioni in colonna in classe terza: {L} lezioni in {W} settimane con riporto e prestito, lo zero, la stima e problemi con due operazioni.",
+   "weeks": 3,
    "points": [
     {
      "point": "3:column-regrouping",
@@ -90,8 +90,9 @@
       "G3-359",
       "G3-361"
      ],
-     "title": "Addizioni in colonna con il riporto",
-     "line": "MAT.3.4"
+     "title": "Addizioni in colonna con il riporto fino a 1.000",
+     "line": "MAT.3.4",
+     "id": "addizioni-in-colonna-fino-a-1-000"
     },
     {
      "point": "3:explain-written-addition",
@@ -107,7 +108,7 @@
      "types": [
       "G3-360"
      ],
-     "title": "Sottrazioni in colonna con il prestito",
+     "title": "Sottrazioni in colonna con il prestito: due cifre, poi tre",
      "line": "MAT.3.4"
     },
     {
@@ -118,14 +119,6 @@
      ],
      "title": "Sottrazioni con lo zero: 500 − 236",
      "line": "MAT.3.4"
-    },
-    {
-     "point": "3:check-results",
-     "types": [
-      "G3-292"
-     ],
-     "title": "La prova: controllo con l’operazione inversa",
-     "line": "MAT.3.3 MAT.T2"
     },
     {
      "point": "3:estimate-by-rounding",
@@ -163,7 +156,7 @@
    "subject": "math",
    "metaTitle": "Tabelline del 6, 7, 8 e 9 in classe terza: schede",
    "metaDescription": "Le tabelline del 6, 7, 8 e 9 in classe terza: {L} lezioni in {W} settimane con trucchi, scomposizioni, tavola pitagorica e i primi problemi con i gruppi uguali.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "3:times-tables",
@@ -246,7 +239,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Divisioni con il resto in classe terza: schede e UDA",
-   "metaDescription": "Divisioni con il resto in classe terza: {L} lezioni in {W} settimane con salti indietro, gruppi, fattore mancante, resto e problemi da distinguere.",
+   "metaDescription": "Divisioni con il resto in classe terza: {L} lezioni in {W} settimane con salti indietro, fattore mancante, resto, la prova e problemi da distinguere.",
    "weeks": 2,
    "points": [
     {
@@ -304,6 +297,14 @@
      ],
      "title": "Il resto è sempre minore del divisore",
      "line": "MAT.3.3 MAT.T3"
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "title": "La prova: controllo con l’operazione inversa",
+     "line": "MAT.3.3 MAT.T2"
     }
    ]
   },
@@ -376,7 +377,7 @@
    "subject": "math",
    "metaTitle": "Divisioni in colonna in classe terza: spiegazione e schede",
    "metaDescription": "Divisioni in colonna in classe terza: {L} lezioni in {W} settimane per scomporre il dividendo, imparare i passi uno alla volta, fare la prova e risolvere problemi.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "3:divide-in-steps",
@@ -388,9 +389,11 @@
     },
     {
      "point": "3:written-division",
-     "needs": "it-math-6",
      "title": "La divisione in colonna: i passi",
-     "line": "MAT.3.4"
+     "line": "MAT.3.4",
+     "types": [
+      "G3-254"
+     ]
     },
     {
      "point": "3:operation-words",
@@ -755,6 +758,77 @@
    ]
   },
   {
+   "id": "it3-mat-frazioni",
+   "slug": "frazioni-classe-terza",
+   "title": "Le prime frazioni",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Le frazioni in classe terza: schede e UDA",
+   "metaDescription": "Le frazioni in classe terza: {L} lezioni in {W} settimane per dividere in parti uguali, leggere, confrontare e trovare la frazione di un gruppo.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ],
+     "title": "Parti uguali o no?",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "title": "Do un nome alla frazione: numeratore e denominatore",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:whole-from-unit",
+     "types": [
+      "G3-321"
+     ],
+     "title": "Trovo l’intero",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "title": "La frazione di un gruppo",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:fraction-number-line",
+     "types": [
+      "G3-481",
+      "G3-317"
+     ],
+     "title": "Le frazioni sulla linea da 0 a 1",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:compare-fractions",
+     "types": [
+      "G3-319"
+     ],
+     "title": "Quale frazione è più grande?",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:equivalent-fractions",
+     "types": [
+      "G3-318",
+      "G3-322"
+     ],
+     "title": "Frazioni gemelle: stessa parte, nome diverso",
+     "line": "MAT.3.5"
+    }
+   ]
+  },
+  {
    "id": "it3-mat-decimali-euro",
    "slug": "numeri-decimali-ed-euro-classe-terza",
    "title": "Numeri decimali ed euro",
@@ -887,84 +961,13 @@
    ]
   },
   {
-   "id": "it3-mat-frazioni",
-   "slug": "frazioni-classe-terza",
-   "title": "Le prime frazioni",
-   "grade": "3",
-   "subject": "math",
-   "metaTitle": "Le frazioni in classe terza: schede e UDA",
-   "metaDescription": "Le frazioni in classe terza: {L} lezioni in {W} settimane per dividere in parti uguali, leggere, confrontare e trovare la frazione di un gruppo.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "3:partition-equal-areas",
-     "types": [
-      "G3-343"
-     ],
-     "title": "Parti uguali o no?",
-     "line": "MAT.3.5"
-    },
-    {
-     "point": "3:fraction-unit-build",
-     "types": [
-      "G3-315",
-      "G3-316"
-     ],
-     "title": "Do un nome alla frazione: numeratore e denominatore",
-     "line": "MAT.3.5"
-    },
-    {
-     "point": "3:whole-from-unit",
-     "types": [
-      "G3-321"
-     ],
-     "title": "Trovo l’intero",
-     "line": "MAT.3.5"
-    },
-    {
-     "point": "3:fraction-of-set",
-     "types": [
-      "G3-320"
-     ],
-     "title": "La frazione di un gruppo",
-     "line": "MAT.3.5"
-    },
-    {
-     "point": "3:fraction-number-line",
-     "types": [
-      "G3-481",
-      "G3-317"
-     ],
-     "title": "Le frazioni sulla linea da 0 a 1",
-     "line": "MAT.3.5"
-    },
-    {
-     "point": "3:compare-fractions",
-     "types": [
-      "G3-319"
-     ],
-     "title": "Quale frazione è più grande?",
-     "line": "MAT.3.5"
-    },
-    {
-     "point": "3:equivalent-fractions",
-     "types": [
-      "G3-318",
-      "G3-322"
-     ],
-     "title": "Frazioni gemelle: stessa parte, nome diverso",
-     "line": "MAT.3.5"
-    }
-   ]
-  },
-  {
    "id": "it3-mat-coordinate-coding",
    "slug": "coordinate-e-coding-classe-terza",
    "title": "Coordinate, punti di vista e coding",
    "grade": "3",
    "subject": "math",
    "metaTitle": "Coordinate e coding in classe terza: UDA e schede",
-   "metaDescription": "Coordinate e coding in classe terza: {L} lezioni in una settimana per trovare punti, descrivere posizioni, scrivere programmi, correggerli e usare la ripetizione.",
+   "metaDescription": "Coordinate e coding in classe terza: {L} lezioni per trovare punti, descrivere posizioni, scrivere programmi, correggerli e usare la ripetizione.",
    "weeks": 1,
    "points": [
     {
@@ -1017,9 +1020,9 @@
    "it3-mat-perimetro-area",
    "it3-mat-misure",
    "it3-mat-tempo-temperatura",
+   "it3-mat-frazioni",
    "it3-mat-decimali-euro",
    "it3-mat-dati-probabilita",
-   "it3-mat-frazioni",
    "it3-mat-coordinate-coding"
   ]
  }

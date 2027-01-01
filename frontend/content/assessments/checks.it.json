@@ -26694,6 +26694,11398 @@
      ]
     }
    }
+  },
+  {
+   "unit": "it2-sci-autunno",
+   "slug": "bosco-semi-suolo-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Caccia alle specie nel bosco o nel parco",
+     "type": "G2-742",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Il viaggio dei semi",
+     "type": "G2-600",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Che cosa si decompone sotto terra?",
+     "type": "G2-023",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Sabbia, argilla, terra dell’orto",
+     "type": "G2-283",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8b773b31eb6d32fe",
+       "62e756f1cd05cec3"
+      ],
+      [
+       "2c238295e14e5014",
+       "b9dbd0e70c0f65b4"
+      ],
+      [
+       "6b89a6df2e52048b",
+       "3d4f8ffe3e388892"
+      ],
+      [
+       "1faa1345617d8e16",
+       "9312996253f59bbd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "025c45a873a3a3e4",
+       "82114c9691ac0b4e"
+      ],
+      [
+       "6c54e5e27af271db",
+       "7ca876b9f6f6d8e1"
+      ],
+      [
+       "522381b48d1edb65",
+       "fa69c57c0ea38097"
+      ],
+      [
+       "70768402f6a276bd",
+       "43178b5ca2410019"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-corpo",
+   "slug": "corpo-salute-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Cervello, cuore, polmoni, stomaco: dove sono?",
+     "type": "G2-018",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Proteggo i miei sensi",
+     "type": "G2-884",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Denti da latte e denti permanenti",
+     "type": "G2-064",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Microbi, mani pulite e vaccini",
+     "type": "G2-800",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Che cosa mi dà il cibo?",
+     "type": "G2-803",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "48a9d53872c46cbb",
+       "cd9055c64f83fc56"
+      ],
+      [
+       "c58b0ff76e069518",
+       "e60b2e4cfc321183"
+      ],
+      [
+       "3e5b26e0698e2db0",
+       "de9eacc699d0aed9"
+      ],
+      [
+       "e5ded3f2c96a5c8b",
+       "8e1f0ddc2b38308e"
+      ],
+      [
+       "2481d85455ffe950",
+       "49619426adc43a02"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0fbb5a5f8a8c4b30",
+       "16aa594593400152"
+      ],
+      [
+       "707904d6a1e62e4c",
+       "f8640cb6f86011a8"
+      ],
+      [
+       "97fb761db48c29d7",
+       "72e65ce05f3c604b"
+      ],
+      [
+       "3900efcbf19a9f4d",
+       "74c19434b559828a"
+      ],
+      [
+       "4e24829315659c80",
+       "f69d3b1d02c82fe4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-acqua",
+   "slug": "acqua-stati-soluzioni-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Solido o liquido?",
+     "type": "G2-690",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dove va l’acqua della pozzanghera?",
+     "type": "G2-744",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Sciogliere e tornare solido",
+     "type": "G2-596",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Che cosa si scioglie nell’acqua?",
+     "type": "G2-691",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "eb752843e73ef46d",
+       "c4ba9709307573c5"
+      ],
+      [
+       "835d9bd087446dc1",
+       "e8584cdd251886f2"
+      ],
+      [
+       "684e5f58bdcc158e",
+       "25394d38f84c02af"
+      ],
+      [
+       "98c8707c71561061",
+       "47f7deed9965bf34"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ff4f0ad9cc492044",
+       "b147fb9dd22d0bb2"
+      ],
+      [
+       "994347aa2fb57bb9",
+       "89eb8bbb9a9f31ee"
+      ],
+      [
+       "719af3eba8359b27",
+       "fb5502a4030f988e"
+      ],
+      [
+       "0730485066669082",
+       "8b64919b1350468f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-383",
+    "level": 2,
+    "taskA": "barca-a",
+    "taskB": "barca-b",
+    "points": [
+     {
+      "id": "prova",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "motivo",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: costruire una barca, provarla, spiegare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-aria-cielo",
+   "slug": "aria-tempo-cielo-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il mistero del bicchiere capovolto",
+     "type": "G2-682",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La banderuola: da dove viene il vento?",
+     "type": "G2-071",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Leggo il termometro",
+     "type": "G2-902",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Perché ci sono il giorno e la notte?",
+     "type": "G2-368",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Le fasi della Luna",
+     "type": "G2-367",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6b4155defe5fb5a3",
+       "5ed100a6f5b16bbe"
+      ],
+      [
+       "ec82b4d1fb7ee394",
+       "d794b644862509b7"
+      ],
+      [
+       "fbb7fa350fdbb2ac",
+       "56fde94ad173f805"
+      ],
+      [
+       "86c8c9bb8a11b760",
+       "0e2ea9ada18e8092"
+      ],
+      [
+       "8c817a3c35365102",
+       "9c2bb5c762df0e91"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d1945982803d3566",
+       "37a2ce411d25857a"
+      ],
+      [
+       "b9d6316d7fb66b9e",
+       "bb96913cb0b1941f"
+      ],
+      [
+       "bc492338cf55ca5a",
+       "9afee2bad3607edc"
+      ],
+      [
+       "56f29cf3aef56771",
+       "0feba44422529966"
+      ],
+      [
+       "8c722bd857d5b13e",
+       "9dda6baa4b64f6fa"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-costruire",
+   "slug": "costruire-attrezzi-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Liscio, ruvido, flessibile: descrivo i materiali",
+     "type": "G2-584",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Il materiale giusto per ogni oggetto",
+     "type": "G2-585",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Uso bene gli attrezzi",
+     "type": "G2-699",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Leva, ruota e piano inclinato",
+     "type": "G2-746",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "61c8bd190c3fd67b",
+       "fea6437ccda8827d"
+      ],
+      [
+       "8ad5581bed4d1165",
+       "96e65b00666e265b"
+      ],
+      [
+       "34c9beb5fd626192",
+       "0d3f80ac47b43ddc"
+      ],
+      [
+       "dc303003a90d7415",
+       "d6dd2ebc496b9b8d"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5031b0566c181296",
+       "9b04d458c9675d85"
+      ],
+      [
+       "753f6cc5bc0bd1d1",
+       "638bd165bc46f426"
+      ],
+      [
+       "507dfe5187a59754",
+       "cc576b2ace15ae3c"
+      ],
+      [
+       "fae9fd66c4819f62",
+       "847b38abe17b437f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-700",
+    "level": 2,
+    "taskA": "torre-a",
+    "taskB": "torre-b",
+    "points": [
+     {
+      "id": "base",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "racconto",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: costruire una torre stabile. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-energia",
+   "slug": "energia-risorse-rifiuti-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Pila o presa?",
+     "type": "G2-073",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Acqua e luce: non spreco",
+     "type": "G2-694",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Dal latte al formaggio",
+     "type": "G2-123",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Una merenda senza rifiuti",
+     "type": "G2-693",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "dc8f4708ebb08ec7",
+       "6a7de7c09c72180f"
+      ],
+      [
+       "a5ef5da0e9850190",
+       "337b8d938ce86aa7"
+      ],
+      [
+       "03609fbb0eae1b1f",
+       "1ca02f509fbe036d"
+      ],
+      [
+       "1c016984213da8ae",
+       "ff7abc10f2937b20"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       10
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cf026f9fe0067a83",
+       "5a2e129f502ec9b7"
+      ],
+      [
+       "ab9a58c2fc811cd4",
+       "fd52e63d2120d1aa"
+      ],
+      [
+       "3a3727b76c1b94da",
+       "8b2d0a1360f39a29"
+      ],
+      [
+       "9049d11159d90b0d",
+       "2f1c3bf282b30610"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       12
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-piante",
+   "slug": "piante-insetti-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quattro vasi, un esperimento: luce e acqua",
+     "type": "G2-903",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Parti della pianta: funzioni e cibo",
+     "type": "G2-363",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "L’ape e il fiore",
+     "type": "G2-601",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Quante zampe? I piccoli animali del prato",
+     "type": "G2-743",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5db9379d4d7c7d9e",
+       "21a086ba2e12eaa2"
+      ],
+      [
+       "2fa225be42b1c5e1",
+       "59f44a80b2cca06a"
+      ],
+      [
+       "e8556c4b36298fec",
+       "7af7f9628635b2f1"
+      ],
+      [
+       "6d949c575c7309d2",
+       "18d050c9be9eeaf2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d758e89cfb62e0f2",
+       "ae8ab9dd71a45c70"
+      ],
+      [
+       "16a4444558176892",
+       "1e30ee12baffbdbf"
+      ],
+      [
+       "6ed2027de3b0f958",
+       "1d9e4873c34e6f17"
+      ],
+      [
+       "2e0d63891a201fb1",
+       "e3c84598254f86b5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-081",
+    "level": 2,
+    "taskA": "taccuino-a",
+    "taskB": "taccuino-b",
+    "points": [
+     {
+      "id": "particolari",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "pagina",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-sci-animali",
+   "slug": "animali-ambienti-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Metamorfosi: la farfalla e gli altri",
+     "type": "G2-366",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Becchi, denti e proboscidi: come mangiano",
+     "type": "G2-857",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "I sensi degli animali",
+     "type": "G2-067",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Asciutto o umido? Il porcellino di terra sceglie",
+     "type": "G2-066",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Chi mangia chi? La catena alimentare",
+     "type": "G2-698",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "290fca63e3218e81",
+       "6fc5a6a730ccc57a"
+      ],
+      [
+       "8416f172e941b8e2",
+       "e643c94a6c29237f"
+      ],
+      [
+       "a5e4256eef8267bb",
+       "c0e7d42a11832c8b"
+      ],
+      [
+       "8953971ffab2e73d",
+       "288331c5946df29f"
+      ],
+      [
+       "27d6768d6040557d",
+       "f230d50dd9819f37"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d1e6a3818d5db3a7",
+       "472718343fef70c2"
+      ],
+      [
+       "3b10796d28b23322",
+       "ada863259a7c451a"
+      ],
+      [
+       "1377b1d44f1c3dc4",
+       "678823f4dacce786"
+      ],
+      [
+       "62333164a1efe05d",
+       "ab2dfbd1979a5af8"
+      ],
+      [
+       "e60a03e710f53eb9",
+       "73da6e77cbdda0d5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-sci-estate",
+   "slug": "estate-sicura-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sole forte, caldo e freddo: mi proteggo",
+     "type": "G2-612",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "In acqua con prudenza",
+     "type": "G2-118",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Zecche e punture: controllo e lo dico",
+     "type": "G2-802",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Mi fermo, penso, scelgo",
+     "type": "G2-611",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a29dcaf4027671a8",
+       "5d1d92b0327898e6"
+      ],
+      [
+       "57e583dab751aa51",
+       "5f2467d0a1a86860"
+      ],
+      [
+       "72d88612f44f0271",
+       "edaadc1fb1a8a161"
+      ],
+      [
+       "e8b8342aea185bfb",
+       "f19c641fb5b97169"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "27f28acd5715e3a3",
+       "62bec69d22d8961d"
+      ],
+      [
+       "2edbf35c7c938eb3",
+       "cceebb99055d60d6"
+      ],
+      [
+       "5d02728d179102a7",
+       "5f403255face94a6"
+      ],
+      [
+       "c3bcafe6e47278f5",
+       "92e6e229f6f77adb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-classe",
+   "slug": "classe-regole-amicizia-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il patto della nostra classe",
+     "type": "G2-614",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Votiamo: decide la maggioranza, e gli altri?",
+     "type": "G2-747",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d0c322837147aa6a",
+       "e8b7442e8323754e"
+      ],
+      [
+       "9a0b4e71c4f7aab3",
+       "c429af04f1d0d0f9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       13
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "644d105bb711c566",
+       "ccaee4e121ba87e2"
+      ],
+      [
+       "f5578514cb05d07e",
+       "f96e91f4824f1c27"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       14
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-817",
+    "level": 2,
+    "taskA": "avviso-a",
+    "taskB": "avviso-b",
+    "points": [
+     {
+      "id": "notizie",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "chiamata",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: chiamare un adulto e raccontare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-carte",
+   "slug": "mappe-paesaggi-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Una mappa con legenda e percorso",
+     "type": "G2-833",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "I punti cardinali e la rosa dei venti",
+     "type": "G2-369",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Leggo un paesaggio: vicino, in mezzo, lontano",
+     "type": "G2-753",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Il Po, dalla sorgente alla foce",
+     "type": "G2-096",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Come è cambiato un luogo",
+     "type": "G2-618",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "53a701eecd4ec1d9",
+       "bf451e48b1caa604"
+      ],
+      [
+       "9de9cccbcfd7889e",
+       "831a839d28244f46"
+      ],
+      [
+       "d7c3c0e562e0c103",
+       "3af2531e11ca0ea6"
+      ],
+      [
+       "3b0e32b555a865b7",
+       "a7b681efa4bbfb42"
+      ],
+      [
+       "20ae43d149c39d8e",
+       "3556ebbbbb18368f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "13962ca71ebc8866",
+       "98f3e9879079b5cd"
+      ],
+      [
+       "d0780e0b89420d2a",
+       "f0abe49fb4f6e9dd"
+      ],
+      [
+       "ab1cb8b34a098e4c",
+       "24a63b54d1b85177"
+      ],
+      [
+       "1f2a8d6eaa99f251",
+       "5e5d70be5c360395"
+      ],
+      [
+       "4df9f9dd2c33ac34",
+       "05f8c50b2e305933"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-tempo",
+   "slug": "linea-del-tempo-fonti-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ieri, tanto tempo fa, tantissimo tempo fa",
+     "type": "G2-911",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Leggo e completo una linea del tempo",
+     "type": "G2-912",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Due racconti dello stesso giorno",
+     "type": "G2-624",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Lo scavo: più è profondo, più è antico",
+     "type": "G2-092",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3d540bd694ba732a",
+       "24bc708f2d9213b4"
+      ],
+      [
+       "58f3afca7b2c789e",
+       "318aa98ccb0872f8"
+      ],
+      [
+       "10b5bc45e0a9352c",
+       "7ab5d8148d7f28a0"
+      ],
+      [
+       "e928edd944a5516d",
+       "73ea06a9b56d1db4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "affedf577a2a0e6e",
+       "d3eb50fe861eebff"
+      ],
+      [
+       "dcefc40989158825",
+       "b24c78bb8d652c43"
+      ],
+      [
+       "0214aba5bfcef3c4",
+       "03c3dd6db817aba7"
+      ],
+      [
+       "062b35070ddf2f6d",
+       "17248cd9a8f1bbb4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       40
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-625",
+    "level": 2,
+    "taskA": "foto-a",
+    "taskB": "foto-b",
+    "points": [
+     {
+      "id": "vedo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "domanda",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere una foto antica. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-una-volta",
+   "slug": "vita-di-una-volta-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Telefoni, treni e giochi: ieri e oggi",
+     "type": "G2-830",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Una casa degli anni Sessanta",
+     "type": "G2-139",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "La scuola diventa per tutti",
+     "type": "G2-033",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Castello, mura, mulino: a che cosa servivano?",
+     "type": "G2-901",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "A che cosa serve il denaro?",
+     "type": "G2-754",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a95e202ae858b8d0",
+       "a77330a645793335"
+      ],
+      [
+       "9882a3b0ff253fed",
+       "1f0b7328548f8158"
+      ],
+      [
+       "a68e2bf5cea53beb",
+       "b726672a0949f8e9"
+      ],
+      [
+       "2141ba23838d574f",
+       "ce3610302ee5cf33"
+      ],
+      [
+       "7b717dd70eb64e24",
+       "f011a0bc8494cfcd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "49d22ca2728af01b",
+       "f5acfa32221beb7b"
+      ],
+      [
+       "6b37d9cce51b9ea2",
+       "60b148be8525f72d"
+      ],
+      [
+       "c54e43bf613dbdfe",
+       "843c1faa13480a72"
+      ],
+      [
+       "14f776ff0761e0f5",
+       "6d0c9ebc9c03287b"
+      ],
+      [
+       "ed5ddb0928850c55",
+       "231555db9a4e7dc1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-sicurezza",
+   "slug": "sicurezza-strada-casa-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Pericolo, divieto, obbligo: i segnali",
+     "type": "G2-361",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sicuri in auto e in autobus",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Prova di evacuazione a scuola",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Se la terra trema: che cosa faccio",
+     "type": "G2-619",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "In bici e sul monopattino dei piccoli",
+     "type": "G2-117",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "02e1b2a86d212f60",
+       "b3be71a33c450cb1"
+      ],
+      [
+       "c47d4591051ff5f9",
+       "d9a524c710f8c959"
+      ],
+      [
+       "f52f5d31b989315a",
+       "91ff5f5ba8f34401"
+      ],
+      [
+       "20093f8cd7ec2afa",
+       "14f47a4e7a934aa6"
+      ],
+      [
+       "665cd088bfbd642a",
+       "87ba2bb83c2428a7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "324420cb4551cab4",
+       "d181814e17879460"
+      ],
+      [
+       "0b462d4cc2348a9c",
+       "d0375c34bb736656"
+      ],
+      [
+       "a8211a642f224f77",
+       "6b43c93d63c05b8d"
+      ],
+      [
+       "c04a4dc824b6b252",
+       "43845bb48bb5dc36"
+      ],
+      [
+       "16e427e6cdef4ae1",
+       "e0c6fedddee7cb6b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-italia",
+   "slug": "nascita-italia-inno-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Due grandi del passato: Colombo e Levi-Montalcini",
+     "type": "G2-089",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Come è nata l’Italia: 1861",
+     "type": "G2-288",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Il Canto degli Italiani",
+     "type": "G2-301",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Stella, ruota, ulivo, quercia: l’emblema",
+     "type": "G2-083",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Una ragazza coraggiosa: il 25 aprile",
+     "type": "G2-419",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d9539930f3acaafc",
+       "35f70373f9ea5456"
+      ],
+      [
+       "6169279909ca5c8d",
+       "f5ee7ccf97156092"
+      ],
+      [
+       "4e10db38f586b2d3",
+       "a6339f333ae75066"
+      ],
+      [
+       "3c176603a2d24968",
+       "6fc62f2030ebd638"
+      ],
+      [
+       "9bb8f45cf14ddfd5",
+       "eecb0e26f2383d92"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0d9f2b4d7c0df51d",
+       "cde098972b582258"
+      ],
+      [
+       "d33f2a0bd2237048",
+       "4e10cd94c1653c5f"
+      ],
+      [
+       "02f0a6f41a055979",
+       "b71dee8b6638da74"
+      ],
+      [
+       "db775c1f0f490504",
+       "11a42e5e2bb163ad"
+      ],
+      [
+       "757d12a801c5f9f4",
+       "920d3b11777766ef"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-soc-lavoro",
+   "slug": "lavori-comune-servizi-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Comune, Regione, Stato: chi decide che cosa?",
+     "type": "G2-822",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Regole e leggi nel nostro Comune",
+     "type": "G2-615",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Chi produce, chi compra?",
+     "type": "G2-835",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Il detective della pubblicità",
+     "type": "G2-677",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "92ad8f5bdf5da1ca",
+       "f5615f176a09e3e2"
+      ],
+      [
+       "c46cb2e41b09da98",
+       "6c0fdd477631e0f3"
+      ],
+      [
+       "87ca19b3936cb860",
+       "299a2ecfe096c2d3"
+      ],
+      [
+       "98cf0aca54bc90b3",
+       "5836d0b1dec6b802"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d59dc00e342ab50b",
+       "0b6805b431ccd053"
+      ],
+      [
+       "d04903d334b5f46b",
+       "144e3baea80d5fef"
+      ],
+      [
+       "57e40f9750fc9c1f",
+       "49b75ddf0544e3bd"
+      ],
+      [
+       "0d9032320e5edc97",
+       "46e9814ffaa785e2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-757",
+    "level": 2,
+    "taskA": "messaggio-a",
+    "taskB": "messaggio-b",
+    "points": [
+     {
+      "id": "fatto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gentile",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-soc-costituzione",
+   "slug": "costituzione-rete-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Diversi e uguali: che cosa faccio davanti a un’ingiustizia?",
+     "type": "G2-748",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Quello che tengo per me in rete",
+     "type": "G2-816",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "2 giugno: è nata la Repubblica",
+     "type": "G2-421",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ea711a6b716172b9",
+       "2ce3699b19ca69b2"
+      ],
+      [
+       "ff50ca7f82a0290a",
+       "d673655f28a1d7da"
+      ],
+      [
+       "55fe917a61194410",
+       "72e42f740cc60ffc"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "68c3084d5e87a6b9",
+       "8a6d5acd694d7eaf"
+      ],
+      [
+       "e8b911afb90fdd6e",
+       "358e9f3566ee9b6e"
+      ],
+      [
+       "ca0045410d6c4d2a",
+       "4761f3099f74728b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-420",
+    "level": 2,
+    "taskA": "diritto-a",
+    "taskB": "diritto-b",
+    "points": [
+     {
+      "id": "coppia",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "frasi",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-mat-numeri-1000",
+   "slug": "numeri-fino-a-1000-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mille: 10 centinaia, 100 decine, 1.000 unità",
+     "type": "G3-282",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Leggo e scrivo i numeri fino a 1.000",
+     "type": "G3-283",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Quale cifra decide? Confronto i numeri",
+     "type": "G2-399",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Calcolo a mente con centinaia e decine",
+     "type": "G3-633",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Arrotondo al centinaio",
+     "type": "G3-388",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Scopro la regola della successione",
+     "type": "G3-329",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8a64663b606dd38c",
+       "02c623754c4992b1"
+      ],
+      [
+       "6bf2657c9ef994cc",
+       "845b2521eb87d768"
+      ],
+      [
+       "f73920bc3fbbe446",
+       "d7ea7e38534a8da2"
+      ],
+      [
+       "1a4d12e8e1f4af18",
+       "58701ef29ff93c59"
+      ],
+      [
+       "1c1f5e2d68eed5f6",
+       "3d189230d85ea7e2"
+      ],
+      [
+       "148c1180116d4d2d",
+       "53b0f0005a588ccf"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       600,
+       820
+      ],
+      [
+       603,
+       729
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       560,
+       750
+      ],
+      [
+       400,
+       624
+      ],
+      [
+       500,
+       880
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "24d80b32d1edb31d",
+       "10a2e214cb026862"
+      ],
+      [
+       "d07e517453c28178",
+       "b31d2c02568956f0"
+      ],
+      [
+       "ad1cd259b456b38f",
+       "5e0be72421f47a3d"
+      ],
+      [
+       "979f2ac39cd2111b",
+       "e5102f9c6848abbd"
+      ],
+      [
+       "1b9ba1d49b5cfe59",
+       "fc228c617bfb18ad"
+      ],
+      [
+       "9af64e9e023eac60",
+       "21074786615bc2e9"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       700,
+       730
+      ],
+      [
+       507,
+       694
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       670,
+       690
+      ],
+      [
+       323,
+       700
+      ],
+      [
+       450,
+       780
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-colonna-1000",
+   "slug": "addizioni-sottrazioni-in-colonna-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Addizioni in colonna con il riporto fino a 1.000",
+     "type": "G3-361",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Spiego ogni passo e trovo l’errore",
+     "type": "G3-291",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sottrazioni in colonna con il prestito: due cifre, poi tre",
+     "type": "G3-360",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sottrazioni con lo zero: 500 − 236",
+     "type": "G3-362",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Stimo la somma prima di calcolare",
+     "type": "G3-389",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Problemi con due operazioni fino a 1.000",
+     "type": "G3-485",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "47f5328974700d18",
+       "d73d4bedc29e70aa"
+      ],
+      [
+       "21c623b5e624c7a3",
+       "f2d50d895af6f18c"
+      ],
+      [
+       "a95cc2cdb3babf6a",
+       "4a7a511884b41aa4"
+      ],
+      [
+       "5dff6faa1c9e5cbc",
+       "b36334f5aef91d0c"
+      ],
+      [
+       "22e4a48cf3ce7116",
+       "bb1eb972ed168f65"
+      ],
+      [
+       "43af8eea580cac27",
+       "c3e9d129b5a82226"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       625,
+       761
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       641,
+       831
+      ],
+      [
+       600,
+       504
+      ],
+      [
+       90,
+       700
+      ],
+      [
+       420,
+       560
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9a0000dd7c68be32",
+       "2c6f3e6ba7062325"
+      ],
+      [
+       "b31c458b2b23046c",
+       "f4d701e7890d276d"
+      ],
+      [
+       "ea73755c2e45ce0e",
+       "2c88f4b8f5f38152"
+      ],
+      [
+       "2fc1e00562a7322e",
+       "b99fc7249ecbfbc0"
+      ],
+      [
+       "5190d126ad59e8ba",
+       "d3cd485f7d9203ed"
+      ],
+      [
+       "39379e90e3e75485",
+       "ac0f317f25756e71"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       624,
+       752
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       753,
+       914
+      ],
+      [
+       700,
+       603
+      ],
+      [
+       80,
+       800
+      ],
+      [
+       480,
+       640
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-tabelline",
+   "slug": "tabelline-del-6-7-8-9-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "La tabellina del 6 e quella del 7 con i trucchi",
+     "type": "G3-402",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Mi alleno con la tabellina del 7",
+     "type": "G3-403",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La tabellina dell’8",
+     "type": "G3-404",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "La tabellina del 9",
+     "type": "G3-405",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Scompongo 7 × 8 e completo la tavola pitagorica",
+     "type": "G3-483",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Problemi con la moltiplicazione",
+     "type": "G3-371",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e479aafd4043f490",
+       "515a75e5201f864f"
+      ],
+      [
+       "30e26fed6e70cb40",
+       "df4ff5196273cd67"
+      ],
+      [
+       "29cb8bb1396ee05e",
+       "0f8c05d79aa3c359"
+      ],
+      [
+       "59dedaff8b2651a5",
+       "4b2fc73c13c44d2e"
+      ],
+      [
+       "3b5fe2bd4950e5e5",
+       "bb972c0d66595367"
+      ],
+      [
+       "c891465f62c70049",
+       "f2aef96e356a9636"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       42,
+       30
+      ],
+      [
+       49,
+       35
+      ],
+      [
+       72,
+       40
+      ],
+      [
+       81,
+       45
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       45,
+       64
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "731fd9be7d75c454",
+       "4b0a29738b15d7a8"
+      ],
+      [
+       "cfdd50e91e8cd08f",
+       "676ceaf24a1e4e8b"
+      ],
+      [
+       "73e0e3d82d6edf8d",
+       "0cb5b02c7295c767"
+      ],
+      [
+       "34278782a24da999",
+       "606cccb1bb8f8352"
+      ],
+      [
+       "870036e73fd263c3",
+       "71105c42bced279b"
+      ],
+      [
+       "604474fecddc282d",
+       "dbadd935e7a4e346"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       36,
+       24
+      ],
+      [
+       42,
+       28
+      ],
+      [
+       64,
+       32
+      ],
+      [
+       72,
+       36
+      ],
+      [
+       7,
+       13
+      ],
+      [
+       49,
+       54
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-divisione",
+   "slug": "divisione-e-resto-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Il fattore mancante e la famiglia di × e :",
+     "type": "G3-312",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Distribuisco o raggruppo? Due tipi di problema",
+     "type": "G3-372",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Divisioni con il resto in riga",
+     "type": "G3-381",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Il resto è sempre minore del divisore",
+     "type": "G3-383",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "La prova: controllo con l’operazione inversa",
+     "type": "G3-292",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5d7d8fabf6e9be94",
+       "c62f15ba3303aafc"
+      ],
+      [
+       "1fcc6acb3629f3f6",
+       "d4b92738af4871d3"
+      ],
+      [
+       "110fd13b994ebaff",
+       "1429bceb7e989959"
+      ],
+      [
+       "e3ce64d1f6484202",
+       "e6ea837c46db6cb8"
+      ],
+      [
+       "8b73237f8212dba8",
+       "a02145f9a0c3e38a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       48,
+       35
+      ],
+      [
+       42,
+       45
+      ],
+      [
+       26,
+       43
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "23254797ea7ff3d7",
+       "444baff4853094c4"
+      ],
+      [
+       "5ea179fabe1d1247",
+       "c85ea02aa36ec050"
+      ],
+      [
+       "e505d7738c6dbf33",
+       "9a4d9e6b7df25b1b"
+      ],
+      [
+       "8d2eed3a7555f710",
+       "db5db7c2668f749e"
+      ],
+      [
+       "b2ab57e051c8cc46",
+       "0eb7abac9a2aad49"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       54,
+       32
+      ],
+      [
+       48,
+       36
+      ],
+      [
+       24,
+       38
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-moltiplicazione-colonna",
+   "slug": "moltiplicazioni-in-colonna-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Moltiplico per 10, per 100 e per le decine",
+     "type": "G3-635",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Scompongo: 4 × 37 = 4 × 30 + 4 × 7",
+     "type": "G3-636",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "La moltiplicazione in colonna",
+     "type": "G3-989",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Il doppio, il triplo, il quadruplo",
+     "type": "G3-910",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "A mente, in colonna o basta una stima?",
+     "type": "G3-990",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Due operazioni: moltiplico e divido",
+     "type": "G3-486",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d537ca7476a55165",
+       "263c8d29ae9bae04"
+      ],
+      [
+       "ca4ea3f261335817",
+       "993020c4ea534169"
+      ],
+      [
+       "3dbd80f002b976a0",
+       "454117150a9c4d2a"
+      ],
+      [
+       "2c94c43fd1cca94f",
+       "87b9105b99e87644"
+      ],
+      [
+       "2ff4d61224d1bed7",
+       "8275873ce5395917"
+      ],
+      [
+       "f7035e20a550318c",
+       "48ee5b6b21f1c781"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       210,
+       240
+      ],
+      [
+       36,
+       92
+      ],
+      [
+       508,
+       714
+      ],
+      [
+       27,
+       20
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       47,
+       8
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5dde48b10b32b021",
+       "f45569c7ba4f0d6b"
+      ],
+      [
+       "23365d81375748d2",
+       "b1415473bb7db60c"
+      ],
+      [
+       "1553a499ccf5885c",
+       "a221d3f7f26dd78e"
+      ],
+      [
+       "41ca8c58f8d3b9de",
+       "1435e763c343fc30"
+      ],
+      [
+       "c406dfd01d172821",
+       "d773db5c738d9b0b"
+      ],
+      [
+       "2b11379a12e40e4a",
+       "45c616f8bdde6742"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       240,
+       280
+      ],
+      [
+       38,
+       87
+      ],
+      [
+       595,
+       741
+      ],
+      [
+       32,
+       21
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       39,
+       8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-divisione-colonna",
+   "slug": "divisioni-in-colonna-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Divido un pezzo alla volta: 84 : 4",
+     "type": "G3-637",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La divisione in colonna: i passi",
+     "type": "G3-254",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dividendo, divisore, quoziente e resto",
+     "type": "G3-297",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Problemi: moltiplico o divido?",
+     "type": "G3-370",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Tre problemi misti in un foglio",
+     "type": "G3-376",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "868f037c0e241017",
+       "f41f8419b8401faa"
+      ],
+      [
+       "1cf520ee87196ea9",
+       "0521dbba9ba4c4ee"
+      ],
+      [
+       "1d12d6588ed41a39",
+       "70d123614068ba3c"
+      ],
+      [
+       "7976115430f52b6d",
+       "78f3d86dce53ad85"
+      ],
+      [
+       "9c25086351895576",
+       "d65dc9e7690076f4"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       93,
+       72
+      ],
+      [
+       92,
+       59
+      ],
+      [
+       47,
+       61
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       96,
+       112
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d37fc73cae5ef53a",
+       "de8869774396f66d"
+      ],
+      [
+       "d60b3155ab211d5c",
+       "babd9a2d42515c7a"
+      ],
+      [
+       "1d7040c834acf305",
+       "3deb00e0daeda70a"
+      ],
+      [
+       "8a51c277f5332df8",
+       "d2ee3df0927d5f2c"
+      ],
+      [
+       "6b7b61ccba80c132",
+       "33f62eb6cc12fd95"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       88,
+       76
+      ],
+      [
+       78,
+       69
+      ],
+      [
+       52,
+       65
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       84,
+       108
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-migliaia",
+   "slug": "le-migliaia-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Migliaia, centinaia, decine, unità",
+     "type": "G3-170",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Confronto numeri di quattro cifre",
+     "type": "G3-325",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Compreso tra, precedente, successivo",
+     "type": "G3-172",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Arrotondo alla decina e al centinaio",
+     "type": "G3-391",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Aggiungo 38, tolgo 29: passo dalla decina",
+     "type": "G3-173",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Problemi con numeri grandi e schema a barre",
+     "type": "G3-175",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "babb7ae7207d60b1",
+       "b28fa8c38be5f495"
+      ],
+      [
+       "9ac8aa608271def2",
+       "ae7dbb01dc09b3dc"
+      ],
+      [
+       "53c8f1149c4de614",
+       "8a3fb0227166da60"
+      ],
+      [
+       "b662619a712b3b50",
+       "4c5bc69cb355222b"
+      ],
+      [
+       "0e2309353681d6eb",
+       "838c97c263e33a45"
+      ],
+      [
+       "bd5ab06751c4e97f",
+       "883382d217e71f27"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       752
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       740
+      ],
+      [
+       402,
+       453
+      ],
+      [
+       640,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8b1b98ac8f63044b",
+       "b05c0f7986a15dfa"
+      ],
+      [
+       "54d934eb0ed2abb9",
+       "e1231ab0a0f45009"
+      ],
+      [
+       "ec1189d0570c01ec",
+       "186304c92047a99d"
+      ],
+      [
+       "a57d48e6522db6c3",
+       "95b2e1de892a4014"
+      ],
+      [
+       "d40fae82e7f1ecef",
+       "8f8c010d8041cb7f"
+      ],
+      [
+       "01dc8eee582d2aaf",
+       "6896eca185f733a4"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       638
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       630
+      ],
+      [
+       423,
+       472
+      ],
+      [
+       580,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-geometria",
+   "slug": "rette-angoli-e-figure-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "A caccia di angoli retti",
+     "type": "G3-341",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Rette parallele e perpendicolari",
+     "type": "G3-299",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "I quadrilateri: quando è un rettangolo?",
+     "type": "G3-340",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Quanti assi di simmetria?",
+     "type": "G3-342",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Lo sviluppo del cubo",
+     "type": "G3-994",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d2cad72f7845be3e",
+       "3ee7d4cb6be90027"
+      ],
+      [
+       "8efd61f5ec4eb696",
+       "affdc69170eea88e"
+      ],
+      [
+       "cd00c1635fb40876",
+       "71b4882a2086af98"
+      ],
+      [
+       "93c4a5b1c3ec477f",
+       "378a7b087f32bb91"
+      ],
+      [
+       "1022f4e22753890b",
+       "4c6c8db7d84fe822"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ebb70bd6c2bd7c24",
+       "723ec8c3720ba997"
+      ],
+      [
+       "01684f50df046429",
+       "a6d23c19bf3203be"
+      ],
+      [
+       "e7ce3d5e1d2105d9",
+       "9f1882ebe7c6aeb9"
+      ],
+      [
+       "392b4d8588f4d330",
+       "43bf18b20f6dd771"
+      ],
+      [
+       "f9ff11e6e12dd61f",
+       "0d4ce6c755a88b6e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-166",
+    "level": 2,
+    "taskA": "disegno-a",
+    "taskB": "disegno-b",
+    "points": [
+     {
+      "id": "angolo-retto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "compasso",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: disegnare con squadra e compasso. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-perimetro-area",
+   "slug": "perimetro-e-area-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il perimetro: cammino sul contorno",
+     "type": "G3-337",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Misuro i lati e calcolo il perimetro",
+     "type": "G3-179",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Stesso perimetro, forma diversa",
+     "type": "G3-339",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "L’area: conto i quadretti",
+     "type": "G3-313",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "L’area del rettangolo: moltiplico i lati",
+     "type": "G3-488",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Stessa area, forma diversa",
+     "type": "G3-338",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bda23940946c3ecd",
+       "14505844c7c724d4"
+      ],
+      [
+       "9331cdac80abb1dc",
+       "20b50b28430a03c0"
+      ],
+      [
+       "861258e1b5ddcf62",
+       "9cdf69e3db4a9138"
+      ],
+      [
+       "e1aa3842ad138d44",
+       "89f7d8bbfd90f6ab"
+      ],
+      [
+       "10c25ee925435834",
+       "f3122247cde28f43"
+      ],
+      [
+       "c0b64f3f04f98cfd",
+       "4aee54d74a8e8bc2"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       18
+      ],
+      [
+       22,
+       24
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       28,
+       24
+      ],
+      [
+       48,
+       27
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "073693ba556a7ed8",
+       "e73f53f39a9c4961"
+      ],
+      [
+       "565c83daeb28bfbe",
+       "4b603df7a52f32e9"
+      ],
+      [
+       "17a0e541394ac606",
+       "2436d8a35f241769"
+      ],
+      [
+       "76daca7f6d89c88e",
+       "7611a5be9a14c017"
+      ],
+      [
+       "49d2ea282db6ee12",
+       "7481cbdfcffacc59"
+      ],
+      [
+       "33a900f5c2ee5c96",
+       "972045dac7abcc1e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       20
+      ],
+      [
+       26,
+       28
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       32,
+       21
+      ],
+      [
+       42,
+       32
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-misure",
+   "slug": "misure-di-lunghezza-peso-capacita-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Metro, decimetro, centimetro, millimetro",
+     "type": "G3-176",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Il chilometro: 1 km = 1.000 m",
+     "type": "G3-639",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Grammo, etto, chilogrammo",
+     "type": "G3-294",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Litro, decilitro, centilitro",
+     "type": "G3-180",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Torri di cubetti: quanto spazio occupano?",
+     "type": "G3-346",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7a6ae1648d67fa78",
+       "19435054e799d6b4"
+      ],
+      [
+       "5a3d7109d7683f00",
+       "d06a2968075e2c10"
+      ],
+      [
+       "e31e907ce26d5375",
+       "809627cfd9c68823"
+      ],
+      [
+       "e773e78aa89b032a",
+       "6802c4598b026531"
+      ],
+      [
+       "7bc29f3f639fd48a",
+       "a275529e1e06de0d"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       530,
+       70
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       60,
+       50
+      ],
+      [
+       16,
+       20
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8f2f27bda0cbe97b",
+       "48e7d28091e0a331"
+      ],
+      [
+       "e7a9589c31e8a341",
+       "4b8ed7a22cfe2bc0"
+      ],
+      [
+       "5edc150d9dc27f3c",
+       "db7027ac4e7bcb30"
+      ],
+      [
+       "f8ffb4ef22e00691",
+       "bdd98096d69c6401"
+      ],
+      [
+       "cd136ae388d16611",
+       "4c951f7eb8693556"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       460,
+       80
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       70,
+       60
+      ],
+      [
+       18,
+       24
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G3-638",
+    "level": 2,
+    "taskA": "millimetri-a",
+    "taskB": "millimetri-b",
+    "points": [
+     {
+      "id": "legge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "disegna",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: misurare in millimetri. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-tempo-temperatura",
+   "slug": "orologio-orari-e-temperatura-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "L’ora al minuto",
+     "type": "G3-354",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Le sette e mezza di sera sono le 19:30",
+     "type": "G3-355",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Quanto tempo è passato?",
+     "type": "G3-475",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Aggiungo e tolgo ore e minuti",
+     "type": "G3-356",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Leggo l’orario dell’autobus",
+     "type": "G3-850",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Sotto zero: più freddo di 0 °C",
+     "type": "G3-196",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "093188ae8fed956d",
+       "21ed008cdbc44fe8"
+      ],
+      [
+       "4c06c52bc70ad564",
+       "2d16bef1b6bc7e25"
+      ],
+      [
+       "ca055a2fb438b006",
+       "98ebb9f7ecd7eaea"
+      ],
+      [
+       "7c03c13d69c1f106",
+       "e9b62cbd4129a174"
+      ],
+      [
+       "ab9f7aea73c0bd09",
+       "28261c84a232b8fd"
+      ],
+      [
+       "5fcc129b6e327ad5",
+       "a02489a0bdf00bbb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       50
+      ],
+      [
+       45,
+       40
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       56,
+       58
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f6920893bb894e7f",
+       "ee17baccacc6411c"
+      ],
+      [
+       "915b21b09482adb5",
+       "9fb6f3a25504a9eb"
+      ],
+      [
+       "07b0130903f7986c",
+       "ac8d437384124a08"
+      ],
+      [
+       "fef1ac878137a4e6",
+       "eabfc57a93621e94"
+      ],
+      [
+       "d09d35938dc7fe86",
+       "25745fe2213abc6d"
+      ],
+      [
+       "67f47b721e13875d",
+       "044ca22a1daa5c85"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       18,
+       45
+      ],
+      [
+       40,
+       45
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       48
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-frazioni",
+   "slug": "frazioni-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Do un nome alla frazione: numeratore e denominatore",
+     "type": "G3-315",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Trovo l’intero",
+     "type": "G3-321",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La frazione di un gruppo",
+     "type": "G3-320",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Le frazioni sulla linea da 0 a 1",
+     "type": "G3-481",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Quale frazione è più grande?",
+     "type": "G3-319",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Frazioni gemelle: stessa parte, nome diverso",
+     "type": "G3-318",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a056a7d6bc730f0a",
+       "82983ba9c13ba885"
+      ],
+      [
+       "b75dc07c16d6e6ce",
+       "3d7442567071ea02"
+      ],
+      [
+       "345a42c6ea9f16f0",
+       "61cbde318c8a3e20"
+      ],
+      [
+       "519dac3e0cfed241",
+       "40d380a53b86c9f6"
+      ],
+      [
+       "9bb433279b3227e4",
+       "17491d691a5cf202"
+      ],
+      [
+       "b486a0a435114537",
+       "3a5c3ce39c423024"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       5,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       4,
+       6
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5e427976bcbaeb82",
+       "89d2aa0968ae119d"
+      ],
+      [
+       "77b19a017cc1fd29",
+       "3c0b8127a54171f4"
+      ],
+      [
+       "347148da95958427",
+       "148afb7a41a34958"
+      ],
+      [
+       "b403bc58fcd98df4",
+       "b351d2a615d41970"
+      ],
+      [
+       "8fa42b95570a4f09",
+       "8731a9a6190cea8b"
+      ],
+      [
+       "0f98d94128cde09b",
+       "bd0f275d5d3dfa25"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       5,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       4,
+       6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-decimali-euro",
+   "slug": "numeri-decimali-ed-euro-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I decimi: 3/10 e 0,3",
+     "type": "G3-195",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La virgola nei prezzi e nelle lunghezze",
+     "type": "G3-640",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Prezzi in colonna: virgola sotto virgola",
+     "type": "G3-181",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Bastano i soldi? Arrotondo agli euro",
+     "type": "G3-641",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Costo di uno, costo di tanti",
+     "type": "G3-280",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Spesa, guadagno, risparmio: il mio piano",
+     "type": "G3-908",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "582ff51cc353469a",
+       "d6ccb7006286bc19"
+      ],
+      [
+       "7412c6e638261fbc",
+       "4db68d68002f2bc4"
+      ],
+      [
+       "b4bd258980c30e72",
+       "30f21d043b6283cf"
+      ],
+      [
+       "bd389ca616071bb2",
+       "f1535bca16127e53"
+      ],
+      [
+       "408addea09d95116",
+       "47d401f6b11c2354"
+      ],
+      [
+       "50fb127824526ce4",
+       "007bdc1fabc6e336"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12,
+       32
+      ],
+      [
+       35,
+       24
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f00bdf78a7d78fc8",
+       "f214249c419eef07"
+      ],
+      [
+       "99dd2fedbb3c873f",
+       "ef6976abcad9898e"
+      ],
+      [
+       "eeb05ce13706e6e0",
+       "602194ac2a907970"
+      ],
+      [
+       "331ecfb41be03628",
+       "ac1fccf67c609f26"
+      ],
+      [
+       "55940fd709e2ae77",
+       "d4993c1e1f2e7919"
+      ],
+      [
+       "c886af6f818ad12b",
+       "e775e002f22f8a9a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       35
+      ],
+      [
+       39,
+       27
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-dati-probabilita",
+   "slug": "dati-e-probabilita-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il grafico a colonne con la scala",
+     "type": "G3-332",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Un disegno vale cinque",
+     "type": "G3-333",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "La tabella a doppia entrata",
+     "type": "G3-183",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "È più probabile da quale sacchetto?",
+     "type": "G3-484",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Prevedo, estraggo, confronto",
+     "type": "G3-288",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Quante combinazioni? Tabella e diagramma ad albero",
+     "type": "G3-646",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "517cccf7acd59088",
+       "79899bb05be94312"
+      ],
+      [
+       "46a0e2ff40185975",
+       "b1b5649a7f9ab9d5"
+      ],
+      [
+       "87c0095da66ac2ad",
+       "dbe16b4801022278"
+      ],
+      [
+       "03e8ada312efbd61",
+       "fd2481f86115bac4"
+      ],
+      [
+       "50bcadb6cf3acdee",
+       "e0e7ced39a9aa4f1"
+      ],
+      [
+       "e35d91ea73dab606",
+       "cc9bb3db1a255b45"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       30,
+       25
+      ],
+      [
+       25,
+       35
+      ],
+      [
+       21,
+       22
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12,
+       15
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "011c3173cb27a877",
+       "c5f20e647c8e8cd9"
+      ],
+      [
+       "a185147d0c3c5c4d",
+       "861509b2f07c31dd"
+      ],
+      [
+       "fd09f010aa165382",
+       "b2ee2452af0d5f9d"
+      ],
+      [
+       "96a38053c168c983",
+       "f3333736aa86d0ff"
+      ],
+      [
+       "9abdbfca611b57ed",
+       "47978327277203b2"
+      ],
+      [
+       "e09586fed758e618",
+       "b1191d73fd087ddb"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       35,
+       20
+      ],
+      [
+       30,
+       40
+      ],
+      [
+       23,
+       24
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       18
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-mat-coordinate-coding",
+   "slug": "coordinate-e-coding-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Scrivo le coordinate da solo",
+     "type": "G2-303",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Da dove guardi? La stessa piazza vista da altri",
+     "type": "G3-998",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Programmo il robot e correggo gli errori",
+     "type": "G3-210",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ripeti 4 volte: il ciclo",
+     "type": "G3-197",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f1d69f1fcb9795e3",
+       "48dfd7523645c68b"
+      ],
+      [
+       "c7424a8ab7475d5b",
+       "34db73095066d258"
+      ],
+      [
+       "a41816bd0e5ecda1",
+       "c1935b12fc85d170"
+      ],
+      [
+       "2552f96507dcf8e2",
+       "53bcd96d529e09b5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4a764f310fb25a52",
+       "c36798a535d8df90"
+      ],
+      [
+       "f3ceffd3184ea636",
+       "04a2019cd1d28786"
+      ],
+      [
+       "5122d944d7b8f6ed",
+       "cbe7bb17ac51efec"
+      ],
+      [
+       "136ed9ca38fb8a47",
+       "a377215a4600b57c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-rag-strategie",
+   "slug": "problem-solving-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Classifico in due cerchi",
+     "type": "G3-353",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Molti indizi, una soluzione",
+     "type": "G3-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Quadrati magici e gabbie di numeri",
+     "type": "G3-349",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Disegno, provo, faccio una tabella, parto dalla fine",
+     "type": "G3-006",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Sempre, a volte o mai?",
+     "type": "G3-007",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Invento un problema per 24 : 4",
+     "type": "G3-290",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d2befd64199ba966",
+       "7ec157f65fe9d6ef"
+      ],
+      [
+       "b0af305bfa7630e6",
+       "8e9548ffc9c5d5f0"
+      ],
+      [
+       "c823360734ba956d",
+       "e3143766d1804804"
+      ],
+      [
+       "e6fddc86f312fd3d",
+       "125e2d92311d83f6"
+      ],
+      [
+       "cb25a2095e405c1b",
+       "d4e4bb8c4dc0415d"
+      ],
+      [
+       "8d3216e51e1aa758",
+       "756edfab46a3c48b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       18,
+       24
+      ],
+      [
+       6,
+       32
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "33f032c93b161767",
+       "6d1c5684681b62d6"
+      ],
+      [
+       "5815b2d95c100f5f",
+       "4ab4022264e135b7"
+      ],
+      [
+       "659ff262a96f3cf8",
+       "5af237ab982cde73"
+      ],
+      [
+       "e0455267239d144b",
+       "a26bd8f0b818e7f5"
+      ],
+      [
+       "781295266eecdf79",
+       "b61f44abd988e3fa"
+      ],
+      [
+       "7860030b435cd830",
+       "97b008e9a227463a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       21,
+       27
+      ],
+      [
+       7,
+       28
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-libri",
+   "slug": "scegliere-leggere-libri-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Scelgo un libro che fa per me",
+     "type": "G3-676",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Trovo un libro sullo scaffale",
+     "type": "G3-269",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Leggo un libro intero: il diario di bordo",
+     "type": "G3-741",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Parliamo del libro: che cosa ne penso",
+     "type": "G3-678",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "4f06ba635238117f",
+       "1ec0db47602e45b2",
+       "7dfbc18ab65c6b30"
+      ],
+      [
+       "445f9d9ae6636969",
+       "459d47b7371626ed",
+       "9a28fef623d6a168"
+      ],
+      [
+       "ba75c157914d5454",
+       "7d36ba87d27a2b5b"
+      ],
+      [
+       "7b13eb1e8d5c03e7",
+       "01dc88ca0fa04db1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "bf5710f039d44ceb",
+       "4dc2decadb2b7b70",
+       "da70f6cbb0b685c4"
+      ],
+      [
+       "0ec6a43325dc4286",
+       "7ae659465304d114",
+       "44869bf350642a4a"
+      ],
+      [
+       "eeefe69c47e653ec",
+       "8d4c92f080145a43"
+      ],
+      [
+       "6c434f311d677f09",
+       "734fd1e8cbad9d45"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-737",
+    "level": 3,
+    "taskA": "voci-tre",
+    "taskB": "voci-altre",
+    "points": [
+     {
+      "id": "pause",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "voci",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "senso",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere un dialogo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-racconto",
+   "slug": "testo-narrativo-comprensione-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "È scritto o lo capisco da solo?",
+     "type": "G3-738",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Che cosa prova il protagonista?",
+     "type": "G3-739",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Una parola sconosciuta: indago nel testo",
+     "type": "G3-973",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Argomento e messaggio: che cosa vuole dirci?",
+     "type": "G3-740",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Perché succede? Causa ed effetto",
+     "type": "G3-501",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c267edc7fce29b4f",
+       "9138c36bdc98f86f"
+      ],
+      [
+       "11f1753446b3c2c2",
+       "6cd97f3f84a964d6"
+      ],
+      [
+       "bb709d398cf84200",
+       "232849b1583d72d8"
+      ],
+      [
+       "4dadad2c17b7903e",
+       "e6b268ee0d662fc7"
+      ],
+      [
+       "a67b4003c5609946",
+       "8063c0d8eb9a5ceb"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "24eed1751bd9adfa",
+       "b83fc3e01c7fcf11"
+      ],
+      [
+       "6c56a682e1391904",
+       "78971ba15f72b5e5"
+      ],
+      [
+       "0bfecd723ba78307",
+       "2f699dc374d12fa4"
+      ],
+      [
+       "59ffa5a3bc3ad377",
+       "48e5f1071f931ffc"
+      ],
+      [
+       "f887d59ec537e041",
+       "edde435e74b5a5be"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-ortografia",
+   "slug": "ortografia-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Parole frequenti che ingannano",
+     "type": "G3-770",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Z o ZZ, G o GG, CE o CIE?",
+     "type": "G2-051",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "I plurali in -cia e -gia",
+     "type": "G3-057",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ce n’è, l’ha, gliel’ho: piccole parole difficili",
+     "type": "G3-062",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "1a4a7c2e9319f421",
+       "69b1501f9a2caba1",
+       "9bdba9e20cfbdd4c"
+      ],
+      [
+       "bcd544766732d65c",
+       "205c5ac8da6f06f9",
+       "2c7d352ce57a071b"
+      ],
+      [
+       "2afc0a829683cf54",
+       "4af0998c9a99df40",
+       "27a04f004f236092"
+      ],
+      [
+       "a3e45a8bc5a1997d",
+       "6c568ec7802e843b",
+       "bd2c6ef71a0b02ad"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "cc1a02785deb2958",
+       "38e86616c67f9db9",
+       "b61cdb3f881f48e1"
+      ],
+      [
+       "9863c883af868d58",
+       "c1e04af59d3109e8",
+       "fd1fe4d99a7870a4"
+      ],
+      [
+       "8fd10938066802c8",
+       "03c965886e5837dc",
+       "4eb352ab94abf3d2"
+      ],
+      [
+       "2db8d6795b5404c2",
+       "15de280eacfd7e33",
+       "386608f65719bc08"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-103",
+    "level": 3,
+    "taskA": "dettato-torce",
+    "taskB": "dettato-frecce",
+    "points": [
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "controllo",
+      "kind": "content",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-ita-nomi",
+   "slug": "nome-articolo-aggettivo-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "A caccia di parole: nomi, verbi, aggettivi, articoli",
+     "type": "G3-743",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Plurali difficili: -co, -go e quelli da ricordare",
+     "type": "G3-057",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Suo, sua o loro? I possessivi",
+     "type": "G2-354",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Più, meno, -issimo: i gradi dell’aggettivo",
+     "type": "G3-657",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Due parole in una: le preposizioni articolate",
+     "type": "G3-250",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "934bf30541271429",
+       "1e6b7639a721fff2",
+       "3913f7b66f43612a",
+       "d517c777d9efbc65"
+      ],
+      [
+       "3873c030b2da95ca",
+       "168a6151c256c075",
+       "a2ab330bab9c75cf"
+      ],
+      [
+       "147ff8d4a41daf98",
+       "a8175d333f6c1904"
+      ],
+      [
+       "00d5ea42caa6bb49",
+       "1a6e1e575e45034f"
+      ],
+      [
+       "f4ebdaef234e7272",
+       "3cc18157fee51b10",
+       "431f8c5357b377ab"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "3a4f440ef1c5ce8a",
+       "7535596912354ae4",
+       "0e9fd1c4312f42b4",
+       "530505194b5167c7"
+      ],
+      [
+       "f5607f3125b5c07a",
+       "e047db090ee4562c",
+       "05523362406f160f"
+      ],
+      [
+       "7ced9736df58ff6f",
+       "6e26a037766c714d"
+      ],
+      [
+       "40c485bf317d3a29",
+       "cee6481e85175370"
+      ],
+      [
+       "e3d18aca8237bbe7",
+       "f66c3fd4b4876ff4",
+       "fef1e2be14529714"
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-verbi",
+   "slug": "tempi-verbali-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Passato, presente o futuro? Quando succede?",
+     "type": "G3-261",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Verbi che cambiano strada: i presenti irregolari",
+     "type": "G3-054",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Il passato prossimo: con essere o con avere?",
+     "type": "G3-656",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "L’imperfetto: quello che durava o si ripeteva",
+     "type": "G2-059",
+     "tasks": 3
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Chi lo fa? Il verbo segue il soggetto",
+     "type": "G3-061",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "4328fb98c551518a",
+       "d53caa2aa5271dd2",
+       "dca49d4b20c5801b"
+      ],
+      [
+       "f0b961d70cac385c",
+       "7ab1dcb7a214198f",
+       "7bd9d9e96a0aac4f"
+      ],
+      [
+       "68000b815e715655",
+       "27d2fee60fa70096"
+      ],
+      [
+       "dac4ad8c1f5e3da7",
+       "556feec5e66bc060",
+       "a3e6f6d362d47d1c"
+      ],
+      [
+       "c8e2f0ce9e6d4bcd",
+       "1f8a6092237c96cd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "1fc4920c7918fa9a",
+       "aa2d25af91d69708",
+       "b6ebba3cb3808a58"
+      ],
+      [
+       "d85a50a85c5f3e9e",
+       "398b1c9ff41527fb",
+       "74c8f04d90e2a35c"
+      ],
+      [
+       "48679a67ae1113c5",
+       "2fd32b5826e9b63f"
+      ],
+      [
+       "9514e36707c4cb65",
+       "c4c25b8b668ac830",
+       "7b14ede7f1ca0ef4"
+      ],
+      [
+       "d968a93289a72ba9",
+       "d540664d95da76f0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-frase",
+   "slug": "soggetto-predicato-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il predicato: che cosa si dice di lui?",
+     "type": "G3-660",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Il soggetto: chi o che cosa?",
+     "type": "G3-661",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Taglio e sposto i pezzi della frase",
+     "type": "G3-659",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Unisco due frasi: perché, quindi, ma, quando",
+     "type": "G3-971",
+     "tasks": 3
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Quattro frasi, quattro intenzioni",
+     "type": "G3-443",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "71c7895bcc6aecab",
+       "000c8ce71f42f2a0"
+      ],
+      [
+       "3c3080a0540375f4",
+       "8367575b804c4a71"
+      ],
+      [
+       "c798de5d98eb71b9",
+       "683ccd7c00e136f5",
+       "e46f23e216b5cbc1"
+      ],
+      [
+       "87c033876835a5fe",
+       "0e0481853beea154",
+       "a7f17760a6d0ed13"
+      ],
+      [
+       "a213dd9d688ab683",
+       "ead60dbc0ba242d4",
+       "9fa9ea21afec2cf7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "7050c60a3882eecc",
+       "d453e79dd41aea8c"
+      ],
+      [
+       "52dca50f5e4e9137",
+       "f99b107dadef5055"
+      ],
+      [
+       "8e330f72e52d7028",
+       "c9feeefe10e7ac65",
+       "50c5cd99c415122d"
+      ],
+      [
+       "dc1f06ea0a488d83",
+       "226cc4bdec81cee7",
+       "dcaf68b9038b7735"
+      ],
+      [
+       "d9dfa9a80f0ff196",
+       "d77d1027bee7f6cb",
+       "8f2ca664d3b14558"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-punteggiatura",
+   "slug": "discorso-diretto-punteggiatura-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I segni di fine frase nel mio testo",
+     "type": "G3-767",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La virgola: elenchi, pause, nomi chiamati",
+     "type": "G3-768",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Due punti e punto e virgola",
+     "type": "G3-251",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Le virgolette: chi parla?",
+     "type": "G3-663",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Dal discorso diretto all’indiretto",
+     "type": "G3-747",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b4d13c14ca1c4c5a",
+       "d57269b5067d0608"
+      ],
+      [
+       "a2eb6b35e3edb6a3",
+       "67fe084945bbb703"
+      ],
+      [
+       "50de0eda43757463",
+       "fff940d7551724c6"
+      ],
+      [
+       "6fdfce387d9e0e97",
+       "b5435d8daf8bdcf6"
+      ],
+      [
+       "a6227e4066a10675",
+       "200444ebf17952b5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e34ad54870ed3816",
+       "781c19250fbc9377"
+      ],
+      [
+       "79caf3db3dd757dd",
+       "7a3863450673e94b"
+      ],
+      [
+       "483869e870bc3954",
+       "c6a71680d6fa5c51"
+      ],
+      [
+       "2e913c97881f5bfb",
+       "6091b0db9cf6d3c0"
+      ],
+      [
+       "064b505ef96cfa58",
+       "78e060ca2f6f8344"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-scrivere-racconto",
+   "slug": "scrivere-racconto-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Il piano del racconto",
+     "type": "G3-698",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Un inizio che fa venire voglia di leggere",
+     "type": "G3-744",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Parole che portano avanti la storia",
+     "type": "G3-746",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "2ef386b5bab1528f",
+       "6ecd9797f094ab69",
+       "1b0ddf63171bbf7b"
+      ],
+      [
+       "a63b65db0680caab",
+       "4ef542d4cd556199",
+       "a7ce385c66ef1f57"
+      ],
+      [
+       "f88dab21a32d7ec6",
+       "7f04be67f43e4503",
+       "a88088a577df6f67"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "6801469a1ffaeacb",
+       "439e0c1b5ac2e497",
+       "bd6b3885c9977c16"
+      ],
+      [
+       "252864ea0fb68843",
+       "703e543fd47fa0dc",
+       "bfe2a724f0d2cfb7"
+      ],
+      [
+       "33058b9a44db5d02",
+       "f690399071fe48c4",
+       "d2396d525c9fe339"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-748",
+    "level": 3,
+    "taskA": "racconto-valigia",
+    "taskB": "racconto-orologio",
+    "points": [
+     {
+      "id": "trama",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tempo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lingua",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-ita-tradizione",
+   "slug": "fiaba-favola-mito-leggenda-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fiaba, favola, leggenda o mito?",
+     "type": "G3-979",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La morale della favola: Esopo",
+     "type": "G3-978",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Due leggende: la merla e Colapesce",
+     "type": "G3-752",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "63e98e35139f0d7f",
+       "3abc3dd690d8be0c",
+       "a709363bb00c829b",
+       "1b2e401f64384ec1"
+      ],
+      [
+       "daefee990d25c1c0",
+       "8c40376a5924b7fe"
+      ],
+      [
+       "4f1859218c83d66c",
+       "21938108a921c394"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       3,
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "10b33acae95a8528",
+       "c1579f31725bada9",
+       "c278df8bea140e69",
+       "48a129751af06afa"
+      ],
+      [
+       "2690566cf2536e1b",
+       "db6606298ba8ff9e"
+      ],
+      [
+       "72a794826f779422",
+       "37060ff2a24b2f02"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-753",
+    "level": 3,
+    "taskA": "contrario-lupo",
+    "taskB": "contrario-porcellini",
+    "points": [
+     {
+      "id": "contrario",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "incontro",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-ita-lessico",
+   "slug": "lessico-dizionario-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Smonto la parola: prefisso, radice, suffisso",
+     "type": "G3-450",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Parole generali e parole particolari",
+     "type": "G3-442",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Cerco nel dizionario: quale significato?",
+     "type": "G3-772",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Stesso suono, altro significato",
+     "type": "G3-771",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Avere le mani bucate: i modi di dire",
+     "type": "G3-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "85a3ce363da6e1e3",
+       "789ab5cfef842e13",
+       "fa865726c8f27872"
+      ],
+      [
+       "2e6caa88455b5e4e",
+       "e88f38444fb08989"
+      ],
+      [
+       "c732ef72cb65c6bc",
+       "d5e1d767583c2868"
+      ],
+      [
+       "6d845d61a32e1f90",
+       "cb4aaf920efc6a77"
+      ],
+      [
+       "e23788a4dc030615",
+       "9a8872bc62a22bed"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "63c514a1ac07c74a",
+       "fb3b861e5f512d17",
+       "9c6a65f79df777ec"
+      ],
+      [
+       "4afe1110db50948d",
+       "9ddc09d3356786bd"
+      ],
+      [
+       "b512ebe53acfb048",
+       "a6a96954a2312b91"
+      ],
+      [
+       "95a396d52d5b5d74",
+       "d1ea9a4ca8c46777"
+      ],
+      [
+       "aa6b3c7e07f93095",
+       "d5026705417336bd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-poesia-teatro",
+   "slug": "poesia-teatro-fumetto-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Racconto, poesia o copione?",
+     "type": "G3-684",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La lingua della poesia: rime e similitudini",
+     "type": "G3-755",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "I segreti del fumetto",
+     "type": "G3-758",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "997590d71d9f2a89",
+       "d94758cf85e6d79a",
+       "8f8504d8b2bfcf31"
+      ],
+      [
+       "2e003458fc853b38",
+       "b0241c3200c51557"
+      ],
+      [
+       "112de12b2e5c1b41",
+       "e3c00a3e3233918b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "96e9c685670e75aa",
+       "07dfadc3a499ea19",
+       "a14acabef48f1993"
+      ],
+      [
+       "7601ffde6f2c6e27",
+       "6ea22cf46ec49446"
+      ],
+      [
+       "becf9bc27856e5a7",
+       "60a5afa767673180"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-689",
+    "level": 3,
+    "taskA": "scena-farmacia",
+    "taskB": "scena-stazione",
+    "points": [
+     {
+      "id": "corpo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "battute",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voce",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: recitare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-autori",
+   "slug": "autori-pinocchio-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Carlo Collodi, il papà di Pinocchio",
+     "type": "G3-757",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Intervista impossibile a un autore",
+     "type": "G3-683",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ab5a62be5b2571f6",
+       "4db751fba2b7f2ef"
+      ],
+      [
+       "8111ac4415d06343",
+       "cc02efdadb77c724",
+       "79ae1a4ac464aba9",
+       "c6cfb3bea9a7f86c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c51f918510f1dec9",
+       "c8547f131a61ea0a"
+      ],
+      [
+       "172b9bd58b78e07b",
+       "6eb4896ab3ca2bb4",
+       "55eee085bd0eea9a",
+       "b3ec2c268204212b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-780",
+    "level": 3,
+    "taskA": "recensione-letto",
+    "taskB": "recensione-ascoltato",
+    "points": [
+     {
+      "id": "trama",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "motivo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forma",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-ita-studiare",
+   "slug": "testo-informativo-studiare-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Sottolineo le parole chiave",
+     "type": "G3-671",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "L’idea principale di ogni paragrafo",
+     "type": "G3-672",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Il riassunto: dico in poco le cose importanti",
+     "type": "G3-252",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Tabelle e grafici accanto al testo",
+     "type": "G3-765",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Posso fidarmi? Controllo la fonte",
+     "type": "G3-468",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "712a252cdf1cb655",
+       "2db7aa09b2c27d54"
+      ],
+      [
+       "8418e8f4bd916b6b",
+       "95517d48f9dc0e0c"
+      ],
+      [
+       "b9002cd2947cef1e",
+       "f09f1b2858113d5a"
+      ],
+      [
+       "7288a181de47b646",
+       "9c8b206478e76298"
+      ],
+      [
+       "4bb3b64f18ea50e1",
+       "8963816f077a81cb",
+       "a77e2cdca7464b28"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d8a75d9c104e07ef",
+       "a48ba7c10ed58c97"
+      ],
+      [
+       "38a26762462e8169",
+       "ff98f21afafe375e"
+      ],
+      [
+       "cefcd0ceb3b4eb80",
+       "71dacb864db4e698"
+      ],
+      [
+       "6dd11aa36db7aafb",
+       "da68a80a2491aa26"
+      ],
+      [
+       "e204da4b5df92b13",
+       "c9e096e957c85723",
+       "74e21aa09fbfc39f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-informare",
+   "slug": "scrivere-testo-informativo-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Oggetti smarriti: descrivo con precisione",
+     "type": "G3-705",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vado a capo: ogni idea ha il suo paragrafo",
+     "type": "G3-004",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Scrivo istruzioni che un altro può seguire",
+     "type": "G3-706",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "La cronaca: che cosa è successo?",
+     "type": "G3-703",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "778b0a3a1ee7268e",
+       "4ad67aa8b23b35db"
+      ],
+      [
+       "ac89155fbfbced4d",
+       "4c910ded9006322f"
+      ],
+      [
+       "8869209d7f4a5244",
+       "714536c4652e2173"
+      ],
+      [
+       "f1a32e160bb23899",
+       "461176e2169cdf3e",
+       "1884bf59f624044c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "54d7b3e8a41b58e1",
+       "b4a0570e852f2806"
+      ],
+      [
+       "ae0096f48c3f5cb6",
+       "6a2e786bf4625cb4"
+      ],
+      [
+       "c6bbcaf50ace749b",
+       "2d6d457816ac6784"
+      ],
+      [
+       "c7507de439428908",
+       "11eda663115580f1",
+       "85a3b892643d671d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-766",
+    "level": 3,
+    "taskA": "pagina-castoro",
+    "taskB": "pagina-picchio",
+    "points": [
+     {
+      "id": "fatti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-ita-corrispondenza",
+   "slug": "lettera-diario-messaggi-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Una pagina di diario",
+     "type": "G3-253",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "A chi scrivo? Cambio il tono",
+     "type": "G3-704",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Scrivo e correggo un testo al computer",
+     "type": "G3-781",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Chi legge il mio messaggio? Scrivo in rete",
+     "type": "G3-784",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "eabb14e11da19e03",
+       "1aa201ed34d75aaa",
+       "3c6ee77b0d472ca6"
+      ],
+      [
+       "4234cc3b0059f0eb",
+       "82bc5f2dafa39e17",
+       "7695d807ea504ad5"
+      ],
+      [
+       "f61426f059bf22ca",
+       "7a4ed45fc9ee79d9"
+      ],
+      [
+       "941d77df88c34451",
+       "60384f331c71fe32",
+       "a9bc5333170e6e32"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "8716c0c31de51da2",
+       "588648db16fbd58a",
+       "2c841e64b1be5c8d"
+      ],
+      [
+       "399dd1849e230fed",
+       "e8a82bbcbf414c21",
+       "4ab8844921f243b0"
+      ],
+      [
+       "2ac3549d4d124663",
+       "64256e7bcf33212a"
+      ],
+      [
+       "a2e124d50e636147",
+       "43f1d76fe9467df1",
+       "2190320fd3b11864"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-779",
+    "level": 3,
+    "taskA": "lettera-museo",
+    "taskB": "lettera-teatro",
+    "points": [
+     {
+      "id": "parti",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "registro",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "richiesta",
+      "kind": "content",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-ita-esporre",
+   "slug": "parlare-esporre-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La mia opinione e il perché",
+     "type": "G3-773",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Discussione in gruppo: chiedo, commento, continuo",
+     "type": "G3-005",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ascolto attivo: lo ripeto con parole mie",
+     "type": "G3-774",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Come arrivo in biblioteca? Do indicazioni",
+     "type": "G3-775",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "484537a91d125774",
+       "92c7edef69037651"
+      ],
+      [
+       "f65bacf84c997c3c",
+       "e7b60041f3e45eaa"
+      ],
+      [
+       "c9dffa0d11204d4f",
+       "2cf4ce9793b85c5e"
+      ],
+      [
+       "3257732e8915e34e",
+       "82db3d45b60f88b5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e13eb5ea1c56f8fa",
+       "d9faa8e322f91183"
+      ],
+      [
+       "b1357bfbac489732",
+       "c3432c1e44c325c3"
+      ],
+      [
+       "5e0fd9a87b9676aa",
+       "ba16b1534d9d23b6"
+      ],
+      [
+       "a4970b3f314d4b06",
+       "36b993ba2691a212"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-776",
+    "level": 3,
+    "taskA": "esposizione-animale",
+    "taskB": "esposizione-invenzione",
+    "points": [
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "presenza",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: presentare un argomento. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-ita-lingue-corsivo",
+   "slug": "dialetti-lingue-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "La stessa parola in molte lingue",
+     "type": "G3-986",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Parole di ieri e di oggi",
+     "type": "G3-113",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ab673687c7a82003",
+       "8fefb1c6cd1cbfdb",
+       "b74864e8dc99bce6"
+      ],
+      [
+       "dae574c02c9fd35f",
+       "0c05d6daf6b97528"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "da69f5e288e65bb6",
+       "393ebc7e785225c0",
+       "ab609a816853f2f2"
+      ],
+      [
+       "947236e2d5524f08",
+       "1aec4cc01927a437"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-401",
+    "level": 3,
+    "taskA": "copia-gatto",
+    "taskB": "copia-cane",
+    "points": [
+     {
+      "id": "lettere",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "riga",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "copia",
+      "kind": "content",
+      "max": 2
+     }
+    ]
+   }
   }
  ]
 }

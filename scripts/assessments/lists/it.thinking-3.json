@@ -1,0 +1,128 @@
+{
+ "$comment": "What the unit check of ragionamento in classe terza takes (it-units-math-3, 2027-01-01). Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it3-senza-ascolto$",
+ "pickCards": {
+  "it3-rag-strategie|G3-353": {
+   "A": [
+    "^(?=.*Dove\\s*va\\s*il\\s*30\\?)(?=.*Cerchio\\s*A:\\s*numeri\\s*pari\\.\\s*Cerchio\\s*B:\\s*numeri\\s*della\\s*tabellina\\s*del\\s*5\\.).*→\\s*in\\s*A\\s*e\\s*in\\s*B$",
+    "^(?=.*Dove\\s*va\\s*il\\s*35\\?)(?=.*Cerchio\\s*A:\\s*numeri\\s*pari\\.\\s*Cerchio\\s*B:\\s*numeri\\s*della\\s*tabellina\\s*del\\s*5\\.).*→\\s*solo\\s*in\\s*B$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*va\\s*il\\s*17\\?)(?=.*Cerchio\\s*A:\\s*numeri\\s*dispari\\.\\s*Cerchio\\s*B:\\s*numeri\\s*della\\s*tabellina\\s*del\\s*3\\.).*→\\s*solo\\s*in\\s*A$",
+    "^(?=.*Dove\\s*va\\s*il\\s*21\\?)(?=.*Cerchio\\s*A:\\s*numeri\\s*dispari\\.\\s*Cerchio\\s*B:\\s*numeri\\s*della\\s*tabellina\\s*del\\s*3\\.).*→\\s*in\\s*A\\s*e\\s*in\\s*B$"
+   ]
+  },
+  "it3-rag-strategie|G3-378": {
+   "A": [
+    "^(?=.*Chi\\s*ha\\s*la\\s*mela\\?)(?=.*Un\\s*frutto\\s*per\\s*ciascuno:\\s*mela,\\s*pera,\\s*banana,\\s*kiwi\\.\\s*Leo\\s*non\\s*ha\\s*la\\s*mela\\s*e\\s*non\\s*ha\\s*la\\s*pera\\.\\s*Nadia\\s*ha\\s*la\\s*banana\\.\\s*Omar\\s*non\\s*ha\\s*la\\s*mela\\.\\s*Anche\\s*Greta\\s*ha\\s*un\\s*frutto\\.).*→\\s*Greta$",
+    "^(?=.*Che\\s*sport\\s*fa\\s*Pietro\\?)(?=.*Uno\\s*sport\\s*per\\s*ciascuno:\\s*calcio,\\s*nuoto,\\s*danza,\\s*judo\\.\\s*Elia\\s*fa\\s*judo\\.\\s*Amina\\s*non\\s*fa\\s*calcio\\s*e\\s*non\\s*fa\\s*nuoto\\.\\s*Pietro\\s*non\\s*fa\\s*nuoto\\.\\s*Anche\\s*Sofia\\s*fa\\s*uno\\s*sport\\.).*→\\s*calcio$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*ha\\s*il\\s*rosso\\?)(?=.*Un\\s*colore\\s*per\\s*ciascuno:\\s*rosso,\\s*verde,\\s*blu,\\s*giallo\\.\\s*Nadia\\s*non\\s*ha\\s*il\\s*rosso\\s*e\\s*non\\s*ha\\s*il\\s*verde\\.\\s*Tommaso\\s*ha\\s*il\\s*giallo\\.\\s*Leo\\s*non\\s*ha\\s*il\\s*rosso\\.\\s*Anche\\s*Greta\\s*ha\\s*un\\s*colore\\.).*→\\s*Greta$",
+    "^(?=.*Che\\s*strumento\\s*suona\\s*Elia\\?)(?=.*Uno\\s*strumento\\s*per\\s*ciascuno:\\s*flauto,\\s*tamburo,\\s*piano,\\s*arpa\\.\\s*Omar\\s*suona\\s*l’arpa\\.\\s*Sofia\\s*non\\s*suona\\s*il\\s*flauto\\s*e\\s*non\\s*suona\\s*il\\s*tamburo\\.\\s*Elia\\s*non\\s*suona\\s*il\\s*tamburo\\.\\s*Anche\\s*Pietro\\s*suona\\s*uno\\s*strumento\\.).*→\\s*flauto$"
+   ]
+  },
+  "it3-rag-strategie|G3-349": {
+   "A": [
+    "^(?=.*In\\s*ogni\\s*riga\\s*e\\s*in\\s*ogni\\s*colonna\\s*la\\s*somma\\s*è\\s*18\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*3$",
+    "^(?=.*In\\s*ogni\\s*riga\\s*e\\s*in\\s*ogni\\s*colonna\\s*la\\s*somma\\s*è\\s*24\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*11$"
+   ],
+   "B": [
+    "^(?=.*In\\s*ogni\\s*riga\\s*e\\s*in\\s*ogni\\s*colonna\\s*la\\s*somma\\s*è\\s*21\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*4$",
+    "^(?=.*In\\s*ogni\\s*riga\\s*e\\s*in\\s*ogni\\s*colonna\\s*la\\s*somma\\s*è\\s*27\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*12$"
+   ]
+  },
+  "it3-rag-strategie|G3-006": {
+   "A": [
+    "^(?=.*Quanti\\s*tagli\\s*deve\\s*fare\\?)(?=.*Omar\\s*taglia\\s*un\\s*nastro\\s*lungo\\s*in\\s*6\\s*pezzi\\.).*→\\s*5$",
+    "^(?=.*Quale\\s*numero\\s*ho\\s*pensato\\?)(?=.*Penso\\s*un\\s*numero\\.\\s*Aggiungo\\s*6,\\s*poi\\s*raddoppio\\.\\s*Ottengo\\s*32\\.).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*spazi\\s*vuoti\\s*si\\s*contano\\s*dal\\s*primo\\s*lampione\\s*all’ultimo\\?)(?=.*Lungo\\s*il\\s*viale\\s*ci\\s*sono\\s*7\\s*lampioni\\s*in\\s*fila\\.).*→\\s*6$",
+    "^(?=.*Quale\\s*numero\\s*ho\\s*pensato\\?)(?=.*Penso\\s*un\\s*numero\\.\\s*Tolgo\\s*4,\\s*poi\\s*raddoppio\\.\\s*Ottengo\\s*28\\.).*→\\s*18$"
+   ]
+  },
+  "it3-rag-strategie|G3-007": {
+   "A": [
+    "^(?=.*È\\s*vero\\s*sempre,\\s*a\\s*volte\\s*o\\s*mai\\?)(?=.*Un\\s*numero\\s*della\\s*tabellina\\s*dell’8\\s*è\\s*un\\s*numero\\s*pari\\.).*→\\s*sempre$",
+    "^(?=.*È\\s*vero\\s*sempre,\\s*a\\s*volte\\s*o\\s*mai\\?)(?=.*Un\\s*numero\\s*della\\s*tabellina\\s*del\\s*4\\s*finisce\\s*con\\s*0\\.).*→\\s*a\\s*volte$"
+   ],
+   "B": [
+    "^(?=.*È\\s*vero\\s*sempre,\\s*a\\s*volte\\s*o\\s*mai\\?)(?=.*Un\\s*numero\\s*della\\s*tabellina\\s*del\\s*6\\s*finisce\\s*con\\s*0\\.).*→\\s*a\\s*volte$",
+    "^(?=.*È\\s*vero\\s*sempre,\\s*a\\s*volte\\s*o\\s*mai\\?)(?=.*Un\\s*numero\\s*della\\s*tabellina\\s*dell’8\\s*è\\s*un\\s*numero\\s*dispari\\.).*→\\s*mai$"
+   ]
+  },
+  "it3-rag-strategie|G3-290": {
+   "A": [
+    "^(?=.*Quale\\s*problema\\s*va\\s*bene\\s*per\\s*18\\s*:\\s*3\\?).*→\\s*Metto\\s*18\\s*fiori\\s*in\\s*3\\s*vasi,\\s*in\\s*parti\\s*uguali\\.$",
+    "^(?=.*Quale\\s*problema\\s*va\\s*bene\\s*per\\s*4\\s*×\\s*8\\?).*→\\s*Ho\\s*4\\s*scatole\\s*con\\s*8\\s*matite\\s*ciascuna\\.$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*problema\\s*va\\s*bene\\s*per\\s*35\\s*:\\s*5\\?).*→\\s*Metto\\s*35\\s*libri\\s*su\\s*5\\s*ripiani,\\s*in\\s*parti\\s*uguali\\.$",
+    "^(?=.*Quale\\s*problema\\s*va\\s*bene\\s*per\\s*6\\s*×\\s*9\\?).*→\\s*Ho\\s*6\\s*sacchetti\\s*con\\s*9\\s*noci\\s*ciascuno\\.$"
+   ]
+  }
+ },
+ "units": {
+  "it3-rag-strategie": {
+   "instruction": {
+    "G3-353": "Leggi che cosa contiene ogni cerchio.",
+    "G3-378": "Leggi tutti gli indizi prima di rispondere.",
+    "G3-349": "Scrivi il numero che manca.",
+    "G3-006": "Scegli tu la strategia. Scrivi il numero.",
+    "G3-007": "Leggi la frase. Cerchia la risposta.",
+    "G3-290": "Leggi i tre testi. Cerchia quello giusto."
+   },
+   "take": {
+    "G3-353": 2,
+    "G3-378": 2,
+    "G3-349": 2,
+    "G3-006": 2,
+    "G3-007": 2,
+    "G3-290": 2
+   },
+   "seeds": {
+    "G3-353": 3,
+    "G3-378": 3,
+    "G3-349": 3,
+    "G3-006": 3,
+    "G3-007": 3,
+    "G3-290": 3
+   },
+   "kindOnly": {
+    "G3-353": "fk",
+    "G3-378": "fk",
+    "G3-349": "fk",
+    "G3-006": "fk",
+    "G3-007": "fk",
+    "G3-290": "fk"
+   },
+   "keyAttr": {
+    "G3-353": "mk",
+    "G3-378": "mk",
+    "G3-349": "mk",
+    "G3-006": "mk",
+    "G3-007": "mk",
+    "G3-290": "mk"
+   },
+   "shapesOk": [
+    "G3-353",
+    "G3-378",
+    "G3-349",
+    "G3-006",
+    "G3-007",
+    "G3-290"
+   ],
+   "dropType": {
+    "G3-379": "The part of this lesson takes its cards from its other sheet.",
+    "G3-472": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "it3-rag-strategie": {
+   "3:latin-square-sudoku": "[units-math-3] A sudoku of six needs the whole page; the lesson does it with the sheets.",
+   "3:four-representations": "[units-math-3] Drawing one product in four ways is seen in the lesson."
+  }
+ }
+}

@@ -1,0 +1,2186 @@
+{
+ "$comment": "What the checks of the classe seconda in science with technology, body and health and in history, geography and educazione civica take (it-units-world-2, 2027-01-01): 17 units and the six checks of the year. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it2-senza-ascolto$",
+ "pickCards": {
+  "it2-sci-autunno|G2-600": {
+   "A": [
+    "^(?=.*Il\\s*seme\\s*del\\s*pioppo\\s*ha\\s*un\\s*ciuffo\\s*morbido\\s*e\\s*leggero\\.).*→\\s*il\\s*vento$",
+    "^(?=.*La\\s*bacca\\s*dell’edera\\s*è\\s*nera\\s*e\\s*piace\\s*agli\\s*uccelli\\.).*→\\s*un\\s*animale$"
+   ],
+   "B": [
+    "^(?=.*La\\s*fragola\\s*di\\s*bosco\\s*è\\s*dolce\\s*e\\s*piace\\s*al\\s*riccio\\.).*→\\s*un\\s*animale$",
+    "^(?=.*Il\\s*seme\\s*del\\s*frassino\\s*ha\\s*un’ala\\s*lunga\\s*e\\s*sottile\\.).*→\\s*il\\s*vento$"
+   ]
+  },
+  "it2-sci-autunno|G2-742": {
+   "A": [
+    "^(?=.*Da\\s*che\\s*cosa\\s*lo\\s*riconosci\\?)(?=.*Nome:\\s*riccio\\.\\s*Dove:\\s*sotto\\s*una\\s*siepe\\.\\s*Segno:\\s*spine\\s*sul\\s*dorso\\.).*→\\s*dalle\\s*spine$",
+    "^(?=.*Dove\\s*cresce\\?)(?=.*Nome:\\s*muschio\\.\\s*Dove:\\s*sopra\\s*un\\s*sasso\\s*umido\\.\\s*Quantità:\\s*molto\\.).*→\\s*su\\s*un\\s*sasso$"
+   ],
+   "B": [
+    "^(?=.*Da\\s*che\\s*cosa\\s*lo\\s*riconosci\\?)(?=.*Nome:\\s*pettirosso\\.\\s*Dove:\\s*su\\s*un\\s*melo\\.\\s*Segno:\\s*petto\\s*arancione\\.).*→\\s*dal\\s*petto$",
+    "^(?=.*Dove\\s*cresce\\?)(?=.*Nome:\\s*felce\\.\\s*Dove:\\s*all’ombra\\s*di\\s*un\\s*faggio\\.\\s*Quantità:\\s*tre\\.).*→\\s*all’ombra$"
+   ]
+  },
+  "it2-sci-autunno|G2-023": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*si\\s*ritrova\\s*intera\\?).*→\\s*il\\s*mattoncino\\s*di\\s*plastica$",
+    "^(?=.*Quale\\s*cosa\\s*si\\s*decompone\\s*per\\s*prima\\?).*→\\s*l’insalata$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*di\\s*queste\\s*cose\\s*si\\s*ritrova\\s*intera\\?).*→\\s*il\\s*cucchiaio\\s*di\\s*metallo$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*cose\\s*si\\s*decompone\\s*per\\s*prima\\?).*→\\s*la\\s*zucchina$"
+   ]
+  },
+  "it2-sci-autunno|G2-283": {
+   "A": [
+    "^(?=.*L’acqua\\s*che\\s*versi\\s*sparisce\\s*in\\s*pochi\\s*secondi\\.).*→\\s*la\\s*sabbia$",
+    "^(?=.*È\\s*scura\\s*e\\s*dentro\\s*ci\\s*vivono\\s*i\\s*lombrichi\\.).*→\\s*la\\s*terra\\s*dell’orto$"
+   ],
+   "B": [
+    "^(?=.*L’acqua\\s*che\\s*versi\\s*resta\\s*sopra\\s*a\\s*lungo\\.).*→\\s*l’argilla$",
+    "^(?=.*È\\s*scura\\s*e\\s*nutre\\s*bene\\s*le\\s*piante\\.).*→\\s*la\\s*terra\\s*dell’orto$"
+   ]
+  },
+  "it2-sci-corpo|G2-018": {
+   "A": [
+    "^(?=.*Soffi\\s*in\\s*un\\s*palloncino\\.\\s*Quale\\s*organo\\s*manda\\s*fuori\\s*l’aria\\?).*→\\s*i\\s*polmoni$",
+    "^(?=.*Vuoi\\s*alzare\\s*la\\s*mano\\.\\s*Quale\\s*organo\\s*dà\\s*il\\s*comando\\?).*→\\s*il\\s*cervello$"
+   ],
+   "B": [
+    "^(?=.*Mandi\\s*giù\\s*un\\s*pezzo\\s*di\\s*pane\\.\\s*Quale\\s*organo\\s*lo\\s*riceve\\?).*→\\s*lo\\s*stomaco$",
+    "^(?=.*Hai\\s*fatto\\s*una\\s*gara\\.\\s*Quale\\s*organo\\s*batte\\s*più\\s*forte\\?).*→\\s*il\\s*cuore$"
+   ]
+  },
+  "it2-sci-corpo|G2-064": {
+   "A": [
+    "^(?=.*Schiacci\\s*bene\\s*i\\s*chicchi\\s*di\\s*mais\\.).*→\\s*il\\s*molare$",
+    "^(?=.*Tagli\\s*un\\s*morso\\s*di\\s*pera\\.).*→\\s*l’incisivo$"
+   ],
+   "B": [
+    "^(?=.*Schiacci\\s*bene\\s*una\\s*nocciola\\.).*→\\s*il\\s*molare$",
+    "^(?=.*Tagli\\s*un\\s*morso\\s*di\\s*banana\\.).*→\\s*l’incisivo$"
+   ]
+  },
+  "it2-sci-corpo|G2-884": {
+   "A": [
+    "^(?=.*Leo\\s*legge\\s*e\\s*la\\s*stanza\\s*è\\s*quasi\\s*buia\\.\\s*Che\\s*cosa\\s*aiuta\\s*i\\s*suoi\\s*occhi\\?).*→\\s*Accende\\s*la\\s*lampada\\.$",
+    "^(?=.*La\\s*musica\\s*nelle\\s*cuffie\\s*è\\s*altissima\\.\\s*Che\\s*cosa\\s*aiuta\\s*le\\s*orecchie\\?).*→\\s*Abbassa\\s*il\\s*volume\\.$"
+   ],
+   "B": [
+    "^(?=.*Nora\\s*disegna\\s*e\\s*la\\s*luce\\s*è\\s*poca\\.\\s*Che\\s*cosa\\s*aiuta\\s*i\\s*suoi\\s*occhi\\?).*→\\s*Accende\\s*la\\s*lampada\\.$",
+    "^(?=.*La\\s*televisione\\s*è\\s*altissima\\.\\s*Che\\s*cosa\\s*aiuta\\s*le\\s*orecchie\\?).*→\\s*Abbassa\\s*il\\s*volume\\.$"
+   ]
+  },
+  "it2-sci-corpo|G2-800": {
+   "A": [
+    "^(?=.*Hai\\s*accarezzato\\s*il\\s*cane\\.\\s*Ora\\s*c’è\\s*la\\s*merenda\\.\\s*Che\\s*cosa\\s*fai\\s*prima\\?).*→\\s*Mi\\s*lavo\\s*le\\s*mani\\.$",
+    "^(?=.*Che\\s*cosa\\s*fa\\s*il\\s*vaccino\\?).*→\\s*Prepara\\s*le\\s*difese\\s*del\\s*corpo\\.$"
+   ],
+   "B": [
+    "^(?=.*Hai\\s*lavorato\\s*nell’orto\\.\\s*Ora\\s*c’è\\s*il\\s*pranzo\\.\\s*Che\\s*cosa\\s*fai\\s*prima\\?).*→\\s*Mi\\s*lavo\\s*le\\s*mani\\.$",
+    "^(?=.*A\\s*che\\s*cosa\\s*serve\\s*il\\s*vaccino\\?).*→\\s*A\\s*insegnare\\s*al\\s*corpo\\s*a\\s*difendersi\\.$"
+   ]
+  },
+  "it2-sci-corpo|G2-803": {
+   "A": [
+    "^(?=.*Quale\\s*cibo\\s*dà\\s*soprattutto\\s*energia\\?).*→\\s*le\\s*patate$",
+    "^(?=.*Quale\\s*cibo\\s*aiuta\\s*soprattutto\\s*a\\s*crescere\\?).*→\\s*i\\s*fagioli$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*di\\s*questi\\s*cibi\\s*dà\\s*soprattutto\\s*energia\\?).*→\\s*la\\s*pasta$",
+    "^(?=.*Quale\\s*di\\s*questi\\s*cibi\\s*aiuta\\s*soprattutto\\s*a\\s*crescere\\?).*→\\s*l’uovo$"
+   ]
+  },
+  "it2-sci-acqua|G2-690": {
+   "A": [
+    "^(?=.*L’olio\\s*si\\s*versa\\s*e\\s*prende\\s*la\\s*forma\\s*della\\s*bottiglia\\.).*→\\s*liquido$",
+    "^(?=.*Un\\s*granello\\s*di\\s*riso\\s*ha\\s*una\\s*forma\\s*sua\\.).*→\\s*solido$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*granello\\s*di\\s*sale\\s*ha\\s*una\\s*forma\\s*sua\\.).*→\\s*solido$",
+    "^(?=.*Lo\\s*sciroppo\\s*si\\s*versa\\s*e\\s*prende\\s*la\\s*forma\\s*del\\s*cucchiaio\\.).*→\\s*liquido$"
+   ]
+  },
+  "it2-sci-acqua|G2-596": {
+   "A": [
+    "^(?=.*Il\\s*cioccolato\\s*caldo\\s*si\\s*raffredda\\s*nello\\s*stampo\\.\\s*Che\\s*cosa\\s*succede\\?).*→\\s*Diventa\\s*solido\\.$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*cose\\s*non\\s*torna\\s*com’era\\s*prima\\?).*→\\s*la\\s*torta\\s*cotta$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*burro\\s*resta\\s*vicino\\s*al\\s*termosifone\\.\\s*Che\\s*cosa\\s*succede\\?).*→\\s*Diventa\\s*liquido\\.$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*cose\\s*non\\s*torna\\s*più\\s*com’era\\?).*→\\s*i\\s*biscotti\\s*cotti$"
+   ]
+  },
+  "it2-sci-acqua|G2-744": {
+   "A": [
+    "^(?=.*Ieri\\s*il\\s*bicchiere\\s*aperto\\s*era\\s*pieno\\.\\s*Oggi\\s*c’è\\s*meno\\s*acqua\\.\\s*Dov’è\\s*andata\\?).*→\\s*nell’aria$",
+    "^(?=.*Due\\s*piattini\\s*con\\s*la\\s*stessa\\s*acqua\\.\\s*Quale\\s*si\\s*asciuga\\s*prima\\?).*→\\s*quello\\s*al\\s*sole$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*disegno\\s*fatto\\s*con\\s*l’acqua\\s*sulla\\s*lavagna\\s*è\\s*sparito\\.\\s*Dov’è\\s*andata\\s*l’acqua\\?).*→\\s*nell’aria$",
+    "^(?=.*Due\\s*fazzoletti\\s*bagnati\\s*uguali\\.\\s*Quale\\s*si\\s*asciuga\\s*prima\\?).*→\\s*quello\\s*steso\\s*al\\s*vento$"
+   ]
+  },
+  "it2-sci-acqua|G2-691": {
+   "A": [
+    "^(?=.*Mescoli\\s*a\\s*lungo\\s*nell’acqua\\.\\s*Che\\s*cosa\\s*non\\s*vedi\\s*più\\?).*→\\s*lo\\s*zucchero$",
+    "^(?=.*La\\s*pasta\\s*cuoce\\s*nell’acqua\\s*con\\s*il\\s*sale\\.\\s*Dov’è\\s*il\\s*sale\\?).*→\\s*sciolto\\s*nell’acqua$"
+   ],
+   "B": [
+    "^(?=.*Mescoli\\s*bene\\s*nell’acqua\\.\\s*Che\\s*cosa\\s*non\\s*si\\s*vede\\s*più\\?).*→\\s*il\\s*sale$",
+    "^(?=.*Hai\\s*messo\\s*lo\\s*zucchero\\s*nel\\s*tè\\s*e\\s*hai\\s*mescolato\\s*bene\\.\\s*Dov’è\\?).*→\\s*sciolto\\s*nel\\s*tè$"
+   ]
+  },
+  "it2-sci-aria-cielo|G2-682": {
+   "A": [
+    "^(?=.*Spingi\\s*una\\s*spugna\\s*sotto\\s*l’acqua\\.\\s*Salgono\\s*le\\s*bolle\\.\\s*Che\\s*cosa\\s*esce\\s*dalla\\s*spugna\\?).*→\\s*l’aria$",
+    "^(?=.*Il\\s*materassino\\s*gonfio\\s*non\\s*si\\s*schiaccia\\.\\s*Perché\\?).*→\\s*È\\s*pieno\\s*d’aria\\.$"
+   ],
+   "B": [
+    "^(?=.*Soffi\\s*con\\s*la\\s*cannuccia\\s*nell’acqua\\.\\s*Che\\s*cosa\\s*sono\\s*le\\s*bolle\\?).*→\\s*aria$",
+    "^(?=.*Il\\s*sacchetto\\s*chiuso\\s*sembra\\s*vuoto,\\s*ma\\s*non\\s*si\\s*schiaccia\\.\\s*Perché\\?).*→\\s*È\\s*pieno\\s*d’aria\\.$"
+   ]
+  },
+  "it2-sci-aria-cielo|G2-071": {
+   "A": [
+    "^(?=.*La\\s*freccia\\s*guarda\\s*la\\s*parte\\s*da\\s*cui\\s*viene\\s*il\\s*vento\\.\\s*Da\\s*dove\\s*viene\\?).*→\\s*ovest$",
+    "^(?=.*Il\\s*vento\\s*viene\\s*da\\s*nord\\.\\s*Verso\\s*dove\\s*spinge\\s*le\\s*foglie\\?).*→\\s*sud$"
+   ],
+   "B": [
+    "^(?=.*La\\s*freccia\\s*guarda\\s*la\\s*parte\\s*da\\s*cui\\s*viene\\s*il\\s*vento\\.\\s*Da\\s*dove\\s*viene\\?).*→\\s*est$",
+    "^(?=.*Il\\s*vento\\s*viene\\s*da\\s*sud\\.\\s*Verso\\s*dove\\s*spinge\\s*le\\s*foglie\\?).*→\\s*nord$"
+   ]
+  },
+  "it2-sci-aria-cielo|G2-902": {
+   "A": [
+    "^(?=.*Quanti\\s*gradi\\s*segna\\s*il\\s*termometro\\?).*→\\s*12$",
+    "^(?=.*Quanti\\s*gradi\\s*in\\s*più\\s*a\\s*mezzogiorno\\?)(?=.*Alle\\s*otto:\\s*6\\s*°C\\.\\s*A\\s*mezzogiorno:\\s*15\\s*°C\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*gradi\\s*segna\\s*il\\s*termometro\\?).*→\\s*14$",
+    "^(?=.*Quanti\\s*gradi\\s*in\\s*più\\s*a\\s*mezzogiorno\\?)(?=.*Alle\\s*otto:\\s*5\\s*°C\\.\\s*A\\s*mezzogiorno:\\s*12\\s*°C\\.).*→\\s*7$"
+   ]
+  },
+  "it2-sci-aria-cielo|G2-368": {
+   "A": [
+    "^(?=.*A\\s*Roma\\s*è\\s*mezzogiorno\\.\\s*Che\\s*cosa\\s*c’è\\s*dall’altra\\s*parte\\s*della\\s*Terra\\?).*→\\s*la\\s*notte$",
+    "^(?=.*Perché\\s*viene\\s*la\\s*notte\\?).*→\\s*La\\s*Terra\\s*gira\\s*su\\s*sé\\s*stessa\\.$"
+   ],
+   "B": [
+    "^(?=.*A\\s*Roma\\s*è\\s*notte\\s*fonda\\.\\s*Che\\s*cosa\\s*c’è\\s*dall’altra\\s*parte\\s*della\\s*Terra\\?).*→\\s*il\\s*giorno$",
+    "^(?=.*Perché\\s*al\\s*mattino\\s*torna\\s*la\\s*luce\\?).*→\\s*La\\s*Terra\\s*gira\\s*su\\s*sé\\s*stessa\\.$"
+   ]
+  },
+  "it2-sci-aria-cielo|G2-367": {
+   "A": [
+    "^(?=.*Quale\\s*figura\\s*mostra\\s*l’ultimo\\s*quarto\\?).*→\\s*l’ultimo\\s*quarto$",
+    "^(?=.*Quale\\s*fase\\s*viene\\s*subito\\s*dopo\\s*la\\s*luna\\s*nuova\\?).*→\\s*il\\s*primo\\s*quarto$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*figura\\s*mostra\\s*il\\s*primo\\s*quarto\\?).*→\\s*il\\s*primo\\s*quarto$",
+    "^(?=.*Quale\\s*fase\\s*viene\\s*subito\\s*dopo\\s*la\\s*luna\\s*piena\\?).*→\\s*l’ultimo\\s*quarto$"
+   ]
+  },
+  "it2-sci-costruire|G2-584": {
+   "A": [
+    "^(?=.*Nel\\s*barattolo\\s*vedi\\s*quanta\\s*marmellata\\s*resta\\.).*→\\s*trasparente$",
+    "^(?=.*Il\\s*tubo\\s*del\\s*giardino\\s*si\\s*piega\\s*e\\s*non\\s*si\\s*rompe\\.).*→\\s*flessibile$"
+   ],
+   "B": [
+    "^(?=.*Nella\\s*bottiglia\\s*vedi\\s*quanto\\s*succo\\s*resta\\.).*→\\s*trasparente$",
+    "^(?=.*La\\s*suola\\s*della\\s*scarpa\\s*si\\s*piega\\s*e\\s*non\\s*si\\s*rompe\\.).*→\\s*flessibile$"
+   ]
+  },
+  "it2-sci-costruire|G2-585": {
+   "A": [
+    "^(?=.*Vuoi\\s*una\\s*mantella\\s*per\\s*la\\s*pioggia\\.\\s*Quale\\s*materiale\\s*scegli\\?).*→\\s*la\\s*plastica$",
+    "^(?=.*Perché\\s*il\\s*mestolo\\s*ha\\s*il\\s*manico\\s*di\\s*legno\\?).*→\\s*Non\\s*scotta\\s*la\\s*mano\\.$"
+   ],
+   "B": [
+    "^(?=.*Vuoi\\s*una\\s*tovaglia\\s*che\\s*non\\s*lascia\\s*passare\\s*l’acqua\\.\\s*Quale\\s*materiale\\s*scegli\\?).*→\\s*la\\s*plastica$",
+    "^(?=.*Perché\\s*la\\s*teiera\\s*ha\\s*il\\s*manico\\s*di\\s*plastica\\?).*→\\s*Non\\s*scotta\\s*la\\s*mano\\.$"
+   ]
+  },
+  "it2-sci-costruire|G2-699": {
+   "A": [
+    "^(?=.*Porti\\s*le\\s*forbici\\s*a\\s*Nora\\.\\s*Come\\s*cammini\\?).*→\\s*Piano,\\s*con\\s*le\\s*forbici\\s*chiuse\\.$",
+    "^(?=.*Il\\s*cartone\\s*si\\s*incolla\\s*con\\s*la\\s*colla\\s*a\\s*caldo\\.\\s*Chi\\s*la\\s*usa\\?).*→\\s*solo\\s*un\\s*adulto$"
+   ],
+   "B": [
+    "^(?=.*Dai\\s*le\\s*forbici\\s*a\\s*Leo\\.\\s*Come\\s*le\\s*tieni\\?).*→\\s*Chiuse,\\s*con\\s*i\\s*manici\\s*verso\\s*Leo\\.$",
+    "^(?=.*La\\s*tavola\\s*si\\s*taglia\\s*con\\s*la\\s*sega\\s*elettrica\\.\\s*Chi\\s*la\\s*usa\\?).*→\\s*solo\\s*un\\s*adulto$"
+   ]
+  },
+  "it2-sci-costruire|G2-746": {
+   "A": [
+    "^(?=.*Il\\s*sacco\\s*sale\\s*sull’asse\\s*appoggiata\\s*al\\s*camion\\.).*→\\s*piano\\s*inclinato$",
+    "^(?=.*Il\\s*cucchiaio\\s*fa\\s*saltare\\s*il\\s*coperchio\\s*del\\s*barattolo\\.).*→\\s*leva$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*martello\\s*tira\\s*fuori\\s*un\\s*chiodo\\s*dal\\s*legno\\.).*→\\s*leva$",
+    "^(?=.*Il\\s*baule\\s*scende\\s*sull’asse\\s*appoggiata\\s*alla\\s*scala\\.).*→\\s*piano\\s*inclinato$"
+   ]
+  },
+  "it2-sci-energia|G2-073": {
+   "A": [
+    "^(?=.*Il\\s*forno\\s*elettrico\\.).*→\\s*alla\\s*presa$",
+    "^(?=.*L’orologio\\s*appeso\\s*in\\s*aula\\.).*→\\s*a\\s*pila$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*termometro\\s*digitale\\.).*→\\s*a\\s*pila$",
+    "^(?=.*La\\s*lavastoviglie\\.).*→\\s*alla\\s*presa$"
+   ]
+  },
+  "it2-sci-energia|G2-694": {
+   "A": [
+    "^(?=.*Quanti\\s*litri\\s*usa\\s*Ada\\?)(?=.*La\\s*doccia\\s*manda\\s*10\\s*litri\\s*al\\s*minuto\\.\\s*Ada\\s*si\\s*lava\\s*in\\s*5\\s*minuti\\.).*→\\s*50$",
+    "^(?=.*La\\s*classe\\s*va\\s*in\\s*palestra\\.\\s*Che\\s*cosa\\s*fa\\s*chi\\s*esce\\s*per\\s*ultimo\\?).*→\\s*Spegne\\s*la\\s*luce\\.$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*litri\\s*usa\\s*Ugo\\?)(?=.*La\\s*doccia\\s*manda\\s*10\\s*litri\\s*al\\s*minuto\\.\\s*Ugo\\s*si\\s*lava\\s*in\\s*4\\s*minuti\\.).*→\\s*40$",
+    "^(?=.*Tutti\\s*scendono\\s*in\\s*mensa\\.\\s*Che\\s*cosa\\s*fa\\s*chi\\s*esce\\s*per\\s*ultimo\\?).*→\\s*Spegne\\s*la\\s*luce\\.$"
+   ]
+  },
+  "it2-sci-energia|G2-123": {
+   "A": [
+    "^(?=.*Nel\\s*latte\\s*tiepido\\s*c’è\\s*il\\s*caglio\\.\\s*Che\\s*cosa\\s*succede\\?).*→\\s*Il\\s*latte\\s*si\\s*addensa\\.$",
+    "^(?=.*Un\\s*formaggio\\s*riposa\\s*per\\s*molti\\s*mesi\\.\\s*Com’è\\?).*→\\s*duro\\s*e\\s*stagionato$"
+   ],
+   "B": [
+    "^(?=.*La\\s*cagliata\\s*si\\s*preme\\s*nello\\s*stampo\\.\\s*Che\\s*cosa\\s*succede\\?).*→\\s*Prende\\s*una\\s*forma\\.$",
+    "^(?=.*Un\\s*formaggio\\s*si\\s*mangia\\s*dopo\\s*due\\s*giorni\\.\\s*Com’è\\?).*→\\s*morbido\\s*e\\s*fresco$"
+   ]
+  },
+  "it2-sci-energia|G2-693": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*usi\\s*ancora\\s*domani\\?).*→\\s*il\\s*portamerenda$",
+    "^(?=.*Quante\\s*confezioni\\s*in\\s*5\\s*giorni\\?)(?=.*Ivan\\s*butta\\s*2\\s*confezioni\\s*al\\s*giorno\\.).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*si\\s*usa\\s*ancora\\s*domani\\?).*→\\s*il\\s*cucchiaio\\s*di\\s*metallo$",
+    "^(?=.*Quante\\s*confezioni\\s*in\\s*4\\s*giorni\\?)(?=.*Rita\\s*butta\\s*3\\s*confezioni\\s*al\\s*giorno\\.).*→\\s*12$"
+   ]
+  },
+  "it2-sci-piante|G2-903": {
+   "A": [
+    "^(?=.*Un\\s*vaso\\s*resta\\s*dieci\\s*giorni\\s*in\\s*un\\s*armadio\\.\\s*Com’è\\s*la\\s*sua\\s*pianta\\?).*→\\s*lunga\\s*e\\s*pallida$",
+    "^(?=.*Una\\s*pianta\\s*ha\\s*la\\s*luce,\\s*ma\\s*nessuno\\s*la\\s*bagna\\.\\s*Che\\s*cosa\\s*succede\\?).*→\\s*Si\\s*secca\\.$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*vaso\\s*resta\\s*dieci\\s*giorni\\s*sotto\\s*una\\s*scatola\\.\\s*Com’è\\s*la\\s*sua\\s*pianta\\?).*→\\s*lunga\\s*e\\s*pallida$",
+    "^(?=.*La\\s*scuola\\s*è\\s*chiusa\\s*e\\s*nessuno\\s*bagna\\s*la\\s*pianta\\s*sul\\s*davanzale\\.\\s*Che\\s*cosa\\s*succede\\?).*→\\s*Si\\s*secca\\.$"
+   ]
+  },
+  "it2-sci-piante|G2-363": {
+   "A": [
+    "^(?=.*Il\\s*basilico\\.).*→\\s*la\\s*foglia$",
+    "^(?=.*La\\s*rapa\\s*bianca\\s*e\\s*rotonda\\.).*→\\s*la\\s*radice$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*ravanello\\s*rosso\\s*e\\s*rotondo\\.).*→\\s*la\\s*radice$",
+    "^(?=.*La\\s*lattuga\\.).*→\\s*la\\s*foglia$"
+   ]
+  },
+  "it2-sci-piante|G2-601": {
+   "A": [
+    "^(?=.*L’ape\\s*beve\\s*il\\s*nettare\\.\\s*Che\\s*cosa\\s*resta\\s*attaccato\\s*ai\\s*suoi\\s*peli\\?).*→\\s*il\\s*polline$",
+    "^(?=.*Il\\s*fiore\\s*del\\s*ciliegio\\s*riceve\\s*il\\s*polline\\.\\s*Che\\s*cosa\\s*può\\s*nascere\\?).*→\\s*una\\s*ciliegia$"
+   ],
+   "B": [
+    "^(?=.*L’ape\\s*vola\\s*su\\s*un\\s*altro\\s*fiore\\.\\s*Che\\s*cosa\\s*porta\\?).*→\\s*il\\s*polline$",
+    "^(?=.*Il\\s*fiore\\s*della\\s*fragola\\s*riceve\\s*il\\s*polline\\.\\s*Che\\s*cosa\\s*può\\s*nascere\\?).*→\\s*una\\s*fragola$"
+   ]
+  },
+  "it2-sci-piante|G2-743": {
+   "A": [
+    "^(?=.*La\\s*mosca\\.).*→\\s*sei$",
+    "^(?=.*Il\\s*ragno\\s*della\\s*cantina\\.).*→\\s*otto$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*ragno\\s*del\\s*giardino\\.).*→\\s*otto$",
+    "^(?=.*L’ape\\.).*→\\s*sei$"
+   ]
+  },
+  "it2-sci-animali|G2-366": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*il\\s*girino\\?).*→\\s*una\\s*rana$",
+    "^(?=.*Che\\s*cosa\\s*viene\\s*subito\\s*dopo\\s*il\\s*bruco\\?).*→\\s*la\\s*crisalide$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*alla\\s*fine\\s*il\\s*bruco\\?).*→\\s*una\\s*farfalla$",
+    "^(?=.*Che\\s*cosa\\s*viene\\s*subito\\s*dopo\\s*la\\s*crisalide\\?).*→\\s*la\\s*farfalla$"
+   ]
+  },
+  "it2-sci-animali|G2-067": {
+   "A": [
+    "^(?=.*Il\\s*maiale\\s*fiuta\\s*i\\s*tartufi\\s*sotto\\s*terra\\.).*→\\s*olfatto$",
+    "^(?=.*La\\s*talpa\\s*tocca\\s*la\\s*terra\\s*con\\s*i\\s*baffi\\.).*→\\s*tatto$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*topo\\s*tocca\\s*le\\s*pareti\\s*con\\s*i\\s*baffi\\.).*→\\s*tatto$",
+    "^(?=.*Il\\s*lupo\\s*fiuta\\s*la\\s*pista\\s*del\\s*cervo\\.).*→\\s*olfatto$"
+   ]
+  },
+  "it2-sci-animali|G2-857": {
+   "A": [
+    "^(?=.*Il\\s*becco\\s*del\\s*picchio\\s*è\\s*forte\\s*e\\s*appuntito\\.).*→\\s*scava\\s*nel\\s*legno$",
+    "^(?=.*Il\\s*becco\\s*del\\s*colibrì\\s*è\\s*lungo\\s*e\\s*sottile\\s*come\\s*un\\s*ago\\.).*→\\s*beve\\s*il\\s*nettare$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*becco\\s*del\\s*fenicottero\\s*ha\\s*bordi\\s*fatti\\s*come\\s*un\\s*pettine\\.).*→\\s*filtra\\s*l’acqua$",
+    "^(?=.*Il\\s*becco\\s*dell’aquila\\s*è\\s*forte\\s*e\\s*fatto\\s*a\\s*uncino\\.).*→\\s*strappa\\s*la\\s*carne$"
+   ]
+  },
+  "it2-sci-animali|G2-066": {
+   "A": [
+    "^(?=.*Dove\\s*cerchi\\s*i\\s*porcellini\\s*di\\s*terra\\?).*→\\s*sotto\\s*una\\s*pietra\\s*umida$",
+    "^(?=.*Che\\s*cosa\\s*preferiscono\\?)(?=.*Dopo\\s*un’ora\\.\\s*Sulla\\s*carta\\s*asciutta:\\s*3\\s*porcellini\\.\\s*Sulla\\s*carta\\s*umida:\\s*9\\s*porcellini\\.).*→\\s*l’umido$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*si\\s*nascondono\\s*i\\s*porcellini\\s*di\\s*terra\\?).*→\\s*sotto\\s*le\\s*foglie\\s*umide$",
+    "^(?=.*Che\\s*cosa\\s*preferiscono\\?)(?=.*Dopo\\s*un’ora\\.\\s*Alla\\s*luce:\\s*2\\s*porcellini\\.\\s*Al\\s*buio:\\s*10\\s*porcellini\\.).*→\\s*il\\s*buio$"
+   ]
+  },
+  "it2-sci-animali|G2-698": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*manca\\?)(?=.*erba\\s*→\\s*lepre\\s*→\\s*…).*→\\s*volpe$",
+    "^(?=.*Da\\s*che\\s*cosa\\s*comincia\\s*la\\s*catena\\s*con\\s*coniglio,\\s*trifoglio\\s*e\\s*volpe\\?).*→\\s*dal\\s*trifoglio$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*manca\\?)(?=.*grano\\s*→\\s*topo\\s*→\\s*…).*→\\s*gufo$",
+    "^(?=.*Da\\s*che\\s*cosa\\s*comincia\\s*la\\s*catena\\s*con\\s*merlo,\\s*bruco\\s*e\\s*foglia\\?).*→\\s*dalla\\s*foglia$"
+   ]
+  },
+  "it2-sci-estate|G2-612": {
+   "A": [
+    "^(?=.*Oggi\\s*ci\\s*saranno\\s*33\\s*gradi\\.\\s*Quando\\s*vai\\s*al\\s*parco\\?).*→\\s*alle\\s*nove\\s*di\\s*mattina$",
+    "^(?=.*Giochi\\s*al\\s*sole\\s*e\\s*ti\\s*gira\\s*la\\s*testa\\.\\s*Che\\s*cosa\\s*fai\\s*per\\s*prima\\s*cosa\\?).*→\\s*Vado\\s*all’ombra\\s*e\\s*lo\\s*dico\\.$"
+   ],
+   "B": [
+    "^(?=.*Oggi\\s*ci\\s*saranno\\s*34\\s*gradi\\.\\s*Quando\\s*giochi\\s*a\\s*pallone\\?).*→\\s*alle\\s*sette\\s*di\\s*sera$",
+    "^(?=.*Sei\\s*al\\s*sole\\s*e\\s*hai\\s*mal\\s*di\\s*testa\\.\\s*Che\\s*cosa\\s*fai\\s*per\\s*prima\\s*cosa\\?).*→\\s*Vado\\s*all’ombra\\s*e\\s*lo\\s*dico\\.$"
+   ]
+  },
+  "it2-sci-estate|G2-118": {
+   "A": [
+    "^(?=.*La\\s*bandiera\\s*è\\s*rossa,\\s*ma\\s*il\\s*mare\\s*sembra\\s*calmo\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Resto\\s*sulla\\s*spiaggia\\.$",
+    "^(?=.*Una\\s*ragazza\\s*grida\\s*aiuto\\s*dal\\s*lago\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Chiamo\\s*subito\\s*un\\s*adulto\\.$"
+   ],
+   "B": [
+    "^(?=.*La\\s*bandiera\\s*è\\s*rossa\\s*e\\s*fa\\s*molto\\s*caldo\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Resto\\s*sulla\\s*spiaggia\\.$",
+    "^(?=.*Un\\s*ragazzo\\s*va\\s*sott’acqua\\s*in\\s*piscina\\s*e\\s*non\\s*nuota\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Chiamo\\s*subito\\s*il\\s*bagnino\\.$"
+   ]
+  },
+  "it2-sci-estate|G2-802": {
+   "A": [
+    "^(?=.*Chi\\s*toglie\\s*la\\s*zecca\\?).*→\\s*un\\s*adulto\\s*con\\s*le\\s*pinzette$",
+    "^(?=.*Dopo\\s*la\\s*gita\\s*controlli\\s*la\\s*pelle\\.\\s*Dove\\s*guardi\\s*bene\\?).*→\\s*dietro\\s*le\\s*ginocchia$"
+   ],
+   "B": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*si\\s*toglie\\s*la\\s*zecca\\?).*→\\s*con\\s*le\\s*pinzette\\s*sottili$",
+    "^(?=.*Torni\\s*dal\\s*prato\\s*con\\s*l’erba\\s*alta\\.\\s*Dove\\s*guardi\\s*bene\\?).*→\\s*dietro\\s*le\\s*orecchie$"
+   ]
+  },
+  "it2-sci-estate|G2-611": {
+   "A": [
+    "^(?=.*Nella\\s*sabbia\\s*c’è\\s*un\\s*pezzo\\s*di\\s*vetro\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Lo\\s*mostro\\s*a\\s*un\\s*adulto\\s*senza\\s*toccarlo\\.$",
+    "^(?=.*Vuoi\\s*salire\\s*sul\\s*muretto\\.\\s*Che\\s*cosa\\s*ti\\s*chiedi\\s*prima\\?).*→\\s*Che\\s*cosa\\s*può\\s*succedere\\?$"
+   ],
+   "B": [
+    "^(?=.*Sotto\\s*la\\s*panchina\\s*ci\\s*sono\\s*delle\\s*pastiglie\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Le\\s*mostro\\s*a\\s*un\\s*adulto\\s*senza\\s*toccarle\\.$",
+    "^(?=.*Vuoi\\s*scendere\\s*in\\s*bici\\s*dalla\\s*collina\\.\\s*Che\\s*cosa\\s*ti\\s*chiedi\\s*prima\\?).*→\\s*Che\\s*cosa\\s*può\\s*succedere\\?$"
+   ]
+  },
+  "it2-soc-classe|G2-614": {
+   "A": [
+    "^(?=.*Tutti\\s*possono\\s*leggere\\s*in\\s*pace\\.\\s*A\\s*che\\s*cosa\\s*mi\\s*impegno\\?).*→\\s*Parlo\\s*piano\\s*vicino\\s*a\\s*chi\\s*legge\\.$",
+    "^(?=.*La\\s*regola\\s*è\\s*«Non\\s*correre!»\\s*Quale\\s*frase\\s*dice\\s*che\\s*cosa\\s*fare\\?).*→\\s*Camminiamo\\s*piano\\.$"
+   ],
+   "B": [
+    "^(?=.*Tutti\\s*possono\\s*usare\\s*i\\s*libri\\s*della\\s*classe\\.\\s*A\\s*che\\s*cosa\\s*mi\\s*impegno\\?).*→\\s*Rimetto\\s*il\\s*libro\\s*a\\s*posto\\.$",
+    "^(?=.*La\\s*regola\\s*è\\s*«Non\\s*interrompere!»\\s*Quale\\s*frase\\s*dice\\s*che\\s*cosa\\s*fare\\?).*→\\s*Alziamo\\s*la\\s*mano\\s*per\\s*parlare\\.$"
+   ]
+  },
+  "it2-soc-classe|G2-747": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*farà\\s*la\\s*classe\\?)(?=.*Mercatino:\\s*6\\s*voti\\.\\s*Recita:\\s*11\\s*voti\\.\\s*Mostra:\\s*4\\s*voti\\.).*→\\s*la\\s*recita$",
+    "^(?=.*Quanti\\s*bambini\\s*hanno\\s*votato\\?)(?=.*Mercatino:\\s*4\\s*voti\\.\\s*Recita:\\s*9\\s*voti\\.).*→\\s*13$"
+   ],
+   "B": [
+    "^(?=.*A\\s*che\\s*cosa\\s*giocherà\\s*la\\s*classe\\?)(?=.*Nascondino:\\s*5\\s*voti\\.\\s*Bandiera:\\s*3\\s*voti\\.\\s*Campana:\\s*12\\s*voti\\.).*→\\s*a\\s*campana$",
+    "^(?=.*Quanti\\s*bambini\\s*hanno\\s*votato\\?)(?=.*Nascondino:\\s*8\\s*voti\\.\\s*Campana:\\s*6\\s*voti\\.).*→\\s*14$"
+   ]
+  },
+  "it2-soc-carte|G2-833": {
+   "A": [
+    "^(?=.*La\\s*signora\\s*Pia\\s*usa\\s*la\\s*carrozzina\\.\\s*Quale\\s*strada\\s*va\\s*bene\\?).*→\\s*quella\\s*con\\s*la\\s*rampa$",
+    "^(?=.*A\\s*che\\s*cosa\\s*serve\\s*la\\s*legenda\\?).*→\\s*a\\s*capire\\s*i\\s*simboli$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*papà\\s*di\\s*Leo\\s*spinge\\s*il\\s*passeggino\\.\\s*Quale\\s*strada\\s*va\\s*bene\\?).*→\\s*quella\\s*con\\s*la\\s*rampa$",
+    "^(?=.*Sulla\\s*mappa\\s*c’è\\s*un\\s*simbolo\\s*che\\s*non\\s*conosci\\.\\s*Dove\\s*guardi\\?).*→\\s*nella\\s*legenda$"
+   ]
+  },
+  "it2-soc-carte|G2-369": {
+   "A": [
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*a\\s*destra\\?).*→\\s*est$",
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*a\\s*sinistra\\?).*→\\s*sud$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*a\\s*sinistra\\?).*→\\s*ovest$",
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*a\\s*destra\\?).*→\\s*sud$"
+   ]
+  },
+  "it2-soc-carte|G2-753": {
+   "A": [
+    "^(?=.*Il\\s*lago\\.).*→\\s*fisico$",
+    "^(?=.*Il\\s*mulino\\.).*→\\s*antropico$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*faro\\.).*→\\s*antropico$",
+    "^(?=.*La\\s*collina\\.).*→\\s*fisico$"
+   ]
+  },
+  "it2-soc-carte|G2-096": {
+   "A": [
+    "^(?=.*L’acqua\\s*esce\\s*dalla\\s*roccia\\s*e\\s*comincia\\s*il\\s*viaggio\\.).*→\\s*la\\s*sorgente$",
+    "^(?=.*Un\\s*torrente\\s*porta\\s*la\\s*sua\\s*acqua\\s*in\\s*un\\s*fiume\\s*più\\s*grande\\.).*→\\s*l’affluente$"
+   ],
+   "B": [
+    "^(?=.*L’acqua\\s*arriva\\s*nel\\s*mare\\s*e\\s*il\\s*viaggio\\s*finisce\\.).*→\\s*la\\s*foce$",
+    "^(?=.*Il\\s*fiume\\s*fa\\s*una\\s*grande\\s*curva\\s*nella\\s*pianura\\.).*→\\s*l’ansa$"
+   ]
+  },
+  "it2-soc-carte|G2-618": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*non\\s*c’è\\s*più\\?)(?=.*Una\\s*volta:\\s*un\\s*mulino\\.\\s*Poi:\\s*il\\s*mulino\\s*e\\s*una\\s*scuola\\.\\s*Oggi:\\s*la\\s*scuola\\s*e\\s*un\\s*parco\\.).*→\\s*il\\s*mulino$",
+    "^(?=.*Che\\s*cosa\\s*è\\s*arrivato\\s*per\\s*ultimo\\?)(?=.*Una\\s*volta:\\s*un\\s*mulino\\.\\s*Poi:\\s*il\\s*mulino\\s*e\\s*una\\s*scuola\\.\\s*Oggi:\\s*la\\s*scuola\\s*e\\s*un\\s*parco\\.).*→\\s*il\\s*parco$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*non\\s*c’è\\s*più\\?)(?=.*Una\\s*volta:\\s*una\\s*stalla\\.\\s*Poi:\\s*la\\s*stalla\\s*e\\s*un\\s*cinema\\.\\s*Oggi:\\s*il\\s*cinema\\s*e\\s*una\\s*piscina\\.).*→\\s*la\\s*stalla$",
+    "^(?=.*Che\\s*cosa\\s*è\\s*arrivato\\s*per\\s*ultimo\\?)(?=.*Una\\s*volta:\\s*una\\s*stalla\\.\\s*Poi:\\s*la\\s*stalla\\s*e\\s*un\\s*cinema\\.\\s*Oggi:\\s*il\\s*cinema\\s*e\\s*una\\s*piscina\\.).*→\\s*la\\s*piscina$"
+   ]
+  },
+  "it2-soc-tempo|G2-911": {
+   "A": [
+    "^(?=.*L’anno\\s*prossimo\\s*saremo\\s*in\\s*terza\\.).*→\\s*futuro$",
+    "^(?=.*L’estate\\s*scorsa\\s*siamo\\s*andati\\s*al\\s*lago\\.).*→\\s*passato$"
+   ],
+   "B": [
+    "^(?=.*L’inverno\\s*scorso\\s*è\\s*caduta\\s*la\\s*neve\\.).*→\\s*passato$",
+    "^(?=.*Fra\\s*due\\s*giorni\\s*partiremo\\s*in\\s*treno\\.).*→\\s*futuro$"
+   ]
+  },
+  "it2-soc-tempo|G2-912": {
+   "A": [
+    "^(?=.*Chi\\s*nasce\\s*per\\s*ultimo\\?).*→\\s*Eva$",
+    "^(?=.*Quanti\\s*anni\\s*passano\\s*fra\\s*Ada\\s*e\\s*Ugo\\?).*→\\s*50$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*nasce\\s*per\\s*primo\\?).*→\\s*Rino$",
+    "^(?=.*Quanti\\s*anni\\s*passano\\s*fra\\s*Lia\\s*e\\s*Tom\\?).*→\\s*40$"
+   ]
+  },
+  "it2-soc-tempo|G2-624": {
+   "A": [
+    "^(?=.*La\\s*partita\\s*è\\s*finita\\s*alle\\s*quattro\\.).*→\\s*un\\s*fatto$",
+    "^(?=.*Il\\s*gelato\\s*alla\\s*menta\\s*è\\s*il\\s*più\\s*buono\\.).*→\\s*un’opinione$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*rosso\\s*è\\s*il\\s*colore\\s*più\\s*bello\\.).*→\\s*un’opinione$",
+    "^(?=.*Il\\s*treno\\s*è\\s*partito\\s*alle\\s*nove\\.).*→\\s*un\\s*fatto$"
+   ]
+  },
+  "it2-soc-tempo|G2-092": {
+   "A": [
+    "^(?=.*Quale\\s*oggetto\\s*è\\s*il\\s*più\\s*antico\\?)(?=.*In\\s*alto:\\s*una\\s*biro\\.\\s*In\\s*mezzo:\\s*una\\s*lanterna\\.\\s*In\\s*fondo:\\s*una\\s*lancia\\.).*→\\s*la\\s*lancia$",
+    "^(?=.*Quale\\s*oggetto\\s*è\\s*arrivato\\s*per\\s*ultimo\\?)(?=.*In\\s*alto:\\s*una\\s*biro\\.\\s*In\\s*mezzo:\\s*una\\s*lanterna\\.\\s*In\\s*fondo:\\s*una\\s*lancia\\.).*→\\s*la\\s*biro$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*oggetto\\s*è\\s*il\\s*più\\s*antico\\?)(?=.*In\\s*alto:\\s*un\\s*bottone\\.\\s*In\\s*mezzo:\\s*una\\s*chiave\\.\\s*In\\s*fondo:\\s*un\\s*vaso\\.).*→\\s*il\\s*vaso$",
+    "^(?=.*Quale\\s*oggetto\\s*è\\s*arrivato\\s*per\\s*ultimo\\?)(?=.*In\\s*alto:\\s*un\\s*bottone\\.\\s*In\\s*mezzo:\\s*una\\s*chiave\\.\\s*In\\s*fondo:\\s*un\\s*vaso\\.).*→\\s*il\\s*bottone$"
+   ]
+  },
+  "it2-soc-una-volta|G2-830": {
+   "A": [
+    "^(?=.*Il\\s*nonno\\s*cercava\\s*la\\s*strada\\s*sulla\\s*carta\\.\\s*Oggi\\s*molti\\s*che\\s*cosa\\s*usano\\?).*→\\s*il\\s*navigatore$",
+    "^(?=.*Quale\\s*oggetto\\s*è\\s*rimasto\\s*quasi\\s*uguale\\?).*→\\s*la\\s*forchetta$"
+   ],
+   "B": [
+    "^(?=.*La\\s*nonna\\s*ascoltava\\s*i\\s*dischi\\.\\s*Oggi\\s*molti\\s*dove\\s*ascoltano\\s*la\\s*musica\\?).*→\\s*sul\\s*telefono$",
+    "^(?=.*Quale\\s*oggetto\\s*non\\s*è\\s*cambiato\\s*quasi\\s*per\\s*niente\\?).*→\\s*il\\s*pettine$"
+   ]
+  },
+  "it2-soc-una-volta|G2-139": {
+   "A": [
+    "^(?=.*Il\\s*ferro\\s*da\\s*stiro\\s*elettrico\\.).*→\\s*c’era\\s*già$",
+    "^(?=.*Il\\s*forno\\s*a\\s*microonde\\.).*→\\s*non\\s*ancora$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*computer\\s*portatile\\.).*→\\s*non\\s*ancora$",
+    "^(?=.*Il\\s*giradischi\\.).*→\\s*c’era\\s*già$"
+   ]
+  },
+  "it2-soc-una-volta|G2-033": {
+   "A": [
+    "^(?=.*Cento\\s*anni\\s*fa,\\s*in\\s*inverno,\\s*con\\s*che\\s*cosa\\s*si\\s*scaldava\\s*l’aula\\?).*→\\s*con\\s*la\\s*stufa$",
+    "^(?=.*Nel\\s*1880\\s*molti\\s*bambini\\s*non\\s*andavano\\s*a\\s*scuola\\.\\s*Perché\\?).*→\\s*Lavoravano\\s*nei\\s*campi\\.$"
+   ],
+   "B": [
+    "^(?=.*Cento\\s*anni\\s*fa\\s*che\\s*luce\\s*c’era\\s*la\\s*sera\\s*in\\s*molte\\s*case\\s*di\\s*campagna\\?).*→\\s*il\\s*lume\\s*a\\s*petrolio$",
+    "^(?=.*Nel\\s*1880\\s*molti\\s*bambini\\s*di\\s*campagna\\s*perdevano\\s*la\\s*scuola\\s*in\\s*inverno\\.\\s*Perché\\?).*→\\s*La\\s*scuola\\s*era\\s*lontana\\.$"
+   ]
+  },
+  "it2-soc-una-volta|G2-901": {
+   "A": [
+    "^(?=.*A\\s*che\\s*cosa\\s*serviva\\s*il\\s*faro\\s*sulla\\s*costa\\?).*→\\s*a\\s*guidare\\s*le\\s*navi$",
+    "^(?=.*Un\\s*vecchio\\s*edificio\\s*ha\\s*una\\s*grande\\s*ruota\\s*nell’acqua\\.\\s*Che\\s*cos’era\\?).*→\\s*un\\s*mulino$"
+   ],
+   "B": [
+    "^(?=.*A\\s*che\\s*cosa\\s*serviva\\s*la\\s*torre\\s*di\\s*guardia\\?).*→\\s*a\\s*vedere\\s*chi\\s*arrivava$",
+    "^(?=.*Nella\\s*campagna\\s*ci\\s*sono\\s*tanti\\s*archi\\s*alti\\s*in\\s*fila\\.\\s*Che\\s*cos’era\\?).*→\\s*un\\s*acquedotto$"
+   ]
+  },
+  "it2-soc-una-volta|G2-754": {
+   "A": [
+    "^(?=.*Do\\s*tre\\s*uova\\s*e\\s*ricevo\\s*un\\s*sacchetto\\s*di\\s*sale\\.\\s*Che\\s*cos’è\\?).*→\\s*un\\s*baratto$",
+    "^(?=.*Che\\s*cosa\\s*è\\s*arrivato\\s*per\\s*ultimo\\?).*→\\s*la\\s*carta\\s*di\\s*credito$"
+   ],
+   "B": [
+    "^(?=.*Do\\s*un\\s*cesto\\s*di\\s*mele\\s*e\\s*ricevo\\s*un\\s*formaggio\\.\\s*Che\\s*cos’è\\?).*→\\s*un\\s*baratto$",
+    "^(?=.*Che\\s*cosa\\s*c’era\\s*prima\\s*delle\\s*monete\\?).*→\\s*il\\s*baratto$"
+   ]
+  },
+  "it2-soc-sicurezza|G2-361": {
+   "A": [
+    "^(?=.*Attenzione,\\s*tra\\s*poco\\s*la\\s*strada\\s*gira\\.).*→\\s*curva\\s*pericolosa$",
+    "^(?=.*Di\\s*qui\\s*nessun\\s*veicolo\\s*può\\s*entrare\\.).*→\\s*senso\\s*vietato$"
+   ],
+   "B": [
+    "^(?=.*Attenzione,\\s*qui\\s*possono\\s*esserci\\s*bambini\\.).*→\\s*attenzione,\\s*bambini$",
+    "^(?=.*Le\\s*auto\\s*si\\s*fermano\\s*sempre,\\s*poi\\s*guardano\\.).*→\\s*STOP$"
+   ]
+  },
+  "it2-soc-sicurezza|G2-680": {
+   "A": [
+    "^(?=.*Scendi\\s*dallo\\s*scuolabus\\s*e\\s*devi\\s*attraversare\\.\\s*Che\\s*cosa\\s*fai\\s*prima\\?).*→\\s*Aspetto\\s*che\\s*vada\\s*via\\.$",
+    "^(?=.*Nora\\s*è\\s*alta\\s*1\\s*metro\\s*e\\s*28\\.\\s*In\\s*auto\\s*che\\s*cosa\\s*le\\s*serve\\?).*→\\s*il\\s*seggiolino\\s*o\\s*il\\s*rialzo$"
+   ],
+   "B": [
+    "^(?=.*Scendi\\s*dall’autobus\\s*e\\s*la\\s*scuola\\s*è\\s*dall’altra\\s*parte\\.\\s*Che\\s*cosa\\s*fai\\s*prima\\?).*→\\s*Aspetto\\s*che\\s*riparta\\.$",
+    "^(?=.*Ivo\\s*è\\s*alto\\s*1\\s*metro\\s*e\\s*31\\.\\s*In\\s*auto\\s*che\\s*cosa\\s*gli\\s*serve\\?).*→\\s*il\\s*seggiolino\\s*o\\s*il\\s*rialzo$"
+   ]
+  },
+  "it2-soc-sicurezza|G2-117": {
+   "A": [
+    "^(?=.*In\\s*bici\\s*vuoi\\s*girare\\s*a\\s*destra\\.\\s*Che\\s*cosa\\s*fai\\s*prima\\?).*→\\s*Tendo\\s*il\\s*braccio\\s*destro\\.$",
+    "^(?=.*Sta\\s*diventando\\s*buio\\.\\s*Che\\s*cosa\\s*serve\\s*sulla\\s*bici\\?).*→\\s*le\\s*luci$"
+   ],
+   "B": [
+    "^(?=.*In\\s*bici\\s*vuoi\\s*girare\\s*a\\s*sinistra\\.\\s*Che\\s*cosa\\s*fai\\s*prima\\?).*→\\s*Tendo\\s*il\\s*braccio\\s*sinistro\\.$",
+    "^(?=.*Un\\s*signore\\s*cammina\\s*davanti\\s*alla\\s*tua\\s*bici\\.\\s*Che\\s*cosa\\s*usi\\s*per\\s*avvisare\\?).*→\\s*il\\s*campanello$"
+   ]
+  },
+  "it2-soc-sicurezza|G2-685": {
+   "A": [
+    "^(?=.*Suona\\s*l’allarme\\.\\s*Il\\s*tuo\\s*quaderno\\s*nuovo\\s*è\\s*sul\\s*banco\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Lo\\s*lascio\\s*lì\\.$",
+    "^(?=.*Di\\s*che\\s*colore\\s*sono\\s*i\\s*cartelli\\s*delle\\s*uscite\\?).*→\\s*verdi$"
+   ],
+   "B": [
+    "^(?=.*Suona\\s*l’allarme\\.\\s*Il\\s*tuo\\s*zaino\\s*è\\s*sotto\\s*il\\s*banco\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Lo\\s*lascio\\s*lì\\.$",
+    "^(?=.*Di\\s*che\\s*colore\\s*sono\\s*i\\s*cartelli\\s*degli\\s*estintori\\?).*→\\s*rossi$"
+   ]
+  },
+  "it2-soc-sicurezza|G2-619": {
+   "A": [
+    "^(?=.*Sei\\s*in\\s*biblioteca\\s*e\\s*la\\s*terra\\s*trema\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Mi\\s*metto\\s*sotto\\s*il\\s*tavolo\\.$",
+    "^(?=.*La\\s*scossa\\s*è\\s*finita\\.\\s*Come\\s*esce\\s*la\\s*classe\\?).*→\\s*dalle\\s*scale,\\s*piano$"
+   ],
+   "B": [
+    "^(?=.*Sei\\s*in\\s*mensa\\s*e\\s*la\\s*terra\\s*trema\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Mi\\s*metto\\s*sotto\\s*il\\s*tavolo\\.$",
+    "^(?=.*La\\s*scossa\\s*è\\s*finita\\.\\s*Da\\s*dove\\s*scende\\s*la\\s*classe\\?).*→\\s*dalle\\s*scale,\\s*piano$"
+   ]
+  },
+  "it2-soc-italia|G2-089": {
+   "A": [
+    "^(?=.*Lavora\\s*in\\s*una\\s*stanza\\s*di\\s*casa,\\s*perché\\s*leggi\\s*ingiuste\\s*chiudono\\s*l’università\\s*agli\\s*ebrei\\.).*→\\s*Levi-Montalcini$",
+    "^(?=.*Crede\\s*di\\s*arrivare\\s*in\\s*Asia\\.).*→\\s*Colombo$"
+   ],
+   "B": [
+    "^(?=.*Attraversa\\s*l’oceano\\s*con\\s*tre\\s*navi\\.).*→\\s*Colombo$",
+    "^(?=.*Scopre\\s*come\\s*crescono\\s*i\\s*nervi\\.).*→\\s*Levi-Montalcini$"
+   ]
+  },
+  "it2-soc-italia|G2-288": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*ricordiamo\\s*il\\s*17\\s*marzo\\?).*→\\s*l’unità\\s*d’Italia$",
+    "^(?=.*Qual\\s*è\\s*la\\s*prima\\s*capitale\\s*del\\s*Regno\\s*d’Italia\\?).*→\\s*Torino$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*nasce\\s*il\\s*17\\s*marzo\\s*1861\\?).*→\\s*il\\s*Regno\\s*d’Italia$",
+    "^(?=.*Qual\\s*è\\s*la\\s*capitale\\s*dal\\s*1871\\s*fino\\s*a\\s*oggi\\?).*→\\s*Roma$"
+   ]
+  },
+  "it2-soc-italia|G2-301": {
+   "A": [
+    "^(?=.*Chi\\s*scrive\\s*le\\s*parole\\s*dell’inno\\?).*→\\s*Goffredo\\s*Mameli$",
+    "^(?=.*«L’Italia\\s*s’è\\s*desta\\.»\\s*Che\\s*cosa\\s*vuol\\s*dire\\?).*→\\s*si\\s*è\\s*svegliata$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*scrive\\s*la\\s*musica\\s*dell’inno\\?).*→\\s*Michele\\s*Novaro$",
+    "^(?=.*«Le\\s*porga\\s*la\\s*chioma\\.»\\s*Che\\s*cos’è\\s*la\\s*chioma\\?).*→\\s*i\\s*capelli$"
+   ]
+  },
+  "it2-soc-italia|G2-419": {
+   "A": [
+    "^(?=.*Tina\\s*Anselmi\\s*aiuta\\s*chi\\s*combatte\\s*per\\s*la\\s*libertà\\.\\s*Con\\s*che\\s*cosa\\s*viaggia\\?).*→\\s*con\\s*la\\s*bicicletta$",
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*nel\\s*1976\\?).*→\\s*ministra$"
+   ],
+   "B": [
+    "^(?=.*Tina\\s*Anselmi\\s*aiuta\\s*chi\\s*combatte\\s*per\\s*la\\s*libertà\\.\\s*Che\\s*cosa\\s*porta\\?).*→\\s*messaggi\\s*nascosti$",
+    "^(?=.*Che\\s*lavoro\\s*fa\\s*quando\\s*la\\s*guerra\\s*finisce\\?).*→\\s*la\\s*maestra$"
+   ]
+  },
+  "it2-soc-italia|G2-083": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*ricorda\\s*la\\s*ruota\\s*dell’emblema\\?).*→\\s*il\\s*lavoro$",
+    "^(?=.*Quale\\s*ramo\\s*ricorda\\s*la\\s*pace\\?).*→\\s*l’ulivo$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*vuol\\s*dire\\s*la\\s*stella\\s*dell’emblema\\?).*→\\s*l’Italia$",
+    "^(?=.*Quale\\s*ramo\\s*ricorda\\s*la\\s*forza\\?).*→\\s*la\\s*quercia$"
+   ]
+  },
+  "it2-soc-lavoro|G2-822": {
+   "A": [
+    "^(?=.*L’ospedale\\s*ha\\s*bisogno\\s*di\\s*altri\\s*letti\\.).*→\\s*la\\s*Regione$",
+    "^(?=.*L’altalena\\s*del\\s*parco\\s*è\\s*rotta\\.).*→\\s*il\\s*Comune$"
+   ],
+   "B": [
+    "^(?=.*In\\s*piazza\\s*manca\\s*una\\s*panchina\\.).*→\\s*il\\s*Comune$",
+    "^(?=.*Il\\s*treno\\s*di\\s*ogni\\s*giorno\\s*ha\\s*bisogno\\s*di\\s*altre\\s*carrozze\\.).*→\\s*la\\s*Regione$"
+   ]
+  },
+  "it2-soc-lavoro|G2-615": {
+   "A": [
+    "^(?=.*Il\\s*giovedì\\s*la\\s*nostra\\s*classe\\s*legge\\s*in\\s*silenzio\\.).*→\\s*una\\s*regola$",
+    "^(?=.*Tutti\\s*i\\s*bambini\\s*in\\s*Italia\\s*devono\\s*andare\\s*a\\s*scuola\\.).*→\\s*una\\s*legge$"
+   ],
+   "B": [
+    "^(?=.*In\\s*Italia\\s*chi\\s*guida\\s*si\\s*ferma\\s*con\\s*il\\s*rosso\\.).*→\\s*una\\s*legge$",
+    "^(?=.*Nella\\s*nostra\\s*squadra\\s*si\\s*arriva\\s*dieci\\s*minuti\\s*prima\\.).*→\\s*una\\s*regola$"
+   ]
+  },
+  "it2-soc-lavoro|G2-835": {
+   "A": [
+    "^(?=.*La\\s*visita\\s*dal\\s*dentista\\.).*→\\s*un\\s*servizio$",
+    "^(?=.*Un\\s*paio\\s*di\\s*scarpe\\.).*→\\s*un\\s*bene$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*quaderno\\s*a\\s*righe\\.).*→\\s*un\\s*bene$",
+    "^(?=.*La\\s*riparazione\\s*della\\s*bici\\.).*→\\s*un\\s*servizio$"
+   ]
+  },
+  "it2-soc-lavoro|G2-677": {
+   "A": [
+    "^(?=.*«Contiene\\s*latte\\s*e\\s*nocciole»\\.).*→\\s*una\\s*notizia$",
+    "^(?=.*«Con\\s*questo\\s*succo\\s*vinci\\s*tutte\\s*le\\s*gare!»\\.).*→\\s*un\\s*trucco$"
+   ],
+   "B": [
+    "^(?=.*«Con\\s*queste\\s*scarpe\\s*corri\\s*come\\s*il\\s*vento!»\\.).*→\\s*un\\s*trucco$",
+    "^(?=.*«La\\s*scatola\\s*pesa\\s*200\\s*grammi»\\.).*→\\s*una\\s*notizia$"
+   ]
+  },
+  "it2-soc-costituzione|G2-748": {
+   "A": [
+    "^(?=.*Leo\\s*usa\\s*la\\s*carrozzina\\.\\s*I\\s*libri\\s*più\\s*belli\\s*sono\\s*troppo\\s*in\\s*alto\\.).*→\\s*Mettiamo\\s*i\\s*libri\\s*più\\s*in\\s*basso\\.$",
+    "^(?=.*Nora\\s*sente\\s*poco\\.\\s*La\\s*classe\\s*parla\\s*del\\s*gioco\\.).*→\\s*La\\s*guardiamo\\s*mentre\\s*parliamo\\.$"
+   ],
+   "B": [
+    "^(?=.*Ada\\s*vede\\s*poco\\.\\s*Le\\s*regole\\s*del\\s*gioco\\s*sono\\s*scritte\\s*piccole\\.).*→\\s*Scriviamo\\s*le\\s*regole\\s*più\\s*grandi\\.$",
+    "^(?=.*Ivo\\s*sa\\s*ancora\\s*poco\\s*italiano\\.\\s*La\\s*classe\\s*spiega\\s*un\\s*gioco\\.).*→\\s*Spieghiamo\\s*anche\\s*con\\s*i\\s*gesti\\.$"
+   ]
+  },
+  "it2-soc-costituzione|G2-816": {
+   "A": [
+    "^(?=.*Un\\s*gioco\\s*sul\\s*tablet\\s*chiede\\s*il\\s*tuo\\s*indirizzo\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Chiamo\\s*un\\s*adulto\\.$",
+    "^(?=.*Che\\s*cosa\\s*non\\s*scrivi\\s*in\\s*rete\\?).*→\\s*il\\s*mio\\s*numero\\s*di\\s*telefono$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*giocatore\\s*che\\s*non\\s*conosci\\s*chiede\\s*una\\s*tua\\s*foto\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Chiamo\\s*un\\s*adulto\\.$",
+    "^(?=.*Che\\s*cosa\\s*tieni\\s*per\\s*te\\s*quando\\s*sei\\s*in\\s*rete\\?).*→\\s*il\\s*nome\\s*della\\s*mia\\s*via$"
+   ]
+  },
+  "it2-soc-costituzione|G2-421": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*festeggiamo\\s*il\\s*2\\s*giugno\\?).*→\\s*la\\s*nascita\\s*della\\s*Repubblica$",
+    "^(?=.*Chi\\s*rappresenta\\s*tutta\\s*la\\s*Repubblica\\s*italiana\\?).*→\\s*il\\s*presidente$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*vince\\s*con\\s*il\\s*voto\\s*del\\s*2\\s*giugno\\s*1946\\?).*→\\s*la\\s*repubblica$",
+    "^(?=.*Chi\\s*è\\s*il\\s*capo\\s*in\\s*una\\s*monarchia\\?).*→\\s*il\\s*re$"
+   ]
+  },
+  "year-2-science-beginning|G1-630": {
+   "A": [
+    "^(?=.*Attraverso\\s*che\\s*cosa\\s*si\\s*vede\\s*il\\s*cortile\\?).*→\\s*il\\s*vetro\\s*pulito$",
+    "^(?=.*Metti\\s*la\\s*mano\\s*davanti\\s*alla\\s*torcia\\s*accesa\\.\\s*Che\\s*cosa\\s*vedi\\s*sul\\s*muro\\?).*→\\s*l’ombra\\s*della\\s*mano$"
+   ],
+   "B": [
+    "^(?=.*Attraverso\\s*che\\s*cosa\\s*si\\s*vedono\\s*i\\s*pesci\\?).*→\\s*l’acqua\\s*limpida$",
+    "^(?=.*Metti\\s*un\\s*libro\\s*davanti\\s*alla\\s*torcia\\s*accesa\\.\\s*Che\\s*cosa\\s*vedi\\s*sul\\s*muro\\?).*→\\s*l’ombra\\s*del\\s*libro$"
+   ]
+  },
+  "year-2-science-beginning|G1-072": {
+   "A": [
+    "^(?=.*Chi\\s*ha\\s*bisogno\\s*di\\s*mangiare\\?).*→\\s*il\\s*gatto$",
+    "^(?=.*Che\\s*cosa\\s*cresce\\s*e\\s*mette\\s*le\\s*foglie\\?).*→\\s*l’albero$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*ha\\s*bisogno\\s*di\\s*bere\\?).*→\\s*il\\s*cane$",
+    "^(?=.*Che\\s*cosa\\s*cresce\\s*e\\s*fa\\s*i\\s*fiori\\?).*→\\s*la\\s*pianta$"
+   ]
+  },
+  "year-2-science-beginning|G1-376": {
+   "A": [
+    "^(?=.*La\\s*carota\\.).*→\\s*la\\s*radice$",
+    "^(?=.*La\\s*mela\\.).*→\\s*il\\s*frutto$"
+   ],
+   "B": [
+    "^(?=.*La\\s*pera\\.).*→\\s*il\\s*frutto$",
+    "^(?=.*La\\s*rapa\\s*rossa\\.).*→\\s*la\\s*radice$"
+   ]
+  },
+  "year-2-science-beginning|G1-377": {
+   "A": [
+    "^(?=.*Da\\s*dove\\s*esce\\s*il\\s*pulcino\\?).*→\\s*da\\s*un\\s*uovo$",
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*il\\s*bruco\\?).*→\\s*la\\s*farfalla$"
+   ],
+   "B": [
+    "^(?=.*Da\\s*dove\\s*esce\\s*la\\s*tartaruga\\s*appena\\s*nata\\?).*→\\s*da\\s*un\\s*uovo$",
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*il\\s*girino\\?).*→\\s*la\\s*rana$"
+   ]
+  },
+  "year-2-science-middle|G2-023": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*mangiano\\s*i\\s*lombrichi\\?).*→\\s*le\\s*foglie\\s*morte$",
+    "^(?=.*Dopo\\s*un\\s*anno\\s*sotto\\s*terra\\s*che\\s*cosa\\s*è\\s*ancora\\s*intero\\?).*→\\s*la\\s*lattina$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*mangiano\\s*i\\s*funghi\\s*del\\s*bosco\\?).*→\\s*il\\s*legno\\s*morto$",
+    "^(?=.*Dopo\\s*un\\s*anno\\s*sotto\\s*terra\\s*che\\s*cosa\\s*trovi\\s*ancora\\s*intero\\?).*→\\s*la\\s*bottiglia\\s*di\\s*vetro$"
+   ]
+  },
+  "year-2-science-middle|G2-018": {
+   "A": [
+    "^(?=.*Dormi\\.\\s*Quale\\s*organo\\s*batte\\s*tutta\\s*la\\s*notte\\?).*→\\s*il\\s*cuore$",
+    "^(?=.*Quale\\s*organo\\s*mescola\\s*il\\s*cibo\\?).*→\\s*lo\\s*stomaco$"
+   ],
+   "B": [
+    "^(?=.*Senti\\s*«tum\\s*tum»\\s*nel\\s*petto\\.\\s*Che\\s*cos’è\\?).*→\\s*il\\s*cuore$",
+    "^(?=.*Impari\\s*una\\s*poesia\\.\\s*Quale\\s*organo\\s*la\\s*ricorda\\?).*→\\s*il\\s*cervello$"
+   ]
+  },
+  "year-2-science-middle|G2-803": {
+   "A": [
+    "^(?=.*Quale\\s*cibo\\s*dà\\s*vitamine\\s*e\\s*fibre\\?).*→\\s*il\\s*broccolo$",
+    "^(?=.*Quale\\s*cibo\\s*dà\\s*energia\\s*per\\s*correre\\?).*→\\s*il\\s*pane$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*di\\s*questi\\s*cibi\\s*dà\\s*vitamine\\s*e\\s*fibre\\?).*→\\s*l’arancia$",
+    "^(?=.*Quale\\s*di\\s*questi\\s*cibi\\s*dà\\s*energia\\s*per\\s*correre\\?).*→\\s*la\\s*pasta$"
+   ]
+  },
+  "year-2-science-middle|G2-744": {
+   "A": [
+    "^(?=.*Quando\\s*si\\s*asciuga\\s*prima\\s*il\\s*bucato\\?).*→\\s*con\\s*il\\s*sole\\s*e\\s*il\\s*vento$",
+    "^(?=.*La\\s*pentola\\s*bolle\\.\\s*Sotto\\s*il\\s*coperchio\\s*ci\\s*sono\\s*gocce\\.\\s*Da\\s*dove\\s*vengono\\?).*→\\s*dal\\s*vapore$"
+   ],
+   "B": [
+    "^(?=.*Quando\\s*si\\s*asciuga\\s*prima\\s*una\\s*strada\\s*bagnata\\?).*→\\s*con\\s*il\\s*sole\\s*e\\s*il\\s*vento$",
+    "^(?=.*La\\s*minestra\\s*calda\\s*è\\s*coperta\\.\\s*Sotto\\s*il\\s*coperchio\\s*ci\\s*sono\\s*gocce\\.\\s*Da\\s*dove\\s*vengono\\?).*→\\s*dal\\s*vapore$"
+   ]
+  },
+  "year-2-science-middle|G2-902": {
+   "A": [
+    "^(?=.*Quanti\\s*gradi\\s*segna\\s*il\\s*termometro\\?).*→\\s*16$",
+    "^(?=.*L’acqua\\s*nella\\s*ciotola\\s*è\\s*diventata\\s*ghiaccio\\.\\s*Quanti\\s*gradi\\s*ci\\s*sono\\s*fuori\\?).*→\\s*0\\s*°C$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*gradi\\s*segna\\s*il\\s*termometro\\?).*→\\s*18$",
+    "^(?=.*La\\s*pozzanghera\\s*è\\s*diventata\\s*una\\s*lastra\\.\\s*Quanti\\s*gradi\\s*ci\\s*sono\\s*fuori\\?).*→\\s*0\\s*°C$"
+   ]
+  },
+  "year-2-science-middle|G2-368": {
+   "A": [
+    "^(?=.*Da\\s*noi\\s*è\\s*notte\\.\\s*Dov’è\\s*il\\s*Sole\\?).*→\\s*dall’altra\\s*parte\\s*della\\s*Terra$",
+    "^(?=.*Quanta\\s*Terra\\s*illumina\\s*il\\s*Sole\\s*nello\\s*stesso\\s*momento\\?).*→\\s*metà$"
+   ],
+   "B": [
+    "^(?=.*La\\s*sera\\s*il\\s*Sole\\s*sparisce\\.\\s*Che\\s*cosa\\s*ha\\s*fatto\\s*la\\s*Terra\\?).*→\\s*ha\\s*girato\\s*su\\s*sé\\s*stessa$",
+    "^(?=.*A\\s*Roma\\s*è\\s*mezzogiorno\\.\\s*Quanta\\s*Terra\\s*è\\s*al\\s*buio\\?).*→\\s*metà$"
+   ]
+  },
+  "year-2-science-end|G2-584": {
+   "A": [
+    "^(?=.*Dietro\\s*il\\s*vetro\\s*dell’acquario\\s*vedi\\s*i\\s*pesci\\.).*→\\s*trasparente$",
+    "^(?=.*La\\s*mattonella\\s*non\\s*si\\s*piega\\.).*→\\s*rigida$"
+   ],
+   "B": [
+    "^(?=.*Nel\\s*sacchetto\\s*vedi\\s*le\\s*fragole\\s*gelate\\.).*→\\s*trasparente$",
+    "^(?=.*La\\s*pentola\\s*di\\s*ferro\\s*non\\s*si\\s*piega\\.).*→\\s*rigida$"
+   ]
+  },
+  "year-2-science-end|G2-746": {
+   "A": [
+    "^(?=.*I\\s*pacchi\\s*viaggiano\\s*sul\\s*carrello\\.).*→\\s*ruota$",
+    "^(?=.*Una\\s*sbarra\\s*solleva\\s*una\\s*pietra\\s*pesante\\.).*→\\s*leva$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*bastone\\s*solleva\\s*un\\s*tronco\\s*pesante\\.).*→\\s*leva$",
+    "^(?=.*Il\\s*monopattino\\s*corre\\s*in\\s*cortile\\.).*→\\s*ruota$"
+   ]
+  },
+  "year-2-science-end|G2-073": {
+   "A": [
+    "^(?=.*Il\\s*frullatore\\.).*→\\s*alla\\s*presa$",
+    "^(?=.*La\\s*macchinina\\s*telecomandata\\.).*→\\s*a\\s*pila$"
+   ],
+   "B": [
+    "^(?=.*La\\s*sveglia\\s*da\\s*viaggio\\.).*→\\s*a\\s*pila$",
+    "^(?=.*Il\\s*phon\\.).*→\\s*alla\\s*presa$"
+   ]
+  },
+  "year-2-science-end|G2-903": {
+   "A": [
+    "^(?=.*La\\s*pianta\\s*è\\s*pallida\\s*e\\s*molto\\s*lunga\\.).*→\\s*la\\s*luce$",
+    "^(?=.*La\\s*terra\\s*è\\s*dura\\s*e\\s*asciutta\\s*e\\s*le\\s*foglie\\s*pendono\\.).*→\\s*l’acqua$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*fagiolo\\s*cresce\\s*in\\s*un\\s*armadio,\\s*lungo\\s*e\\s*giallo\\.).*→\\s*la\\s*luce$",
+    "^(?=.*Nessuno\\s*ha\\s*bagnato\\s*il\\s*vaso\\s*per\\s*tre\\s*settimane\\.).*→\\s*l’acqua$"
+   ]
+  },
+  "year-2-science-end|G2-743": {
+   "A": [
+    "^(?=.*Ha\\s*sei\\s*zampe\\.).*→\\s*una\\s*formica$",
+    "^(?=.*Ha\\s*otto\\s*zampe\\.).*→\\s*un\\s*ragno$"
+   ],
+   "B": [
+    "^(?=.*Ha\\s*sei\\s*zampe\\.).*→\\s*una\\s*coccinella$",
+    "^(?=.*Non\\s*ha\\s*zampe\\.).*→\\s*un\\s*lombrico$"
+   ]
+  },
+  "year-2-science-end|G2-698": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*manca\\?)(?=.*foglia\\s*→\\s*bruco\\s*→\\s*…).*→\\s*passero$",
+    "^(?=.*Chi\\s*prepara\\s*il\\s*suo\\s*cibo\\s*con\\s*la\\s*luce\\?).*→\\s*la\\s*pianta$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*manca\\?)(?=.*erba\\s*→\\s*cavalletta\\s*→\\s*…).*→\\s*lucertola$",
+    "^(?=.*Chi\\s*sta\\s*all’inizio\\s*di\\s*ogni\\s*catena\\?).*→\\s*una\\s*pianta$"
+   ]
+  },
+  "year-2-science-end|G2-612": {
+   "A": [
+    "^(?=.*È\\s*luglio\\s*ed\\s*è\\s*mezzogiorno\\.\\s*Dove\\s*giochi\\?).*→\\s*all’ombra$",
+    "^(?=.*Fuori\\s*gela\\.\\s*Come\\s*ti\\s*vesti\\?).*→\\s*con\\s*più\\s*strati$"
+   ],
+   "B": [
+    "^(?=.*È\\s*agosto\\s*e\\s*sono\\s*le\\s*due\\.\\s*Dove\\s*leggi\\s*il\\s*tuo\\s*libro\\?).*→\\s*all’ombra$",
+    "^(?=.*Fuori\\s*nevica\\.\\s*Come\\s*ti\\s*vesti\\?).*→\\s*con\\s*più\\s*strati$"
+   ]
+  },
+  "year-2-social-beginning|G1-022": {
+   "A": [
+    "^(?=.*Quale\\s*oggetto\\s*non\\s*c’era\\s*quando\\s*i\\s*bisnonni\\s*erano\\s*piccoli\\?).*→\\s*il\\s*tablet$",
+    "^(?=.*Che\\s*cosa\\s*scaldava\\s*la\\s*casa\\s*una\\s*volta\\?).*→\\s*la\\s*stufa\\s*a\\s*legna$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*di\\s*questi\\s*oggetti\\s*non\\s*c’era\\s*quando\\s*i\\s*bisnonni\\s*erano\\s*piccoli\\?).*→\\s*il\\s*computer$",
+    "^(?=.*Che\\s*cosa\\s*faceva\\s*luce\\s*una\\s*volta\\?).*→\\s*la\\s*candela$"
+   ]
+  },
+  "year-2-social-beginning|G1-778": {
+   "A": [
+    "^(?=.*Il\\s*fiume\\.).*→\\s*natura$",
+    "^(?=.*La\\s*strada\\.).*→\\s*persone$"
+   ],
+   "B": [
+    "^(?=.*La\\s*stazione\\.).*→\\s*persone$",
+    "^(?=.*La\\s*montagna\\.).*→\\s*natura$"
+   ]
+  },
+  "year-2-social-beginning|G1-196": {
+   "A": [
+    "^(?=.*Che\\s*forma\\s*ha\\s*l’Italia\\s*sulla\\s*carta\\?).*→\\s*uno\\s*stivale$",
+    "^(?=.*Di\\s*che\\s*colore\\s*è\\s*il\\s*mare\\s*sulla\\s*carta\\?).*→\\s*blu$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*Paese\\s*ha\\s*la\\s*forma\\s*di\\s*uno\\s*stivale\\?).*→\\s*l’Italia$",
+    "^(?=.*Che\\s*cosa\\s*è\\s*blu\\s*sulla\\s*carta\\?).*→\\s*il\\s*mare$"
+   ]
+  },
+  "year-2-social-beginning|G1-667": {
+   "A": [
+    "^(?=.*Chi\\s*riceve\\s*la\\s*paga\\s*per\\s*quello\\s*che\\s*fa\\?).*→\\s*l’autista\\s*dell’autobus$",
+    "^(?=.*A\\s*che\\s*cosa\\s*serve\\s*la\\s*paga\\?).*→\\s*a\\s*comprare\\s*il\\s*cibo$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*lavora\\s*e\\s*riceve\\s*una\\s*paga\\?).*→\\s*la\\s*commessa\\s*del\\s*negozio$",
+    "^(?=.*Che\\s*cosa\\s*si\\s*può\\s*fare\\s*con\\s*la\\s*paga\\?).*→\\s*pagare\\s*la\\s*spesa$"
+   ]
+  },
+  "year-2-social-middle|G2-747": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*preparerà\\s*la\\s*classe\\?)(?=.*Canzone:\\s*9\\s*voti\\.\\s*Poesia:\\s*6\\s*voti\\.\\s*Danza:\\s*7\\s*voti\\.).*→\\s*la\\s*canzone$",
+    "^(?=.*Che\\s*cosa\\s*non\\s*si\\s*decide\\s*con\\s*un\\s*voto\\?).*→\\s*chi\\s*resta\\s*fuori\\s*dal\\s*gioco$"
+   ],
+   "B": [
+    "^(?=.*A\\s*che\\s*cosa\\s*giocherà\\s*la\\s*classe\\?)(?=.*Dama:\\s*4\\s*voti\\.\\s*Domino:\\s*10\\s*voti\\.\\s*Tombola:\\s*8\\s*voti\\.).*→\\s*a\\s*domino$",
+    "^(?=.*Che\\s*cosa\\s*non\\s*si\\s*può\\s*votare\\?).*→\\s*chi\\s*prendere\\s*in\\s*giro$"
+   ]
+  },
+  "year-2-social-middle|G2-369": {
+   "A": [
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*in\\s*alto\\?).*→\\s*sud$",
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*in\\s*basso\\?).*→\\s*est$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*in\\s*alto\\?).*→\\s*est$",
+    "^(?=.*Quale\\s*punto\\s*cardinale\\s*sta\\s*in\\s*basso\\?).*→\\s*sud$"
+   ]
+  },
+  "year-2-social-middle|G2-096": {
+   "A": [
+    "^(?=.*Dov’è\\s*il\\s*fiume\\s*appena\\s*nato\\?).*→\\s*alla\\s*sorgente$",
+    "^(?=.*Come\\s*si\\s*chiama\\s*la\\s*foce\\s*con\\s*tanti\\s*rami\\?).*→\\s*delta$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*finisce\\s*il\\s*viaggio\\s*del\\s*fiume\\?).*→\\s*alla\\s*foce$",
+    "^(?=.*Come\\s*si\\s*chiama\\s*un\\s*fiume\\s*che\\s*entra\\s*in\\s*un\\s*fiume\\s*più\\s*grande\\?).*→\\s*affluente$"
+   ]
+  },
+  "year-2-social-middle|G2-912": {
+   "A": [
+    "^(?=.*Chi\\s*nasce\\s*prima\\s*di\\s*tutti\\?).*→\\s*Ivo$",
+    "^(?=.*Quanti\\s*anni\\s*passano\\s*fra\\s*Pia\\s*e\\s*Leo\\?).*→\\s*50$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*nasce\\s*dopo\\s*tutti\\?).*→\\s*Zoe$",
+    "^(?=.*Quanti\\s*anni\\s*passano\\s*fra\\s*Ben\\s*e\\s*Zoe\\?).*→\\s*40$"
+   ]
+  },
+  "year-2-social-middle|G2-092": {
+   "A": [
+    "^(?=.*Lo\\s*scavo\\s*ha\\s*tre\\s*strati\\.\\s*Dove\\s*stanno\\s*le\\s*cose\\s*più\\s*antiche\\?).*→\\s*in\\s*fondo$",
+    "^(?=.*Nel\\s*prato\\s*spunta\\s*un\\s*coccio\\s*antico\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Lo\\s*lascio\\s*lì\\s*e\\s*chiamo\\s*un\\s*adulto\\.$"
+   ],
+   "B": [
+    "^(?=.*Lo\\s*scavo\\s*ha\\s*tre\\s*strati\\.\\s*Dove\\s*stanno\\s*le\\s*cose\\s*più\\s*recenti\\?).*→\\s*in\\s*alto$",
+    "^(?=.*Sulla\\s*spiaggia\\s*spunta\\s*un\\s*vaso\\s*antico\\.\\s*Che\\s*cosa\\s*fai\\?).*→\\s*Lo\\s*lascio\\s*lì\\s*e\\s*chiamo\\s*un\\s*adulto\\.$"
+   ]
+  },
+  "year-2-social-middle|G2-139": {
+   "A": [
+    "^(?=.*La\\s*cucina\\s*a\\s*gas\\.).*→\\s*c’era\\s*già$",
+    "^(?=.*La\\s*stampante\\.).*→\\s*non\\s*ancora$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*navigatore\\.).*→\\s*non\\s*ancora$",
+    "^(?=.*La\\s*macchina\\s*da\\s*scrivere\\.).*→\\s*c’era\\s*già$"
+   ]
+  },
+  "year-2-social-end|G2-619": {
+   "A": [
+    "^(?=.*Sei\\s*in\\s*cucina\\s*e\\s*la\\s*terra\\s*trema\\.\\s*Dove\\s*ti\\s*ripari\\?).*→\\s*sotto\\s*il\\s*tavolo\\s*robusto$",
+    "^(?=.*La\\s*scossa\\s*è\\s*finita\\.\\s*Dove\\s*si\\s*ferma\\s*la\\s*classe\\?).*→\\s*in\\s*uno\\s*spazio\\s*aperto$"
+   ],
+   "B": [
+    "^(?=.*Sei\\s*in\\s*salotto\\s*e\\s*la\\s*terra\\s*trema\\.\\s*Dove\\s*ti\\s*ripari\\?).*→\\s*sotto\\s*il\\s*tavolo\\s*robusto$",
+    "^(?=.*Sei\\s*in\\s*cortile\\s*e\\s*la\\s*terra\\s*trema\\.\\s*Dove\\s*vai\\?).*→\\s*al\\s*centro\\s*del\\s*cortile$"
+   ]
+  },
+  "year-2-social-end|G2-288": {
+   "A": [
+    "^(?=.*Chi\\s*parte\\s*per\\s*la\\s*Sicilia\\s*con\\s*i\\s*Mille\\?).*→\\s*Giuseppe\\s*Garibaldi$",
+    "^(?=.*Com’è\\s*l’Italia\\s*prima\\s*del\\s*1861\\?).*→\\s*divisa\\s*in\\s*tanti\\s*Stati$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*diventa\\s*il\\s*primo\\s*re\\s*d’Italia\\?).*→\\s*Vittorio\\s*Emanuele\\s*II$",
+    "^(?=.*Che\\s*cosa\\s*c’era\\s*prima\\s*del\\s*Regno\\s*d’Italia\\?).*→\\s*tanti\\s*Stati$"
+   ]
+  },
+  "year-2-social-end|G2-083": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*c’è\\s*nell’emblema\\?).*→\\s*la\\s*ruota\\s*dentata$",
+    "^(?=.*Su\\s*quale\\s*documento\\s*trovi\\s*l’emblema\\?).*→\\s*sul\\s*passaporto$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*di\\s*questi\\s*segni\\s*c’è\\s*nell’emblema\\?).*→\\s*il\\s*ramo\\s*di\\s*quercia$",
+    "^(?=.*Dove\\s*trovi\\s*l’emblema\\?).*→\\s*sulla\\s*carta\\s*d’identità$"
+   ]
+  },
+  "year-2-social-end|G2-822": {
+   "A": [
+    "^(?=.*La\\s*biblioteca\\s*del\\s*paese\\s*apre\\s*anche\\s*il\\s*sabato\\.).*→\\s*il\\s*Comune$",
+    "^(?=.*Una\\s*legge\\s*nuova\\s*vale\\s*in\\s*tutta\\s*l’Italia\\.).*→\\s*lo\\s*Stato$"
+   ],
+   "B": [
+    "^(?=.*Un\\s*ministro\\s*prepara\\s*una\\s*legge\\s*per\\s*tutto\\s*il\\s*Paese\\.).*→\\s*lo\\s*Stato$",
+    "^(?=.*Lo\\s*scuolabus\\s*ha\\s*una\\s*fermata\\s*nuova\\.).*→\\s*il\\s*Comune$"
+   ]
+  },
+  "year-2-social-end|G2-835": {
+   "A": [
+    "^(?=.*La\\s*pescatrice\\s*porta\\s*il\\s*pesce\\s*al\\s*porto\\.).*→\\s*produce$",
+    "^(?=.*Chen\\s*beve\\s*un\\s*succo\\.).*→\\s*consuma$"
+   ],
+   "B": [
+    "^(?=.*Nina\\s*mangia\\s*una\\s*pizza\\.).*→\\s*consuma$",
+    "^(?=.*Il\\s*contadino\\s*raccoglie\\s*le\\s*olive\\.).*→\\s*produce$"
+   ]
+  },
+  "year-2-social-end|G2-748": {
+   "A": [
+    "^(?=.*Omar\\s*ha\\s*il\\s*braccio\\s*ingessato\\.\\s*La\\s*classe\\s*sceglie\\s*un\\s*gioco\\.).*→\\s*Scegliamo\\s*un\\s*gioco\\s*per\\s*tutti\\.$",
+    "^(?=.*«La\\s*legge\\s*è\\s*uguale\\s*per\\s*tutti\\.»\\s*Per\\s*chi\\s*vale\\?).*→\\s*per\\s*tutte\\s*le\\s*persone$"
+   ],
+   "B": [
+    "^(?=.*Mina\\s*cammina\\s*con\\s*le\\s*stampelle\\.\\s*La\\s*classe\\s*va\\s*in\\s*biblioteca\\.).*→\\s*Andiamo\\s*al\\s*suo\\s*passo\\.$",
+    "^(?=.*«La\\s*scuola\\s*è\\s*aperta\\s*a\\s*tutti\\.»\\s*Per\\s*chi\\s*vale\\?).*→\\s*per\\s*tutti\\s*i\\s*bambini$"
+   ]
+  },
+  "year-2-social-end|G2-421": {
+   "A": [
+    "^(?=.*Nel\\s*1946\\s*chi\\s*vota\\s*per\\s*la\\s*prima\\s*volta\\s*in\\s*tutto\\s*il\\s*Paese\\?).*→\\s*le\\s*donne$",
+    "^(?=.*Quando\\s*è\\s*la\\s*Festa\\s*della\\s*Repubblica\\?).*→\\s*il\\s*2\\s*giugno$"
+   ],
+   "B": [
+    "^(?=.*Nel\\s*1946\\s*che\\s*cosa\\s*scelgono\\s*gli\\s*italiani\\s*con\\s*il\\s*voto\\?).*→\\s*la\\s*repubblica$",
+    "^(?=.*Quando\\s*è\\s*la\\s*Festa\\s*della\\s*Liberazione\\?).*→\\s*il\\s*25\\s*aprile$"
+   ]
+  }
+ },
+ "units": {
+  "it2-sci-autunno": {
+   "instruction": {
+    "G2-600": "Leggi com’è fatto. Chi lo porta lontano? Cerchia.",
+    "G2-742": "Leggi la scheda. Cerchia la risposta.",
+    "G2-023": "Queste cose stanno un anno sotto terra. Cerchia la figura giusta.",
+    "G2-283": "Di quale suolo parla la frase? Cerchia."
+   },
+   "take": {
+    "G2-600": 2,
+    "G2-742": 2,
+    "G2-023": 2,
+    "G2-283": 2
+   },
+   "seeds": {
+    "G2-600": 3,
+    "G2-742": 3,
+    "G2-023": 3,
+    "G2-283": 3
+   },
+   "kindOnly": {
+    "G2-600": "fk",
+    "G2-742": "fk",
+    "G2-023": "fk",
+    "G2-283": "fk"
+   },
+   "keyAttr": {
+    "G2-600": "mk",
+    "G2-742": "mk",
+    "G2-023": "mk",
+    "G2-283": "mk"
+   },
+   "shapesOk": [
+    "G2-600",
+    "G2-742",
+    "G2-023",
+    "G2-283"
+   ],
+   "dropType": {}
+  },
+  "it2-sci-corpo": {
+   "instruction": {
+    "G2-018": "Leggi. Cerchia l’organo giusto.",
+    "G2-064": "Quale dente lavora di più? Cerchia.",
+    "G2-884": "Leggi. Cerchia che cosa aiuta i sensi.",
+    "G2-800": "Leggi. Cerchia la risposta giusta.",
+    "G2-803": "Leggi la domanda. Cerchia il cibo giusto."
+   },
+   "take": {
+    "G2-018": 2,
+    "G2-064": 2,
+    "G2-884": 2,
+    "G2-800": 2,
+    "G2-803": 2
+   },
+   "seeds": {
+    "G2-018": 3,
+    "G2-064": 3,
+    "G2-884": 3,
+    "G2-800": 3,
+    "G2-803": 3
+   },
+   "kindOnly": {
+    "G2-018": "fk",
+    "G2-064": "fk",
+    "G2-884": "fk",
+    "G2-800": "fk",
+    "G2-803": "fk"
+   },
+   "keyAttr": {
+    "G2-018": "mk",
+    "G2-064": "mk",
+    "G2-884": "mk",
+    "G2-800": "mk",
+    "G2-803": "mk"
+   },
+   "shapesOk": [
+    "G2-018",
+    "G2-064",
+    "G2-884",
+    "G2-800",
+    "G2-803"
+   ],
+   "dropType": {}
+  },
+  "it2-sci-acqua": {
+   "instruction": {
+    "G2-690": "Leggi. È solido o liquido? Cerchia.",
+    "G2-596": "Leggi. Cerchia la risposta giusta.",
+    "G2-744": "Leggi. Cerchia la risposta giusta.",
+    "G2-691": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-690": 2,
+    "G2-596": 2,
+    "G2-744": 2,
+    "G2-691": 2
+   },
+   "seeds": {
+    "G2-690": 3,
+    "G2-596": 3,
+    "G2-744": 3,
+    "G2-691": 3
+   },
+   "kindOnly": {
+    "G2-690": "fk",
+    "G2-596": "fk",
+    "G2-744": "fk",
+    "G2-691": "fk"
+   },
+   "keyAttr": {
+    "G2-690": "mk",
+    "G2-596": "mk",
+    "G2-744": "mk",
+    "G2-691": "mk"
+   },
+   "shapesOk": [
+    "G2-690",
+    "G2-596",
+    "G2-744",
+    "G2-691"
+   ],
+   "dropType": {}
+  },
+  "it2-sci-aria-cielo": {
+   "instruction": {
+    "G2-682": "Leggi. Cerchia la risposta giusta.",
+    "G2-071": "Leggi. Cerchia la parte giusta.",
+    "G2-902": "Leggi. Scrivi il numero.",
+    "G2-368": "Leggi. Cerchia la risposta giusta.",
+    "G2-367": "Leggi. Cerchia la fase giusta."
+   },
+   "take": {
+    "G2-682": 2,
+    "G2-071": 2,
+    "G2-902": 2,
+    "G2-368": 2,
+    "G2-367": 2
+   },
+   "seeds": {
+    "G2-682": 3,
+    "G2-071": 3,
+    "G2-902": 3,
+    "G2-368": 3,
+    "G2-367": 3
+   },
+   "kindOnly": {
+    "G2-682": "fk",
+    "G2-071": "fk",
+    "G2-902": "fk",
+    "G2-368": "fk",
+    "G2-367": "fk"
+   },
+   "keyAttr": {
+    "G2-682": "mk",
+    "G2-071": "mk",
+    "G2-902": "mk",
+    "G2-368": "mk",
+    "G2-367": "mk"
+   },
+   "shapesOk": [
+    "G2-682",
+    "G2-071",
+    "G2-902",
+    "G2-368",
+    "G2-367"
+   ],
+   "dropType": {}
+  },
+  "it2-sci-costruire": {
+   "instruction": {
+    "G2-584": "Leggi. Com’è? Cerchia la parola giusta.",
+    "G2-585": "Leggi. Cerchia la risposta giusta.",
+    "G2-699": "Leggi. Cerchia la risposta giusta.",
+    "G2-746": "Quale macchina semplice lavora qui? Cerchia."
+   },
+   "take": {
+    "G2-584": 2,
+    "G2-585": 2,
+    "G2-699": 2,
+    "G2-746": 2
+   },
+   "seeds": {
+    "G2-584": 3,
+    "G2-585": 3,
+    "G2-699": 3,
+    "G2-746": 3
+   },
+   "kindOnly": {
+    "G2-584": "fk",
+    "G2-585": "fk",
+    "G2-699": "fk",
+    "G2-746": "fk"
+   },
+   "keyAttr": {
+    "G2-584": "mk",
+    "G2-585": "mk",
+    "G2-699": "mk",
+    "G2-746": "mk"
+   },
+   "shapesOk": [
+    "G2-584",
+    "G2-585",
+    "G2-699",
+    "G2-746"
+   ],
+   "dropType": {}
+  },
+  "it2-sci-energia": {
+   "instruction": {
+    "G2-073": "Come funziona di solito? Cerchia.",
+    "G2-694": "Leggi. Scrivi o cerchia.",
+    "G2-123": "Leggi. Cerchia la risposta giusta.",
+    "G2-693": "Leggi. Cerchia o scrivi."
+   },
+   "take": {
+    "G2-073": 2,
+    "G2-694": 2,
+    "G2-123": 2,
+    "G2-693": 2
+   },
+   "seeds": {
+    "G2-073": 3,
+    "G2-694": 3,
+    "G2-123": 3,
+    "G2-693": 3
+   },
+   "kindOnly": {
+    "G2-073": "fk",
+    "G2-694": "fk",
+    "G2-123": "fk",
+    "G2-693": "fk"
+   },
+   "keyAttr": {
+    "G2-073": "mk",
+    "G2-694": "mk",
+    "G2-123": "mk",
+    "G2-693": "mk"
+   },
+   "shapesOk": [
+    "G2-073",
+    "G2-694",
+    "G2-123",
+    "G2-693"
+   ],
+   "dropType": {}
+  },
+  "it2-sci-piante": {
+   "instruction": {
+    "G2-903": "Leggi. Cerchia la risposta giusta.",
+    "G2-363": "Quale parte della pianta mangiamo? Cerchia.",
+    "G2-601": "Leggi. Cerchia la risposta giusta.",
+    "G2-743": "Quante zampe ha? Cerchia."
+   },
+   "take": {
+    "G2-903": 2,
+    "G2-363": 2,
+    "G2-601": 2,
+    "G2-743": 2
+   },
+   "seeds": {
+    "G2-903": 3,
+    "G2-363": 3,
+    "G2-601": 3,
+    "G2-743": 3
+   },
+   "kindOnly": {
+    "G2-903": "fk",
+    "G2-363": "fk",
+    "G2-601": "fk",
+    "G2-743": "fk"
+   },
+   "keyAttr": {
+    "G2-903": "mk",
+    "G2-363": "mk",
+    "G2-601": "mk",
+    "G2-743": "mk"
+   },
+   "shapesOk": [
+    "G2-903",
+    "G2-363",
+    "G2-601",
+    "G2-743"
+   ],
+   "dropType": {
+    "G2-364": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it2-sci-animali": {
+   "instruction": {
+    "G2-366": "Leggi. Cerchia la risposta giusta.",
+    "G2-067": "Leggi. Quale senso usa l’animale? Cerchia.",
+    "G2-857": "Leggi com’è il becco. Che cosa fa? Cerchia.",
+    "G2-066": "Leggi. Cerchia la risposta giusta.",
+    "G2-698": "Leggi. La freccia vuol dire «è mangiato da». Cerchia."
+   },
+   "take": {
+    "G2-366": 2,
+    "G2-067": 2,
+    "G2-857": 2,
+    "G2-066": 2,
+    "G2-698": 2
+   },
+   "seeds": {
+    "G2-366": 3,
+    "G2-067": 3,
+    "G2-857": 3,
+    "G2-066": 3,
+    "G2-698": 3
+   },
+   "kindOnly": {
+    "G2-366": "fk",
+    "G2-067": "fk",
+    "G2-857": "fk",
+    "G2-066": "fk",
+    "G2-698": "fk"
+   },
+   "keyAttr": {
+    "G2-366": "mk",
+    "G2-067": "mk",
+    "G2-857": "mk",
+    "G2-066": "mk",
+    "G2-698": "mk"
+   },
+   "shapesOk": [
+    "G2-366",
+    "G2-067",
+    "G2-857",
+    "G2-066",
+    "G2-698"
+   ],
+   "dropType": {
+    "G2-365": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it2-sci-estate": {
+   "instruction": {
+    "G2-612": "Leggi. Cerchia la risposta giusta.",
+    "G2-118": "Leggi. Cerchia la risposta giusta.",
+    "G2-802": "Leggi. Cerchia la risposta giusta.",
+    "G2-611": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-612": 2,
+    "G2-118": 2,
+    "G2-802": 2,
+    "G2-611": 2
+   },
+   "seeds": {
+    "G2-612": 3,
+    "G2-118": 3,
+    "G2-802": 3,
+    "G2-611": 3
+   },
+   "kindOnly": {
+    "G2-612": "fk",
+    "G2-118": "fk",
+    "G2-802": "fk",
+    "G2-611": "fk"
+   },
+   "keyAttr": {
+    "G2-612": "mk",
+    "G2-118": "mk",
+    "G2-802": "mk",
+    "G2-611": "mk"
+   },
+   "shapesOk": [
+    "G2-612",
+    "G2-118",
+    "G2-802",
+    "G2-611"
+   ],
+   "dropType": {}
+  },
+  "it2-soc-classe": {
+   "instruction": {
+    "G2-614": "Leggi. Cerchia la risposta giusta.",
+    "G2-747": "Leggi i voti. Cerchia o scrivi."
+   },
+   "take": {
+    "G2-614": 2,
+    "G2-747": 2
+   },
+   "seeds": {
+    "G2-614": 3,
+    "G2-747": 3
+   },
+   "kindOnly": {
+    "G2-614": "fk",
+    "G2-747": "fk"
+   },
+   "keyAttr": {
+    "G2-614": "mk",
+    "G2-747": "mk"
+   },
+   "shapesOk": [
+    "G2-614",
+    "G2-747"
+   ],
+   "dropType": {}
+  },
+  "it2-soc-carte": {
+   "instruction": {
+    "G2-833": "Leggi. Cerchia la risposta giusta.",
+    "G2-369": "La punta arancione è il nord. Guarda il punto di domanda. Cerchia.",
+    "G2-753": "È un elemento fisico o antropico? Cerchia.",
+    "G2-096": "Quale parte del fiume è? Cerchia.",
+    "G2-618": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-833": 2,
+    "G2-369": 2,
+    "G2-753": 2,
+    "G2-096": 2,
+    "G2-618": 2
+   },
+   "seeds": {
+    "G2-833": 3,
+    "G2-369": 3,
+    "G2-753": 3,
+    "G2-096": 3,
+    "G2-618": 3
+   },
+   "kindOnly": {
+    "G2-833": "fk",
+    "G2-369": "fk",
+    "G2-753": "fk",
+    "G2-096": "fk",
+    "G2-618": "fk"
+   },
+   "keyAttr": {
+    "G2-833": "mk",
+    "G2-369": "mk",
+    "G2-753": "mk",
+    "G2-096": "mk",
+    "G2-618": "mk"
+   },
+   "shapesOk": [
+    "G2-833",
+    "G2-369",
+    "G2-753",
+    "G2-096",
+    "G2-618"
+   ],
+   "dropType": {
+    "G2-371": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it2-soc-tempo": {
+   "instruction": {
+    "G2-911": "Leggi. Quando succede? Cerchia.",
+    "G2-912": "Guarda la linea del tempo. Fra una tacca e l’altra passano dieci anni.",
+    "G2-624": "Leggi. È un fatto o un’opinione? Cerchia.",
+    "G2-092": "Leggi che cosa c’è nello scavo. Cerchia."
+   },
+   "take": {
+    "G2-911": 2,
+    "G2-912": 2,
+    "G2-624": 2,
+    "G2-092": 2
+   },
+   "seeds": {
+    "G2-911": 3,
+    "G2-912": 3,
+    "G2-624": 3,
+    "G2-092": 3
+   },
+   "kindOnly": {
+    "G2-911": "fk",
+    "G2-912": "fk",
+    "G2-624": "fk",
+    "G2-092": "fk"
+   },
+   "keyAttr": {
+    "G2-911": "mk",
+    "G2-912": "mk",
+    "G2-624": "mk",
+    "G2-092": "mk"
+   },
+   "shapesOk": [
+    "G2-911",
+    "G2-912",
+    "G2-624",
+    "G2-092"
+   ],
+   "dropType": {}
+  },
+  "it2-soc-una-volta": {
+   "instruction": {
+    "G2-830": "Leggi. Cerchia la risposta giusta.",
+    "G2-139": "Nelle case del 1960 c’era già? Cerchia.",
+    "G2-033": "Leggi. Cerchia la risposta giusta.",
+    "G2-901": "Leggi. Cerchia la risposta giusta.",
+    "G2-754": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-830": 2,
+    "G2-139": 2,
+    "G2-033": 2,
+    "G2-901": 2,
+    "G2-754": 2
+   },
+   "seeds": {
+    "G2-830": 3,
+    "G2-139": 3,
+    "G2-033": 3,
+    "G2-901": 3,
+    "G2-754": 3
+   },
+   "kindOnly": {
+    "G2-830": "fk",
+    "G2-139": "fk",
+    "G2-033": "fk",
+    "G2-901": "fk",
+    "G2-754": "fk"
+   },
+   "keyAttr": {
+    "G2-830": "mk",
+    "G2-139": "mk",
+    "G2-033": "mk",
+    "G2-901": "mk",
+    "G2-754": "mk"
+   },
+   "shapesOk": [
+    "G2-830",
+    "G2-139",
+    "G2-033",
+    "G2-901",
+    "G2-754"
+   ],
+   "dropType": {}
+  },
+  "it2-soc-sicurezza": {
+   "instruction": {
+    "G2-361": "Leggi la frase. Cerchia il segnale giusto.",
+    "G2-680": "Leggi. Cerchia la risposta giusta.",
+    "G2-117": "Leggi. Cerchia la risposta giusta.",
+    "G2-685": "Leggi. Cerchia la risposta giusta.",
+    "G2-619": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-361": 2,
+    "G2-680": 2,
+    "G2-117": 2,
+    "G2-685": 2,
+    "G2-619": 2
+   },
+   "seeds": {
+    "G2-361": 3,
+    "G2-680": 3,
+    "G2-117": 3,
+    "G2-685": 3,
+    "G2-619": 3
+   },
+   "kindOnly": {
+    "G2-361": "fk",
+    "G2-680": "fk",
+    "G2-117": "fk",
+    "G2-685": "fk",
+    "G2-619": "fk"
+   },
+   "keyAttr": {
+    "G2-361": "mk",
+    "G2-680": "mk",
+    "G2-117": "mk",
+    "G2-685": "mk",
+    "G2-619": "mk"
+   },
+   "shapesOk": [
+    "G2-361",
+    "G2-680",
+    "G2-117",
+    "G2-685",
+    "G2-619"
+   ],
+   "dropType": {
+    "G2-360": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it2-soc-italia": {
+   "instruction": {
+    "G2-089": "Leggi. Di chi parla la frase? Cerchia.",
+    "G2-288": "Leggi. Cerchia la risposta giusta.",
+    "G2-301": "Leggi. Cerchia la risposta giusta.",
+    "G2-419": "Leggi. Cerchia la risposta giusta.",
+    "G2-083": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-089": 2,
+    "G2-288": 2,
+    "G2-301": 2,
+    "G2-419": 2,
+    "G2-083": 2
+   },
+   "seeds": {
+    "G2-089": 3,
+    "G2-288": 3,
+    "G2-301": 3,
+    "G2-419": 3,
+    "G2-083": 3
+   },
+   "kindOnly": {
+    "G2-089": "fk",
+    "G2-288": "fk",
+    "G2-301": "fk",
+    "G2-419": "fk",
+    "G2-083": "fk"
+   },
+   "keyAttr": {
+    "G2-089": "mk",
+    "G2-288": "mk",
+    "G2-301": "mk",
+    "G2-419": "mk",
+    "G2-083": "mk"
+   },
+   "shapesOk": [
+    "G2-089",
+    "G2-288",
+    "G2-301",
+    "G2-419",
+    "G2-083"
+   ],
+   "dropType": {},
+   "keyNote": {
+    "G1-028": "Se un bambino confonde i colori, digli tu i nomi dei colori di ogni bandiera."
+   },
+   "keyNoteYear": {
+    "G1-028": "Leggi ad alta voce anche le tre parole."
+   }
+  },
+  "it2-soc-lavoro": {
+   "instruction": {
+    "G2-822": "Leggi. Chi se ne occupa? Cerchia.",
+    "G2-615": "Leggi. È una regola o una legge? Cerchia.",
+    "G2-835": "Leggi. È un bene o un servizio? Cerchia.",
+    "G2-677": "Leggi la pubblicità. È una notizia o un trucco? Cerchia."
+   },
+   "take": {
+    "G2-822": 2,
+    "G2-615": 2,
+    "G2-835": 2,
+    "G2-677": 2
+   },
+   "seeds": {
+    "G2-822": 3,
+    "G2-615": 3,
+    "G2-835": 3,
+    "G2-677": 3
+   },
+   "kindOnly": {
+    "G2-822": "fk",
+    "G2-615": "fk",
+    "G2-835": "fk",
+    "G2-677": "fk"
+   },
+   "keyAttr": {
+    "G2-822": "mk",
+    "G2-615": "mk",
+    "G2-835": "mk",
+    "G2-677": "mk"
+   },
+   "shapesOk": [
+    "G2-822",
+    "G2-615",
+    "G2-835",
+    "G2-677"
+   ],
+   "dropType": {}
+  },
+  "it2-soc-costituzione": {
+   "instruction": {
+    "G2-748": "Leggi. Che cosa è giusto? Cerchia.",
+    "G2-816": "Leggi. Cerchia la risposta giusta.",
+    "G2-421": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-748": 2,
+    "G2-816": 2,
+    "G2-421": 2
+   },
+   "seeds": {
+    "G2-748": 3,
+    "G2-816": 3,
+    "G2-421": 3
+   },
+   "kindOnly": {
+    "G2-748": "fk",
+    "G2-816": "fk",
+    "G2-421": "fk"
+   },
+   "keyAttr": {
+    "G2-748": "mk",
+    "G2-816": "mk",
+    "G2-421": "mk"
+   },
+   "shapesOk": [
+    "G2-748",
+    "G2-816",
+    "G2-421"
+   ],
+   "dropType": {}
+  },
+  "year-2-science-beginning": {
+   "instruction": {
+    "G1-630": "Leggi. Cerchia la risposta.",
+    "G1-072": "Leggi. Cerchia la risposta.",
+    "G1-376": "Quale parte della pianta mangiamo? Cerchia.",
+    "G1-377": "Leggi. Cerchia la risposta."
+   },
+   "take": {
+    "G1-630": 2,
+    "G1-072": 2,
+    "G1-376": 2,
+    "G1-377": 2
+   },
+   "seeds": {
+    "G1-630": 3,
+    "G1-072": 3,
+    "G1-376": 3,
+    "G1-377": 3
+   },
+   "kindOnly": {
+    "G1-630": "fk",
+    "G1-072": "fk",
+    "G1-376": "fk",
+    "G1-377": "fk"
+   },
+   "keyAttr": {
+    "G1-630": "mk",
+    "G1-072": "mk",
+    "G1-376": "mk",
+    "G1-377": "mk"
+   },
+   "shapesOk": [
+    "G1-630",
+    "G1-072",
+    "G1-376",
+    "G1-377"
+   ]
+  },
+  "year-2-science-middle": {
+   "instruction": {
+    "G2-023": "Leggi. Cerchia la risposta giusta.",
+    "G2-018": "Leggi. Cerchia l’organo giusto.",
+    "G2-803": "Leggi la domanda. Cerchia il cibo giusto.",
+    "G2-744": "Leggi. Cerchia la risposta giusta.",
+    "G2-902": "Leggi. Scrivi o cerchia.",
+    "G2-368": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-023": 2,
+    "G2-018": 2,
+    "G2-803": 2,
+    "G2-744": 2,
+    "G2-902": 2,
+    "G2-368": 2
+   },
+   "seeds": {
+    "G2-023": 3,
+    "G2-018": 3,
+    "G2-803": 3,
+    "G2-744": 3,
+    "G2-902": 3,
+    "G2-368": 3
+   },
+   "kindOnly": {
+    "G2-023": "fk",
+    "G2-018": "fk",
+    "G2-803": "fk",
+    "G2-744": "fk",
+    "G2-902": "fk",
+    "G2-368": "fk"
+   },
+   "keyAttr": {
+    "G2-023": "mk",
+    "G2-018": "mk",
+    "G2-803": "mk",
+    "G2-744": "mk",
+    "G2-902": "mk",
+    "G2-368": "mk"
+   },
+   "shapesOk": [
+    "G2-023",
+    "G2-018",
+    "G2-803",
+    "G2-744",
+    "G2-902",
+    "G2-368"
+   ]
+  },
+  "year-2-science-end": {
+   "instruction": {
+    "G2-584": "Leggi. Com’è? Cerchia la parola giusta.",
+    "G2-746": "Quale macchina semplice lavora qui? Cerchia.",
+    "G2-073": "Come funziona di solito? Cerchia.",
+    "G2-903": "Leggi. Che cosa manca alla pianta? Cerchia.",
+    "G2-743": "Leggi. Quale animale può essere? Cerchia.",
+    "G2-698": "Leggi. La freccia vuol dire «è mangiato da». Cerchia.",
+    "G2-612": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-584": 2,
+    "G2-746": 2,
+    "G2-073": 2,
+    "G2-903": 2,
+    "G2-743": 2,
+    "G2-698": 2,
+    "G2-612": 2
+   },
+   "seeds": {
+    "G2-584": 3,
+    "G2-746": 3,
+    "G2-073": 3,
+    "G2-903": 3,
+    "G2-743": 3,
+    "G2-698": 3,
+    "G2-612": 3
+   },
+   "kindOnly": {
+    "G2-584": "fk",
+    "G2-746": "fk",
+    "G2-073": "fk",
+    "G2-903": "fk",
+    "G2-743": "fk",
+    "G2-698": "fk",
+    "G2-612": "fk"
+   },
+   "keyAttr": {
+    "G2-584": "mk",
+    "G2-746": "mk",
+    "G2-073": "mk",
+    "G2-903": "mk",
+    "G2-743": "mk",
+    "G2-698": "mk",
+    "G2-612": "mk"
+   },
+   "shapesOk": [
+    "G2-584",
+    "G2-746",
+    "G2-073",
+    "G2-903",
+    "G2-743",
+    "G2-698",
+    "G2-612"
+   ]
+  },
+  "year-2-social-beginning": {
+   "instruction": {
+    "G1-022": "Leggi la domanda. Cerchia la figura giusta.",
+    "G1-778": "C’è in natura o l’hanno fatto le persone? Cerchia.",
+    "G1-196": "Pensa alla carta d’Italia. Cerchia la risposta.",
+    "G1-667": "Leggi. Cerchia la risposta."
+   },
+   "take": {
+    "G1-022": 2,
+    "G1-778": 2,
+    "G1-196": 2,
+    "G1-667": 2
+   },
+   "seeds": {
+    "G1-022": 3,
+    "G1-778": 3,
+    "G1-196": 3,
+    "G1-667": 3
+   },
+   "kindOnly": {
+    "G1-022": "fk",
+    "G1-778": "fk",
+    "G1-196": "fk",
+    "G1-667": "fk"
+   },
+   "keyAttr": {
+    "G1-022": "mk",
+    "G1-778": "mk",
+    "G1-196": "mk",
+    "G1-667": "mk"
+   },
+   "shapesOk": [
+    "G1-022",
+    "G1-778",
+    "G1-196",
+    "G1-667"
+   ]
+  },
+  "year-2-social-middle": {
+   "instruction": {
+    "G2-747": "Leggi. Cerchia la risposta giusta.",
+    "G2-369": "La punta arancione è il nord. Guarda il punto di domanda. Cerchia.",
+    "G2-096": "Leggi. Cerchia la risposta giusta.",
+    "G2-912": "Guarda la linea del tempo. Fra una tacca e l’altra passano dieci anni.",
+    "G2-092": "Leggi. Cerchia la risposta giusta.",
+    "G2-139": "Nelle case del 1960 c’era già? Cerchia."
+   },
+   "take": {
+    "G2-747": 2,
+    "G2-369": 2,
+    "G2-096": 2,
+    "G2-912": 2,
+    "G2-092": 2,
+    "G2-139": 2
+   },
+   "seeds": {
+    "G2-747": 3,
+    "G2-369": 3,
+    "G2-096": 3,
+    "G2-912": 3,
+    "G2-092": 3,
+    "G2-139": 3
+   },
+   "kindOnly": {
+    "G2-747": "fk",
+    "G2-369": "fk",
+    "G2-096": "fk",
+    "G2-912": "fk",
+    "G2-092": "fk",
+    "G2-139": "fk"
+   },
+   "keyAttr": {
+    "G2-747": "mk",
+    "G2-369": "mk",
+    "G2-096": "mk",
+    "G2-912": "mk",
+    "G2-092": "mk",
+    "G2-139": "mk"
+   },
+   "shapesOk": [
+    "G2-747",
+    "G2-369",
+    "G2-096",
+    "G2-912",
+    "G2-092",
+    "G2-139"
+   ]
+  },
+  "year-2-social-end": {
+   "instruction": {
+    "G2-619": "Leggi. Cerchia la risposta giusta.",
+    "G2-288": "Leggi. Cerchia la risposta giusta.",
+    "G2-083": "Leggi. Cerchia la risposta giusta.",
+    "G2-822": "Leggi. Chi se ne occupa? Cerchia.",
+    "G2-835": "Leggi. Produce o consuma? Cerchia.",
+    "G2-748": "Leggi. Che cosa è giusto? Cerchia.",
+    "G2-421": "Leggi. Cerchia la risposta giusta."
+   },
+   "take": {
+    "G2-619": 2,
+    "G2-288": 2,
+    "G2-083": 2,
+    "G2-822": 2,
+    "G2-835": 2,
+    "G2-748": 2,
+    "G2-421": 2
+   },
+   "seeds": {
+    "G2-619": 3,
+    "G2-288": 3,
+    "G2-083": 3,
+    "G2-822": 3,
+    "G2-835": 3,
+    "G2-748": 3,
+    "G2-421": 3
+   },
+   "kindOnly": {
+    "G2-619": "fk",
+    "G2-288": "fk",
+    "G2-083": "fk",
+    "G2-822": "fk",
+    "G2-835": "fk",
+    "G2-748": "fk",
+    "G2-421": "fk"
+   },
+   "keyAttr": {
+    "G2-619": "mk",
+    "G2-288": "mk",
+    "G2-083": "mk",
+    "G2-822": "mk",
+    "G2-835": "mk",
+    "G2-748": "mk",
+    "G2-421": "mk"
+   },
+   "shapesOk": [
+    "G2-619",
+    "G2-288",
+    "G2-083",
+    "G2-822",
+    "G2-835",
+    "G2-748",
+    "G2-421"
+   ]
+  }
+ },
+ "drop": {
+  "it2-sci-autunno": {
+   "2:animal-signs-in-the-forest": "[units-world-2] Signs are looked for outdoors; the card with the sheet on a species asks for the same careful look."
+  },
+  "it2-sci-corpo": {
+   "2:healthy-habits-why": "[units-world-2] What a child does at home belongs to the family; the part on microbes asks one reason.",
+   "2:why-we-sleep": "[units-world-2] How long a child sleeps is a matter of the family: nothing about it is marked.",
+   "2:measure-my-growth": "[units-world-2] How tall a child is, is nobody’s business: the class measures in pairs and keeps the number."
+  },
+  "it2-sci-acqua": {
+   "2:ice-melt-fastest": "[units-world-2] The minutes of the class are the result; the part on melting and freezing asks what happens.",
+   "2:filter-water": "[units-world-2] The glass under the filter shows the result; clear water that must not be drunk is said every time, not asked on a card.",
+   "2:sink-float": "[units-world-2] Seen in the part the teacher watches at the end of this check.",
+   "2:water-on-earth": "[units-world-2] Solid and liquid water are asked in the first two parts."
+  },
+  "it2-sci-aria-cielo": {
+   "2:weather-signs": "[units-world-2] A proverb is right or wrong in the sky: the class keeps its own count.",
+   "2:clean-air": "[units-world-2] The two cards with petroleum jelly give the answer after a week."
+  },
+  "it2-sci-costruire": {
+   "2:stable-tower": "[units-world-2] Seen in the part the teacher watches at the end of this check.",
+   "2:build-to-plan": "[units-world-2] The pinwheel turns or does not turn: the thing itself gives the answer.",
+   "2:rolling-vehicles": "[units-world-2] The tape measure gives the answer; what makes a building stand is watched in the last part."
+  },
+  "it2-sci-energia": {
+   "2:with-or-without-electricity": "[units-world-2] The part on battery and socket asks it, with a third answer for things that need no current.",
+   "2:materials": "[units-world-2] Which bin is right differs from one Comune to the next; the part on the snack asks what is used again."
+  },
+  "it2-sci-piante": {
+   "2:meadow-plants": "[units-world-2] The plants of a meadow are named with the plant in front of the class.",
+   "1:feel-nature": "[units-world-2] Seen in the part the teacher watches at the end of this check."
+  },
+  "it2-sci-animali": {
+   "2:habitats-adaptations": "[units-world-2] The part on beaks asks what a body is made for."
+  },
+  "it2-soc-classe": {
+   "2:reading-feelings-clues": "[units-world-2] How a child feels, or what it does when somebody crosses a line, is never marked: it is practised and talked over, and the insegnante listens every day.",
+   "2:in-your-shoes": "[units-world-2] How a child feels, or what it does when somebody crosses a line, is never marked: it is practised and talked over, and the insegnante listens every day.",
+   "2:good-friends-fix-a-friendship": "[units-world-2] How a child feels, or what it does when somebody crosses a line, is never marked: it is practised and talked over, and the insegnante listens every day.",
+   "2:reporting-or-tattling": "[units-world-2] Seen in the part the teacher watches at the end of this check."
+  },
+  "it2-soc-carte": {
+   "2:my-mental-map": "[units-world-2] A map from memory has no right or wrong: it is compared with the real way.",
+   "2:landscapes-of-italy": "[units-world-2] The part on physical and human elements asks how a landscape is read.",
+   "2:people-change-the-land": "[units-world-2] Good and bad effects are weighed in the talk of the class."
+  },
+  "it2-soc-tempo": {
+   "2:my-school-memory-book": "[units-world-2] A memory of one’s own is never marked.",
+   "2:old-photo-questions": "[units-world-2] Seen in the part the teacher watches at the end of this check.",
+   "2:local-church-long-ago": "[units-world-2] Asked in front of a real building: what is old, what was added."
+  },
+  "it2-soc-sicurezza": {
+   "2:fire-useful-dangerous": "[units-world-2] The rule is said and practised; a card about fire would only ask whether a child remembers a sentence.",
+   "2:emergency-call": "[units-world-2] The call is played in the classroom with a telephone that is switched off: everybody has a turn, nobody is marked."
+  },
+  "it2-soc-italia": {
+   "2:five-days-of-milan-1848": "[units-world-2] The story is told and talked over; the part on Tina Anselmi asks about a girl who carried messages."
+  },
+  "it2-soc-lavoro": {
+   "2:government-services": "[units-world-2] The part on Comune, Regione and Stato asks who looks after what.",
+   "2:who-does-what-in-town": "[units-world-2] Seen in the part the teacher watches at the end of this check."
+  },
+  "it2-soc-costituzione": {
+   "2:constitution-for-children": "[units-world-2] Seen in the part the teacher watches at the end of this check.",
+   "2:choose-the-medium": "[units-world-2] Two ways are often both good: it is talked over.",
+   "2:strangers-and-unsafe-situations": "[units-world-2] How a child feels, or what it does when somebody crosses a line, is never marked: it is practised and talked over, and the insegnante listens every day.",
+   "2:my-two-trusted-adults": "[units-world-2] How a child feels, or what it does when somebody crosses a line, is never marked: it is practised and talked over, and the insegnante listens every day."
+  }
+ },
+ "checks": {
+  "year-2-science-beginning": {
+   "instruction": {
+    "G1-630": "Leggi. Cerchia la risposta.",
+    "G1-072": "Leggi. Cerchia la risposta.",
+    "G1-376": "Quale parte della pianta mangiamo? Cerchia.",
+    "G1-377": "Leggi. Cerchia la risposta."
+   }
+  },
+  "year-2-science-middle": {
+   "instruction": {
+    "G2-023": "Leggi. Cerchia la risposta giusta.",
+    "G2-018": "Leggi. Cerchia l’organo giusto.",
+    "G2-803": "Leggi la domanda. Cerchia il cibo giusto.",
+    "G2-744": "Leggi. Cerchia la risposta giusta.",
+    "G2-902": "Leggi. Scrivi o cerchia.",
+    "G2-368": "Leggi. Cerchia la risposta giusta."
+   }
+  },
+  "year-2-science-end": {
+   "instruction": {
+    "G2-584": "Leggi. Com’è? Cerchia la parola giusta.",
+    "G2-746": "Quale macchina semplice lavora qui? Cerchia.",
+    "G2-073": "Come funziona di solito? Cerchia.",
+    "G2-903": "Leggi. Che cosa manca alla pianta? Cerchia.",
+    "G2-743": "Leggi. Quale animale può essere? Cerchia.",
+    "G2-698": "Leggi. La freccia vuol dire «è mangiato da». Cerchia.",
+    "G2-612": "Leggi. Cerchia la risposta giusta."
+   }
+  },
+  "year-2-social-beginning": {
+   "instruction": {
+    "G1-022": "Leggi la domanda. Cerchia la figura giusta.",
+    "G1-778": "C’è in natura o l’hanno fatto le persone? Cerchia.",
+    "G1-196": "Pensa alla carta d’Italia. Cerchia la risposta.",
+    "G1-667": "Leggi. Cerchia la risposta."
+   }
+  },
+  "year-2-social-middle": {
+   "instruction": {
+    "G2-747": "Leggi. Cerchia la risposta giusta.",
+    "G2-369": "La punta arancione è il nord. Guarda il punto di domanda. Cerchia.",
+    "G2-096": "Leggi. Cerchia la risposta giusta.",
+    "G2-912": "Guarda la linea del tempo. Fra una tacca e l’altra passano dieci anni.",
+    "G2-092": "Leggi. Cerchia la risposta giusta.",
+    "G2-139": "Nelle case del 1960 c’era già? Cerchia."
+   }
+  },
+  "year-2-social-end": {
+   "instruction": {
+    "G2-619": "Leggi. Cerchia la risposta giusta.",
+    "G2-288": "Leggi. Cerchia la risposta giusta.",
+    "G2-083": "Leggi. Cerchia la risposta giusta.",
+    "G2-822": "Leggi. Chi se ne occupa? Cerchia.",
+    "G2-835": "Leggi. Produce o consuma? Cerchia.",
+    "G2-748": "Leggi. Che cosa è giusto? Cerchia.",
+    "G2-421": "Leggi. Cerchia la risposta giusta."
+   }
+  }
+ }
+}

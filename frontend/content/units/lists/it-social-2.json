@@ -98,9 +98,11 @@
     },
     {
      "point": "2:landscapes-of-italy",
-     "needs": "it-social-10",
      "title": "Paesaggi d’Italia: come li riconosco?",
-     "line": "GEO.T4 GEO.3.5 GEO.T3"
+     "line": "GEO.T4 GEO.3.5 GEO.T3",
+     "types": [
+      "G2-284"
+     ]
     },
     {
      "point": "2:natural-cultural-landscape",
@@ -276,27 +278,35 @@
     },
     {
      "point": "2:birth-of-italy-1861",
-     "needs": "it-social-11",
      "title": "Come è nata l’Italia: 1861",
-     "line": "STO.3.6 STO.3.7 CIV.2.3"
+     "line": "STO.3.6 STO.3.7 CIV.2.3",
+     "types": [
+      "G2-288"
+     ]
     },
     {
      "point": "2:anthem-of-italy",
-     "needs": "it-social-12",
      "title": "Il Canto degli Italiani",
-     "line": "CIV.2.3 CIV.2.4 STO.3.6"
+     "line": "CIV.2.3 CIV.2.4 STO.3.6",
+     "types": [
+      "G2-301"
+     ]
     },
     {
      "point": "2:five-days-of-milan-1848",
-     "needs": "it-social-13",
      "title": "I ragazzi delle Cinque Giornate di Milano",
-     "line": "STO.3.6 STO.3.3"
+     "line": "STO.3.6 STO.3.3",
+     "types": [
+      "G2-418"
+     ]
     },
     {
      "point": "2:tina-anselmi-25-april",
-     "needs": "it-social-14",
      "title": "Una ragazza coraggiosa: il 25 aprile",
-     "line": "STO.3.6 CIV.1.1"
+     "line": "STO.3.6 CIV.1.1",
+     "types": [
+      "G2-419"
+     ]
     },
     {
      "point": "1:flag-and-national-symbols",
@@ -450,15 +460,19 @@
    "points": [
     {
      "point": "2:constitution-for-children",
-     "needs": "it-social-15",
      "title": "La Costituzione per noi: quattro articoli",
-     "line": "CIV.1.1 CIV.1.2"
+     "line": "CIV.1.1 CIV.1.2",
+     "types": [
+      "G2-420"
+     ]
     },
     {
      "point": "2:republic-day-2-june",
-     "needs": "it-social-16",
      "title": "2 giugno: è nata la Repubblica",
-     "line": "CIV.2.2 CIV.2.4 STO.3.6"
+     "line": "CIV.2.2 CIV.2.4 STO.3.6",
+     "types": [
+      "G2-421"
+     ]
     },
     {
      "point": "2:equal-worth",
@@ -470,9 +484,11 @@
     },
     {
      "point": "2:choose-the-medium",
-     "needs": "it-social-17",
      "title": "Scrivo, telefono o mando una voce?",
-     "line": "CIV.11.1 CIV.11.2 TEC.T5"
+     "line": "CIV.11.1 CIV.11.2 TEC.T5",
+     "types": [
+      "G2-422"
+     ]
     },
     {
      "point": "2:online-safety-requests",

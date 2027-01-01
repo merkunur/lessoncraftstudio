@@ -7518,5 +7518,1421 @@
     }
    }
   ]
+ },
+ "it3-mat-geometria": {
+  "type": "G2-166",
+  "level": 2,
+  "taskA": "disegno-a",
+  "taskB": "disegno-b",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Disegna il quadrato e il cerchio su un foglio bianco, poi racconta come hai fatto.",
+  "childNote": "Le linee leggere di prova possono restare.",
+  "teacherNote": "Servono un foglio bianco senza quadretti, una matita appuntita, il righello, la squadra e il compasso. Puoi osservare quattro alunni insieme, ognuno al proprio banco, mentre gli altri completano le parti con i riquadri. Di’ il compito due volte. Verifica A: un quadrato con il lato di 5 cm e un cerchio con il raggio di 2 cm e mezzo. Verifica B: un quadrato con il lato di 6 cm e un cerchio con il raggio di 3 cm e mezzo. Alla fine chiedi a ciascuno: «Come sai che l’angolo è retto?» Uno scarto di uno o due millimetri va bene. Se il compasso scivola, lascia rifare il cerchio senza togliere punti: si guarda l’apertura, non la mano.",
+  "ui": {
+   "observeLine": "Parte {part}: disegnare con squadra e compasso. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno disegna",
+   "tpObsPart": "Disegnare con squadra e compasso",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno disegna, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno disegna e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "angolo-retto",
+    "name": "Disegna il quadrato con la squadra",
+    "kind": "content",
+    "label": "Quadrato",
+    "notYet": {
+     "shows": "Disegna quattro lati a occhio, oppure usa solo il righello: gli angoli si aprono.",
+     "example": "L’ultimo lato non arriva al punto da cui è partito."
+    },
+    "nearly": {
+     "shows": "Appoggia la squadra per il primo angolo, poi continua con il righello e l’ultimo lato viene un po’ più lungo.",
+     "example": "«Qui non torna, lo allungo.»"
+    },
+    "secure": {
+     "shows": "Appoggia la squadra a ogni angolo, misura i lati partendo dallo zero e sa dire come ha controllato.",
+     "example": "«Ci rimetto l’angolo della squadra: combacia.»"
+    },
+    "next": {
+     "notYet": "Cercate insieme nell’aula gli angoli che combaciano con la squadra: lezione 2, «A caccia di angoli retti».",
+     "nearly": "Fagli disegnare prima i due lati di un angolo solo, poi girare il foglio e ricominciare dal lato nuovo.",
+     "secure": "Chiedigli di disegnare un quadrato che poggia su un vertice."
+    }
+   },
+   {
+    "id": "compasso",
+    "name": "Apre il compasso sul raggio",
+    "kind": "conventions",
+    "label": "Cerchio",
+    "notYet": {
+     "shows": "Disegna il cerchio a mano libera, oppure apre il compasso a caso.",
+     "example": "«Così è abbastanza grande?»"
+    },
+    "nearly": {
+     "shows": "Apre il compasso sul righello, ma parte dal bordo, oppure prende la misura da una parte all’altra del cerchio.",
+     "example": "Con il raggio di 2 cm e mezzo il cerchio è largo 2 cm e mezzo."
+    },
+    "secure": {
+     "shows": "Apre il compasso dallo zero alla misura giusta e gira senza cambiarla; sa dire che cos’è il raggio.",
+     "example": "«Dal centro al bordo, da ogni parte.»"
+    },
+    "next": {
+     "notYet": "Aprite il compasso sul righello in due, uno tiene e uno legge: lezione 6, «Disegno con riga, squadra e compasso».",
+     "nearly": "Fagli segnare il centro con una crocetta e misurare dal centro al bordo in tre punti.",
+     "secure": "Chiedigli un disegno con due cerchi che hanno lo stesso centro."
+    }
+   }
+  ]
+ },
+ "it3-mat-misure": {
+  "type": "G3-638",
+  "level": 2,
+  "taskA": "millimetri-a",
+  "taskB": "millimetri-b",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Misura le due strisce in millimetri, poi disegna il segmento.",
+  "childNote": "Puoi appoggiare il righello più di una volta.",
+  "teacherNote": "Prepara strisce di cartoncino colorate, senza scriverci sopra la misura. Verifica A: una rossa di 48 mm e una gialla di 76 mm, poi un segmento di 62 mm. Verifica B: una verde di 53 mm e una blu di 74 mm, poi un segmento di 69 mm. Serve un righello con i millimetri, in cui lo zero non coincide con il bordo, e una matita appuntita. Lavora alla cattedra con un alunno alla volta, due minuti ciascuno, mentre gli altri completano le parti con i riquadri. Chiedi: «Quanti millimetri?» Se risponde in centimetri e millimetri, va bene: poi chiedi la stessa misura solo in millimetri. Un millimetro in più o in meno è giusto.",
+  "ui": {
+   "observeLine": "Parte {part}: misurare in millimetri. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno misura e disegna",
+   "tpObsPart": "Misurare in millimetri",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno misura e disegna, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno misura e disegna e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "legge",
+    "name": "Legge i millimetri",
+    "kind": "content",
+    "label": "Legge",
+    "notYet": {
+     "shows": "Dice solo il numero intero più vicino, oppure conta i trattini uno a uno dall’inizio e si perde.",
+     "example": "Per la prima striscia dice «cinque»."
+    },
+    "nearly": {
+     "shows": "Legge i centimetri e poi conta i trattini, ma parte dal bordo del righello oppure salta la tacca lunga del 5.",
+     "example": "La misura è più corta di due o tre millimetri, per tutte e due le strisce."
+    },
+    "secure": {
+     "shows": "Mette lo zero all’inizio, legge i centimetri, aggiunge i trattini e dice la misura in millimetri.",
+     "example": "Verifica A: «Quattro centimetri e otto: quarantotto.» Verifica B: «Cinque e tre: cinquantatré.»"
+    },
+    "next": {
+     "notYet": "Cercate insieme lo zero e colorate la tacca del 5 sul righello: lezione 1, «I millimetri: misuro con precisione».",
+     "nearly": "Fagli contare all’indietro dal centimetro più vicino, quando mancano pochi trattini.",
+     "secure": "Fagli misurare lo spessore di dieci fogli insieme e poi pensare a uno solo."
+    }
+   },
+   {
+    "id": "disegna",
+    "name": "Disegna un segmento della misura data",
+    "kind": "conventions",
+    "label": "Disegna",
+    "notYet": {
+     "shows": "Traccia una linea lunga e non la misura, oppure si ferma al centimetro intero.",
+     "example": "Il segmento è lungo 6 cm precisi."
+    },
+    "nearly": {
+     "shows": "Parte dallo zero, ma il righello si sposta mentre traccia, oppure la matita continua dopo il segno.",
+     "example": "«Era giusto, poi è andata avanti la matita.»"
+    },
+    "secure": {
+     "shows": "Segna prima i due punti, poi li unisce, e ricontrolla senza che nessuno lo chieda.",
+     "example": "«Un punto qui, uno qui, e adesso la linea.»"
+    },
+    "next": {
+     "notYet": "Disegnate insieme solo i due punti, senza linea, e misurate la distanza.",
+     "nearly": "Fagli tenere fermo il righello con due dita aperte, lontane dal bordo.",
+     "secure": "Chiedigli di scrivere la misura in tre modi: lezione 2, «Metro, decimetro, centimetro, millimetro»."
+    }
+   }
+  ]
+ },
+ "it3-ita-libri": {
+  "type": "G3-737",
+  "level": 3,
+  "taskA": "voci-tre",
+  "taskB": "voci-altre",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Leggi ad alta voce: ogni personaggio ha la sua voce.",
+  "childNote": "Prima leggi con gli occhi, poi con la voce.",
+  "teacherNote": "Un alunno alla volta, in un angolo dell’aula. Scegli due brani di dieci righe con un dialogo, da libri che la classe non conosce: uno per la verifica A, uno per la B, dello stesso livello. Mettili via prima che cominci l’unità. Un minuto per guardare la pagina in silenzio, poi si parte. Qui non si contano le parole al minuto. Se inciampa aspetta, e se non riparte leggi tu la parola. Chi balbetta può leggere insieme a te: conta come sta nella storia, non quanto è sciolto.",
+  "ui": {
+   "observeLine": "Parte {part}: leggere un dialogo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno legge",
+   "tpObsPart": "Leggere un dialogo",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno legge, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno legge, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "pause",
+    "name": "Le pause seguono il senso",
+    "kind": "conventions",
+    "label": "Pause",
+    "notYet": {
+     "shows": "Si ferma dove finisce la riga.",
+     "example": "«La volpe aprì la / porta e disse»"
+    },
+    "nearly": {
+     "shows": "Si ferma ai punti, le virgole le salta.",
+     "example": "«Entrò si sedette e non disse niente.»"
+    },
+    "secure": {
+     "shows": "Si capisce dalla voce dove sono i segni.",
+     "example": "«Entrò, / si sedette / e non disse niente.»"
+    },
+    "next": {
+     "notYet": "Segna a matita dove prendere fiato: lezione 4, «Leggo in modo scorrevole ed espressivo».",
+     "nearly": "Rilegge soltanto la frase con le virgole.",
+     "secure": "Prova una pausa prima della parola più importante."
+    }
+   },
+   {
+    "id": "voci",
+    "name": "Si sente chi parla",
+    "kind": "content",
+    "label": "Voci",
+    "notYet": {
+     "shows": "Una voce sola per tutti.",
+     "example": "il lupo e la nonna suonano uguali"
+    },
+    "nearly": {
+     "shows": "Cambia la voce, ma tardi, o anche in «disse».",
+     "example": "la voce grossa resta fino alla fine della riga"
+    },
+    "secure": {
+     "shows": "Ogni personaggio ha la sua, e chi racconta ne ha un’altra.",
+     "example": "«Chi è?» piano, poi «chiese il lupo» con la voce normale"
+    },
+    "next": {
+     "notYet": "Colora le battute con due colori e legge solo un colore.",
+     "nearly": "Un compagno legge la parte di chi racconta.",
+     "secure": "Sceglie una voce che faccia capire anche l’umore."
+    }
+   },
+   {
+    "id": "senso",
+    "name": "Sa che cosa succede",
+    "kind": "content",
+    "label": "Senso",
+    "notYet": {
+     "shows": "Ha letto le parole, non la storia.",
+     "example": "«C’era… non mi ricordo.»"
+    },
+    "nearly": {
+     "shows": "Ricorda un fatto, ma non sa chi vuole che cosa.",
+     "example": "«Parlano davanti alla porta.»"
+    },
+    "secure": {
+     "shows": "Spiega in due frasi che cosa vuole ogni personaggio.",
+     "example": "«Il lupo vuole entrare e lei fa finta di dormire.»"
+    },
+    "next": {
+     "notYet": "Legge metà brano e racconta, poi l’altra metà.",
+     "nearly": "Torna alla lezione 5, «Parliamo del libro: che cosa ne penso» e cerca una riga che lo prova.",
+     "secure": "Inventa la battuta che viene dopo."
+    }
+   }
+  ]
+ },
+ "it3-ita-ortografia": {
+  "type": "G3-103",
+  "level": 3,
+  "taskA": "dettato-torce",
+  "taskB": "dettato-frecce",
+  "lines": 5,
+  "grade": "3",
+  "instruction": "Ascolta le due frasi, scrivile e controllale.",
+  "teacherNote": "Fai questa parte in un altro giorno, su un foglio nuovo. Detta ogni frase intera, poi a pezzi, poi ancora intera, con la voce di sempre. Verifica A: «All’improvviso la zia ha acceso le torce. Qual è la strada più corta?» Verifica B: «Nell’officina lo zio ha perso le frecce. Qual è la porta più larga?» Alla fine quattro minuti per i quattro controlli. Quello che l’alunno corregge da solo vale come scritto bene.",
+  "points": [
+   {
+    "id": "segni",
+    "name": "Apostrofi, accenti e H",
+    "kind": "conventions",
+    "label": "Apostrofi",
+    "notYet": {
+     "shows": "Mancano, o sono messi a caso.",
+     "example": "«allimprovviso», «a acceso», «qual’e»"
+    },
+    "nearly": {
+     "shows": "Uno o due sbagli, quasi sempre con «qual è».",
+     "example": "«qual’è la strada più corta»"
+    },
+    "secure": {
+     "shows": "Tutti al loro posto.",
+     "example": "«All’improvviso la zia ha acceso… Qual è…»"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 4, «Ce n’è, l’ha, gliel’ho: piccole parole difficili».",
+     "nearly": "Una parola sola nel quaderno delle trappole: lezione 5, «Il mio quaderno delle parole difficili».",
+     "secure": "Spiega a un compagno perché «qual è» non vuole l’apostrofo."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Doppie e plurali difficili",
+    "kind": "conventions",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Le doppie mancano, e il plurale tiene la I.",
+     "example": "«torcie», «freccie», «aceso»"
+    },
+    "nearly": {
+     "shows": "Le doppie ci sono, il plurale no.",
+     "example": "«acceso le torcie»"
+    },
+    "secure": {
+     "shows": "Giuste tutte e due le cose.",
+     "example": "«acceso le torce», «perso le frecce»"
+    },
+    "next": {
+     "notYet": "Che lettera c’è prima di CIA? Torna alla lezione 3, «I plurali in -cia e -gia».",
+     "nearly": "Cinque plurali al giorno, per una settimana.",
+     "secure": "Cerca plurali in -cie e -gie in un libro."
+    }
+   },
+   {
+    "id": "controllo",
+    "name": "Rilegge e si corregge",
+    "kind": "content",
+    "label": "Controllo",
+    "notYet": {
+     "shows": "Consegna subito.",
+     "example": "«Ho finito!»"
+    },
+    "nearly": {
+     "shows": "Rilegge in fretta, tutto insieme.",
+     "example": "trova la maiuscola e non il resto"
+    },
+    "secure": {
+     "shows": "Rilegge più volte, e trova qualcosa.",
+     "example": "corregge «torcie» con la penna verde"
+    },
+    "next": {
+     "notYet": "Un giro solo, per una cosa sola: gli apostrofi.",
+     "nearly": "I quattro giri in fila: lezione 7, «Dettato di frasi: mi controllo da solo».",
+     "secure": "Controlla anche il dettato di un compagno, se lui vuole."
+    }
+   }
+  ]
+ },
+ "it3-ita-scrivere-racconto": {
+  "type": "G3-748",
+  "level": 3,
+  "taskA": "racconto-valigia",
+  "taskB": "racconto-orologio",
+  "lines": 13,
+  "grade": "3",
+  "instruction": "Fai un piano di poche parole, poi scrivi il racconto.",
+  "teacherNote": "Due momenti da mezz’ora, in due giorni. Il primo quarto d’ora è per il piano, su un foglietto che si tiene accanto. Verifica A: una valigia che torna sempre indietro. Verifica B: un orologio che va al contrario. Non c’è un numero di righe da riempire. Chi si blocca ti racconta il piano a voce, e poi scrive da solo. Il secondo giorno lascia cinque minuti per aggiungere, togliere e cambiare.",
+  "points": [
+   {
+    "id": "trama",
+    "name": "C’è un problema, e qualcuno prova a risolverlo",
+    "kind": "content",
+    "label": "Trama",
+    "notYet": {
+     "shows": "Succedono cose, ma manca il problema.",
+     "example": "«La valigia era rossa. Poi siamo partiti.»"
+    },
+    "nearly": {
+     "shows": "Il problema c’è e sparisce da solo.",
+     "example": "«La valigia tornava. Poi non è tornata più.»"
+    },
+    "secure": {
+     "shows": "Problema, almeno un tentativo, soluzione.",
+     "example": "«L’abbiamo legata al treno. Niente. Allora le abbiamo chiesto che cosa voleva.»"
+    },
+    "next": {
+     "notYet": "Il piano in sei caselle: lezione 2, «Il piano del racconto».",
+     "nearly": "Aggiunge un tentativo che non funziona.",
+     "secure": "Trova una fine che nessuno si aspetta."
+    }
+   },
+   {
+    "id": "tempo",
+    "name": "Si capisce quando succede",
+    "kind": "content",
+    "label": "Tempo",
+    "notYet": {
+     "shows": "Sempre «e poi», o niente.",
+     "example": "«E poi… e poi… e poi…»"
+    },
+    "nearly": {
+     "shows": "Due o tre parole del tempo.",
+     "example": "«Un giorno… poi… alla fine…»"
+    },
+    "secure": {
+     "shows": "Le parole del tempo portano avanti la storia.",
+     "example": "«Mentre dormivamo… all’improvviso… la mattina dopo…»"
+    },
+    "next": {
+     "notYet": "I tre cassetti delle parole: lezione 5, «Parole che portano avanti la storia».",
+     "nearly": "Cambia due «poi».",
+     "secure": "Ferma il tempo: una riga su quello che si vedeva."
+    }
+   },
+   {
+    "id": "lingua",
+    "name": "Frasi, paragrafi e verbi",
+    "kind": "conventions",
+    "label": "Lingua",
+    "notYet": {
+     "shows": "Un blocco senza punti, con i verbi che saltano da ieri a oggi.",
+     "example": "«La valigia tornava e io la prendo»"
+    },
+    "nearly": {
+     "shows": "I punti ci sono, qualche verbo cambia tempo.",
+     "example": "«Aprì la porta. La valigia è lì.»"
+    },
+    "secure": {
+     "shows": "Tre paragrafi, e i verbi restano nello stesso tempo.",
+     "example": "«Aprì la porta. La valigia era lì.»"
+    },
+    "next": {
+     "notYet": "Legge ad alta voce e mette un punto a ogni respiro.",
+     "nearly": "Cerchia soltanto i verbi: lezione 7, «Rivedo il testo: aggiungo, tolgo, cambio».",
+     "secure": "Aggiunge un dialogo con le virgolette."
+    }
+   }
+  ]
+ },
+ "it3-ita-tradizione": {
+  "type": "G3-753",
+  "level": 3,
+  "taskA": "contrario-lupo",
+  "taskB": "contrario-porcellini",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Scrivi l’incontro più importante della fiaba al contrario.",
+  "teacherNote": "Leggi la consegna e ricordate insieme, in un minuto, come va la fiaba di sempre. Verifica A: il lupo ha paura di Cappuccetto Rosso. Verifica B: i tre porcellini soffiano sulla casa del lupo. Non serve tutta la fiaba: basta l’incontro. Chi non conosce la fiaba la sente raccontare prima, da te o da un libro. Chi fatica a scrivere ti detta una battuta.",
+  "points": [
+   {
+    "id": "contrario",
+    "name": "Le cose sono davvero girate",
+    "kind": "content",
+    "label": "Al contrario",
+    "notYet": {
+     "shows": "È la fiaba di sempre.",
+     "example": "«Il lupo mangiò la nonna.»"
+    },
+    "nearly": {
+     "shows": "Una cosa è girata, le altre no.",
+     "example": "«Il lupo aveva paura, e la mangiò.»"
+    },
+    "secure": {
+     "shows": "Se cambia una cosa, cambia anche il resto.",
+     "example": "«Il lupo si chiuse in casa e chiese: “Chi è?”»"
+    },
+    "next": {
+     "notYet": "Due colonne, di solito e al contrario: lezione 5, «Riscrivo una fiaba: tutto al contrario».",
+     "nearly": "Una domanda: allora chi bussa, adesso?",
+     "secure": "Gira anche la fine."
+    }
+   },
+   {
+    "id": "incontro",
+    "name": "Si parlano",
+    "kind": "content",
+    "label": "Incontro",
+    "notYet": {
+     "shows": "Nessuno parla.",
+     "example": "«Si incontrano e basta.»"
+    },
+    "nearly": {
+     "shows": "Parla uno solo.",
+     "example": "«“Aiuto!” disse il lupo.»"
+    },
+    "secure": {
+     "shows": "Uno dice, l’altro risponde.",
+     "example": "«“Che cestino grande!” “È per la merenda.”»"
+    },
+    "next": {
+     "notYet": "Mima la scena con un compagno, poi la scrive.",
+     "nearly": "Aggiunge la risposta.",
+     "secure": "Aggiunge che cosa pensa chi non parla."
+    }
+   },
+   {
+    "id": "segni",
+    "name": "I segni del dialogo",
+    "kind": "conventions",
+    "label": "Dialogo",
+    "notYet": {
+     "shows": "Non si capisce chi parla.",
+     "example": "«il lupo disse aiuto»"
+    },
+    "nearly": {
+     "shows": "Le virgolette ci sono, i due punti no.",
+     "example": "«il lupo disse “Aiuto!”»"
+    },
+    "secure": {
+     "shows": "Due punti e virgolette, o virgolette e poi chi parla.",
+     "example": "«Il lupo disse: “Aiuto!”»"
+    },
+    "next": {
+     "notYet": "Colora soltanto le parole dette con la bocca.",
+     "nearly": "Ripassa i due punti in verde.",
+     "secure": "Mette «disse» dopo la battuta."
+    }
+   }
+  ]
+ },
+ "it3-ita-poesia-teatro": {
+  "type": "G3-689",
+  "level": 3,
+  "taskA": "scena-farmacia",
+  "taskB": "scena-stazione",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Recita la tua parte: tre azioni e almeno due battute.",
+  "childNote": "Pensa a come sta il personaggio, poi entra.",
+  "teacherNote": "Un minuto a testa, con il gruppo che guarda. Verifica A: un medico che non trova gli occhiali. Verifica B: un capotreno che non trova il fischietto. Due minuti per pensare alle battute, senza scriverle. Chi non vuole stare davanti a tutti recita per te e per un amico. Chi si muove in carrozzina entra in scena con la sua carrozzina. Non si valuta chi fa più ridere.",
+  "ui": {
+   "observeLine": "Parte {part}: recitare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno recita",
+   "tpObsPart": "Recitare",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno recita, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno recita, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "corpo",
+    "name": "Il corpo racconta",
+    "kind": "content",
+    "label": "Corpo",
+    "notYet": {
+     "shows": "Sta fermo e dice le parole.",
+     "example": "le mani restano lungo i fianchi"
+    },
+    "nearly": {
+     "shows": "Si muove, ma non si capisce che cosa fa.",
+     "example": "gira in tondo"
+    },
+    "secure": {
+     "shows": "Si capisce anche senza voce.",
+     "example": "fruga nelle tasche, guarda sotto la sedia, si tocca la fronte"
+    },
+    "next": {
+     "notYet": "Prima la statua, poi la statua si muove: lezione 6, «Fermi così! Quadri viventi».",
+     "nearly": "Sceglie tre gesti e li fa più grandi.",
+     "secure": "Aggiunge un gesto che fa capire il carattere."
+    }
+   },
+   {
+    "id": "battute",
+    "name": "Le battute dicono come sta",
+    "kind": "content",
+    "label": "Battute",
+    "notYet": {
+     "shows": "Racconta invece di parlare.",
+     "example": "«Il medico cerca gli occhiali.»"
+    },
+    "nearly": {
+     "shows": "Parla, ma potrebbe essere chiunque.",
+     "example": "«Dove sono?»"
+    },
+    "secure": {
+     "shows": "Parla il personaggio, con il suo umore.",
+     "example": "«Di nuovo! Erano qui, sul naso, un minuto fa!»"
+    },
+    "next": {
+     "notYet": "Un compagno gli fa una domanda, e lui risponde da medico.",
+     "nearly": "Cerca la parentesi giusta: lezione 4, «Recitiamo una scena: Pinocchio e la Fata».",
+     "secure": "Una delle due battute la dice sottovoce."
+    }
+   },
+   {
+    "id": "voce",
+    "name": "Si sente e si capisce",
+    "kind": "conventions",
+    "label": "Voce",
+    "notYet": {
+     "shows": "Non arriva alla seconda fila.",
+     "example": "parla verso la lavagna"
+    },
+    "nearly": {
+     "shows": "Arriva, ma corre.",
+     "example": "le ultime parole spariscono"
+    },
+    "secure": {
+     "shows": "Arriva in fondo, con qualche pausa.",
+     "example": "aspetta che la risata finisca"
+    },
+    "next": {
+     "notYet": "Dice una battuta sola da un capo all’altro dell’aula.",
+     "nearly": "Prende fiato prima di parlare.",
+     "secure": "Gioca con una pausa lunga."
+    }
+   }
+  ]
+ },
+ "it3-ita-autori": {
+  "type": "G3-780",
+  "level": 3,
+  "taskA": "recensione-letto",
+  "taskB": "recensione-ascoltato",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Scrivi la recensione: di che cosa parla, che cosa ti è piaciuto, a chi la consigli.",
+  "teacherNote": "Il libro sta sul banco, chiuso: serve per copiare titolo e autore. Verifica A: un libro letto. Verifica B: un libro ascoltato, anche quello che hai letto tu alla classe. Vale qualsiasi libro, anche con poche parole. Si può scrivere che non è piaciuto. Il gusto non si valuta mai: si guarda se c’è un motivo, e se viene dal libro.",
+  "points": [
+   {
+    "id": "trama",
+    "name": "Dice di che cosa parla",
+    "kind": "content",
+    "label": "Trama",
+    "notYet": {
+     "shows": "Non si capisce, o racconta tutto, anche la fine.",
+     "example": "«È la storia di uno che va.»"
+    },
+    "nearly": {
+     "shows": "Si capisce chi c’è, non che cosa succede.",
+     "example": "«Parla di un gatto.»"
+    },
+    "secure": {
+     "shows": "Chi c’è, che cosa succede, e la fine resta segreta.",
+     "example": "«Un gatto vive in un faro. Una notte la lampada si spegne.»"
+    },
+    "next": {
+     "notYet": "Due frasi a voce: chi, e quale guaio.",
+     "nearly": "Aggiunge il guaio.",
+     "secure": "Taglia una riga che non serve."
+    }
+   },
+   {
+    "id": "motivo",
+    "name": "Spiega il perché",
+    "kind": "content",
+    "label": "Motivo",
+    "notYet": {
+     "shows": "«È bello.»",
+     "example": "«È bello perché mi piace.»"
+    },
+    "nearly": {
+     "shows": "C’è un motivo, buono per qualsiasi libro.",
+     "example": "«È avventuroso.»"
+    },
+    "secure": {
+     "shows": "Il motivo si trova solo in quel libro.",
+     "example": "«Mi è piaciuta la tempesta: mi sembrava di sentire il vento.»"
+    },
+    "next": {
+     "notYet": "Apre alla pagina preferita e te la mostra.",
+     "nearly": "Torna alla lezione 4, «La mia recensione: lo consiglio perché…» e cerca una scena precisa.",
+     "secure": "Aggiunge una cosa che cambierebbe."
+    }
+   },
+   {
+    "id": "forma",
+    "name": "Titolo, autore, frasi chiare",
+    "kind": "conventions",
+    "label": "Forma",
+    "notYet": {
+     "shows": "Manca il titolo, o le frasi si leggono a fatica.",
+     "example": "«il libro di quella volta»"
+    },
+    "nearly": {
+     "shows": "Il titolo c’è, l’autore no.",
+     "example": "«Ho letto “Il gatto del faro”.»"
+    },
+    "secure": {
+     "shows": "Ci sono tutti e due, e le frasi si leggono alla prima.",
+     "example": "«Ho letto “Il gatto del faro” di Nora Conti.»"
+    },
+    "next": {
+     "notYet": "Copia titolo e autore dalla copertina.",
+     "nearly": "Rilegge cercando solo le maiuscole.",
+     "secure": "Dice anche a chi non piacerebbe."
+    }
+   }
+  ]
+ },
+ "it3-ita-informare": {
+  "type": "G3-766",
+  "level": 3,
+  "taskA": "pagina-castoro",
+  "taskB": "pagina-picchio",
+  "lines": 10,
+  "grade": "3",
+  "instruction": "Scrivi la pagina: un titolo, due paragrafi e la didascalia di una figura.",
+  "teacherNote": "I fatti stanno nella consegna. Chi ne conosce altri, e sono veri, li può aggiungere. Verifica A: il castoro. Verifica B: il picchio. Mezz’ora basta, più cinque minuti per rileggere. La figura la disegna chi vuole, su un foglio a parte, e non si valuta. Chi si stanca scrive un paragrafo solo, ma intero, e l’altro te lo dice a voce.",
+  "points": [
+   {
+    "id": "fatti",
+    "name": "I fatti ci sono e sono giusti",
+    "kind": "content",
+    "label": "Fatti",
+    "notYet": {
+     "shows": "Ne manca la maggior parte, o sono inventati.",
+     "example": "«Il castoro è simpatico e mangia la pizza.»"
+    },
+    "nearly": {
+     "shows": "Ci sono, copiati come in un elenco.",
+     "example": "«Vive nei fiumi. Denti arancioni.»"
+    },
+    "secure": {
+     "shows": "Ci sono tutti, in frasi sue.",
+     "example": "«Il castoro ha due denti arancioni, e con quelli taglia i rami.»"
+    },
+    "next": {
+     "notYet": "Un fatto alla volta, a voce: lezione 3, «Scrivo una pagina documentario».",
+     "nearly": "Unisce due fatti con «perché» o «così».",
+     "secure": "Aggiunge un fatto trovato in un libro."
+    }
+   },
+   {
+    "id": "ordine",
+    "name": "Ogni idea ha il suo paragrafo",
+    "kind": "content",
+    "label": "Paragrafi",
+    "notYet": {
+     "shows": "Tutto insieme, e salta da una cosa all’altra.",
+     "example": "dove vive, i denti, di nuovo dove vive"
+    },
+    "nearly": {
+     "shows": "Va a capo, ma non quando cambia idea.",
+     "example": "a capo dopo ogni frase"
+    },
+    "secure": {
+     "shows": "Due paragrafi, ognuno con la sua idea.",
+     "example": "prima dove vive, poi che cosa costruisce"
+    },
+    "next": {
+     "notYet": "Ritaglia le frasi e fa due mucchietti.",
+     "nearly": "Un titoletto per mucchietto: lezione 2, «Vado a capo: ogni idea ha il suo paragrafo».",
+     "secure": "Scrive un sottotitolo che incuriosisce."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Si legge come un libro di scienze",
+    "kind": "conventions",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Si leggono opinioni e parole vaghe.",
+     "example": "«Fa una cosa bellissima.»"
+    },
+    "nearly": {
+     "shows": "Parole giuste, con qualche errore di ortografia o di accordo.",
+     "example": "«Costruisce delle diga.»"
+    },
+    "secure": {
+     "shows": "Parole precise e frasi corrette.",
+     "example": "«Costruisce dighe con rami e fango.»"
+    },
+    "next": {
+     "notYet": "Cerchia «cosa» e «bello» e li cambia.",
+     "nearly": "Rilegge solo nomi e articoli.",
+     "secure": "Aggiunge una parola nuova e la spiega."
+    }
+   }
+  ]
+ },
+ "it3-ita-corrispondenza": {
+  "type": "G3-779",
+  "level": 3,
+  "taskA": "lettera-museo",
+  "taskB": "lettera-teatro",
+  "lines": 11,
+  "grade": "3",
+  "instruction": "Scrivi la lettera con tutte le sue parti e dai del Lei.",
+  "teacherNote": "Scrivi alla lavagna soltanto la data di oggi e il nome del vostro paese. Verifica A: a chi dirige il museo. Verifica B: a chi dirige il teatro. Non ripetete le parti prima di cominciare. Si firma «la classe 3ª» oppure con il nome, senza cognome e senza indirizzo di casa. Se potete, alla fine una lettera parte davvero, con l’indirizzo della scuola.",
+  "points": [
+   {
+    "id": "parti",
+    "name": "Ci sono tutte le parti",
+    "kind": "conventions",
+    "label": "Parti",
+    "notYet": {
+     "shows": "C’è soltanto la richiesta.",
+     "example": "«Vogliamo vedere i dinosauri.»"
+    },
+    "nearly": {
+     "shows": "Ne mancano una o due.",
+     "example": "non c’è la data, o la firma"
+    },
+    "secure": {
+     "shows": "Luogo e data, apertura, testo, saluto, firma.",
+     "example": "«Spettabile Museo, … Distinti saluti, la classe 3ª A»"
+    },
+    "next": {
+     "notYet": "La lettera tagliata a strisce: lezione 2, «Una lettera a un adulto che non conosco».",
+     "nearly": "Controlla le parti con le dita di una mano.",
+     "secure": "Aggiunge un grazie che non sia una formula."
+    }
+   },
+   {
+    "id": "registro",
+    "name": "Dà del Lei, dall’inizio alla fine",
+    "kind": "content",
+    "label": "Il Lei",
+    "notYet": {
+     "shows": "Scrive come a un amico.",
+     "example": "«Ciao! Ci fai entrare?»"
+    },
+    "nearly": {
+     "shows": "Comincia con il Lei e poi scivola nel tu.",
+     "example": "«Le scriviamo perché vogliamo sapere se puoi…»"
+    },
+    "secure": {
+     "shows": "Il Lei resta fino all’ultima riga.",
+     "example": "«Le scriviamo per chiederLe se possiamo…»"
+    },
+    "next": {
+     "notYet": "Prima a voce, con te che fai la parte di chi dirige il museo: lezione 3, «A chi scrivo? Cambio il tono».",
+     "nearly": "Cerca i verbi con «tu» e li cambia.",
+     "secure": "Scrive la stessa richiesta a un amico e le confronta."
+    }
+   },
+   {
+    "id": "richiesta",
+    "name": "Si capisce che cosa chiede e perché",
+    "kind": "content",
+    "label": "Richiesta",
+    "notYet": {
+     "shows": "Non si capisce che cosa vuole.",
+     "example": "«Siamo la classe terza. Ci piacciono le ossa.»"
+    },
+    "nearly": {
+     "shows": "Chiede, ma non dice perché o quando.",
+     "example": "«Vorremmo venire.»"
+    },
+    "secure": {
+     "shows": "Che cosa, perché, quando.",
+     "example": "«Vorremmo venire una mattina di maggio, perché studiamo i fossili.»"
+    },
+    "next": {
+     "notYet": "Tre domande a voce: che cosa, perché, quando?",
+     "nearly": "Aggiunge quello che manca con una freccia.",
+     "secure": "Immagina la risposta e la scrive."
+    }
+   }
+  ]
+ },
+ "it3-ita-esporre": {
+  "type": "G3-776",
+  "level": 3,
+  "taskA": "esposizione-animale",
+  "taskB": "esposizione-invenzione",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Presenta in due minuti, con i tuoi cinque cartoncini.",
+  "childNote": "Un’occhiata al cartoncino, poi guarda chi ascolta.",
+  "teacherNote": "In gruppi di cinque, tre o quattro presentazioni al giorno. I cartoncini si preparano il giorno prima: apertura, tre punti, chiusura, al massimo quattro parole ciascuno. Verifica A: un animale. Verifica B: un’invenzione. L’argomento viene dai libri o da quello che avete studiato, così nessuno dipende da quello che ha in casa. Chi si emoziona presenta a te e a un amico, seduto se preferisce. L’accento e la parlata non si valutano.",
+  "ui": {
+   "observeLine": "Parte {part}: presentare un argomento. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno presenta",
+   "tpObsPart": "Presentare un argomento",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno presenta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno presenta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "ordine",
+    "name": "Apertura, tre punti, chiusura",
+    "kind": "content",
+    "label": "Ordine",
+    "notYet": {
+     "shows": "Dice cose sparse e si ferma.",
+     "example": "«…e poi basta.»"
+    },
+    "nearly": {
+     "shows": "I punti ci sono, mancano l’inizio o la fine.",
+     "example": "comincia dal secondo cartoncino"
+    },
+    "secure": {
+     "shows": "Si capisce dove comincia, dove va e quando finisce.",
+     "example": "«Chi porta la casa sulla schiena? … Ecco perché va piano.»"
+    },
+    "next": {
+     "notYet": "I cartoncini in fila sul banco: lezione 5, «Preparo un’esposizione: parole chiave e figura».",
+     "nearly": "Impara solo la prima frase.",
+     "secure": "Comincia con una domanda."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Parla con parole sue",
+    "kind": "content",
+    "label": "Parole sue",
+    "notYet": {
+     "shows": "Legge il cartoncino e tace.",
+     "example": "«Bava. Guscio.»"
+    },
+    "nearly": {
+     "shows": "Dice una frase per cartoncino.",
+     "example": "«La lumaca ha la bava.»"
+    },
+    "secure": {
+     "shows": "Ogni parola diventa una spiegazione.",
+     "example": "«Striscia sulla bava, come su uno scivolo.»"
+    },
+    "next": {
+     "notYet": "Un compagno chiede: e allora?",
+     "nearly": "A ogni punto aggiunge un esempio.",
+     "secure": "Toglie un cartoncino e racconta lo stesso."
+    }
+   },
+   {
+    "id": "presenza",
+    "name": "Voce e sguardo",
+    "kind": "conventions",
+    "label": "Voce e sguardo",
+    "notYet": {
+     "shows": "Parla al foglio, e non si sente.",
+     "example": "il cartoncino copre la faccia"
+    },
+    "nearly": {
+     "shows": "Si sente, ma guarda altrove.",
+     "example": "gli occhi sulla porta"
+    },
+    "secure": {
+     "shows": "Si sente, e ogni tanto guarda chi ascolta.",
+     "example": "alza la testa dopo ogni parola chiave"
+    },
+    "next": {
+     "notYet": "Un consiglio solo, con «Prova a»: lezione 6, «Presento: voce, sguardo, postura».",
+     "nearly": "Sceglie un punto in fondo all’aula e parla a quello.",
+     "secure": "Aspetta un attimo prima della cosa più curiosa."
+    }
+   }
+  ]
+ },
+ "it3-ita-lingue-corsivo": {
+  "type": "G3-401",
+  "level": 3,
+  "taskA": "copia-gatto",
+  "taskB": "copia-cane",
+  "lines": 5,
+  "grade": "3",
+  "instruction": "Leggi le due frasi e copiale in corsivo.",
+  "teacherNote": "Dieci minuti tranquilli. Prima si leggono le frasi, poi si scrive tenendo in testa due o tre parole alla volta. Chi scrive in stampato, perché il corsivo per lui resta una fatica, usa lo stampato: si guardano gli altri due punti e, del primo, soltanto se le lettere si riconoscono. Guarda anche la mano e la schiena, non solo il foglio.",
+  "points": [
+   {
+    "id": "lettere",
+    "name": "Le lettere sono legate e si riconoscono",
+    "kind": "conventions",
+    "label": "Lettere",
+    "notYet": {
+     "shows": "Sono staccate, o si confondono.",
+     "example": "la n e la u sono uguali"
+    },
+    "nearly": {
+     "shows": "Legate, con una o due da indovinare.",
+     "example": "la b dopo la n"
+    },
+    "secure": {
+     "shows": "Legate e chiare, anche nelle parole lunghe.",
+     "example": "quando, scende, nebbia"
+    },
+    "next": {
+     "notYet": "Tre righe di onde, poi una parola sola.",
+     "nearly": "Il legamento difficile in grande: lezione 4, «Frasi in corsivo da ricopiare».",
+     "secure": "Scrive la stessa frase un po’ più in fretta."
+    }
+   },
+   {
+    "id": "riga",
+    "name": "Sta sulla riga, con gli spazi giusti",
+    "kind": "conventions",
+    "label": "Riga",
+    "notYet": {
+     "shows": "Sale, scende, le parole si toccano.",
+     "example": "non si vede dove finisce una parola"
+    },
+    "nearly": {
+     "shows": "Ordinata all’inizio, meno alla fine.",
+     "example": "l’ultima riga scivola in basso"
+    },
+    "secure": {
+     "shows": "La riga è dritta e gli spazi sono uguali.",
+     "example": "si legge senza fermarsi"
+    },
+    "next": {
+     "notYet": "Un dito fra una parola e l’altra.",
+     "nearly": "Fa una pausa a metà.",
+     "secure": "Sceglie un testo suo per il libro della classe: lezione 5, «Scrittura chiara: preparo la bella copia»."
+    }
+   },
+   {
+    "id": "copia",
+    "name": "Copia tutto, senza errori",
+    "kind": "content",
+    "label": "Copia",
+    "notYet": {
+     "shows": "Mancano parole.",
+     "example": "«Il gatto dorme giorno.»"
+    },
+    "nearly": {
+     "shows": "Ci sono tutte, con un segno in meno.",
+     "example": "«Quando scende la nebbia apre un occhio solo.»"
+    },
+    "secure": {
+     "shows": "Uguale al modello.",
+     "example": "«Quando scende la nebbia, apre un occhio solo.»"
+    },
+    "next": {
+     "notYet": "Due parole alla volta, il resto coperto.",
+     "nearly": "Alla fine confronta con il dito.",
+     "secure": "Prova con quattro parole alla volta."
+    }
+   }
+  ]
+ },
+ "it2-sci-acqua": {
+  "type": "G2-383",
+  "level": 2,
+  "taskA": "barca-a",
+  "taskB": "barca-b",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Costruisci la barca, provala nell’acqua e racconta.",
+  "childNote": "Puoi cambiare la forma e provare ancora.",
+  "teacherNote": "Lavora con due alunni alla volta alla cattedra, mentre gli altri completano le parti con i riquadri. Servono una vaschetta con quattro dita d’acqua, un asciugamano e, per ogni alunno, un quadrato di foglio di alluminio di circa 15 centimetri. Verifica A: dieci graffette. Verifica B: dieci bottoni. Prova prima tu con lo stesso foglio. Se la barca affonda, l’alunno la ripesca, la asciuga e la cambia: anche il secondo varo vale. Dopo la prova chiedi: «Che cosa hai cambiato?» e «Perché adesso porta il carico?» Non mostrare una forma e non dire quale fianco è basso.",
+  "ui": {
+   "observeLine": "Parte {part}: costruire una barca, provarla, spiegare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno costruisce e prova",
+   "tpObsPart": "Costruire una barca, provarla, spiegare",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno costruisce e prova, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno costruisce e prova, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "prova",
+    "name": "Cambia la forma dopo la prova",
+    "kind": "conventions",
+    "label": "Prova",
+    "notYet": {
+     "shows": "Dopo il primo varo si ferma, oppure rifà la barca uguale.",
+     "example": "La barca è andata giù: la raddrizza con le dita e la rimette in acqua com’era."
+    },
+    "nearly": {
+     "shows": "Cambia qualcosa, ma a caso; il motivo arriva con una domanda.",
+     "example": "La piega di nuovo. «Che cosa hai cambiato?» «Il bordo.»"
+    },
+    "secure": {
+     "shows": "Guarda che cosa è successo, cambia una cosa e prova ancora. Se la prima barca porta già tutto, dice che cosa la fa stare su.",
+     "example": "«L’acqua è entrata di qui, allora alzo questa parte.»"
+    },
+    "next": {
+     "notYet": "Torna al cantiere con la stessa quantità di plastilina e due forme soltanto: lezione 7, «La barchetta di plastilina».",
+     "nearly": "Prima di ogni nuovo varo fagli dire una cosa sola: «Questa volta cambio…».",
+     "secure": "Chiedigli una barca che porti venti pezzi con lo stesso foglio."
+    }
+   },
+   {
+    "id": "motivo",
+    "name": "Spiega con la forma",
+    "kind": "content",
+    "label": "Motivo",
+    "notYet": {
+     "shows": "Dice che galleggia perché è leggera, oppure «perché sì».",
+     "example": "«È di carta argentata, è leggera.»"
+    },
+    "nearly": {
+     "shows": "Nomina la forma, senza dire che cosa fa.",
+     "example": "«Perché è larga.»"
+    },
+    "secure": {
+     "shows": "Dice che la barca è larga o ha i bordi alti e che per questo l’acqua resta fuori o il carico si divide bene.",
+     "example": "«Ha i bordi alti e l’acqua non entra.»"
+    },
+    "next": {
+     "notYet": "Piega un foglio uguale in un quadratino, schiaccialo bene con le dita sott’acqua perché esca l’aria e lascialo andare accanto alla barca: pesa uguale. «Che cosa è cambiato?» Prova prima tu.",
+     "nearly": "Fagli finire la frase: «È larga, perciò…».",
+     "secure": "Fagli confrontare la sua barca con una nave vera che ha visto in una figura."
+    }
+   }
+  ]
+ },
+ "it2-sci-costruire": {
+  "type": "G2-700",
+  "level": 2,
+  "taskA": "torre-a",
+  "taskB": "torre-b",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Costruisci la torre e racconta come hai fatto.",
+  "childNote": "Se cade, ricomincia: va bene lo stesso.",
+  "teacherNote": "Due alunni alla volta, ognuno sul proprio banco, cinque minuti. Verifica A: sei scatoline e tre cartoncini. Verifica B: altre sei scatoline, di forma diversa, e tre cartoncini. Servono pezzi di misure diverse: almeno due grandi e due piccoli. Di’ soltanto: «Costruisci una torre che resta in piedi quando do tre colpetti sul banco.» Poi batti tu, sempre allo stesso modo. Non conta l’altezza. Una torre caduta e rifatta vale come una riuscita subito. Alla fine chiedi: «Che cosa la tiene in piedi?»",
+  "ui": {
+   "observeLine": "Parte {part}: costruire una torre stabile. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno costruisce",
+   "tpObsPart": "Costruire una torre stabile",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno costruisce, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno costruisce, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "base",
+    "name": "Cura la base",
+    "kind": "content",
+    "label": "Base",
+    "notYet": {
+     "shows": "Comincia dal pezzo che ha in mano; i piccoli finiscono sotto i grandi.",
+     "example": "Mette una scatolina stretta in piedi e sopra quella più larga."
+    },
+    "nearly": {
+     "shows": "Mette sotto un pezzo grande solo dopo la prima caduta.",
+     "example": "«Ah, questo sotto!»"
+    },
+    "secure": {
+     "shows": "Sceglie per la base i pezzi larghi e li mette vicini, prima di salire.",
+     "example": "Tre scatoline in basso, poi il cartoncino, poi una scatolina."
+    },
+    "next": {
+     "notYet": "Confrontate le torri con una sola differenza, sotto: lezione 5, «Una torre che resta in piedi».",
+     "nearly": "Prima di cominciare fagli dividere i pezzi in due mucchi: sotto e sopra.",
+     "secure": "Dagli un pezzo in meno e la stessa richiesta."
+    }
+   },
+   {
+    "id": "racconto",
+    "name": "Dice che cosa la tiene in piedi",
+    "kind": "conventions",
+    "label": "Racconto",
+    "notYet": {
+     "shows": "Racconta che cosa ha usato, non perché regge.",
+     "example": "«Ho messo i cartoni.»"
+    },
+    "nearly": {
+     "shows": "Dà un motivo con una parola sola.",
+     "example": "«Perché è larga.» «Dove?» «Sotto.»"
+    },
+    "secure": {
+     "shows": "Spiega con parole come base, largo, pesante, in basso.",
+     "example": "«La base è larga e sopra ci sono i pezzi leggeri.»"
+    },
+    "next": {
+     "notYet": "Scrivi alla lavagna base e cima e fagliele indicare sulla sua torre.",
+     "nearly": "Fagli finire la frase: «Non cade perché la base…».",
+     "secure": "Chiedigli di dettare le istruzioni a un compagno."
+    }
+   }
+  ]
+ },
+ "it2-sci-piante": {
+  "type": "G2-081",
+  "level": 2,
+  "taskA": "taccuino-a",
+  "taskB": "taccuino-b",
+  "lines": 7,
+  "grade": "2",
+  "instruction": "Guarda, tocca, scrivi.",
+  "childNote": "Puoi scrivere colore, forma, grandezza e come si sente sotto le dita.",
+  "teacherNote": "Verifica A: una foglia per ogni alunno, tutte della stessa pianta. Verifica B: un rametto corto per ogni alunno, tutti della stessa pianta. Usa piante che conosci, senza spine né lattice: se nella classe c’è un’allergia, scegline un’altra. La data si legge alla lavagna. «Sentire» qui vuol dire con le dita: nessuno assaggia. Chi non tocca volentieri scrive tre frasi su quello che vede, e vale lo stesso. L’ortografia non conta, se la frase si capisce.",
+  "points": [
+   {
+    "id": "particolari",
+    "name": "Scrive quello che osserva",
+    "kind": "content",
+    "label": "Osservare",
+    "notYet": {
+     "shows": "Scrive che la pianta è bella, o racconta un’altra cosa.",
+     "example": "«La foglia è bella. Mi piace il prato.»"
+    },
+    "nearly": {
+     "shows": "Scrive uno o due particolari che si possono controllare.",
+     "example": "«È verde. Ha una punta.»"
+    },
+    "secure": {
+     "shows": "Scrive tre particolari che si vedono o si toccano.",
+     "example": "«Il bordo è a dentini. Sotto è più chiara. È ruvida.»"
+    },
+    "next": {
+     "notYet": "Tornate davanti alla stessa pianta con tre domande, colore, forma, tatto: lezione 6, «Il mio taccuino del prato: vedo, sento, provo».",
+     "nearly": "Copri con un dito la parte che ha già descritto e chiedi: «E qui?»",
+     "secure": "Fagli scrivere una domanda a cui la pianta non ha ancora risposto."
+    }
+   },
+   {
+    "id": "pagina",
+    "name": "Scrive la data e frasi intere",
+    "kind": "conventions",
+    "label": "Pagina",
+    "notYet": {
+     "shows": "Manca la data e ci sono parole sparse.",
+     "example": "«verde punta liscia»"
+    },
+    "nearly": {
+     "shows": "C’è la data; qualche frase è senza punto o senza maiuscola.",
+     "example": "«20 aprile. la foglia è verde ha i dentini»"
+    },
+    "secure": {
+     "shows": "C’è la data e ogni frase comincia con la maiuscola e finisce con il punto.",
+     "example": "«20 aprile. La foglia è verde. Ha i dentini.»"
+    },
+    "next": {
+     "notYet": "Prepara una pagina con la data già scritta e tre inizi: Vedo…, Il bordo è…, Sotto le dita…",
+     "nearly": "Fagli rileggere la pagina con una matita colorata, solo per i punti.",
+     "secure": "Fagli aggiungere l’ora e il tempo che fa."
+    }
+   }
+  ]
+ },
+ "it2-soc-classe": {
+  "type": "G2-817",
+  "level": 2,
+  "taskA": "avviso-a",
+  "taskB": "avviso-b",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Chiama un adulto e racconta che cosa succede.",
+  "childNote": "L’adulto non ha visto niente: digli chi, dove e che cosa.",
+  "teacherNote": "Un alunno alla volta, un minuto. Tu fai l’adulto che è lontano e non ha visto. Leggi il caso: verifica A, Ugo cade dall’altalena in cortile; verifica B, Ada inciampa sul tappeto in palestra. Poi girati e aspetta di essere chiamato. Se ti dice soltanto «Vieni!», chiedi una volta: «Che cosa è successo?» Le parole possono essere tutte diverse. Non si valuta se l’alunno è coraggioso o se nella vita chiede aiuto: si guarda soltanto se il messaggio si capisce.",
+  "ui": {
+   "observeLine": "Parte {part}: chiamare un adulto e raccontare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno racconta",
+   "tpObsPart": "Chiamare un adulto e raccontare",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno racconta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "notizie",
+    "name": "Dice chi, dove, che cosa",
+    "kind": "content",
+    "label": "Notizie",
+    "notYet": {
+     "shows": "Dice una notizia sola.",
+     "example": "«Ugo piange.»"
+    },
+    "nearly": {
+     "shows": "Ne dice due; la terza arriva con una domanda.",
+     "example": "«Ada è caduta.» «Dove?» «In palestra.»"
+    },
+    "secure": {
+     "shows": "Dice tutte e tre le notizie senza domande.",
+     "example": "Verifica A: «Ugo è caduto dall’altalena in cortile.» Verifica B: «Ada è inciampata sul tappeto in palestra.»"
+    },
+    "next": {
+     "notYet": "Giocate alle tre domande con un caso nuovo ogni mattina: lezione 6, «Fare la spia o chiedere aiuto?».",
+     "nearly": "Dagli tre dita da abbassare: chi, dove, che cosa.",
+     "secure": "Chiedigli di aggiungere che cosa serve: una persona, il ghiaccio, un cerotto."
+    }
+   },
+   {
+    "id": "chiamata",
+    "name": "Si fa ascoltare e capire",
+    "kind": "conventions",
+    "label": "Chiamata",
+    "notYet": {
+     "shows": "Parla verso il pavimento o tira la manica senza parole.",
+     "example": "«Ehm… là…»"
+    },
+    "nearly": {
+     "shows": "Chiama e poi racconta a pezzi, con le parole in disordine.",
+     "example": "«Maestra! Il tappeto… Ada… vieni!»"
+    },
+    "secure": {
+     "shows": "Chiama per nome o per ruolo, poi dice una frase intera con voce chiara.",
+     "example": "«Maestro! Ada è caduta in palestra e piange.»"
+    },
+    "next": {
+     "notYet": "Provate prima la sola chiamata, dal fondo dell’aula, due volte.",
+     "nearly": "Fagli ripetere tutto in una frase, come in una telefonata corta.",
+     "secure": "Fagli raccontare lo stesso fatto a chi arriva dopo."
+    }
+   }
+  ]
+ },
+ "it2-soc-tempo": {
+  "type": "G2-625",
+  "level": 2,
+  "taskA": "foto-a",
+  "taskB": "foto-b",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Guarda la foto: di’ tre cose che vedi e fai una domanda.",
+  "childNote": "Guarda anche gli angoli della foto.",
+  "teacherNote": "Un alunno alla volta. Servono due fotografie antiche che la classe non conosce, grandi almeno come un quaderno. Verifica A: una strada. Verifica B: una cucina. Non scegliere foto di famiglie della classe. Mostra la foto e di’: «Dimmi tre cose che vedi.» Aspetta dieci secondi. Poi: «Che cosa chiederesti a chi c’era?» Se l’alunno dice «sono poveri» o «fa freddo», chiedi una volta: «Lo vedi o lo pensi?»",
+  "ui": {
+   "observeLine": "Parte {part}: leggere una foto antica. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno legge la foto",
+   "tpObsPart": "Leggere una foto antica",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno legge la foto, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno legge la foto, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "vedo",
+    "name": "Dice quello che si vede",
+    "kind": "content",
+    "label": "Vedo",
+    "notYet": {
+     "shows": "Dice quello che immagina, anche dopo la domanda.",
+     "example": "«Sono tristi e hanno fame.»"
+    },
+    "nearly": {
+     "shows": "Mescola cose viste e cose pensate; con la domanda le separa.",
+     "example": "«C’è un carro. È vecchio e lento.» «Lento lo vedi?» «No, lo penso.»"
+    },
+    "secure": {
+     "shows": "Dice tre cose che tutti possono indicare con il dito.",
+     "example": "Verifica A: «Un carro, un lampione, due persone con il cappello.» Verifica B: «Una stufa, un tavolo, una pentola appesa.»"
+    },
+    "next": {
+     "notYet": "Scoprite una foto un pezzo alla volta e riempite le tre colonne: lezione 4, «Una vecchia foto: vedo, penso, mi chiedo».",
+     "nearly": "Fagli toccare con il dito ogni cosa mentre la nomina.",
+     "secure": "Chiedigli che cosa manca nella foto e oggi ci sarebbe."
+    }
+   },
+   {
+    "id": "domanda",
+    "name": "Fa una domanda sul passato",
+    "kind": "conventions",
+    "label": "Domanda",
+    "notYet": {
+     "shows": "Non fa domande, oppure dice un’altra cosa che vede.",
+     "example": "«C’è anche un gatto.»"
+    },
+    "nearly": {
+     "shows": "Fa una domanda a cui la foto risponde già, o da sì e no.",
+     "example": "«È una strada?»"
+    },
+    "secure": {
+     "shows": "Fa una domanda che ha bisogno di un’altra fonte.",
+     "example": "«Dove andavano con quel carro?»"
+    },
+    "next": {
+     "notYet": "Scrivi tre inizi: Chi…? Dove…? Come…? e sceglietene uno insieme.",
+     "nearly": "Trasformate una domanda da sì e no in una che comincia con Come.",
+     "secure": "Chiedigli dove si potrebbe trovare la risposta."
+    }
+   }
+  ]
+ },
+ "it2-soc-lavoro": {
+  "type": "G2-757",
+  "level": 2,
+  "taskA": "messaggio-a",
+  "taskB": "messaggio-b",
+  "lines": 7,
+  "grade": "2",
+  "instruction": "Scrivi il messaggio.",
+  "childNote": "Chi legge non è mai stato lì e non ti conosce.",
+  "teacherNote": "Il messaggio non si spedisce: il parco e la piazza sono inventati. Leggi ad alta voce la richiesta e lasciala alla lavagna. Chi fatica a scrivere può dettarti l’ultima frase. Gli errori di ortografia non contano, se il messaggio si capisce. Non suggerire i saluti: fanno parte della prova.",
+  "points": [
+   {
+    "id": "fatto",
+    "name": "Scrive che cosa e dove",
+    "kind": "content",
+    "label": "Fatto",
+    "notYet": {
+     "shows": "Manca il posto o manca il problema.",
+     "example": "«È rotta. Aggiustatela.»"
+    },
+    "nearly": {
+     "shows": "Ci sono il problema e una parte del posto.",
+     "example": "«Nel parco c’è un’altalena rotta.» Quale parco?"
+    },
+    "secure": {
+     "shows": "Ci sono il problema, il luogo preciso e la richiesta.",
+     "example": "Verifica A: «Nel parco di via Verdi un’altalena è rotta. Potete ripararla?» Verifica B: «La fontana di piazza Dante perde acqua. Potete ripararla?»"
+    },
+    "next": {
+     "notYet": "Rimettete in ordine un messaggio tagliato a strisce: lezione 3, «Un giorno in municipio».",
+     "nearly": "Fagli immaginare chi legge: «Dove manda l’operaio?»",
+     "secure": "Fagli aggiungere perché è urgente."
+    }
+   },
+   {
+    "id": "gentile",
+    "name": "Saluta, chiede con gentilezza, firma",
+    "kind": "conventions",
+    "label": "Gentilezza",
+    "notYet": {
+     "shows": "Comincia dal problema e finisce lì.",
+     "example": "«L’altalena è rotta!»"
+    },
+    "nearly": {
+     "shows": "C’è un saluto oppure la firma; la richiesta è un ordine.",
+     "example": "«Buongiorno. Riparate la fontana.»"
+    },
+    "secure": {
+     "shows": "Ci sono il saluto, per favore o potete, e il nome in fondo.",
+     "example": "«Buongiorno… Potete ripararla, per favore? Grazie. Chen»"
+    },
+    "next": {
+     "notYet": "Scrivete insieme solo la prima e l’ultima riga, poi lui riempie il mezzo.",
+     "nearly": "Fagli cambiare l’ordine in una domanda.",
+     "secure": "Fagli scrivere la risposta del Comune."
+    }
+   }
+  ]
+ },
+ "it2-soc-costituzione": {
+  "type": "G2-420",
+  "level": 2,
+  "taskA": "diritto-a",
+  "taskB": "diritto-b",
+  "lines": 7,
+  "grade": "2",
+  "instruction": "Scrivi due o tre frasi.",
+  "childNote": "Puoi cominciare così: «Ho diritto a…» e «Perciò devo…».",
+  "teacherNote": "Verifica A: la scuola. Verifica B: il parco. Vale ogni diritto che spetta a tutti i bambini, non soltanto quelli delle schede. Se l’alunno scrive un desiderio («Ho diritto a un gelato»), chiedi una volta: «Spetta a tutti?» e lascialo correggere. Non si giudica come si comporta: si guarda se diritto e dovere stanno insieme. L’ortografia non conta, se la frase si capisce.",
+  "points": [
+   {
+    "id": "coppia",
+    "name": "Mette insieme un diritto e il suo dovere",
+    "kind": "content",
+    "label": "Diritto e dovere",
+    "notYet": {
+     "shows": "Scrive un desiderio, oppure soltanto un divieto.",
+     "example": "«Voglio giocare sempre.»"
+    },
+    "nearly": {
+     "shows": "Scrive un diritto e un dovere che non vanno insieme.",
+     "example": "«Ho diritto a imparare. Devo mangiare la frutta.»"
+    },
+    "secure": {
+     "shows": "Il dovere permette anche agli altri di avere quel diritto.",
+     "example": "Verifica A: «Ho diritto a essere ascoltato. Perciò ascolto chi parla.» Verifica B: «Ho diritto a giocare sull’altalena. Perciò lascio il posto a chi aspetta.»"
+    },
+    "next": {
+     "notYet": "Unite di nuovo le strisce dei diritti a quelle dei doveri: lezione 2, «La Costituzione per noi: quattro articoli».",
+     "nearly": "Chiedigli: «Se tutti fanno così, il diritto resta per tutti?»",
+     "secure": "Fagli cercare un dovere anche per gli adulti."
+    }
+   },
+   {
+    "id": "frasi",
+    "name": "Scrive frasi complete",
+    "kind": "conventions",
+    "label": "Frasi",
+    "notYet": {
+     "shows": "Scrive parole sparse.",
+     "example": "«gioco parco tutti»"
+    },
+    "nearly": {
+     "shows": "Una frase è completa, l’altra si interrompe o non ha il punto.",
+     "example": "«Ho diritto a giocare. perciò non»"
+    },
+    "secure": {
+     "shows": "Scrive due o tre frasi complete, con maiuscola e punto.",
+     "example": "«Ho diritto a un parco pulito. Perciò butto la carta nel cestino.»"
+    },
+    "next": {
+     "notYet": "Dagli i due inizi scritti e fagli completare una frase per volta.",
+     "nearly": "Fagli rileggere ad alta voce fino al punto.",
+     "secure": "Fagli unire le due frasi con «perciò»."
+    }
+   }
+  ]
  }
 }

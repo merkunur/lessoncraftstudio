@@ -192,8 +192,8 @@
    "grade": "3",
    "subject": "thinking",
    "metaTitle": "Problem solving in classe terza: logica e strategie, UDA",
-   "metaDescription": "Problem solving in classe terza: {L} lezioni in {W} settimane con strategie da scegliere, cerchi da riempire, indizi, sudoku, quadrati magici e frasi da dimostrare.",
-   "weeks": 2,
+   "metaDescription": "Problem solving in classe terza: {L} lezioni per scegliere una strategia, con cerchi da riempire, indizi, sudoku, quadrati magici e frasi da dimostrare.",
+   "weeks": 3,
    "points": [
     {
      "point": "3:two-attribute-sort",

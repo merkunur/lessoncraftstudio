@@ -1,0 +1,110 @@
+/**
+ * What the class does together without a sheet in the Italian substitute lessons (lezioni di supplenza), matematica, classe terza (it-units-math-3, 2027-01-01): ten minutes to begin with, half a minute of movement after
+ * the first sheet, ten minutes to end with. One game for every week and for each third of the year, none twice and none of classe prima or seconda. A game uses only what the weeks before have taught (numbers to 1.000 and
+ * rounding after week 3, columns to 1.000 after 6, all tables after 10, remainder after 12, multiplication in columns after 14, division in columns after 17, thousands after 19, angles and lines after 21, perimeter and area
+ * after 23, km to mm, hg, cl after 25, minutes and temperatures after 27, fractions after 29, decimal numbers after 31, charts and chance after 33).
+ * Nobody is out, nobody is compared, whoever wants to watch may watch, nothing asks about home, money of the family, height or weight, and nothing is needed that a substitute does not find in the classroom.
+ * (grade, subject, week or time of year, kind) → text or null; .pause(…) → the movement after the first sheet.
+ */
+'use strict';
+const morning = {
+  early: 'Il numero ospite: scrivi 36 al centro della lavagna. La classe racconta tutto quello che sa di lui: le cifre, i vicini, il doppio, la metà, una tabellina in cui si trova. Quando le idee finiscono, l’ospite saluta e ne arriva uno nuovo, scelto da un bambino.',
+  middle: 'La cifra che pesa: scrivi 4▢7 e 46▢. Quali cifre vanno bene nel primo riquadro perché il primo numero sia di sicuro il più grande? Ogni coppia prepara poi una domanda uguale per un’altra coppia.',
+  late: 'Due numeri, quattro strade: scrivi 24 e 6. Un gruppo li somma, uno li sottrae, uno li moltiplica, uno li divide. Mettete i quattro risultati in ordine. Con quali altri due numeri la divisione riesce senza resto?',
+  1: 'Il mio numero ha una storia: ogni bambino pensa a un numero che ha incontrato durante l’estate, su un cartello, su un libro o su una maglietta, e dice dove l’ha visto. Scrivili alla lavagna. Qual è il più grande che sapete leggere insieme?',
+  2: 'Tre in fila per il quindici: disegna una griglia di tre caselle per tre. A turno due metà della classe ci scrivono un numero da 1 a 9, ognuno una volta sola. Chi trova per primo tre numeri in fila che insieme fanno 15 lo fa vedere a tutti.',
+  3: 'L’abaco disegnato: traccia tre colonne, h, da e u, e mettici in tutto cinque pallini. Che numero è? Spostando un solo pallino, quali altri numeri si ottengono? La classe ne cerca più che può, e un bambino li scrive in ordine.',
+  4: 'Il conto che non torna: «Ho pensato un numero, ho aggiunto 200 e adesso ho 540.» Chi ritrova il numero spiega come è tornato indietro. Poi sono i bambini a pensare un numero e a raccontare che cosa gli è successo.',
+  5: 'Vicino a cinquecento: a turno tre bambini dicono una cifra. La classe le mette in ordine per costruire il numero più vicino possibile a 500. C’è un altro ordine che va più vicino? Provate con altre tre cifre.',
+  6: 'Una parola per ogni cifra: detta un numero di tre cifre dicendo solo «sette centinaia e due unità». Chi lo scrive senza dimenticare niente? Poi un bambino detta alla classe nello stesso modo, con una cifra che manca.',
+  7: 'Stima o conto? Di’ una situazione e chiedi se basta un numero arrotondato o serve quello preciso: i posti su un pullman, le persone in una piazza, i punti di una partita. La classe spiega la scelta ogni volta.',
+  8: 'L’addizione spezzata: scrivi 300 + 120 + 80. In quale ordine conviene sommare? Raccogli due strade, poi dai 250 + 170 + 50. Ogni coppia inventa una somma di tre numeri in cui una strada è molto più comoda dell’altra.',
+  9: 'Il numero in due pezzi: di’ 400. Un bambino sceglie il primo pezzo, per esempio 150, e la classe trova il secondo. Provate anche con pezzi che non finiscono per zero. Quando è più difficile?',
+  10: 'Chi passa di qui? Alla lavagna c’è un cancello che lascia entrare solo i numeri di una tabellina, e solo tu sai quale. I bambini propongono un numero, tu lo scrivi dentro o fuori. Dopo otto numeri si dice la regola.',
+  11: 'Le due facce del prodotto: di’ «sei per sette». Una metà della classe risponde con il numero, l’altra dice la stessa moltiplicazione girata. Dopo cinque prodotti le due metà si scambiano il compito.',
+  12: 'Il prodotto nascosto: scrivi 24 e chiedi tutte le moltiplicazioni che fanno 24. Sono arrivate tutte? Come si fa a essere sicuri? Poi provate con 36, cercando in ordine: per uno, per due, per tre…',
+  13: 'Chi resta fuori? Di’ 17 e poi «gruppi da 5». La classe dice quanti gruppi si fanno e quanti restano fuori. Cambia i gruppi e lascia 17. Con quale gruppo non resta fuori nessuno?',
+  14: 'Resto, sempre resto: la classe cerca numeri che, divisi per 4, danno resto 1. Scrivili in ordine alla lavagna. Che cosa si vede? Chi sa dire il prossimo senza dividere?',
+  15: 'Dieci volte tanto: di’ un numero di una cifra. Tutti insieme dicono dieci volte quel numero, poi cento volte. Adesso tu dici 70 e loro trovano il numero di partenza. Che cosa succede alla cifra ogni volta?',
+  16: 'Tre numeri, un problema: scrivi 4, 25 e 100. Ogni coppia pensa a una storia in cui servono tutti e tre. Ascoltatene quattro e dite per ognuna quale operazione nasconde.',
+  17: 'Il taglio del rettangolo: su un quaderno a quadretti un bambino immagina un rettangolo da 14 per 3 e dice come lo taglierebbe per contarlo in fretta. Chi lo taglia in un altro modo? Disegna i due tagli alla lavagna.',
+  18: 'Indizi in catena: pensa al numero 48 e di’ che è un numero da 1 a 50. Primo indizio: è pari. Secondo: sta nella tabellina del 6. Terzo: è più grande di 40. Quarto: sta anche nella tabellina dell’8. Dopo ogni indizio la classe dice quanti numeri vanno ancora bene. Poi gli indizi li prepara una coppia.',
+  19: 'Una domanda che manca: racconta «In un vivaio ci sono 96 piantine in 4 file». La classe trova più domande possibili e dice quali si risolvono con un calcolo e quali no. Il calcolo lo farete un’altra volta.',
+  20: 'Il contachilometri: scrivi 2.998 e aggiungi uno alla volta, mentre la classe legge ad alta voce. Che cosa succede quando girano tutte le cifre? Poi fate partire il contachilometri da 5.097, andando di dieci in dieci.',
+  21: 'Quattro cifre in cerca di posto: 3, 0, 8 e 5. Qual è il numero più grande che si può scrivere? E il più piccolo, se lo zero non può stare davanti? Ogni coppia ne cerca uno che stia tra i due.',
+  22: 'L’angolo di carta: ognuno piega un foglio qualsiasi due volte, così da ottenere un angolo retto. Con quell’angolo, restando al proprio banco, cerca tre angoli più piccoli e tre più grandi tra le cose che ha davanti.',
+  23: 'Con le braccia: i bambini restano al posto e, con le due braccia tese in avanti, mostrano due rette parallele, poi due che si incontrano, poi un angolo retto. Chi vuole propone una posizione nuova e la classe dice come si chiama.',
+  24: 'Il recinto che cambia: disegna un rettangolo di 6 quadretti per 2. Quanto è lungo il bordo? Adesso la classe cerca un altro rettangolo con lo stesso bordo. È più grande dentro o più piccolo?',
+  25: 'Il quadretto in più: disegna una L fatta di cinque quadretti e contate il bordo. Aggiungi un quadretto: il bordo cresce sempre? I bambini dicono dove metterlo perché il bordo resti uguale. Provate almeno tre posti.',
+  26: 'Che cosa misura così? Di’ una misura e la classe cerca una cosa che ce l’ha: 2 mm, 15 cm, 3 m, 10 km. Poi al contrario: tu nomini una cosa, per esempio un chicco di riso, e loro scelgono l’unità.',
+  27: 'La scala delle unità: scrivi mm, cm, dm, m, km sparsi alla lavagna. Un bambino li mette in ordine, un altro dice quante volte una entra nella seguente. In quale punto il salto è diverso dagli altri?',
+  28: 'Il treno in ritardo: «Il treno doveva partire alle 14:50 e parte 25 minuti dopo.» La classe trova l’ora, poi qualcuno racconta come ha passato l’ora intera. Due coppie preparano un altro ritardo.',
+  29: 'Sopra e sotto lo zero: disegna un termometro alto. Racconta una giornata d’inverno in montagna: al mattino 4 gradi sotto zero, poi il sole. La classe dice di quanti gradi sale e tu sposti la linea. Dove si ferma la sera?',
+  30: 'Metà, un terzo, un quarto: di’ 12 e poi «un quarto». I bambini mostrano la risposta con le dita. Cambia la frazione e lascia 12. Con quale frazione le dita sono di più? Poi un bambino sceglie un altro numero.',
+  31: 'Lo stesso pezzo, un altro nome: disegna un rettangolo diviso a metà e colorane una parte. Taglia ogni metà in due. Come si chiama adesso la parte colorata? Continuate a tagliare e scrivete tutti i nomi in fila.',
+  32: 'La virgola che salta: scrivi 2,5 e 25. Chi è più grande, e quante volte tanto? Poi 0,4 e 4. I bambini dicono una misura o un prezzo che si può scrivere in quel modo.',
+  33: 'Il sacchetto raccontato: disegna un sacchetto con sei palline rosse e due verdi. Quale colore esce più facilmente? Che cosa bisogna cambiare perché i due colori siano alla pari? C’è più di un modo: quanti ne trovate?',
+  34: 'L’anno in cifre: ogni coppia scrive un numero che racconta la classe terza, per esempio quanti quaderni avete finito o quante tabelline sapete adesso. Mettete i numeri in ordine e cercate insieme un titolo per la lavagna.',
+};
+const closing = {
+  early: 'Il silenzio che conta: tutti chiudono gli occhi e contano nella testa fino a 30. Chi arriva appoggia piano la mano sul banco. Quando le mani sono ferme, chiedi: abbiamo contato alla stessa velocità?',
+  middle: 'Una regola in regalo: ogni bambino finisce la frase «Quando calcolo, mi aiuta…». Prima si pensa, poi si racconta al vicino. Quattro frasi vanno sulla lavagna e restano lì per l’insegnante.',
+  late: 'Il problema senza numeri: «In un parco ci sono alcune panchine e su ognuna siedono alcune persone.» Quale operazione serve per sapere quante sono? La classe sceglie i numeri solo alla fine.',
+  1: 'Il gesto del dieci: ogni volta che dici un numero, i bambini mostrano con le dita quanto manca alla decina dopo. Con 47 servono tre dita. E con 50? Lascia discutere.',
+  2: 'Numeri in coro: la prima fila dice 5, la seconda 10, la terza 15, e avanti così fino a 50. Poi si riparte da 50 e si scende. Quanto piano riuscite a dirlo senza perdere il passo?',
+  3: 'Il disegno da un solo tratto: disegna alla lavagna una busta aperta, cioè un quadrato con le due diagonali e un tetto. Si può fare senza staccare il gesso e senza ripassare? I bambini provano sul quaderno. Chi trova una strada la mostra con calma.',
+  4: 'L’eredità del re: un re lascia 100 monete a tre figli. Il primo ne prende 50, il secondo la metà del primo, il terzo quello che resta. Chi riceve di più, il secondo o il terzo? Cambiate le monete e rifate la divisione.',
+  5: 'Quanto vale una parola? Scrivi alla lavagna l’alfabeto di 21 lettere: la A vale 1, la B vale 2, e così via fino alla Z che vale 21. Quanto vale la parola «la»? (11) Provate con una parola corta scelta da voi.',
+  6: 'Somme incrociate: di’ 250 + 250 e subito dopo 249 + 251. Com’è possibile che il risultato sia lo stesso? La classe cerca un’altra coppia di somme gemelle.',
+  7: 'Domino di numeri: di’ 352. Il primo bambino dice un numero che comincia con la tua ultima cifra, il secondo uno che comincia con la sua. Dove si va a finire se qualcuno chiude con lo zero?',
+  8: 'La lettera all’errore: ogni bambino pensa a uno sbaglio che ha fatto e che gli ha insegnato qualcosa. Chi vuole lo racconta cominciando con «Caro errore…». Comincia tu con uno tuo.',
+  9: 'Il ponte levatoio: scrivi 500 in alto e 380 in basso. Quanto deve salire il ponte? Un bambino lo fa salire a passi, prima fino alle centinaia intere, poi il resto. Ripetete con due numeri scelti dalla classe.',
+  10: 'Ritmo a tre: tutti insieme, un colpo sul banco e due battiti di mani. Contate i battiti di mani: due, quattro, sei… Dopo otto giri, quanti suoni sono stati in tutto? Prima la previsione, poi il calcolo.',
+  11: 'La tabellina del 9 sulle dita: la prima volta la fai tu. Apri le mani, abbassa il quarto dito e leggi: tre dita da una parte, sei dall’altra, quindi 36. Provate con il settimo dito. Perché funziona? Lascia la domanda aperta.',
+  12: 'Il calendario dell’attesa: scegliete un giorno che aspettate, per esempio l’ultimo prima delle vacanze. Quanti giorni mancano? Quante settimane intere, e quanti giorni restano fuori?',
+  13: 'Il pianeta con otto dita: su un pianeta lontano tutti hanno otto dita. Loro contano a gruppi di otto. Come vedrebbero 20 sassi? La classe disegna i gruppi e dice che cosa resta.',
+  14: 'La stella di carta: ogni bambino disegna un cerchio, ci mette intorno cinque puntini e unisce ogni puntino con quello che viene dopo il vicino. Che figura esce? E se i puntini fossero sei?',
+  15: 'Il passaparola del cento: il primo bambino dice 4, il secondo lo raddoppia, il terzo raddoppia ancora. Chi supera il cento ricomincia da un numero nuovo. Da quale numero si arriva proprio a 96?',
+  16: 'Che cosa farà domani il numero? Scrivi 3, 6, 12, 24. La classe trova la regola e continua ancora due volte. Poi ogni coppia scrive l’inizio di una fila e la passa ai vicini.',
+  17: 'L’inventario del banco: ognuno sceglie una cosa che ha davanti, conta quante ne ha e dice quante ce ne sarebbero in aula, se ognuno ne avesse lo stesso numero. Prima la stima, poi il modo di calcolare.',
+  18: 'Il pacco da dividere: «Ho 30 biscotti e non so in quanti saremo.» La classe elenca tutti i gruppi con cui la divisione riesce senza resto. Con quali numeri piccoli invece non riesce?',
+  19: 'La riga invisibile: un bambino dice una moltiplicazione guardando il soffitto, gli altri la scrivono con un dito sul banco insieme al risultato. Alla fine si controlla a voce. Cambiate voce a ogni calcolo.',
+  20: 'Come si legge? Scrivi 6.006, 6.060 e 6.600. Tre bambini li leggono, gli altri dicono che cosa fa ogni zero. Qual è il più grande? E quale dei tre si legge «seimilasessanta»?',
+  21: 'Il millennio: in quale anno siamo? Leggetelo come un numero: quante migliaia, quante centinaia? In che anno cambierà la cifra delle decine? E quella delle centinaia?',
+  22: 'Il muro di mattoni: disegna tre file di mattoni, sfalsate. Dove ci sono angoli retti? Dove ci sono rette parallele? Un bambino aggiunge una quarta fila e racconta come ha deciso dove cominciare.',
+  23: 'Quadrilatero, chi sei? Di’ una frase alla volta: «Ho quattro lati. I miei lati sono tutti uguali. I miei angoli però non sono retti.» Dopo ogni frase la classe disegna in aria che cosa può essere. Poi prova un bambino.',
+  24: 'Il perimetro raccontato: una lumaca fa il giro di un quaderno, una formica fa il giro di una gomma. Chi cammina di più? Ogni bambino pensa a un altro giro e dice se è più lungo o più corto di quello della lumaca.',
+  25: 'La piastrella: disegna un quadratino e chiedi con quali forme si può coprire un pavimento senza lasciare buchi. Il cerchio va bene? E il triangolo? La classe disegna una prova sul quaderno.',
+  26: 'L’unità sbagliata: «Il mio righello è lungo 30 chilometri. In una tazza ci stanno 2 litri di tè.» La classe ride e poi corregge. Ogni coppia prepara una frase con l’unità sbagliata.',
+  27: 'Un chilo di che cosa? Di’ 1 kg e la classe cerca cose che pesano più o meno così. Poi 1 etto, poi 1 g. Scrivete i tre gruppi alla lavagna e cercate per ognuno una cosa che avete in classe.',
+  28: 'L’ora del mondo: se qui sono le undici, in un’altra città possono essere le cinque del mattino. Di quante ore è indietro? Scegliete un’ora di qui e dite che cosa stanno facendo là.',
+  29: 'Il minuto dei battiti: un bambino guarda l’orologio, gli altri battono piano un dito sul banco per mezzo minuto e contano. Quanti battiti sarebbero in un minuto intero? E in due minuti? Conta il modo di calcolare, non il numero.',
+  30: 'La torta di carta: ognuno piega un foglio in parti uguali, quante vuole, e ne segna alcune con una crocetta. Il vicino dice la frazione. Poi si gira il foglio: quale frazione è rimasta bianca?',
+  31: 'Frazioni in piedi: di’ «Si alza la metà di questa fila» e lascia che la fila decida come fare. Poi un’altra fila e un’altra frazione. Quando non si può, chiedete perché.',
+  32: 'Tra uno e due: «Tra 1 e 2 non c’è nessun numero.» Chi è d’accordo? La classe cerca numeri che stanno in mezzo e li mette su una linea disegnata alla lavagna. Ce n’è sempre ancora uno?',
+  33: 'Domani è più probabile: di’ due fatti, per esempio «domani un bambino ride» e «domani passa un elefante». Quale è più probabile? La classe prepara tre fatti e li mette in ordine, dal meno al più probabile.',
+  34: 'Il quaderno dell’anno prossimo: «Se dovessi spiegare una cosa di matematica a chi comincia la terza, quale sceglieresti?» Si pensa per un minuto, si prova con il vicino e poi cinque bambini la spiegano a tutti.',
+};
+const pause = [
+  'In piedi: con le braccia disegnate un otto enorme davanti a voi, prima in un verso, poi nell’altro.',
+  'Sul posto, sei passi a sinistra con le ginocchia alte e sei passi a destra in punta di piedi.',
+  'Sedetevi dritti, tirate le mani unite verso il soffitto e poi lasciatele scendere piano ai lati.',
+  'Dirigete un’orchestra con le braccia: musica immaginaria, prima lentissima, poi allegra.',
+  'In piedi, fate finta di impastare il pane, di stenderlo e di infornarlo. Tre volte.',
+  'Ruotate le caviglie, poi i polsi, poi le spalle: cinque giri da una parte e cinque dall’altra.',
+  'Aprite le mani a stella e chiudetele, dieci volte. Poi scuotetele come se fossero bagnate.',
+  'In piedi: spostate il peso da un piede all’altro come una barca. Prima onde piccole, poi grandi, poi il mare si calma.',
+  'Toccate con la mano destra il ginocchio sinistro e con la sinistra il ginocchio destro. Otto volte, senza fretta.',
+  'Arrampicatevi su una corda immaginaria fino al soffitto, poi scendete una mano alla volta.',
+  'Appoggiate le mani sul banco e spingete, contando fino a sei. Lasciate andare e respirate.',
+  'Sbadigliate come un leone, stiratevi come un gatto, tornate seduti come una statua.',
+];
+const thirds = {
+  early: 'In piedi, sul posto: nuotate a rana con le braccia per dieci colpi, poi a dorso per altri dieci. Alla fine una scrollata, e si torna a sedere.',
+  middle: 'Tirate su le spalle fino alle orecchie, tenetele lì per tre secondi e lasciatele cadere. Cinque volte, poi un respiro lungo.',
+  late: 'In piedi: cogliete ciliegie immaginarie dal ramo più alto, una con la destra e una con la sinistra. Quando il cesto è pieno, ci si siede.',
+};
+const mine = (g, s) => String(g) === '3' && s === 'math', BANK = { morning, closing };
+module.exports = (g, s, when, kind) => (mine(g, s) && BANK[kind] && BANK[kind][when]) || null;
+module.exports.pause = (g, s, when, kind) => (mine(g, s) && kind === 'math' ? thirds[when] || pause[Number(when) % pause.length] : null);
+module.exports.BANK = BANK;

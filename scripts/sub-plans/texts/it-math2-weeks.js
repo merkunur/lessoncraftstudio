@@ -89,7 +89,7 @@ add('2:two-step-word-problems', 'G2-510',
 add('2:two-step-word-problems', 'G2-512',
   '«Ci sono due scatole e se ne confronta il contenuto. La barra più lunga è della scatola che ne ha di più. Il pezzo tratteggiato è la differenza.»',
   'Apri due astucci sulla cattedra: in uno metti otto matite, nell’altro cinque. Quante in più nel primo? Mettetele a coppie e contate quelle senza compagna. Disegna le due barre, una sotto l’altra.',
-  'Attenti a quale scatola si parla. «In più» non vuol dire sempre addizione: prima si guardano le barre, poi si sceglie il segno.');
+  'Attenti: di quale scatola si parla? «In più» non vuol dire sempre addizione: prima si guardano le barre, poi si sceglie il segno.');
 // --- i numeri
 add('1:skip-counting', 'G1-123',
   '«Si conta saltando: a ogni passo dieci in più. Guardate che cosa cambia da un numero all’altro e che cosa resta fermo. Poi riempite i posti vuoti.»',

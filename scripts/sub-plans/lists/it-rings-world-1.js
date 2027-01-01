@@ -8,7 +8,7 @@
 'use strict';
 const science = {
   morning: {
-    early: 'Un minuto alla finestra: tutti guardano fuori in silenzio mentre conti piano fino a trenta. Poi ci si gira. «Che cosa si muoveva? Che cosa stava fermo?» Scrivi o disegna alla lavagna quello che dicono e ricontrollate insieme.',
+    early: 'Un minuto con gli occhi fuori: ognuno, dal suo posto, guarda fuori in silenzio mentre conti piano fino a trenta. Poi ci si gira. «Che cosa si muoveva? Che cosa stava fermo?» Scrivi o disegna alla lavagna quello che dicono e ricontrollate insieme.',
     middle: 'Giornale del tempo: alza un foglio arrotolato come un microfono. «Qui inverno, a voi la linea!» Chi vuole viene davanti e racconta che tempo fa oggi fuori dalla finestra, con le mani e con la voce. Gli altri fanno il rumore di fondo.',
     late: 'Chi sta passando? Fai camminare due dita sulla cattedra come una gallina, poi come una lumaca, poi come un gatto. La classe dice chi è e da che cosa l’ha capito. Poi le dita sono quelle dei bambini, a coppie.',
     1: 'Le tre cose strane: appoggia sulla cattedra tre oggetti della tua borsa o dell’astuccio. «Quale potrebbe trovarsi anche in un bosco?» Ogni risposta vale se ha un perché. Poi i bambini ne scelgono altri tre dall’aula.',
@@ -64,7 +64,7 @@ const science = {
     12: 'Una cosa che si apre: ognuno mima come si apre qualcosa: un ombrello, una finestra, un barattolo duro. Il vicino dice se ha girato, tirato o spinto. Dopo tre giri aprite insieme un pacco che non c’è: che cosa c’è dentro?',
     13: 'Lucina di dicembre: disegna alla lavagna un filo con dieci lampadine spente. Ogni volta che un bambino dice una cosa che ha scoperto oggi, ne accendi una colorandola. Quando sono tutte accese, si spengono con un soffio.',
     14: 'Fiocchi lenti: ognuno piega un foglietto già usato e lo fa cadere sul banco. Il più lento non vince: si guarda soltanto come scende. Poi i foglietti si raccolgono in una mano sola e vanno nella carta.',
-    15: 'La casa del pettirosso: con le mani a conchiglia tenete al caldo un uccellino che non c’è. Com’è? Di che cosa ha bisogno? Ognuno gli sussurra una parola. Poi aprite le mani davanti alla finestra.',
+    15: 'La casa del pettirosso: con le mani a conchiglia tenete al caldo un uccellino che non c’è. Com’è? Di che cosa ha bisogno? Ognuno gli sussurra una parola. Poi aprite le mani verso il cielo, dal vostro posto.',
     16: 'Pallina di neve: passatevi una palla di neve immaginaria. È gelata, quindi passa in fretta! A metà classe diventa enorme, e serve aiuto. Alla fine è così piccola che sta tutta su un’unghia, e con un soffio non c’è più.',
     17: 'Due righe di bollettino: la classe inventa insieme che tempo fa nel paese delle lumache e in quello dei gatti. Una parola per uno. Rileggi tu alla fine con la voce della radio, e salutate gli ascoltatori.',
     18: 'Notte lunga, notte corta: testa sulle braccia. A dicembre la notte dura dieci respiri, a giugno sei. Contali tu a bassa voce. Quale vi è sembrata migliore per riposare? Si risponde con il pollice.',

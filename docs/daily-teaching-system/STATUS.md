@@ -172,14 +172,14 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 36, math 28, thinking 2, science 8, social 9, theme 41 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 124 of 203 units, 733 of 1327 lessons; short (lessons, band subject): 1-3 math 102/186, K literacy 72/96, 1-3 literacy 139/282, 1-3 world 0/375, 1-3 thinking 5/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 169 of 343 objectives taught or ruled out in 21 frameworks | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 83 of 83 | ✅ |
-| Checks of the year | math 6, literacy 6, science 3, social 3 | ✅ |
+| Units (live, by subject) | literacy 36, math 42, thinking 3, science 17, social 19, theme 41 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 158 of 203 units, 945 of 1327 lessons; short (lessons, band subject): K literacy 72/96, 1-3 literacy 139/282, 1-3 world 115/375, 1-3 thinking 10/14 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 264 of 343 objectives taught or ruled out in 21 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 117 of 117 | ✅ |
+| Checks of the year | math 9, literacy 6, science 6, social 6 | ✅ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | math 74, literacy 74, science 37, social 37 | ✅ |
-| Checklist / curriculum pages | 1 live; owed by the taught subjects: it/indicazioni-2012-italiano, it/indicazioni-2025-italiano (too few taught for a page: it/indicazioni-2012-storia, it/indicazioni-2012-geografia, it/indicazioni-2012-matematica, it/indicazioni-2012-scienze, it/indicazioni-2012-tecnologia, it/indicazioni-2025-storia, it/indicazioni-2025-geografia, it/indicazioni-2025-matematica, it/indicazioni-2025-scienze, it/indicazioni-2025-tecnologia, it/linee-guida-2024-educazione-civica, it/indicazioni-2012-italiano-traguardi, it/indicazioni-2012-storia-traguardi, it/indicazioni-2012-geografia-traguardi, it/indicazioni-2012-matematica-traguardi, it/indicazioni-2012-scienze-traguardi, it/indicazioni-2012-tecnologia-traguardi) | ❌ |
+| Sub plans (Vertretung etc.) | math 111, literacy 74, science 74, social 74 | ✅ |
+| Checklist / curriculum pages | 1 live; owed by the taught subjects: it/indicazioni-2012-italiano, it/indicazioni-2012-matematica, it/indicazioni-2012-scienze, it/indicazioni-2025-italiano, it/indicazioni-2025-matematica, it/linee-guida-2024-educazione-civica (too few taught for a page: it/indicazioni-2012-storia, it/indicazioni-2012-geografia, it/indicazioni-2012-tecnologia, it/indicazioni-2025-storia, it/indicazioni-2025-geografia, it/indicazioni-2025-scienze, it/indicazioni-2025-tecnologia, it/indicazioni-2012-italiano-traguardi, it/indicazioni-2012-storia-traguardi, it/indicazioni-2012-geografia-traguardi, it/indicazioni-2012-matematica-traguardi, it/indicazioni-2012-scienze-traguardi, it/indicazioni-2012-tecnologia-traguardi) | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.it.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

@@ -32,6 +32,7 @@
 - **While a builder writes the next batch, every script that loads worksheet types** (after-publish step 4,
   build-assets, build-points, gates) throws on its half-written files: add the batch's reserved id ranges to
   WSG_SKIP_TYPES (`stage-f/curr-en/tx-c2/tx4-skip.txt` pattern). after-publish is safe to rerun (decks.tsv adds 0).
+- **A new worksheet type or family that practises a skill with its own topic page joins `frontend/content/topic-kinds.json`** (2027-01-01: 112 kinds were invisible on /topic/addition). Lists show each kind once (`frontend/lib/topic-kinds.ts` `varietyPicks`), never "newest first"; measure with `scripts/seo/check-topic-kinds.js --rows=`. After a release look at a page as a visitor gets it: Cloudflare and nginx both keep copies.
 - **A new type's `exerciseType` must be a key of `frontend/config/topics-taxonomy.json` axes['exercise-type']**: the wave
   build throws "family key not in taxonomy" (T4 used 'coloring-page', TX2 'social-studies'). English social studies:
   geography 'maps', economics 'money', history and civics 'family'. Put it in every BUILD brief.

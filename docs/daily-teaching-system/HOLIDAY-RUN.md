@@ -11,7 +11,7 @@ complete, Monday 01:00, a used-up limit or a list of open work are stages, never
 
 **Gap in the plans, found 1 January 04:00: `node scripts/daily/plan-breadth.js`: it kindergarten language 5 lessons short of the goal, es 11, pt 7, pt science and social studies classes 1 to 3: 28. To be closed as plan BEFORE Sunday 12:00 by the next free agent (brief `stage-p/briefs/PLAN-GAP.md`).**
 
-**State 1 January, 11:40: ALL page packages are live (935 page types) and the unit packages UM1, UM2, UI1, UI2, UW1, UW2, UT1 and UT2; UM3 in its fix round, UI3 in its last proof; the other unit packages (UW3, UW4, UI4, UM4a, UM4b) and UI5 open, so Sunday writes for Italian only units. DANISH IS COMPLETE** (status.js: every row). Until Sunday 15:00 the Italian packages are written one after the other by 2 to 3 agents (PI1 and PI2 first), so Sunday has fewer Italian packages left: look at `it/lit-*`, `it/*` READY.md before giving out a package.
+**State 1 January, 13:00: ALL page packages are live (935 page types) and the unit packages UM1, UM2, UM3, UI1, UI2, UW1, UW2, UT1 and UT2; UI3 reviewed, in its fix round; the other unit packages (UW3, UW4, UI4, UM4a, UM4b) and UI5 open, so Sunday writes for Italian only units. DANISH IS COMPLETE** (status.js: every row). Until Sunday 15:00 the Italian packages are written one after the other by 2 to 3 agents (PI1 and PI2 first), so Sunday has fewer Italian packages left: look at `it/lit-*`, `it/*` READY.md before giving out a package.
 
 ## Timetable
 

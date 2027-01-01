@@ -301,6 +301,66 @@
    ]
   },
   {
+   "id": "pt2-cie-jardim",
+   "slug": "investigar-animais-do-jardim-2-ano",
+   "title": "Cientistas no jardim: eu observo e testo",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Investigar animais e plantas, 2º ano: atividades",
+   "metaDescription": "Investigação no jardim, 2º ano: {L} aulas em {W} semanas com sentidos dos animais, bicos, pegadas, tatuzinho, relações entre seres vivos e desenho do feijão.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:animal-senses",
+     "types": [
+      "G2-067"
+     ],
+     "title": "Faro, bigodes, ouvidos: os sentidos dos bichos",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "types": [
+      "G2-857"
+     ],
+     "title": "Bicos, dentes e trombas: como os bichos comem",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Quem passou por aqui? Pistas e pegadas",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "types": [
+      "G2-066"
+     ],
+     "title": "Tatuzinho-de-jardim: seco ou úmido?",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:relations-between-living-things",
+     "types": [
+      "G2-068"
+     ],
+     "title": "Quem precisa de quem? Comida, abrigo, carona",
+     "line": "EF02CI06"
+    },
+    {
+     "point": "1:draw-what-you-observe",
+     "types": [
+      "G2-076"
+     ],
+     "title": "Desenho de observação: o feijão na luz e no armário",
+     "line": "EF02CI05 EF02CI06"
+    }
+   ]
+  },
+  {
    "id": "pt2-cie-sol",
    "slug": "sol-sombra-e-calor-2-ano",
    "title": "O Sol, a sombra e o calor",
@@ -409,6 +469,7 @@
    "pt2-cie-casa-segura",
    "pt2-cie-plantas",
    "pt2-cie-animais",
+   "pt2-cie-jardim",
    "pt2-cie-sol",
    "pt2-cie-alimentos"
   ]

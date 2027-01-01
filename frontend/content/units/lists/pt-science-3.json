@@ -9,7 +9,7 @@
    "subject": "science",
    "metaTitle": "Som e vibração, 3º ano: atividades de Ciências",
    "metaDescription": "Som no 3º ano: {L} aulas em {W} semanas para produzir sons, ver a vibração, comparar forte e fraco, grave e agudo, construir um telefone de copos e cuidar do ruído.",
-   "weeks": 5,
+   "weeks": 4,
    "points": [
     {
      "point": "1:vibrations-make-sound",
@@ -61,7 +61,7 @@
    "subject": "science",
    "metaTitle": "Luz, visão e audição, 3º ano: atividades",
    "metaDescription": "Luz no 3º ano: {L} aulas em {W} semanas sobre fontes de luz, materiais transparentes e opacos, espelhos, água que engana os olhos e o cuidado com visão e audição.",
-   "weeks": 6,
+   "weeks": 5,
    "points": [
     {
      "point": "1:see-with-light",
@@ -129,7 +129,7 @@
    "subject": "science",
    "metaTitle": "Grupos de animais, 3º ano: atividades",
    "metaDescription": "Animais no 3º ano: {L} aulas em {W} semanas para agrupar por penas, pelos, escamas e patas, fazer fichas de animais, estudar movimento, camuflagem e vida em grupo.",
-   "weeks": 6,
+   "weeks": 5,
    "points": [
     {
      "point": "1:animal-classes-coverings",
@@ -258,7 +258,7 @@
    "subject": "science",
    "metaTitle": "Planeta Terra e céu, 3º ano: atividades",
    "metaDescription": "Terra e céu no 3º ano: {L} aulas em {W} semanas com globo, mapa-múndi, água salgada e doce, Sol, Lua, planetas e o que se vê no céu de dia e de noite.",
-   "weeks": 8,
+   "weeks": 7,
    "points": [
     {
      "point": "3:continents-oceans",
@@ -378,6 +378,66 @@
    ]
   },
   {
+   "id": "pt3-cie-agua-vida",
+   "slug": "agua-tratada-lagoa-e-costao-3-ano",
+   "title": "Água limpa e vida na água",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Tratamento de água e vida na água, 3º ano",
+   "metaDescription": "Água limpa e vida na água no 3º ano: {L} aulas em {W} semanas com estação de tratamento, filtro de areia, lagoa, costão rochoso, muda do caranguejo e jubarte.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:drinking-water",
+     "types": [
+      "G3-067"
+     ],
+     "title": "Da represa à torneira: a estação de tratamento",
+     "line": "EF03GE10 EF03GE09"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "title": "Filtro de areia: a água turva fica clara?",
+     "line": "EF03GE09"
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "title": "Quem vive na lagoa?",
+     "line": "EF03CI04"
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "title": "Costão rochoso: viver entre as ondas",
+     "line": "EF03CI04 EF03CI06"
+    },
+    {
+     "point": "3:moult-or-steady-growth",
+     "types": [
+      "G3-128"
+     ],
+     "title": "O caranguejo troca de casca: crescer aos saltos",
+     "line": "EF03CI05"
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "title": "Eles voltaram: a jubarte e o mico-leão-dourado",
+     "line": "EF03CI04 EF03HI10"
+    }
+   ]
+  },
+  {
    "id": "pt3-cie-saude",
    "slug": "saude-alimentacao-e-primeiros-cuidados-3-ano",
    "title": "Meu corpo em ação: comer, mover, prevenir",
@@ -447,6 +507,7 @@
    "pt3-cie-nascer",
    "pt3-cie-terra-ceu",
    "pt3-cie-solo",
+   "pt3-cie-agua-vida",
    "pt3-cie-saude"
   ]
  }

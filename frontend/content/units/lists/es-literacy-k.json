@@ -545,6 +545,66 @@
    ]
   },
   {
+   "id": "esk-len-platicar",
+   "slug": "escuchar-explicar-conversar-preescolar",
+   "title": "Platico y me doy a entender",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Expresión oral en preescolar 3: conversar y explicar",
+   "metaDescription": "Conversar en tercero de preescolar: {L} actividades en {W} semanas para pedir, explicar, seguir pasos, decir lo que sienten y resolver un pleito con palabras.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:why-we-talk",
+     "types": [
+      "K-196"
+     ],
+     "title": "¿Para qué hablamos? Pido, explico, hago las paces",
+     "line": "F2.LEN.1.GP3.2 F2.LEN.1.GP3.3"
+    },
+    {
+     "point": "K:listen-to-an-explanation",
+     "types": [
+      "K-185"
+     ],
+     "title": "¿Qué necesitamos? Escucho y preparo",
+     "line": "F2.LEN.1.GP3.2"
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Primero esto, luego aquello: escucho y lo hago",
+     "line": "F2.LEN.1.GP3.2"
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "title": "Me siento… porque…: lo digo completo",
+     "line": "F2.LEN.1.GP3.1"
+    },
+    {
+     "point": "K:stay-on-topic",
+     "types": [
+      "K-194"
+     ],
+     "title": "Sigo con mi historia: ¿qué no va aquí?",
+     "line": "F2.LEN.1.GP3.1"
+    },
+    {
+     "point": "K:look-back-on-a-talk",
+     "types": [
+      "K-198"
+     ],
+     "title": "¿Cómo me fue en la asamblea?",
+     "line": "F2.LEN.1.GP3.3"
+    }
+   ]
+  },
+  {
    "id": "esk-len-sonidos",
    "slug": "vocales-primeros-sonidos-preescolar",
    "title": "Con qué empieza: vocales y primeros sonidos",
@@ -595,6 +655,66 @@
      ],
      "title": "El abecedario en orden",
      "line": "F2.LEN.7.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-libros-cuentos",
+   "slug": "libros-cuentos-personajes-preescolar",
+   "title": "Abro un libro y conozco a sus personajes",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Día del Libro en preescolar 3: cuentos y personajes",
+   "metaDescription": "Libros y cuentos para tercero de preescolar: {L} actividades en {W} semanas, cerca del 23 de abril, con portada, autor, personajes, problema y solución.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ],
+     "title": "La portada, el título, quién lo escribió",
+     "line": "F2.LEN.5.GP3.2"
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "title": "¿Cuenta un cuento o explica cosas?",
+     "line": "F2.LEN.5.GP3.2"
+    },
+    {
+     "point": "K:story-that-repeats",
+     "types": [
+      "K-112"
+     ],
+     "title": "El cuento que crece: ¿quién llega después?",
+     "line": "F2.LEN.2.GP3.1"
+    },
+    {
+     "point": "K:tale-characters",
+     "types": [
+      "K-121"
+     ],
+     "title": "¿Quién soy? Personajes de los cuentos",
+     "line": "F2.LEN.2.GP3.2"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "¿Cuál es el problema? ¿Cómo se resuelve?",
+     "line": "F2.LEN.2.GP3.1"
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "title": "¿Cuento, fábula o rima? Escucho cómo empieza",
+     "line": "F2.LEN.5.GP3.2"
     }
    ]
   },
@@ -708,7 +828,9 @@
    "esk-len-letreros",
    "esk-len-lenguas",
    "esk-len-miro-opino",
+   "esk-len-platicar",
    "esk-len-sonidos",
+   "esk-len-libros-cuentos",
    "esk-len-escribo-dicto",
    "esk-len-exposicion"
   ]

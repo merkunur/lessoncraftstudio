@@ -307,6 +307,126 @@
      "line": "EF01CI01"
     }
    ]
+  },
+  {
+   "id": "pt1-cie-invento",
+   "slug": "sucata-consertar-e-inventar-1-ano",
+   "title": "Eu conserto, monto e invento",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Inventar com sucata, 1º ano: atividades",
+   "metaDescription": "Consertar e inventar no 1º ano: {L} aulas em {W} semanas para reaproveitar materiais, juntar partes, montar torre, cartão que se mexe e carrinho de sucata.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:repair-school-things",
+     "types": [
+      "G1-190"
+     ],
+     "title": "O hospital das coisas: conserto antes de jogar fora",
+     "line": "EF01CI01"
+    },
+    {
+     "point": "2:joining-materials",
+     "types": [
+      "G2-022"
+     ],
+     "title": "Colar, costurar, amarrar: como eu junto?",
+     "line": "EF01CI01 EF01GE06"
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "title": "Uma torre que não cai",
+     "line": "EF01CI01"
+    },
+    {
+     "point": "2:moving-picture-card",
+     "types": [
+      "G2-020"
+     ],
+     "title": "O cartão que se mexe: tira e colchete",
+     "line": "EF01GE06"
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "title": "O carrinho de sucata vai longe?",
+     "line": "EF01GE06 EF01CI01"
+    },
+    {
+     "point": "1:my-invention",
+     "types": [
+      "G1-975"
+     ],
+     "title": "Minha invenção: um problema, uma ideia",
+     "line": "EF01CI01 EF01GE06"
+    }
+   ]
+  },
+  {
+   "id": "pt1-cie-corpo-cresce",
+   "slug": "corpo-dentes-sono-e-doencas-1-ano",
+   "title": "Meu corpo avisa, cresce e descansa",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Dentes, sono e saúde, 1º ano: atividades",
+   "metaDescription": "Corpo e saúde no 1º ano: {L} aulas em {W} semanas sobre sinais do corpo, dentes de leite, sono, alergia alimentar, cozinha limpa e doenças que passam de um a outro.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:signals-of-my-body",
+     "types": [
+      "G1-189"
+     ],
+     "title": "Fome, sede, sono: o corpo avisa",
+     "line": "EF01CI02"
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "title": "Dente de leite, dente permanente",
+     "line": "EF01HI01 EF01CI02"
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "title": "Por que a gente dorme?",
+     "line": "EF01CI06"
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Meu colega tem alergia",
+     "line": "EF01CI04"
+    },
+    {
+     "point": "1:clean-kitchen",
+     "types": [
+      "G1-974"
+     ],
+     "title": "Cozinha limpa: antes do lanche da turma",
+     "line": "EF01CI03"
+    },
+    {
+     "point": "2:common-illnesses",
+     "types": [
+      "G2-133"
+     ],
+     "title": "Resfriado, catapora, piolho: o que passa de um a outro?",
+     "line": "EF01CI03"
+    }
+   ]
   }
  ],
  "plans": {
@@ -315,7 +435,9 @@
    "pt1-cie-saude",
    "pt1-cie-dia-noite",
    "pt1-cie-tempo",
-   "pt1-cie-materiais"
+   "pt1-cie-materiais",
+   "pt1-cie-invento",
+   "pt1-cie-corpo-cresce"
   ]
  }
 }

@@ -5709,11 +5709,13 @@
     },
     {
      "id": "F2.LEN.5.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «La portada, el título, quién lo escribió» (3.º de preescolar) the child works at this goal: «Expresa sus preferencias hacia ciertos textos e identifica algunas de sus funciones, como obtener información …».",
+   "review": "plan-gap"
   },
   "K:books-screens-sounds": {
    "rows": [
@@ -6524,9 +6526,16 @@
      "id": "F3.LEN.3.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «El cuento que crece: ¿quién llega después?» (3.º de preescolar) the child works at this goal: «Narra historias que inventa considerando los momentos de inicio, desarrollo y final, de manera individual o …».",
+   "review": "plan-gap"
   },
   "K:characters-in-a-play": {
    "rows": [
@@ -6594,9 +6603,16 @@
      "id": "F3.LEN.25.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «¿Cuál es el problema? ¿Cómo se resuelve?» (3.º de preescolar) the child works at this goal: «Narra historias que inventa considerando los momentos de inicio, desarrollo y final, de manera individual o …».",
+   "review": "plan-gap"
   },
   "K:story-questions": {
    "rows": [
@@ -6629,9 +6645,16 @@
      "id": "F3.LEN.22.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F2.LEN.2.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «¿Quién soy? Personajes de los cuentos» (3.º de preescolar) the child works at this goal: «Describe detalles de personajes y lugares, los comparte con sus pares para evocarlos y enriquecerlos, e …».",
+   "review": "plan-gap"
   },
   "K:predict-and-find-clues": {
    "rows": [
@@ -6799,9 +6822,16 @@
      "id": "F3.LEN.15.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «¿Qué necesitamos? Escucho y preparo» (3.º de preescolar) the child works at this goal: «Comprende, al interactuar con las demás personas, que existen diversas formas de comunicarse».",
+   "review": "plan-gap"
   },
   "K:talk-rules": {
    "rows": [
@@ -6872,11 +6902,13 @@
     },
     {
      "id": "F2.LEN.1.GP3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «¿Cómo me fue en la asamblea?» (3.º de preescolar) the child works at this goal: «Conversa y opina sobre diferentes temas y con varias personas interlocutoras».",
+   "review": "plan-gap"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -6924,9 +6956,21 @@
      "id": "F2.HC.4.GP3.3",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «¿Para qué hablamos? Pido, explico, hago las paces» (3.º de preescolar) the child works at this goal: «Comprende, al interactuar con las demás personas, que existen diversas formas de comunicarse» and «Conversa y opina sobre diferentes temas y con varias personas interlocutoras».",
+   "review": "plan-gap"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -6964,9 +7008,16 @@
      "id": "F3.LEN.9.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
-   "by": "authored"
+   "by": "authored",
+   "why": "In «Primero esto, luego aquello: escucho y lo hago» (3.º de preescolar) the child works at this goal: «Comprende, al interactuar con las demás personas, que existen diversas formas de comunicarse».",
+   "review": "plan-gap"
   },
   "K:teach-a-game": {
    "rows": [

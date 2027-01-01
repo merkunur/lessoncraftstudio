@@ -592,6 +592,50 @@
    ]
   },
   {
+   "id": "ptk-lin-contos",
+   "slug": "contos-de-repeticao-fabulas-educacao-infantil",
+   "title": "Histórias que crescem e se parecem",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Contos de repetição na educação infantil: atividades",
+   "metaDescription": "Contos e fábulas para a pré-escola: {L} atividades em {W} semanas, perto de 12 de outubro, para repetir o refrão, comparar duas histórias e achar palavras novas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:story-that-repeats",
+     "types": [
+      "K-112"
+     ],
+     "title": "A história que cresce: quem chega depois?",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "Duas histórias com um lobo: igual ou diferente?",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "title": "Conto de fadas, fábula ou parlenda?",
+     "line": "EI03EF07 EI03EF08"
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "title": "Que palavra é essa? Descubro pela história",
+     "line": "EI03EF01 EI03EF03"
+    }
+   ]
+  },
+  {
    "id": "ptk-lin-olho-opino",
    "slug": "roda-de-conversa-opiniao-pre-escola",
    "title": "Olho, escuto e digo o que penso",
@@ -640,6 +684,50 @@
      ],
      "title": "História, poema ou livro de fatos?",
      "line": "EI03EF07 EI03EF08"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-conversar",
+   "slug": "conversar-explicar-escutar-pre-escola",
+   "title": "Falo, escuto e a gente se entende",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Oralidade na educação infantil: conversar e escutar",
+   "metaDescription": "Conversar na pré-escola: {L} atividades em {W} semanas para pedir, explicar, ouvir uma tarefa, dizer o que sente e por quê e resolver uma briga com palavras.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:why-we-talk",
+     "types": [
+      "K-196"
+     ],
+     "title": "Para que a gente fala? Peço, explico, faço as pazes",
+     "line": "EI03EF01 EI03EO07"
+    },
+    {
+     "point": "K:listen-to-an-explanation",
+     "types": [
+      "K-185"
+     ],
+     "title": "Do que a gente precisa? Escuto e preparo",
+     "line": "EI03EO03 EI03CO02"
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "title": "Eu me sinto… porque…: falo a ideia inteira",
+     "line": "EI03EO04 EI03EF01"
+    },
+    {
+     "point": "K:stay-on-topic",
+     "types": [
+      "K-194"
+     ],
+     "title": "Continuo na minha história: o que não combina?",
+     "line": "EI03EF01"
     }
    ]
   },
@@ -753,7 +841,9 @@
    "ptk-lin-placas-convites",
    "ptk-lin-folclore-brincar",
    "ptk-lin-letras-sons",
+   "ptk-lin-contos",
    "ptk-lin-olho-opino",
+   "ptk-lin-conversar",
    "ptk-lin-escriba",
    "ptk-lin-despedida"
   ]

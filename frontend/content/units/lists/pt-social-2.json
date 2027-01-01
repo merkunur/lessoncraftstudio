@@ -9,7 +9,7 @@
    "subject": "social",
    "metaTitle": "Mapas e localização, 2º ano: atividades",
    "metaDescription": "Mapas no 2º ano: {L} aulas em {W} semanas com visão de cima e de lado, mapa mental, legenda, rota, maquete do relevo e pontos cardeais.",
-   "weeks": 5,
+   "weeks": 4,
    "points": [
     {
      "point": "K:birds-eye-view",
@@ -163,7 +163,7 @@
    "subject": "social",
    "metaTitle": "Trabalho, solo e água, 2º ano: atividades",
    "metaDescription": "Trabalho e natureza no 2º ano: {L} aulas em {W} semanas sobre extração, plantio, pesca e indústria, usos do solo e da água e trabalhos do dia e da noite.",
-   "weeks": 6,
+   "weeks": 5,
    "points": [
     {
      "point": "1:work-fits-land",
@@ -221,7 +221,7 @@
    "subject": "social",
    "metaTitle": "Memória e documentos, 2º ano: atividades",
    "metaDescription": "Memória e história no 2º ano: {L} aulas em {W} semanas com livro de memórias, fotos antigas, documentos, lugares de encontro e trabalhos da comunidade.",
-   "weeks": 6,
+   "weeks": 5,
    "points": [
     {
      "point": "2:my-school-memory-book",
@@ -276,6 +276,66 @@
      ],
      "title": "Ferramenta e saber: o que cada trabalho pede",
      "line": "EF02HI10"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-gente",
+   "slug": "entrevista-mutirao-e-memoria-2-ano",
+   "title": "Gente que trabalha, ajuda e lembra",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Entrevista, trabalho e memória, 2º ano: atividades",
+   "metaDescription": "Gente da comunidade no 2º ano: {L} aulas em {W} semanas com entrevista, mutirão, dois relatos do mesmo dia, casa de 1970, história do dinheiro e álbum.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:interview-a-worker",
+     "types": [
+      "G2-190"
+     ],
+     "title": "Entrevista: qual é o seu trabalho?",
+     "line": "EF02HI10 EF02HI02"
+    },
+    {
+     "point": "2:service-to-community",
+     "types": [
+      "G2-823"
+     ],
+     "title": "Mutirão da turma: um plano para o jardim",
+     "line": "EF02HI02 EF02HI01"
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "title": "Um passeio, dois jeitos de contar",
+     "line": "EF02HI08"
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "title": "A casa de 1970: o que já existia?",
+     "line": "EF02HI03 EF02HI05"
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "title": "Da troca ao Pix: a história do dinheiro",
+     "line": "EF02HI09 EF02HI05"
+    },
+    {
+     "point": "2:feasts-of-life",
+     "types": [
+      "G2-126"
+     ],
+     "title": "Grandes dias: o álbum de uma família",
+     "line": "EF02ER03 EF02ER02"
     }
    ]
   },
@@ -396,7 +456,7 @@
    "subject": "social",
    "metaTitle": "Convivência, proteção e emergência, 2º ano",
    "metaDescription": "Convivência e proteção no 2º ano: {L} aulas em {W} semanas contra injustiça e bullying, sobre dizer não, enchente, saída de emergência e ligação para 192 ou 193.",
-   "weeks": 6,
+   "weeks": 5,
    "points": [
     {
      "point": "2:equal-worth",
@@ -464,6 +524,7 @@
    "pt2-soc-lugares",
    "pt2-soc-terra-agua",
    "pt2-soc-memoria",
+   "pt2-soc-gente",
    "pt2-soc-tempo",
    "pt2-soc-simbolos",
    "pt2-soc-protecao"

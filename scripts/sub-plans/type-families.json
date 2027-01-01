@@ -45,6 +45,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G1-051": {
+   "family": "letter-of-the-week"
+  },
   "G1-052": {
    "family": "syllable-reading"
   },
@@ -289,6 +292,9 @@
   },
   "G1-162": {
    "family": "weather-symbols"
+  },
+  "G1-163": {
+   "family": "sound-boxes"
   },
   "G1-164": {
    "family": "spelling-rules"
@@ -1009,6 +1015,9 @@
   },
   "G1-451": {
    "family": "doubles-halves"
+  },
+  "G1-471": {
+   "family": "visual-logic"
   },
   "G1-477": {
    "family": "telling-time"

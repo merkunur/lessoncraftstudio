@@ -10,6 +10,13 @@
     "1:picture-graphs-sort-count",
     "1:position-words-in-pictures",
     "1:shape-attributes"
+   ],
+   "literacy": [
+    "1:follow-oral-instructions",
+    "1:book-talk",
+    "1:rhyming",
+    "1:syllables-split",
+    "K:beginning-sounds"
    ]
   },
   "K": {

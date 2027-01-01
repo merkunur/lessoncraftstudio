@@ -3323,6 +3323,1696 @@
    ]
   },
   {
+   "id": "itita1-early",
+   "slug": "supplenza-italiano-classe-prima-autunno",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: autunno",
+   "metaTitle": "Supplenza di italiano, classe prima, autunno",
+   "metaDescription": "Supplenza di italiano, classe prima, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Presentazioni con le cose: ognuno prende dal banco una cosa e la presenta: «Questa è la mia matita, serve per disegnare». Comincia tu con il registro. Chi non vuole parlare la mostra e il vicino dice il nome."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "pause": "Su in piedi: soffiate via una piuma immaginaria e seguitela con gli occhi finché tocca terra. Poi sedetevi, leggeri come lei."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Una pagina ad alta voce: lascia scegliere alla classe un libro della biblioteca di classe e leggi le prime pagine. Fermati su una figura: che cosa vedete che le parole non dicono?"
+    }
+   ]
+  },
+  {
+   "id": "itita1-middle",
+   "slug": "supplenza-italiano-classe-prima-inverno",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: inverno",
+   "metaTitle": "Supplenza di italiano, classe prima, inverno",
+   "metaDescription": "Supplenza di italiano, classe prima, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "La parola nel cassetto: pensa a una cosa che si trova in classe e disegna alla lavagna tante lineette quante sono le sillabe del suo nome. I bambini propongono parole che hanno quella lunghezza. Quando indovinano, la battete insieme."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "pause": "Sul posto: passi nella neve, passi sulle foglie, passi sul ghiaccio. Fermi! Un respiro lungo e si riprende."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "spare": true,
+     "together": "Le parole di oggi: ognuno dice una parola che ha letto, scritto o sentito durante la lezione. Nessuna si ripete. Le ultime due le dici tu, e chiedi dove stavano."
+    }
+   ]
+  },
+  {
+   "id": "itita1-late",
+   "slug": "supplenza-italiano-classe-prima-primavera",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: primavera",
+   "metaTitle": "Supplenza di italiano, classe prima, primavera",
+   "metaDescription": "Supplenza di italiano, classe prima, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Il filo del racconto: scrivi alla lavagna tre parole, per esempio «pioggia, bicicletta, torta». A gruppi di tre i bambini inventano una storia che le contiene tutte. Ascoltatene due e cercate le tre parole."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "pause": "Allungate le braccia davanti, in alto, dietro. Poi toccate la sedia, il banco, le ginocchia, e di nuovo seduti."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Tre stelle e un desiderio: la classe trova tre cose riuscite bene in questa lezione e una da riprovare domani. Scrivile alla lavagna e lasciale lì per chi torna."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-1",
+   "slug": "supplenza-italiano-classe-prima-settimana-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 1",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 1",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Buongiorno in tanti modi: ditelo cantando, sussurrando, come chi si è appena svegliato. Chi conosce il saluto in un’altra lingua lo insegna alla classe. Poi ognuno saluta il vicino nel modo che preferisce."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "pin": "-g1420-6$",
+     "title": "Aiuta il coniglio a trovare il cavolo",
+     "spare": true,
+     "together": "Il cappello che passa: fate girare un astuccio mentre tu batti il ritmo. Quando ti fermi, chi lo ha in mano dice il nome di una cosa che vede. Poi il ritmo riparte."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-2",
+   "slug": "supplenza-italiano-classe-prima-settimana-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 2",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 2",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-12$",
+     "title": "Trova le 3 grandi differenze: Tennis al parco",
+     "spare": true,
+     "together": "Vocali con il corpo: la A a braccia e gambe aperte, la I dritta con le braccia in alto, la O con le braccia in cerchio. Per la E e la U inventate voi la forma. Poi tu ne dici una e tutti la fanno."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "pause": "Camminate intorno alla vostra sedia, una volta di qua e una volta di là, senza toccarla."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-12$",
+     "title": "Disegno guidato: ripassa e poi disegna una coppa gelato",
+     "spare": true,
+     "together": "Specchio di bocche: tu dici una vocale senza voce e la classe la indovina guardando le labbra. Dopo cinque volte lo fa un bambino, poi provate con due vocali di seguito."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-3",
+   "slug": "supplenza-italiano-classe-prima-settimana-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 3",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 3",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Silenzio, arriva un suono: fai un suono lungo, «mmm», e cammina tra i banchi. Quando ti fermi, il bambino più vicino dice una parola che comincia così. Va bene anche se la dice il suo compagno di banco."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-538",
+     "title": "Quale non fa rima? Trova l’intruso",
+     "pause": "Scrivete nell’aria la prima lettera del vostro nome, grande come una porta. Poi piccola come una formica."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "La borsa magica: fai finta di tirare fuori qualcosa da una borsa e mostra come si usa: un ombrello, un martello. La classe dice che cos’è. Poi pescano i bambini."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-4",
+   "slug": "supplenza-italiano-classe-prima-settimana-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 4",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 4",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "L’ascensore della voce: la tua mano sale e scende. I bambini tengono una vocale e la voce segue la mano, acuta in alto e grave in basso. Poi la mano la muove uno di loro."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Lo stesso suono all’inizio?",
+     "pause": "Sbadigliate come un leone, allungatevi come un gatto, scuotetevi come un cane bagnato."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "spare": true,
+     "together": "La ninna nanna delle matite: cantate o canticchiate una melodia che tutti conoscono, e a ogni giro una fila mette via le matite. Con l’ultima matita finisce anche la canzone."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-5",
+   "slug": "supplenza-italiano-classe-prima-settimana-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 5",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 5",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "La ragnatela di sillabe: scrivi alla lavagna MA, LE, SI, NO, LU sparse. Un bambino ne unisce due con una linea e la classe legge che cosa è nato. Esiste? Se non esiste, che animale potrebbe essere?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-710",
+     "pause": "Salite una scala che non c’è: dieci gradini con le ginocchia alte. In cima salutate e scendete in punta di piedi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta l'ape a raccogliere tutti i girasoli",
+     "spare": true,
+     "together": "Strega comanda lettera: «Strega comanda… la M!» Ognuno la cerca con gli occhi, su un cartellone, su un quaderno, e la indica. Provate anche con la L, la S e la N."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-6",
+   "slug": "supplenza-italiano-classe-prima-settimana-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 6",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 6",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-13$",
+     "title": "Trova le 3 grandi differenze: Orso sul fiume",
+     "spare": true,
+     "together": "Il mercato senza nomi: «Vorrei una cosa gialla, lunga, che si sbuccia». Chi indovina chiede la prossima, descrivendola senza dire come si chiama. Sei richieste bastano."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "pause": "Le mani spingono una contro l’altra, forte, e poi lasciano andare. Fatelo quattro volte respirando piano."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "spare": true,
+     "together": "Vero, per scherzo: racconta la tua mattina con una cosa impossibile dentro, per esempio «e poi ho dato un passaggio a una balena». Chi la scopre ne racconta una sua."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-7",
+   "slug": "supplenza-italiano-classe-prima-settimana-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 7",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 7",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Il postino delle sillabe: scrivi dieci sillabe su dieci foglietti, per esempio ME, LO, SA, NE. Il postino ne consegna due a un compagno, che le legge ad alta voce nell’ordine che vuole. Poi cambia postino."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete soltanto gli occhi, due giri."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "pin": "-g1420-8$",
+     "title": "Aiuta la tartaruga a trovare l'anguria",
+     "spare": true,
+     "together": "Il coro dei mestieri: la classe si divide in quattro gruppi. Ognuno ripete piano una parola: «ruota», «vento», «pioggia», «tetto». Tu dirigi: entra un gruppo, poi l’altro. Che temporale!"
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-8",
+   "slug": "supplenza-italiano-classe-prima-settimana-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 8",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 8",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Motori accesi: dite «rrr» piano, in salita, in discesa. Poi a ogni frenata un bambino dice una parola con quel suono, dovunque stia: in testa, in mezzo, in coda. Chi lo dice in un altro modo va benissimo."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-714",
+     "pause": "Alzatevi e sedetevi tre volte, ogni volta più lentamente. La terza deve durare dieci secondi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "L’ultima sillaba sparisce: di’ «pata…» e aspetta. «…ta!» Fallo con sei parole. Poi lascia via la prima: «…tita». Questa è più difficile, e la risposta può non essere una sola."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-9",
+   "slug": "supplenza-italiano-classe-prima-settimana-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 9",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 9",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Parola d’ordine: scegliete una parola di tre sillabe. Per tutta la mattina chi vuole dire qualcosa di importante la dice prima. Ripetetela insieme con tre voci diverse, così nessuno la dimentica."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "pause": "Fate finta di cogliere le mele: una in alto a destra, una in alto a sinistra, e poi giù nel cestino."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "G1-713"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-8$",
+     "title": "Disegna un procione partendo da forme semplici",
+     "spare": true,
+     "together": "Biglietto per la porta: per uscire dalla classe ognuno dice al compagno una parola con la sillaba TA, TE, TI, TO o TU. Chi non la trova ne prende in prestito una."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-10",
+   "slug": "supplenza-italiano-classe-prima-settimana-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 10",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 10",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Il fumetto muto: disegna alla lavagna due facce e due nuvolette vuote. Che cosa si dicono? Raccogli quattro dialoghi, a coppie, con le voci. I più timidi prestano soltanto la faccia."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:two-meanings",
+     "type": "K-909"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-716",
+     "pause": "Girate i polsi, poi i gomiti, poi le spalle. Lasciate cadere le braccia, molli come la pasta cotta."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Statue parlanti: tre bambini si mettono in posa come in una fotografia. La classe dice che cosa sta succedendo. Poi tocchi una statua e lei dice una frase."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-11",
+   "slug": "supplenza-italiano-classe-prima-settimana-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 11",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 11",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-16$",
+     "title": "Trova le 3 grandi differenze: Criceto in camera",
+     "spare": true,
+     "together": "Cambio vocale: di’ «Una mosca volava sul muro» e ripetetela usando soltanto la A, poi soltanto la I. Alla fine ditela com’era. Quale volta è stata la più buffa?"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:sound-dictation",
+     "type": "G1-163",
+     "pause": "In piedi: fatevi alti come la L, larghi come la M, tondi come la O. Poi seduti, comodi."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "spare": true,
+     "together": "Il baule dei suoni: «Nel baule entrano solo parole con la F.» I bambini propongono e tu apri o chiudi il coperchio con le braccia. Poi cambia la lettera: D, B oppure Z."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-12",
+   "slug": "supplenza-italiano-classe-prima-settimana-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 12",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 12",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "La storia dei rumori: racconta una passeggiata nel freddo: passi sulla neve, il vento, un cancello, un cane lontano. A ogni cosa la classe fa il suo rumore. Poi un bambino racconta il ritorno."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-719",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-14$",
+     "title": "Come disegnare una tartaruga passo dopo passo",
+     "spare": true,
+     "together": "Ancora una frase: leggi una storia e fermati nel punto più bello. «Un’altra frase?» Leggine una sola. Poi ancora una. Chi chiede dice prima che cosa si aspetta."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-13",
+   "slug": "supplenza-italiano-classe-prima-settimana-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 13",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 13",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "L’intervista: un bambino fa finta di essere un pupazzo di neve. Gli altri gli chiedono che cosa mangia, chi ha incontrato, di che cosa ha paura. Dopo tre domande il pupazzo cambia."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "pause": "Camminate intorno alla vostra sedia, una volta di qua e una volta di là, senza toccarla."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "pin": "-g1412-13$",
+     "title": "Trova le 7 differenze: Sul fiume",
+     "spare": true,
+     "together": "Tutti i modi di dire bello: «Che bel disegno!» E se non potessimo dire bello? Splendido, curioso, allegro… Ogni parola nuova si prova su un lavoro appeso in classe."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-14",
+   "slug": "supplenza-italiano-classe-prima-settimana-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 14",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 14",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Catena di sillabe: di’ «pane». Chi è accanto cerca una parola che comincia con la fine della tua: «nebbia». Se la catena si rompe, la aggiusta tutta la classe insieme."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-720",
+     "pause": "Scrivete nell’aria la prima lettera del vostro nome, grande come una porta. Poi piccola come una formica."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta il pesce fino al corallo senza pericoli",
+     "spare": true,
+     "together": "Fiocchi di parole: ogni bambino strappa un pezzetto di carta da buttare e ci disegna o scrive una cosa d’inverno. Appoggiatele tutte sulla cattedra e leggetene dieci."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-15",
+   "slug": "supplenza-italiano-classe-prima-settimana-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 15",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 15",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "La lettera sul palmo: a coppie, uno scrive con il dito una lettera sul palmo del compagno. L’altro la riconosce senza guardare. Chi preferisce la scrive sul banco, grande. Poi si cambia."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-questions",
+     "type": "G1-687"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "pause": "Sbadigliate come un leone, allungatevi come un gatto, scuotetevi come un cane bagnato."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta il kayak fino alla baita",
+     "spare": true,
+     "together": "Chi bussa? Batti sul banco in tre modi: piano, in fretta, pesante. Chi sarà alla porta? La classe gli dà una voce e una frase da dire."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-16",
+   "slug": "supplenza-italiano-classe-prima-settimana-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 16",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 16",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Radio Classe: tre bambini fanno il giornale radio con una notizia ciascuno, vista o sentita a scuola. Il microfono è una riga. Gli altri ascoltano e alla fine ripetono una notizia."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-sequencing",
+     "type": "G1-400"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-724",
+     "pause": "Salite una scala che non c’è: dieci gradini con le ginocchia alte. In cima salutate e scendete in punta di piedi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "L’eco dispettosa: di’ una frase e la classe la ripete al contrario di come l’hai detta: se sussurri, parla forte; se sei veloce, va lenta. Finite con un sussurro vostro."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-17",
+   "slug": "supplenza-italiano-classe-prima-settimana-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 17",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 17",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Grandi e piccole: scrivi alla lavagna in alto A, D, E, N, R in maiuscolo e in basso le stesse in minuscolo, mescolate. A turno un bambino unisce una coppia. Quali si somigliano? Quali per niente?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-315",
+     "pause": "Le mani spingono una contro l’altra, forte, e poi lasciano andare. Fatelo quattro volte respirando piano."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "pin": "-g1420-9$",
+     "title": "Aiuta il gabbiano a trovare la barca",
+     "spare": true,
+     "together": "Trova il titolo: racconta in tre frasi qualcosa che è successo oggi in classe. Che titolo gli diamo? Scrivi alla lavagna i tre migliori e scegliete con la mano."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-18",
+   "slug": "supplenza-italiano-classe-prima-settimana-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 18",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 18",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Duro o dolce: di’ parole con la C e con la G, per esempio «casa», «cipolla», «gola», «gelso». Suono duro: pugni chiusi. Suono dolce: mani aperte. Le ultime quattro le trova la classe."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-725",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete soltanto gli occhi, due giri."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-401"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "spare": true,
+     "together": "Cerca tra le righe: apri un libro sotto gli occhi di un gruppetto e chiedi di trovare una parola corta, per esempio «e», «la», «il». Ogni gruppetto ha mezzo minuto e un’altra parola."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-19",
+   "slug": "supplenza-italiano-classe-prima-settimana-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 19",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 19",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Strade di corsivo: disegna nell’aria onde, montagne arrotondate e lacci. La classe segue con il dito, prima grande e poi sempre più piccolo, fino a disegnarli con la punta del dito sul banco."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:letter-identification",
+     "type": "G1-726",
+     "pause": "Alzatevi e sedetevi tre volte, ogni volta più lentamente. La terza deve durare dieci secondi."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Alla fattoria",
+     "spare": true,
+     "together": "Il segreto della lavagna: scrivi una parola e coprila con un foglio. Scopri la prima lettera, poi la seconda. A ogni lettera la classe dice che cosa potrebbe diventare."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-20",
+   "slug": "supplenza-italiano-classe-prima-settimana-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 20",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 20",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-18$",
+     "title": "Trova le 3 grandi differenze: Divertimento in soggiorno",
+     "spare": true,
+     "together": "Suoni di famiglia: scrivi alla lavagna GN, GLI e SCI in tre angoli. Di’ una parola come «castagna», «coniglio», «sciare». Tutti indicano l’angolo giusto. Poi le parole le portano i bambini."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-051",
+     "pin": "-cacocuchiche$",
+     "title": "CA, CO, CU, CHI, CHE: il suono duro della C",
+     "pause": "Fate finta di cogliere le mele: una in alto a destra, una in alto a sinistra, e poi giù nel cestino."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-8$",
+     "title": "Disegno guidato: ripassa e poi disegna un tamburo",
+     "spare": true,
+     "together": "Sogni da montagna: cominciate tutti insieme «Ho sognato uno gnomo che…» e ognuno finisce la frase per il vicino. Tre sogni si raccontano a tutta la classe."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-21",
+   "slug": "supplenza-italiano-classe-prima-settimana-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 21",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 21",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "La lista della spesa pazza: «Al mercato ho comprato una cintura». Chi viene dopo ripete e aggiunge qualcosa di impossibile: «una cintura e un vulcano». Arrivate a sei cose, aiutandovi."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056",
+     "pause": "Girate i polsi, poi i gomiti, poi le spalle. Lasciate cadere le braccia, molli come la pasta cotta."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:problem-and-solution",
+     "type": "K-942"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il granchio a raccogliere tutte le conchiglie",
+     "spare": true,
+     "together": "Lettore invisibile: un bambino si mette alle tue spalle e legge una riga del libro che hai in mano. Gli altri, a occhi chiusi, ascoltano e poi dicono che cosa hanno visto nella testa."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-22",
+   "slug": "supplenza-italiano-classe-prima-settimana-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 22",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 22",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "L’acqua in tutte le sue parole: scrivi ACQUA al centro della lavagna e chiedi chi sono i suoi parenti: acquario, acquazzone, acquarello. Leggeteli e cercate il pezzetto che torna sempre."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:dictation",
+     "type": "G1-053",
+     "pin": "-cg$"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-051",
+     "pin": "-gli$",
+     "title": "Parole con GLI: foglia, coniglio, aglio",
+     "pause": "In piedi: fatevi alti come la L, larghi come la M, tondi come la O. Poi seduti, comodi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-8$",
+     "title": "Completa il disegno di un dinosauro",
+     "spare": true,
+     "together": "Cinque quadri: disegna alla lavagna cinque cornici vuote. La classe decide che cosa c’è in ognuna e tu lo scrivi sotto in una parola. È la mostra della vostra classe."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-23",
+   "slug": "supplenza-italiano-classe-prima-settimana-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 23",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 23",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-19$",
+     "title": "Trova le 3 grandi differenze: Tigre nella giungla",
+     "spare": true,
+     "together": "Detective della frase: di’ una frase e poi ripetila cambiando una sola parola. Chi se ne accorge dice qual era prima. Quattro frasi le prepari tu, due le prepara una coppia."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:similar-sounds",
+     "type": "G1-699",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aiuta l'anatra a nuotare fino al pallone da spiaggia",
+     "spare": true,
+     "together": "Parola lunga, parola corta: uno dice una parola e chi è accanto ne cerca una più lunga. Quando non si trova più niente si riparte da una parola cortissima. Battete le sillabe solo nei casi difficili."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-24",
+   "slug": "supplenza-italiano-classe-prima-settimana-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 24",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 24",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Una o due? Di’ parole come «gatto», «luna», «tetto», «rana». Doppia: due colpi di tacco. Lettera sola: un colpo. Alla fine ditele tutte in fila, senza colpi, sentendo la differenza."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:copy-words-and-sentences",
+     "type": "G1-054"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-051",
+     "pin": "-cucqu$",
+     "title": "Parole con CU, QU e CQU: cuore, quaderno, acqua",
+     "pause": "Camminate intorno alla vostra sedia, una volta di qua e una volta di là, senza toccarla."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-9$",
+     "title": "Disegna un koala partendo da forme semplici",
+     "spare": true,
+     "together": "La lettera che pesa: di’ «pala» e «palla», «sete» e «sette». La classe alza una mano per la prima parola e due per la seconda. Poi mescola l’ordine e vedi chi se ne accorge."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-25",
+   "slug": "supplenza-italiano-classe-prima-settimana-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 25",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 25",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Scioglilingua a tre velocità: «Trentatré trentini entrarono a Trento». Prima lentissimo, una parola alla volta, poi normale, poi chi vuole prova di corsa. Inciampare fa parte del gioco."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:first-double-consonants",
+     "type": "G1-806",
+     "pause": "Scrivete nell’aria la prima lettera del vostro nome, grande come una porta. Poi piccola come una formica."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la farfalla fino alla rosa senza pericoli",
+     "spare": true,
+     "together": "La pioggia di parole: dai un tema, «primavera». Per un minuto i bambini dicono tutto quello che viene in mente, tu scrivi senza fermarti. Poi si cerchiano le tre parole più belle."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-26",
+   "slug": "supplenza-italiano-classe-prima-settimana-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 26",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 26",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Frasi in piedi: scrivi cinque parole di una frase su cinque fogli e dalle a cinque bambini. Gli altri li mettono in ordine con la voce: «Tu vai prima!» Ultimo entra un bambino che fa il punto."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:blends-start",
+     "type": "G1-715"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-gnglisc$",
+     "pause": "Sbadigliate come un leone, allungatevi come un gatto, scuotetevi come un cane bagnato."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Alla fattoria",
+     "spare": true,
+     "together": "Punto, virgola, statua: leggi una pagina ad alta voce. A ogni punto i bambini battono una mano sul banco. Se leggi senza fermarti, che cosa succede? Provate."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-27",
+   "slug": "supplenza-italiano-classe-prima-settimana-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 27",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 27",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Uno, tanti: lancia una parola, «fiore», e chi la riprende la rilancia al plurale: «fiori». Poi tocca a lui. Provate anche «città»: che cosa succede?"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:capital-letter",
+     "type": "G1-718"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "pause": "Salite una scala che non c’è: dieci gradini con le ginocchia alte. In cima salutate e scendete in punta di piedi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "spare": true,
+     "together": "Il gioco dell’articolo bugiardo: di’ «il mela», «lo zaino», «la sole». Chi sente l’errore tira un filo immaginario e dice la coppia giusta. Alcune sono giuste: attenzione."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-28",
+   "slug": "supplenza-italiano-classe-prima-settimana-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 28",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 28",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Nomi, chi ne ha? Scegli una categoria: nomi di persone, di animali, di cose, di città. A turno ognuno ne dice uno. Dopo otto nomi cambia la categoria. Nessuno resta senza: si può chiedere aiuto."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-249"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-doppie$",
+     "title": "Brevi storie con le doppie, classe prima",
+     "pause": "Le mani spingono una contro l’altra, forte, e poi lasciano andare. Fatelo quattro volte respirando piano."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Al parco",
+     "spare": true,
+     "together": "L’oggetto racconta: prendi una gomma consumata. «Una volta ero grande…» Continua tu per due frasi, poi la gomma passa di mano e ognuno aggiunge qualcosa della sua vita."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-29",
+   "slug": "supplenza-italiano-classe-prima-settimana-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 29",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 29",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Il verbo che gira: «Io ho un’idea.» Il bambino accanto continua: «Tu hai un’idea.» E poi «lui ha», «lei ha», «noi abbiamo». Arrivati a «loro hanno», si ricomincia con un’altra cosa."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-409"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:articles",
+     "type": "K-307",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete soltanto gli occhi, due giri."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-12$",
+     "title": "Disegna un ippopotamo partendo da forme semplici",
+     "spare": true,
+     "together": "Muto come un’H: di’ parole con l’H e parole senza, per esempio «hanno», «anno», «hotel», «ape». I bambini scrivono nell’aria l’H quando c’è. Poi chiedi: si sentiva?"
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-30",
+   "slug": "supplenza-italiano-classe-prima-settimana-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 30",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 30",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-11$",
+     "title": "Trova le 3 grandi differenze: Tacchino in fattoria",
+     "spare": true,
+     "together": "Lo scaffale degli inizi: prendi quattro libri e leggi la prima frase di ognuno. La classe vota con la mano quale storia vorrebbe continuare. Leggi mezza pagina del libro scelto."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:accents",
+     "type": "G1-059"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "pin": "-qucucqu$",
+     "title": "Leggere con QU, CU e CQU: brevi storie",
+     "pause": "Alzatevi e sedetevi tre volte, ogni volta più lentamente. La terza deve durare dieci secondi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il lemure a raccogliere tutte le banane",
+     "spare": true,
+     "together": "Il personaggio misterioso: pensa al protagonista di una storia che la classe conosce. I bambini fanno domande e tu rispondi soltanto sì o no. Poi il personaggio lo pensa un bambino."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-31",
+   "slug": "supplenza-italiano-classe-prima-settimana-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 31",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 31",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Lo sapevi che…? Apri un libro che spiega e leggi due frasi vere su un animale. La classe inventa una terza frase, falsa. Dite le tre frasi a un gruppo: quale non è vera?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:to-be-and-to-have",
+     "type": "G1-062",
+     "pause": "Fate finta di cogliere le mele: una in alto a destra, una in alto a sinistra, e poi giù nel cestino."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Didascalie al volo: un gruppo si mette in posa davanti alla classe. Gli altri dettano una frase che spiega che cosa si vede. Tu la scrivi sotto di loro, come in un libro."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-32",
+   "slug": "supplenza-italiano-classe-prima-settimana-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 32",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 32",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "L’alfabeto delle cose: partite dalla A e cercate in classe qualcosa per ogni lettera: astuccio, banco, cestino… Quando una lettera non vuole saperne si salta e si torna dopo."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:text-features",
+     "type": "G1-746"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:who-does-the-action",
+     "type": "G1-061",
+     "pause": "Girate i polsi, poi i gomiti, poi le spalle. Lasciate cadere le braccia, molli come la pasta cotta."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la macchinina fino al garage senza pericoli",
+     "spare": true,
+     "together": "In fila per lettera: otto bambini vengono davanti e si mettono in ordine alfabetico con il nome. Se due cominciano con la stessa lettera, stanno vicini come vogliono. La classe controlla."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-33",
+   "slug": "supplenza-italiano-classe-prima-settimana-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 33",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 33",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Contrari in scena: a coppie, uno mostra con il corpo una parola e l’altro il suo contrario: sveglio e addormentato, coraggioso e pauroso. Gli altri dicono le due parole."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:info-text-key-details",
+     "type": "G1-745"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-337",
+     "pause": "In piedi: fatevi alti come la L, larghi come la M, tondi come la O. Poi seduti, comodi."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Al lago",
+     "spare": true,
+     "together": "Cartolina per domani: fatti dettare tre frasi per la classe di domani. Che cosa deve ricordare? Rileggetele insieme e controllate maiuscole e punti prima di lasciarle sulla lavagna."
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-34",
+   "slug": "supplenza-italiano-classe-prima-settimana-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 34",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 34",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-14$",
+     "title": "Trova le 3 grandi differenze: Camper al lago",
+     "spare": true,
+     "together": "La parola più bella: ognuno pensa a una parola che quest’anno gli è piaciuto leggere o scrivere. La dice alla classe e chi vuole viene a scriverla alla lavagna. Alla fine leggetele tutte."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-15$",
+     "title": "Come disegnare un pinguino passo dopo passo",
+     "spare": true,
+     "together": "Il libro preferito: ognuno dice il titolo, o anche solo il personaggio, di un libro letto in classe quest’anno. Il più nominato torna sulla cattedra: rileggetene una pagina tutti insieme."
+    }
+   ]
+  },
+  {
    "id": "itmatk-early",
    "slug": "supplenza-matematica-infanzia-5-anni-autunno",
    "status": "live",

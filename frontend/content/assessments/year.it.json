@@ -6447,6 +6447,1723 @@
      ]
     }
    }
+  },
+  {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-prima",
+   "plan": "plan-1-literacy",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "it1-ita-gn-gli-sc",
+     "unitSlug": "gn-gli-sc-classe-prima",
+     "lesson": 1,
+     "key": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+     "title": "GN: gnomo, ragno, cigno",
+     "type": "G1-051",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "it1-ita-qu-cu",
+     "unitSlug": "qu-cu-cqu-classe-prima",
+     "lesson": 4,
+     "key": "1:dictation#dettato-parole-con-qu-cu-cqu",
+     "title": "Dettato: parole con QU, CU, CQU",
+     "type": "G1-053",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "it1-ita-doppie",
+     "unitSlug": "doppie-classe-prima",
+     "lesson": 2,
+     "key": "1:tuli-tuuli-tulli",
+     "title": "Pala o palla? Una lettera cambia tutto",
+     "type": "G1-005",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "it1-ita-gruppi",
+     "unitSlug": "gruppi-consonantici-classe-prima",
+     "lesson": 4,
+     "key": "1:word-families-syllable-reading#leggi-a-pezzi-e-trova-il",
+     "title": "Leggi a pezzi e trova il disegno",
+     "type": "G1-334",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "it1-ita-frasi",
+     "unitSlug": "la-frase-classe-prima",
+     "lesson": 4,
+     "key": "1:unscramble-sentence#riordina-la-frase",
+     "title": "Riordina la frase",
+     "type": "G1-249",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "it1-ita-nomi",
+     "unitSlug": "nomi-e-articoli-classe-prima",
+     "lesson": 5,
+     "key": "1:agreement-chain",
+     "title": "La catena: un gatto nero, due gatti neri",
+     "type": "G1-057",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "it1-ita-h-accento-apostrofo",
+     "unitSlug": "h-accento-apostrofo-classe-prima",
+     "lesson": 3,
+     "key": "3:homophones",
+     "title": "Ho o o? Ha o a? Hanno o anno?",
+     "type": "G3-062",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "it1-ita-leggere-storie",
+     "unitSlug": "leggere-storie-classe-prima",
+     "lesson": 2,
+     "key": "1:story-key-details",
+     "title": "Leggo dieci righe e trovo la risposta",
+     "type": "G1-739",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "it1-ita-informazioni",
+     "unitSlug": "testi-informativi-classe-prima",
+     "lesson": 2,
+     "key": "1:info-text-key-details",
+     "title": "Leggo un testo sulla rondine",
+     "type": "G1-745",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "it1-ita-parole",
+     "unitSlug": "lessico-classe-prima",
+     "lesson": 1,
+     "key": "1:opposites",
+     "title": "I contrari: alto e basso, aperto e chiuso",
+     "type": "G1-337",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "202754583ba76973",
+       "a95cc1379d6860bc",
+       "7c470be780e07154"
+      ],
+      [
+       "d212c406cdedfb50",
+       "65e04678d393d05d"
+      ],
+      [
+       "e15f1fc870feac01",
+       "a7428027890d74f7"
+      ],
+      [
+       "4e7195c30a4a68ce",
+       "7e185e9e53229e44"
+      ],
+      [
+       "48071e0ec4384cc4",
+       "7d2cc21b71885475"
+      ],
+      [
+       "452a5742e41bc120",
+       "d3ff56bfb0f2be2a"
+      ],
+      [
+       "a60d7e360e9b2a21",
+       "594c94e4fecb9886"
+      ],
+      [
+       "08b7d915baa7c663",
+       "97e658dce53e64c5"
+      ],
+      [
+       "69788de141946d4e",
+       "ff0f904f434b58a7"
+      ],
+      [
+       "dd7f793fc0dc555d",
+       "10822bdcd32c1279"
+      ]
+     ],
+     "tasks": [
+      [
+       "a8f058e729a7a45b",
+       "0cdc7d59cc90a1f4",
+       "a336145fe629f8e9"
+      ],
+      [
+       "c827cb15bd248d05",
+       "807abe60d57efd77"
+      ],
+      [
+       "5cfc8cb38f7fe399",
+       "80e6e1cbf4095151"
+      ],
+      [
+       "e9ff589c25815a77",
+       "56582175eee4281f"
+      ],
+      [
+       "fa48d284b8d5743c",
+       "f9f22da5a23c049b"
+      ],
+      [
+       "343f9a530c4fae4a",
+       "11ab1f6abb0f4589"
+      ],
+      [
+       "8a0ff0a60482fb3e",
+       "8a909fc585a2e2fe"
+      ],
+      [
+       "21938625ed05d2cc",
+       "cd588d7059ff4ff5"
+      ],
+      [
+       "28086b4028c3211c",
+       "2a36bcebb953dc42"
+      ],
+      [
+       "cece4e2bd85d968c",
+       "b0859dfe5e42bd2c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:f02c9439afdbac8c",
+        "pa:7a48ffb54eb8529f"
+       ],
+       [
+        "wa:11d035c81338dd73",
+        "tk:c7347954e483d42c",
+        "pa:69342b8c5ce88058"
+       ],
+       [
+        "tk:d93d813a6ce5cdaf",
+        "pa:e796161e0fbef204"
+       ]
+      ],
+      [
+       [
+        "wa:46f3434c151ac99f",
+        "tk:73494e9da830b91e",
+        "pa:80b3db8aab61dab6"
+       ],
+       [
+        "wa:1485ae842583e2df",
+        "tk:0ec07dd1ca6ba1bd"
+       ]
+      ],
+      [
+       [
+        "wa:5f95a00601df3d61",
+        "tk:87e9083c56af0151",
+        "pa:63954f4771ca02e7"
+       ],
+       [
+        "wa:beb90cb706205bcc",
+        "tk:059a83730af7288a",
+        "pa:4233118b46e59bf2"
+       ]
+      ],
+      [
+       [
+        "wa:a506b4cee71cc3a6",
+        "tk:e968265d79c1abac",
+        "pa:a5163c70c736cfd4",
+        "pf:be65e7452ba9b2f6"
+       ],
+       [
+        "wa:00270b04a2393ef0",
+        "tk:f64008a62507a59f",
+        "pa:c250f35d5afceeec",
+        "pf:7a8ac29a6c1709b3"
+       ]
+      ],
+      [
+       [
+        "wa:465f15528c38607a",
+        "tk:11e54ce388002381"
+       ],
+       [
+        "wa:4e353610ef524d16",
+        "tk:1be72ae3b3eaf0af",
+        "sa:34985e122aafbb8d"
+       ]
+      ],
+      [
+       [
+        "wa:d4192640554a05c7",
+        "tk:11710f608b02a1af"
+       ],
+       [
+        "wa:53db16eb12430772",
+        "tk:281ed23d945065c6"
+       ]
+      ],
+      [
+       [
+        "tk:45da0047cecc353d"
+       ],
+       [
+        "tk:e71fee721199370f"
+       ]
+      ],
+      [
+       [
+        "wa:2c404147a29053cd",
+        "tk:9b1fca6584e75d06"
+       ],
+       [
+        "wa:94a5be5b67f8a2b4",
+        "tk:c43303e10b87bfef"
+       ]
+      ],
+      [
+       [
+        "wa:27fbcdbb86d052fe",
+        "tk:da76c255093a0534"
+       ],
+       [
+        "wa:c5bce497eeddcf72",
+        "tk:b2f4fc27761830ba"
+       ]
+      ],
+      [
+       [
+        "wa:17538a0515125d35",
+        "tk:b8e6bfd1e77b339b"
+       ],
+       [
+        "wa:6a191a91e52da981",
+        "tk:254b262b33c9feb2"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "97150fcd6d9737d9",
+       "68135923218e7968",
+       "f987faeb2210f5fc"
+      ],
+      [
+       "14e5b2e6cbc276c6",
+       "97aba03222ea468c"
+      ],
+      [
+       "2b3cffbede0b1bdf",
+       "fd7cfa960cb72adf"
+      ],
+      [
+       "321162518c3a2919",
+       "9e0873fc4c4de694"
+      ],
+      [
+       "819084ec7569bfb9",
+       "e7852a383ff299a6"
+      ],
+      [
+       "b01a0ad8a51ece5b",
+       "0a6f8f5ca4a2e89a"
+      ],
+      [
+       "fd6ade1f79721ef0",
+       "b98d021494f6a385"
+      ],
+      [
+       "2dc84853b80aa5cd",
+       "a21c947f09dd94d3"
+      ],
+      [
+       "b479aa4ef8e3aa2d",
+       "18b6491cb1beb25d"
+      ],
+      [
+       "b83972b90f02c663",
+       "f37707d15d02d29d"
+      ]
+     ],
+     "tasks": [
+      [
+       "e21eaa08981283a6",
+       "16cde0aab1e1b365",
+       "e6fe8dd4f6983a78"
+      ],
+      [
+       "54572bfff554a1b5",
+       "689f9aa9a544d8f7"
+      ],
+      [
+       "0592df63b735fab0",
+       "d5a7b07766dbf9fa"
+      ],
+      [
+       "025e551943c8fd34",
+       "cc7d9e849b0736ce"
+      ],
+      [
+       "b4468860cc179d22",
+       "e6303d3dde959aa2"
+      ],
+      [
+       "d78460c62696d355",
+       "b578321a552680dd"
+      ],
+      [
+       "2099e8a4e411cd13",
+       "15ca48f791c59b00"
+      ],
+      [
+       "b05aefd136e3b507",
+       "27fa8f9bfd621f8a"
+      ],
+      [
+       "8cb1294198f43576",
+       "7067ad133c662407"
+      ],
+      [
+       "a6c73013f5eeab7d",
+       "40f4356f356dbbfd"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:972859b6f07a0d52",
+        "pa:2d78fcfae19d1e4b"
+       ],
+       [
+        "wa:7001e2f9112cbfc0",
+        "tk:9a6307dcc1644c3b",
+        "pa:43e47b1774252b6d"
+       ],
+       [
+        "tk:9bd41c2b763af66b",
+        "pa:e3d6902986800c47"
+       ]
+      ],
+      [
+       [
+        "wa:12c4de69877cc969",
+        "tk:69a6d6614bf8ecde",
+        "pa:b9bbbfdb059f186f"
+       ],
+       [
+        "wa:267c00b809be8ebf",
+        "tk:ab7382489bcd209e",
+        "pa:25f3072ccfc4c1d3"
+       ]
+      ],
+      [
+       [
+        "wa:d8bb6a205ea7b6a1",
+        "tk:1716878aef14e75f",
+        "pa:67faf4fb5e6331d7"
+       ],
+       [
+        "wa:c4f399f7781d17ee",
+        "tk:e4514451c2ae9101",
+        "pa:9279d31db1b68f94"
+       ]
+      ],
+      [
+       [
+        "wa:c1bd8edabb85616d",
+        "tk:0efc6c51112c0ef7",
+        "pa:fd300c41c9b500f2",
+        "pf:33d3eef98d96704a"
+       ],
+       [
+        "wa:8b1ada6cf7cf536d",
+        "tk:11e4dcf7daafe8ad",
+        "pa:524590a0351b8038",
+        "pf:afaf2c6890fa16b0"
+       ]
+      ],
+      [
+       [
+        "wa:9ca3db0f665a59e2",
+        "tk:d673ff8058140cdf"
+       ],
+       [
+        "wa:0e77e6a22782e23a",
+        "tk:51a5df4831c6903c",
+        "sa:91d62b82fc5b19f2"
+       ]
+      ],
+      [
+       [
+        "wa:ef875be0d100fa09",
+        "tk:7d8b54bacb52215a"
+       ],
+       [
+        "wa:48cf50d488b664e7",
+        "tk:205caffeaf07d600"
+       ]
+      ],
+      [
+       [
+        "tk:30707ae7b2f17731"
+       ],
+       [
+        "tk:8e65ab6acafef7c7"
+       ]
+      ],
+      [
+       [
+        "wa:4ed5d4c655932dde",
+        "tk:5ffe92b309b7fad4"
+       ],
+       [
+        "wa:e71947e0916c0c14",
+        "tk:5783f285fcd00409"
+       ]
+      ],
+      [
+       [
+        "wa:f46a9ffe73075547",
+        "tk:35f14e0a0c5933a1"
+       ],
+       [
+        "wa:53ede4218a124182",
+        "tk:defadd6458362286"
+       ]
+      ],
+      [
+       [
+        "wa:7e20dba94b656619",
+        "tk:905574aaf2a4eebb"
+       ],
+       [
+        "wa:45857049b12e01b3",
+        "tk:de526ea4610bc197"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-prima",
+   "plan": "plan-1-literacy",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "it1-ita-m-l-s-n",
+     "unitSlug": "sillabe-m-l-s-n-classe-prima",
+     "lesson": 6,
+     "key": "K:word-picture-match",
+     "title": "Leggo le mie prime parole",
+     "type": "G1-713",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "it1-ita-r-v-p-t",
+     "unitSlug": "sillabe-r-v-p-t-classe-prima",
+     "lesson": 3,
+     "key": "1:sound-dictation",
+     "title": "Dettato di sillabe: scrivo quello che sento",
+     "type": "G1-163",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "it1-ita-f-d-b-z",
+     "unitSlug": "sillabe-f-d-b-z-classe-prima",
+     "lesson": 2,
+     "key": "1:letter-sound-intro#b-e-z-barca-zaino",
+     "title": "B e Z: barca, zaino",
+     "type": "G1-725",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "it1-ita-f-d-b-z",
+     "unitSlug": "sillabe-f-d-b-z-classe-prima",
+     "lesson": 3,
+     "key": "1:similar-sounds",
+     "title": "Suoni che si somigliano: V o F, P o B, T o D, M o N",
+     "type": "G1-699",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "it1-ita-storie-inverno",
+     "unitSlug": "storie-d-inverno-classe-prima",
+     "lesson": 1,
+     "key": "K:story-questions",
+     "title": "Ascolto una storia e tengo a mente",
+     "type": "G1-687",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "it1-ita-minuscolo",
+     "unitSlug": "stampato-minuscolo-classe-prima",
+     "lesson": 2,
+     "key": "K:letter-case#una-parola-tre-vestiti-mela-mela",
+     "title": "Una parola, tre vestiti: MELA, mela, mela",
+     "type": "K-115",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "3efbec387f8235ec",
+       "1048ba32e4eaf186"
+      ],
+      [
+       "f70dce11b394ffd0",
+       "cbf6d92f8e318cff"
+      ],
+      [
+       "8ecfb2509570e65f",
+       "2d0e6b72a8b9b7cb"
+      ],
+      [
+       "ebd8c1205ffa4399",
+       "edbb7bd0a98f74c3"
+      ],
+      [
+       "da52e6113774d6cc",
+       "4a3d047430d3555a"
+      ],
+      [
+       "f0e7c9c96a8ddd9e",
+       "ad8698aa10ef6aee"
+      ]
+     ],
+     "tasks": [
+      [
+       "301cad62b9ca71a3",
+       "6dc98388ce44566b"
+      ],
+      [
+       "364183c2cbd60c49",
+       "7a3da31b8239333f"
+      ],
+      [
+       "6d7c0b446e4d82e7",
+       "e2934dbb90ed4487"
+      ],
+      [
+       "6a10aba4f0a8cc15",
+       "c33fb913ce991606"
+      ],
+      [
+       "138f7352145db2a4",
+       "ba00515abf4496cd"
+      ],
+      [
+       "ebde8173eaec21da",
+       "3e5d167056176563"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:37d9b6770adb03b5",
+        "tk:a2affdcd6615eaba",
+        "pa:15cc3291ab2dcd3a",
+        "pf:a355b28e4f48391f"
+       ],
+       [
+        "wa:0a68141789824e36",
+        "tk:3651dd1dbaa0508b",
+        "pa:0eb4bb61e76f8fb9",
+        "pf:61b0b83aa805847a"
+       ]
+      ],
+      [
+       [
+        "wa:5f893008628f5b8a",
+        "tk:f15d4e6925e198f2",
+        "pa:d6aa81383a516b4d"
+       ],
+       [
+        "wa:dcaa2b144d5b2d7a",
+        "tk:fa3743e6f9bbdd73",
+        "pa:2e678bdef91fa8f2"
+       ]
+      ],
+      [
+       [
+        "wa:fac7a0ae6c7067f8",
+        "tk:a9211b4329189a61",
+        "pa:4c3360e081cc89f9"
+       ],
+       [
+        "wa:0e3e7b967bd08ec7",
+        "tk:5dd1396487247c31",
+        "pa:7ab130ccf537f17c"
+       ]
+      ],
+      [
+       [
+        "tk:3de09dbcbf45da36"
+       ],
+       [
+        "tk:d349f39d4be740b2"
+       ]
+      ],
+      [
+       [
+        "wa:1dc533e52adfa998",
+        "tk:6835f9685e168070",
+        "pa:5fd3a668b64fb107",
+        "pf:159e029a4b42d31e"
+       ],
+       [
+        "wa:39dd8b03acf8272b",
+        "tk:500dc63b2f68b0fd",
+        "pa:618c8ad0f58c9c1d",
+        "pf:bfd548acd258992c"
+       ]
+      ],
+      [
+       [
+        "wa:4b172aeb5df5bc8d",
+        "tk:e3b4d52a0fba339e"
+       ],
+       [
+        "wa:d65855292017aeb9",
+        "tk:379e2942da6029cb"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e977d646a373fe7e",
+       "029e1572b20b59b1"
+      ],
+      [
+       "feb7791c024355bb",
+       "e4fc5fcfacf1fd30"
+      ],
+      [
+       "37d478bec2961cf7",
+       "df7699bc7c0beeff"
+      ],
+      [
+       "2b921af952a443e1",
+       "1b467ae82f52bc4d"
+      ],
+      [
+       "6be02d54a10f5698",
+       "0665f590daffc8ff"
+      ],
+      [
+       "94bdbf1273289b9d",
+       "6e2094331c2d1482"
+      ]
+     ],
+     "tasks": [
+      [
+       "13e613e7ef096cec",
+       "71a3ce9ff2b2dcb3"
+      ],
+      [
+       "1fd3f14caf80834d",
+       "0a16284f6f4c7337"
+      ],
+      [
+       "0f4fbbdd764b9b9a",
+       "a8d6071001e34ce5"
+      ],
+      [
+       "f6b012b31e917d88",
+       "e3078777912d724d"
+      ],
+      [
+       "6f0539720311efa0",
+       "cb21e3e0b0fbd08e"
+      ],
+      [
+       "b2aca72aae3bfb4f",
+       "1850c221fbf92ca0"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:1e88ccea3f815163",
+        "tk:d2a77bb5f76ad97b",
+        "pa:b9f93cd2ea83738a",
+        "pf:a311edcbd5f6cd15"
+       ],
+       [
+        "wa:57c3e7da2fef2873",
+        "tk:3f1161c3e5f86f64",
+        "pa:7fdbc844d16d1fc7",
+        "pf:0a6b9e8c87146150"
+       ]
+      ],
+      [
+       [
+        "wa:e98602f5649d404e",
+        "tk:64efd971c1b70758",
+        "pa:e0952f8206989182"
+       ],
+       [
+        "wa:2d40719af95fd306",
+        "tk:445d953767945b4d",
+        "pa:24bc19c44ae72e27"
+       ]
+      ],
+      [
+       [
+        "wa:bff4a6c4921fe7e7",
+        "tk:7a38ad21c29cf749",
+        "pa:b2bcaada0da4e4ce"
+       ],
+       [
+        "wa:8a43953c96f01005",
+        "tk:2e4a3f677b823259",
+        "pa:3050d19eb8a815fa"
+       ]
+      ],
+      [
+       [
+        "tk:e1804ffe26ef9445"
+       ],
+       [
+        "tk:c7f0f9d748417bd1"
+       ]
+      ],
+      [
+       [
+        "wa:60ab22d69b4f5d03",
+        "tk:06f907b43bb256d4",
+        "pa:e3f499de35af1658",
+        "pf:5ebf9342196717f5"
+       ],
+       [
+        "wa:afd563de1f101930",
+        "tk:c345d1946c59eed3",
+        "pa:4b90edceb2c6143b",
+        "pf:690ecc96a837dd89"
+       ]
+      ],
+      [
+       [
+        "wa:ffb1d5c8f5388d5a",
+        "tk:1a49880a7b10780c"
+       ],
+       [
+        "wa:6be2755e15e4c2c6",
+        "tk:0cf932698f6d2f66"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-prima",
+   "plan": "plan-1-literacy",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "it1-ita-vocali",
+     "unitSlug": "vocali-classe-prima",
+     "lesson": 5,
+     "key": "K:beginning-sounds",
+     "title": "Tombola dei suoni iniziali",
+     "type": "K-571",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "it1-ita-parlare",
+     "unitSlug": "ascoltare-e-parlare-classe-prima",
+     "lesson": 2,
+     "key": "1:follow-oral-instructions",
+     "title": "Fai quello che dico: consegne a voce",
+     "type": "G1-738",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "it1-ita-parlare",
+     "unitSlug": "ascoltare-e-parlare-classe-prima",
+     "lesson": 5,
+     "key": "1:book-talk",
+     "title": "Parliamo del libro: prima, durante, dopo",
+     "type": "G1-733",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "it1-ita-rime",
+     "unitSlug": "rime-e-filastrocche-classe-prima",
+     "lesson": 1,
+     "key": "1:rhyming",
+     "title": "Parole in rima: trova la rima",
+     "type": "G1-309",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "it1-ita-rime",
+     "unitSlug": "rime-e-filastrocche-classe-prima",
+     "lesson": 5,
+     "key": "1:syllables-split",
+     "title": "Batti le mani: sillabe e suoni",
+     "type": "G1-313",
+     "tasks": 3
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ae1ff7615237863c",
+       "b351c646163564af"
+      ],
+      [
+       "d95337cab66e87e9",
+       "baa9368c6d054b4e"
+      ],
+      [
+       "58c3d78ee4e28bc0",
+       "8f36ae1a9f5ea3b9"
+      ],
+      [
+       "f82b21000a265d7f",
+       "f3b775e7cd20f490"
+      ],
+      [
+       "09c688b52b47328d",
+       "532677c170f98ec1",
+       "0d5c532b653aeb3d"
+      ]
+     ],
+     "tasks": [
+      [
+       "e34424567e305cdb",
+       "565185ef6f3696d4"
+      ],
+      [
+       "9322e90467486269",
+       "a68c3901ddac9d15"
+      ],
+      [
+       "557f795a50e19200",
+       "176dbbf0d7695909"
+      ],
+      [
+       "47d9f758fe18fc7d",
+       "f08821f5d2bad690"
+      ],
+      [
+       "8fd077524d6516d8",
+       "7318ba69ec237b12",
+       "c57b01ef13cfe7eb"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:1bd8227168899c90"
+       ],
+       [
+        "tk:65cfa84c526fba60"
+       ]
+      ],
+      [
+       [
+        "wa:5ffb106b93fe62e5",
+        "tk:06a41b3a00f89c93",
+        "pa:0d82256716f829dd",
+        "pf:017fa1b9707bd4bd"
+       ],
+       [
+        "wa:3eaf3383052297b8",
+        "tk:2547406e07139a28",
+        "pa:c36b6f168ea1feb6",
+        "pf:cd5f0a0d51e21dc8"
+       ]
+      ],
+      [
+       [
+        "wa:6bca7885f2964e53",
+        "tk:4247523f0413fc80",
+        "pa:dd2fd5eb7e33d987",
+        "pf:1673e2033a23bc8e"
+       ],
+       [
+        "wa:4dc6eb63fd1dd942",
+        "tk:e3f1015f94b00aa2",
+        "pa:3833e7ef6eb4a1b7",
+        "pf:847b6c1add83f7ce"
+       ]
+      ],
+      [
+       [
+        "wa:6ab0f77747a5c553",
+        "tk:d2084df583fa2904",
+        "pa:7c9725da92cae01c",
+        "pf:1db776867605c764"
+       ],
+       [
+        "wa:807d85a27d4f2142",
+        "tk:2af5288d767d3e0c",
+        "pa:0a057dd566bc4d1d",
+        "pf:ab95f705be25a667"
+       ]
+      ],
+      [
+       [
+        "wa:3587985a855e16b6",
+        "tk:ebbbd2a18bbf3b5c",
+        "pa:c7250f767ca3a1ed"
+       ],
+       [
+        "wa:1a0bc6ca54d046cb",
+        "tk:8295a19c1b35349d",
+        "pa:a3c4a00cbe6c96ff"
+       ],
+       [
+        "wa:6e162d92449861cb",
+        "tk:dd3d5e2268c31e80",
+        "pa:104e6e1df619d567"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "8d99739242fd5d72",
+       "f95f954a503f5485"
+      ],
+      [
+       "6dd172d3c74fefeb",
+       "321f1e47037590e4"
+      ],
+      [
+       "43648c517f5e7165",
+       "a170620499df2ec2"
+      ],
+      [
+       "6a9cb7abd0579bad",
+       "577e08159679a633"
+      ],
+      [
+       "fe4028be3c7fbfb8",
+       "b3b57d54be94fe61",
+       "ca79740a6161360e"
+      ]
+     ],
+     "tasks": [
+      [
+       "e172dd50ce640bef",
+       "8d21394a01bd8c22"
+      ],
+      [
+       "17c9d17a9508afba",
+       "ba38c66d87972a11"
+      ],
+      [
+       "7fad73539eb2b32a",
+       "b51077ac2c51d392"
+      ],
+      [
+       "551cc3fe5e0ca541",
+       "ece07f121a45a0ee"
+      ],
+      [
+       "0c8bc101a386f89b",
+       "6059e40916e599a4",
+       "1c31b8208bf5be48"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:71314d5779abef6d"
+       ],
+       [
+        "tk:55fca7cddfa4a402"
+       ]
+      ],
+      [
+       [
+        "wa:26e01084fc267245",
+        "tk:ea458c32e6257c1d",
+        "pa:22aeb75bf345b248",
+        "pf:475f9d69448f3737"
+       ],
+       [
+        "wa:723efbfeaeb6e0e1",
+        "tk:aa862e83ba279075",
+        "pa:9feaf399a7f1d011",
+        "pf:7360dfaa02f98f3e"
+       ]
+      ],
+      [
+       [
+        "wa:514d7262c6a9eb37",
+        "tk:822b658554f68f28",
+        "pa:ca62a91e0e3e1738",
+        "pf:c7d29de83bf23f88"
+       ],
+       [
+        "wa:03ed6053ab18c0b0",
+        "tk:ae499e2010555bd4",
+        "pa:37234c2d9d379123",
+        "pf:2419209d9b571d57"
+       ]
+      ],
+      [
+       [
+        "wa:0d689ea118bbfa21",
+        "tk:172633add29386d4",
+        "pa:a277df1afe3f1f7d",
+        "pf:d0ce3d97b1365742"
+       ],
+       [
+        "wa:892d9487f98b6b76",
+        "tk:286212710fd13631",
+        "pa:c6e163583713aaf5",
+        "pf:cffcc1e5c54ef78d"
+       ]
+      ],
+      [
+       [
+        "wa:46bcacb03a2f0252",
+        "tk:75b116102454f2f5",
+        "pa:6d12fa07bb08273f"
+       ],
+       [
+        "wa:d7af6a8de48742ea",
+        "tk:75a8871c8513140c",
+        "pa:7267b751da0f0060"
+       ],
+       [
+        "wa:0f9cb156513c093b",
+        "tk:56b5936b20e00b99",
+        "pa:2e42e91d27976bbe"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

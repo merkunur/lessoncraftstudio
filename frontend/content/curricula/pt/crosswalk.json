@@ -6859,7 +6859,7 @@
    "rows": [
     {
      "id": "EI03EF04",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     },
     {
@@ -6868,9 +6868,7 @@
      "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “A história que cresce: quem chega depois?” (último ano da educação infantil) the child works at this goal: «Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:characters-in-a-play": {
    "rows": [
@@ -7051,18 +7049,11 @@
     },
     {
      "id": "EI03EF01",
-     "rel": "teaches",
-     "grade": "P"
-    },
-    {
-     "id": "EI03EF03",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "why": "In “Que palavra é essa? Descubro pela história” (último ano da educação infantil) the child works at this goal: «Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita …» and «Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:author-illustrator-story": {
    "rows": [
@@ -7163,18 +7154,11 @@
    "rows": [
     {
      "id": "EI03EO03",
-     "rel": "teaches",
-     "grade": "P"
-    },
-    {
-     "id": "EI03CO02",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "why": "In “Do que a gente precisa? Escuto e preparo” (último ano da educação infantil) the child works at this goal: «Ampliar as relações interpessoais, desenvolvendo atitudes de participação e cooperação» and «Expressar as etapas para a realização de uma tarefa de forma clara e ordenada».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:talk-rules": {
    "rows": [
@@ -7307,16 +7291,9 @@
      "id": "EI03EO07",
      "rel": "teaches",
      "grade": "P"
-    },
-    {
-     "id": "EI03EF01",
-     "rel": "teaches",
-     "grade": "P"
     }
    ],
-   "by": "authored",
-   "why": "In “Para que a gente fala? Peço, explico, faço as pazes” (último ano da educação infantil) the child works at this goal: «Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -7607,16 +7584,9 @@
      "id": "EI03EO04",
      "rel": "teaches",
      "grade": "P"
-    },
-    {
-     "id": "EI03EF01",
-     "rel": "teaches",
-     "grade": "P"
     }
    ],
-   "by": "authored",
-   "why": "In “Eu me sinto… porque…: falo a ideia inteira” (último ano da educação infantil) the child works at this goal: «Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:watch-your-listeners": {
    "rows": [
@@ -7657,13 +7627,11 @@
     },
     {
      "id": "EI03EF04",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "why": "In “Duas histórias com um lobo: igual ou diferente?” (último ano da educação infantil) the child works at this goal: «Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:same-tale-two-languages": {
    "rows": [
@@ -7719,7 +7687,7 @@
    "rows": [
     {
      "id": "EI03EF07",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     },
     {
@@ -7731,16 +7699,9 @@
      "id": "EF12LP19",
      "rel": "prepares",
      "grade": "1-2"
-    },
-    {
-     "id": "EI03EF08",
-     "rel": "teaches",
-     "grade": "P"
     }
    ],
-   "by": "authored",
-   "why": "In “Conto de fadas, fábula ou parlenda?” (último ano da educação infantil) the child works at this goal: «Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de …» and «Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "K:rhyme-and-beat-in-poems": {
    "rows": [
@@ -19264,17 +19225,8 @@
    "by": "authored"
   },
   "1:signals-of-my-body": {
-   "none": null,
-   "by": "authored",
-   "rows": [
-    {
-     "id": "EF01CI02",
-     "rel": "teaches",
-     "grade": "1"
-    }
-   ],
-   "why": "In “Fome, sede, sono: o corpo avisa” (1º ano) the child works at this goal: «Localizar, nomear e representar graficamente (por meio de desenhos) partes do corpo humano e explicar suas …».",
-   "review": "plan-gap"
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
   },
   "1:taste-tests": {
    "rows": [
@@ -19599,21 +19551,9 @@
      "id": "EF02CI04",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF02CI05",
-     "rel": "teaches",
-     "grade": "2"
-    },
-    {
-     "id": "EF02CI06",
-     "rel": "teaches",
-     "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “Desenho de observação: o feijão na luz e no armário” (2º ano) the child works at this goal: «Investigar a importância da água e da luz para a manutenção da vida de plantas em geral» and «Identificar as principais partes de uma planta (raiz, caule, folhas, flores e frutos) e a função desempenhada …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "1:like-parents": {
    "rows": [
@@ -19991,17 +19931,8 @@
    "by": "authored"
   },
   "1:animal-tracks": {
-   "none": null,
-   "by": "authored",
-   "rows": [
-    {
-     "id": "EF02CI04",
-     "rel": "teaches",
-     "grade": "2"
-    }
-   ],
-   "why": "In “Quem passou por aqui? Pistas e pegadas” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
-   "review": "plan-gap"
+   "none": "Tracks in snow of northern animals; the idea would need Brazilian animals in mud and sand.",
+   "by": "authored"
   },
   "1:winter-birds": {
    "none": "Birds at a feeder in a northern winter.",
@@ -20038,21 +19969,9 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF01CI01",
-     "rel": "teaches",
-     "grade": "1"
-    },
-    {
-     "id": "EF01GE06",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Minha invenção: um problema, uma ideia” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …» and «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "1:test-two-rafts": {
    "rows": [
@@ -20150,17 +20069,8 @@
    "by": "authored"
   },
   "1:repair-school-things": {
-   "none": null,
-   "by": "authored",
-   "rows": [
-    {
-     "id": "EF01CI01",
-     "rel": "teaches",
-     "grade": "1"
-    }
-   ],
-   "why": "In “O hospital das coisas: conserto antes de jogar fora” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …».",
-   "review": "plan-gap"
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
   },
   "1:soil-detectives": {
    "rows": [
@@ -20494,7 +20404,7 @@
     },
     {
      "id": "EF02CI04",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -20503,15 +20413,13 @@
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Bicos, dentes e trombas: como os bichos comem” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:animal-senses": {
    "rows": [
     {
      "id": "EF02CI04",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -20520,9 +20428,7 @@
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Faro, bigodes, ouvidos: os sentidos dos bichos” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:organs-in-my-body": {
    "rows": [
@@ -20548,18 +20454,11 @@
    "rows": [
     {
      "id": "EF01CI02",
-     "rel": "teaches",
-     "grade": "1"
-    },
-    {
-     "id": "EF01HI01",
-     "rel": "teaches",
+     "rel": "extends",
      "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Dente de leite, dente permanente” (1º ano) the child works at this goal: «Identificar aspectos do seu crescimento por meio do registro das lembranças particulares ou de lembranças dos …» and «Localizar, nomear e representar graficamente (por meio de desenhos) partes do corpo humano e explicar suas …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:inside-a-tooth": {
    "rows": [
@@ -21032,21 +20931,9 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF01GE06",
-     "rel": "teaches",
-     "grade": "1"
-    },
-    {
-     "id": "EF01CI01",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “O carrinho de sucata vai longe?” (1º ano) the child works at this goal: «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …» and «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:forest-species-hunt": {
    "rows": [
@@ -21117,13 +21004,11 @@
    "rows": [
     {
      "id": "EF02CI04",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “Tatuzinho-de-jardim: seco ou úmido?” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:simple-machines": {
    "none": "Lever, wheel and slope are asked for in the 7º ano.",
@@ -21145,16 +21030,9 @@
      "id": "EF03LP11",
      "rel": "prepares",
      "grade": "3"
-    },
-    {
-     "id": "EF01GE06",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “O cartão que se mexe: tira e colchete” (1º ano) the child works at this goal: «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:stable-tower": {
    "rows": [
@@ -21162,16 +21040,9 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF01CI01",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Uma torre que não cai” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:joining-materials": {
    "rows": [
@@ -21179,21 +21050,9 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF01CI01",
-     "rel": "teaches",
-     "grade": "1"
-    },
-    {
-     "id": "EF01GE06",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Colar, costurar, amarrar: como eu junto?” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …» and «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:food-chains": {
    "rows": [
@@ -21221,16 +21080,9 @@
      "id": "EF04CI04",
      "rel": "prepares",
      "grade": "4"
-    },
-    {
-     "id": "EF02CI06",
-     "rel": "teaches",
-     "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “Quem precisa de quem? Comida, abrigo, carona” (2º ano) the child works at this goal: «Identificar as principais partes de uma planta (raiz, caule, folhas, flores e frutos) e a função desempenhada …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:what-rots": {
    "rows": [
@@ -21315,13 +21167,11 @@
     },
     {
      "id": "EF03GE09",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Filtro de areia: a água turva fica clara?” (3º ano) the child works at this goal: «Investigar os usos dos recursos naturais, com destaque para os usos da água em atividades cotidianas …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:sink-float": {
    "rows": [
@@ -21697,30 +21547,21 @@
     },
     {
      "id": "EF03CI04",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Quem vive na lagoa?” (3º ano) the child works at this goal: «Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "3:life-by-the-sea": {
    "rows": [
     {
      "id": "EF03CI04",
-     "rel": "teaches",
-     "grade": "3"
-    },
-    {
-     "id": "EF03CI06",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Costão rochoso: viver entre as ondas” (3º ano) the child works at this goal: «Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos …» and «Comparar alguns animais e organizar grupos com base em características externas comuns (presença de penas …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "3:baltic-sea-care": {
    "rows": [
@@ -21865,13 +21706,11 @@
     },
     {
      "id": "EF03GE10",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Da represa à torneira: a estação de tratamento” (3º ano) the child works at this goal: «Identificar os cuidados necessários para utilização da água na agricultura e na geração de energia de modo a …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "3:weather-data": {
    "rows": [
@@ -22337,21 +22176,9 @@
      "id": "EF04CI04",
      "rel": "prepares",
      "grade": "4"
-    },
-    {
-     "id": "EF03CI04",
-     "rel": "teaches",
-     "grade": "3"
-    },
-    {
-     "id": "EF03HI10",
-     "rel": "teaches",
-     "grade": "3"
     }
    ],
-   "by": "authored",
-   "why": "In “Eles voltaram: a jubarte e o mico-leão-dourado” (3º ano) the child works at this goal: «Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos …» and «Identificar as diferenças entre o espaço doméstico, os espaços públicos e as áreas de conservação ambiental …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "3:balanced-forces": {
    "none": "Force arrows are asked for in the 7º ano and later.",
@@ -25599,13 +25426,11 @@
     },
     {
      "id": "EF02HI08",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “Um passeio, dois jeitos de contar” (2º ano) the child works at this goal: «Compilar histórias da família e/ou da comunidade registradas em diferentes fontes».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:why-town-changed": {
    "rows": [
@@ -25754,21 +25579,9 @@
      "id": "EF03HI08",
      "rel": "prepares",
      "grade": "3"
-    },
-    {
-     "id": "EF02HI03",
-     "rel": "teaches",
-     "grade": "2"
-    },
-    {
-     "id": "EF02HI05",
-     "rel": "teaches",
-     "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “A casa de 1970: o que já existia?” (2º ano) the child works at this goal: «Selecionar situações cotidianas que remetam à percepção de mudança, pertencimento e memória» and «Selecionar objetos e documentos pessoais e de grupos próximos ao seu convívio e compreender sua função, seu …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
    "none": "Persons of U.S. history.",
@@ -26305,22 +26118,8 @@
    "by": "authored"
   },
   "2:feasts-of-life": {
-   "none": null,
-   "by": "authored",
-   "rows": [
-    {
-     "id": "EF02ER03",
-     "rel": "teaches",
-     "grade": "2"
-    },
-    {
-     "id": "EF02ER02",
-     "rel": "teaches",
-     "grade": "2"
-    }
-   ],
-   "why": "In “Grandes dias: o álbum de uma família” (2º ano) the child works at this goal: «Identificar as diferentes formas de registro das memórias pessoais, familiares e escolares (fotos, músicas …» and «Identificar costumes, crenças e formas diversas de viver em variados ambientes de convivência».",
-   "review": "plan-gap"
+   "none": "no skill of the BNCC registered here asks for the feasts of a human life in the second class",
+   "by": "authored"
   },
   "2:when-someone-has-died": {
    "none": "no goal of the documents registered here for these grades names death or grief",
@@ -26381,44 +26180,23 @@
    "by": "authored"
   },
   "2:interview-a-worker": {
-   "none": null,
-   "by": "authored",
-   "rows": [
-    {
-     "id": "EF02HI10",
-     "rel": "teaches",
-     "grade": "2"
-    },
-    {
-     "id": "EF02HI02",
-     "rel": "teaches",
-     "grade": "2"
-    }
-   ],
-   "why": "In “Entrevista: qual é o seu trabalho?” (2º ano) the child works at this goal: «Identificar diferentes formas de trabalho existentes na comunidade em que vive, seus significados, suas …» and «Identificar e descrever práticas e papéis sociais que as pessoas exercem em diferentes comunidades».",
-   "review": "plan-gap"
+   "none": "an interview with an adult about the work, for the Danish lessons on money and jobs; goals here about jobs are carried by the points on tools and skills and on earning money",
+   "by": "authored"
   },
   "2:service-to-community": {
    "rows": [
     {
      "id": "EF02HI02",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
      "id": "EF01HI03",
      "rel": "prepares",
      "grade": "1"
-    },
-    {
-     "id": "EF02HI01",
-     "rel": "teaches",
-     "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “Mutirão da turma: um plano para o jardim” (2º ano) the child works at this goal: «Identificar e descrever práticas e papéis sociais que as pessoas exercem em diferentes comunidades» and «Reconhecer espaços de sociabilidade e identificar os motivos que aproximam e separam as pessoas em diferentes …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:money-then-now": {
    "rows": [
@@ -26431,21 +26209,9 @@
      "id": "EF02HI04",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF02HI09",
-     "rel": "teaches",
-     "grade": "2"
-    },
-    {
-     "id": "EF02HI05",
-     "rel": "teaches",
-     "grade": "2"
     }
    ],
-   "by": "authored",
-   "why": "In “Da troca ao Pix: a história do dinheiro” (2º ano) the child works at this goal: «Identificar objetos e documentos pessoais que remetam à própria experiência no âmbito da família e/ou da …» and «Selecionar objetos e documentos pessoais e de grupos próximos ao seu convívio e compreender sua função, seu …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:ice-age-traces": {
    "none": "Traces of the ice in Sweden; Brazil was not under that ice.",
@@ -29717,28 +29483,19 @@
      "id": "EF01CI03",
      "rel": "prepares",
      "grade": "1"
-    },
-    {
-     "id": "EF01CI04",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Meu colega tem alergia” (1º ano) the child works at this goal: «Comparar características físicas entre os colegas, reconhecendo a diversidade e a importância da valorização …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "1:clean-kitchen": {
    "rows": [
     {
      "id": "EF01CI03",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Cozinha limpa: antes do lanche da turma” (1º ano) the child works at this goal: «Discutir as razões pelas quais os hábitos de higiene do corpo (lavar as mãos antes de comer, escovar os …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:road-signs": {
    "rows": [
@@ -29894,16 +29651,9 @@
      "id": "EF02GE06",
      "rel": "prepares",
      "grade": "2"
-    },
-    {
-     "id": "EF01CI06",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Por que a gente dorme?” (1º ano) the child works at this goal: «Selecionar exemplos de como a sucessão de dias e noites orienta o ritmo de atividades diárias de seres …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:germs-and-vaccines": {
    "rows": [
@@ -29931,16 +29681,9 @@
      "id": "EF04CI08",
      "rel": "prepares",
      "grade": "4"
-    },
-    {
-     "id": "EF01CI03",
-     "rel": "teaches",
-     "grade": "1"
     }
    ],
-   "by": "authored",
-   "why": "In “Resfriado, catapora, piolho: o que passa de um a outro?” (1º ano) the child works at this goal: «Discutir as razões pelas quais os hábitos de higiene do corpo (lavar as mãos antes de comer, escovar os …».",
-   "review": "plan-gap"
+   "by": "authored"
   },
   "2:protect-five-senses": {
    "rows": [

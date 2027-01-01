@@ -1246,6 +1246,359 @@
    ],
    "from": "entry",
    "firstWeeks": 12
+  },
+  {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-prima",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+     "n": 1,
+     "title": "GN: gnomo, ragno, cigno",
+     "type": "G1-051",
+     "rank": null,
+     "placed": "GN, GLI and SC are the new spellings of the spring."
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lesson": "1:dictation#dettato-parole-con-qu-cu-cqu",
+     "n": 4,
+     "title": "Dettato: parole con QU, CU, CQU",
+     "type": "G1-053",
+     "rank": null,
+     "placed": "Writing what one hears, with the special spellings."
+    },
+    {
+     "unit": "it1-ita-doppie",
+     "lesson": "1:tuli-tuuli-tulli",
+     "n": 2,
+     "title": "Pala o palla? Una lettera cambia tutto",
+     "type": "G1-005",
+     "rank": null,
+     "placed": "The double consonant changes the word."
+    },
+    {
+     "unit": "it1-ita-gruppi",
+     "lesson": "1:word-families-syllable-reading#leggi-a-pezzi-e-trova-il",
+     "n": 4,
+     "title": "Leggi a pezzi e trova il disegno",
+     "type": "G1-334",
+     "rank": null,
+     "placed": "A long word is read in pieces."
+    },
+    {
+     "unit": "it1-ita-frasi",
+     "lesson": "1:unscramble-sentence#riordina-la-frase",
+     "n": 4,
+     "title": "Riordina la frase",
+     "type": "G1-249",
+     "rank": null,
+     "placed": "The order of a sentence, its capital and its full stop."
+    },
+    {
+     "unit": "it1-ita-nomi",
+     "lesson": "1:agreement-chain",
+     "n": 5,
+     "title": "La catena: un gatto nero, due gatti neri",
+     "type": "G1-057",
+     "rank": null,
+     "placed": "Article, noun and quality go together."
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lesson": "3:homophones",
+     "n": 3,
+     "title": "Ho o o? Ha o a? Hanno o anno?",
+     "type": "G3-062",
+     "rank": null,
+     "placed": "The H of avere, on which most mistakes of the class fall."
+    },
+    {
+     "unit": "it1-ita-leggere-storie",
+     "lesson": "1:story-key-details",
+     "n": 2,
+     "title": "Leggo dieci righe e trovo la risposta",
+     "type": "G1-739",
+     "rank": null,
+     "placed": "Reading a story alone and finding the answer in it."
+    },
+    {
+     "unit": "it1-ita-informazioni",
+     "lesson": "1:info-text-key-details",
+     "n": 2,
+     "title": "Leggo un testo sulla rondine",
+     "type": "G1-745",
+     "rank": null,
+     "placed": "Reading a text that explains."
+    },
+    {
+     "unit": "it1-ita-parole",
+     "lesson": "1:opposites",
+     "n": 1,
+     "title": "I contrari: alto e basso, aperto e chiuso",
+     "type": "G1-337",
+     "rank": null,
+     "placed": "Words and their opposites."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:word-families-syllable-reading",
+     "reason": "Asked in the middle of the year; the letters come back in every word of the last check."
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:letter-sound-intro#r-e-v-rana-vaso",
+     "reason": "Asked in the middle of the year; the letters come back in every word of the last check."
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:similar-sounds",
+     "reason": "Asked in the middle of the year; the letters come back in every word of the last check."
+    },
+    {
+     "unit": "it1-ita-storie-inverno",
+     "lesson": "K:story-questions",
+     "reason": "Listening to a story is asked in the middle of the year; now the child reads the story alone."
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "K:letter-case",
+     "reason": "Capitals and small letters are asked in the middle of the year; the last check is printed in small letters."
+    },
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "reason": "The sounds of C and G are asked in the unit; here the younger spellings GN, GLI, SC and QU."
+    },
+    {
+     "unit": "it1-ita-corsivo",
+     "lesson": "K:cursive-letters",
+     "reason": "Cursive is a hand, not a test: it is seen in the exercise books all spring."
+    },
+    {
+     "unit": "it1-ita-alfabeto",
+     "lesson": "1:letter-sound-intro#j-k-w-x-y-le",
+     "reason": "Asked in the check of the unit a few weeks before."
+    },
+    {
+     "unit": "it1-ita-scrivo",
+     "lesson": "1:revise-and-edit-checklist",
+     "reason": "The story the child writes in May is read in the check of its unit."
+    },
+    {
+     "unit": "it1-ita-fine-anno",
+     "lesson": "1:borrow-a-library-book",
+     "reason": "The last weeks look back together; nothing new is taught."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-prima",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "K:word-picture-match",
+     "n": 6,
+     "title": "Leggo le mie prime parole",
+     "type": "G1-713",
+     "rank": null,
+     "placed": "A whole word of the first letters is read and matched with its picture."
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:sound-dictation",
+     "n": 3,
+     "title": "Dettato di sillabe: scrivo quello che sento",
+     "type": "G1-163",
+     "rank": null,
+     "placed": "The child writes a word from the sounds it hears."
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:letter-sound-intro#b-e-z-barca-zaino",
+     "n": 2,
+     "title": "B e Z: barca, zaino",
+     "type": "G1-725",
+     "rank": null,
+     "ruled": "The word for the picture: reading against two words that begin alike.",
+     "level": 2
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:similar-sounds",
+     "n": 3,
+     "title": "Suoni che si somigliano: V o F, P o B, T o D, M o N",
+     "type": "G1-699",
+     "rank": null,
+     "placed": "Voiced and voiceless consonants are what most often stays open in January."
+    },
+    {
+     "unit": "it1-ita-storie-inverno",
+     "lesson": "K:story-questions",
+     "n": 1,
+     "title": "Ascolto una storia e tengo a mente",
+     "type": "G1-687",
+     "rank": null,
+     "placed": "Listening to a story and saying what it told."
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "K:letter-case#una-parola-tre-vestiti-mela-mela",
+     "n": 2,
+     "title": "Una parola, tre vestiti: MELA, mela, mela",
+     "type": "K-115",
+     "rank": null,
+     "placed": "The first small letters, in words the class can read."
+    }
+   ],
+   "taughtBy": {
+    "half": 148,
+    "of": 296,
+    "units": [
+     {
+      "unit": "it1-ita-vocali",
+      "lastDay": 18
+     },
+     {
+      "unit": "it1-ita-parlare",
+      "lastDay": 28
+     },
+     {
+      "unit": "it1-ita-m-l-s-n",
+      "lastDay": 46
+     },
+     {
+      "unit": "it1-ita-rime",
+      "lastDay": 56
+     },
+     {
+      "unit": "it1-ita-r-v-p-t",
+      "lastDay": 74
+     },
+     {
+      "unit": "it1-ita-f-d-b-z",
+      "lastDay": 93
+     },
+     {
+      "unit": "it1-ita-storie-inverno",
+      "lastDay": 108
+     },
+     {
+      "unit": "it1-ita-minuscolo",
+      "lastDay": 121
+     },
+     {
+      "unit": "it1-ita-c-g",
+      "lastDay": 140
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "reason": "C and G are being learned in these very weeks; they are asked in the check of their unit."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-prima",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "n": 5,
+     "title": "Tombola dei suoni iniziali",
+     "type": "K-571",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "n": 2,
+     "title": "Fai quello che dico: consegne a voce",
+     "type": "G1-738",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:book-talk",
+     "n": 5,
+     "title": "Parliamo del libro: prima, durante, dopo",
+     "type": "G1-733",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "n": 1,
+     "title": "Parole in rima: trova la rima",
+     "type": "G1-309",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:syllables-split",
+     "n": 5,
+     "title": "Batti le mani: sillabe e suoni",
+     "type": "G1-313",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
   }
  ],
  "rulings": {
@@ -1883,6 +2236,216 @@
       "K:build-instruments"
      ],
      "reason": "How an instrument is played: seen and heard in the unit."
+    }
+   ]
+  },
+  "year-1-literacy-middle": {
+   "place": [
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lessons": [
+      "K:word-picture-match"
+     ],
+     "reason": "A whole word of the first letters is read and matched with its picture."
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lessons": [
+      "1:sound-dictation"
+     ],
+     "reason": "The child writes a word from the sounds it hears."
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lessons": [
+      "1:similar-sounds"
+     ],
+     "reason": "Voiced and voiceless consonants are what most often stays open in January."
+    },
+    {
+     "unit": "it1-ita-storie-inverno",
+     "lessons": [
+      "K:story-questions"
+     ],
+     "reason": "Listening to a story and saying what it told."
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lessons": [
+      "K:letter-case#una-parola-tre-vestiti-mela-mela"
+     ],
+     "reason": "The first small letters, in words the class can read."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:letter-sound-intro#b-e-z-barca-zaino",
+     "level": 2,
+     "reason": "The word for the picture: reading against two words that begin alike."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "reason": "C and G are being learned in these very weeks; they are asked in the check of their unit."
+    }
+   ]
+  },
+  "year-1-literacy-end": {
+   "place": [
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lessons": [
+      "1:letter-sound-intro#gn-gnomo-ragno-cigno"
+     ],
+     "reason": "GN, GLI and SC are the new spellings of the spring."
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lessons": [
+      "1:dictation#dettato-parole-con-qu-cu-cqu"
+     ],
+     "reason": "Writing what one hears, with the special spellings."
+    },
+    {
+     "unit": "it1-ita-doppie",
+     "lessons": [
+      "1:tuli-tuuli-tulli"
+     ],
+     "reason": "The double consonant changes the word."
+    },
+    {
+     "unit": "it1-ita-gruppi",
+     "lessons": [
+      "1:word-families-syllable-reading#leggi-a-pezzi-e-trova-il"
+     ],
+     "reason": "A long word is read in pieces."
+    },
+    {
+     "unit": "it1-ita-frasi",
+     "lessons": [
+      "1:unscramble-sentence#riordina-la-frase"
+     ],
+     "reason": "The order of a sentence, its capital and its full stop."
+    },
+    {
+     "unit": "it1-ita-nomi",
+     "lessons": [
+      "1:agreement-chain"
+     ],
+     "reason": "Article, noun and quality go together."
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lessons": [
+      "3:homophones"
+     ],
+     "reason": "The H of avere, on which most mistakes of the class fall."
+    },
+    {
+     "unit": "it1-ita-leggere-storie",
+     "lessons": [
+      "1:story-key-details"
+     ],
+     "reason": "Reading a story alone and finding the answer in it."
+    },
+    {
+     "unit": "it1-ita-informazioni",
+     "lessons": [
+      "1:info-text-key-details"
+     ],
+     "reason": "Reading a text that explains."
+    },
+    {
+     "unit": "it1-ita-parole",
+     "lessons": [
+      "1:opposites"
+     ],
+     "reason": "Words and their opposites."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "reason": "Asked at the entrance in September."
+    },
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:word-families-syllable-reading",
+     "reason": "Asked in the middle of the year; the letters come back in every word of the last check."
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:letter-sound-intro#r-e-v-rana-vaso",
+     "reason": "Asked in the middle of the year; the letters come back in every word of the last check."
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:similar-sounds",
+     "reason": "Asked in the middle of the year; the letters come back in every word of the last check."
+    },
+    {
+     "unit": "it1-ita-storie-inverno",
+     "lesson": "K:story-questions",
+     "reason": "Listening to a story is asked in the middle of the year; now the child reads the story alone."
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "K:letter-case",
+     "reason": "Capitals and small letters are asked in the middle of the year; the last check is printed in small letters."
+    },
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "reason": "The sounds of C and G are asked in the unit; here the younger spellings GN, GLI, SC and QU."
+    },
+    {
+     "unit": "it1-ita-corsivo",
+     "lesson": "K:cursive-letters",
+     "reason": "Cursive is a hand, not a test: it is seen in the exercise books all spring."
+    },
+    {
+     "unit": "it1-ita-alfabeto",
+     "lesson": "1:letter-sound-intro#j-k-w-x-y-le",
+     "reason": "Asked in the check of the unit a few weeks before."
+    },
+    {
+     "unit": "it1-ita-scrivo",
+     "lesson": "1:revise-and-edit-checklist",
+     "reason": "The story the child writes in May is read in the check of its unit."
+    },
+    {
+     "unit": "it1-ita-fine-anno",
+     "lesson": "1:borrow-a-library-book",
+     "reason": "The last weeks look back together; nothing new is taught."
     }
    ]
   }

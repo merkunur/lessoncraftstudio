@@ -5986,6 +5986,2995 @@
    ]
   },
   {
+   "id": "itita1-early",
+   "slug": "supplenza-italiano-classe-prima-autunno",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: autunno",
+   "metaTitle": "Supplenza di italiano, classe prima, autunno",
+   "metaDescription": "Supplenza di italiano, classe prima, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-ospedale-k039-3",
+     "spare": true,
+     "together": "Presentazioni con le cose: ognuno prende dal banco una cosa e la presenta: «Questa è la mia matita, serve per disegnare». Comincia tu con il registro. Chi non vuole parlare la mostra e il vicino dice il nome.",
+     "script": {
+      "say": "«In ogni fila una figura non è come le altre. Guardatele tutte, una dopo l’altra, e cerchiate quella diversa.»",
+      "first": "Disegna alla lavagna cinque cerchietti: uno ha un puntino dentro. Chi lo trova alza la mano senza dire niente. Poi un bambino spiega che cosa ha di diverso.",
+      "stuck": "Il dito va da una figura alla successiva: «Uguale… uguale… uguale… questa no». La prima fila si può fare a voce alta in due."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "title": "Due parole ne fanno una: portaombrelli",
+     "instruction": "Ascolta la parola lunga. Quale parola senti in fondo? Cerchiala.",
+     "core": "nomi-alterati-k915",
+     "pause": "Su in piedi: soffiate via una piuma immaginaria e seguitela con gli occhi finché tocca terra. Poi sedetevi, leggeri come lei.",
+     "hard": "nomi-alterati-difficile-k915-11",
+     "easy": "nomi-alterati-facile-k915-6",
+     "script": {
+      "say": "«Certe parole sono fatte con due parole attaccate. Vi dico la parola lunga: quale parola sentite in fondo?»",
+      "first": "Un pugno è «porta», l’altro pugno è «penne»: avvicinali e dite la parola tutta intera. Poi nascondi il primo pugno. Che cosa resta?",
+      "stuck": "Ripeti la parola lunga con una piccola pausa in mezzo e abbassa la voce sul primo pezzo. Il bambino ripete solo la fine."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933",
+     "title": "Ascolta e colora: i vestiti d’autunno",
+     "instruction": "Ascolta due cose insieme. Colora tutte e due.",
+     "core": "leggi-e-colora-k933",
+     "hard": "leggi-e-colora-difficile-k933-11",
+     "easy": "leggi-e-colora-facile-k933-6",
+     "script": {
+      "say": "«Preparate i pastelli. Questa volta vi dico due cose da colorare tutte insieme: ascoltate fino in fondo e poi cominciate.»",
+      "first": "Fate una prova con il corpo: «Tocca il naso e poi tocca un piede». Quante cose erano? Leggi poi la prima consegna intera, piano, e aspetta che tutti abbiano finito.",
+      "stuck": "Rileggi la consegna. Il bambino tocca la prima cosa e la seconda, e mette vicino i due pastelli. Poi colora."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il coniglio a raccogliere tutte le carote",
+     "instruction": "Aiuta il coniglio a raggiungere il secchiello raccogliendo ogni carota, senza ripetere una strada. Segna un cerchio per ogni carota.",
+     "core": "percorsi-e-labirinti-g1424",
+     "spare": true,
+     "together": "Una pagina ad alta voce: lascia scegliere alla classe un libro della biblioteca di classe e leggi le prime pagine. Fermati su una figura: che cosa vedete che le parole non dicono?",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-middle",
+   "slug": "supplenza-italiano-classe-prima-inverno",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: inverno",
+   "metaTitle": "Supplenza di italiano, classe prima, inverno",
+   "metaDescription": "Supplenza di italiano, classe prima, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-animali-k069",
+     "spare": true,
+     "together": "La parola nel cassetto: pensa a una cosa che si trova in classe e disegna alla lavagna tante lineette quante sono le sillabe del suo nome. I bambini propongono parole che hanno quella lunghezza. Quando indovinano, la battete insieme.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "title": "Libro di storie o libro che spiega?",
+     "instruction": "Ascolta la frase. Da quale libro viene? Colora il cerchio.",
+     "core": "classificare-categorie-k744",
+     "pause": "Sul posto: passi nella neve, passi sulle foglie, passi sul ghiaccio. Fermi! Un respiro lungo e si riprende.",
+     "hard": "classificare-categorie-difficile-k744-11",
+     "easy": "classificare-categorie-facile-k744-6",
+     "script": {
+      "say": "«Vi leggo una frase alla volta. Può stare in un libro che racconta una storia o in un libro che spiega com’è fatto il mondo. Decidete, e poi dite da che cosa l’avete capito.»",
+      "first": "Prendi due libri dalla biblioteca di classe, uno per tipo. Leggi una riga di ciascuno senza mostrare la copertina: da quale dei due viene?",
+      "stuck": "Chiedi: «Questo può succedere davvero?» Se l’alunno esita, ripeti la frase con la voce di chi racconta e poi con la voce di chi spiega."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Parole lunghe e parole corte",
+     "instruction": "Batti la parola. Quanti battiti senti? Colora il cerchio.",
+     "core": "divisione-in-sillabe-k904",
+     "hard": "divisione-in-sillabe-difficile-k904-11",
+     "easy": "divisione-in-sillabe-facile-k904-6",
+     "script": {
+      "say": "«Quanti battiti ha questa parola? Dite che cosa vedete, battetelo con le mani e cercate i puntini che vanno bene.»",
+      "first": "Battete insieme «re» e «coccodrillo»: una parola cortissima per un signore importante, una lunghissima per un animale. Poi guardate i puntini in alto e fate la prima figura.",
+      "stuck": "L’alunno posa sul banco un gettone, o un pezzetto di carta, per ogni battito. Poi li conta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze allo stagno",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412",
+     "spare": true,
+     "together": "Le parole di oggi: ognuno dice una parola che ha letto, scritto o sentito durante la lezione. Nessuna si ripete. Le ultime due le dici tu, e chiedi dove stavano.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-late",
+   "slug": "supplenza-italiano-classe-prima-primavera",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: primavera",
+   "metaTitle": "Supplenza di italiano, classe prima, primavera",
+   "metaDescription": "Supplenza di italiano, classe prima, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Copia il disegno sui quadretti",
+     "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
+     "core": "riproduzione-sui-quadretti-k286-4",
+     "spare": true,
+     "together": "Il filo del racconto: scrivi alla lavagna tre parole, per esempio «pioggia, bicicletta, torta». A gruppi di tre i bambini inventano una storia che le contiene tutte. Ascoltatene due e cercate le tre parole.",
+     "script": {
+      "say": "«A sinistra c’è un disegno fatto di quadretti. A destra la griglia è vuota. Fila per fila, colorate gli stessi quadretti.»",
+      "first": "Prendete la prima fila tutti insieme: quanti quadretti sono vuoti all’inizio? E poi quanti sono colorati? Contare anche i vuoti è il trucco di questa pagina.",
+      "stuck": "Un righello sotto la fila fa vedere una riga sola. Se il disegno si sposta di lato, si ricontano i quadretti vuoti all’inizio."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "title": "La lingua del robot: che parola è?",
+     "instruction": "Ascolta bene tutta la parola del robot. Cerchia la figura.",
+     "core": "consapevolezza-fonologica-k908",
+     "pause": "Allungate le braccia davanti, in alto, dietro. Poi toccate la sedia, il banco, le ginocchia, e di nuovo seduti.",
+     "hard": "consapevolezza-fonologica-difficile-k908-11",
+     "easy": "consapevolezza-fonologica-facile-k908-6",
+     "script": {
+      "say": "«Il robot parla a scatti e nessuno lo capisce. Voi siete gli interpreti: ascoltate i pezzi e dite la parola come la diciamo noi.»",
+      "first": "Parla come il robot: «fff… agiolo». Ripetilo due volte e aspetta. Poi dite insieme la parola giusta e passate alla prima riga.",
+      "stuck": "Accorcia la pausa ogni volta che ripeti. Se ancora non viene, fai nominare le figure e poi rifai la voce del robot."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947",
+     "title": "Passo dopo passo: ricette e istruzioni con le figure",
+     "instruction": "Ascolta i passi. Che cosa si fa prima? Scrivi da 1 a 4.",
+     "core": "leggi-ed-esegui-k947",
+     "hard": "leggi-ed-esegui-difficile-k947-11",
+     "easy": "leggi-ed-esegui-facile-k947-6",
+     "script": {
+      "say": "«Per fare una cosa ci vogliono i passi giusti, uno dopo l’altro. Io li leggo e voi li ritrovate nelle figure.»",
+      "first": "Fai finta di lavarti i denti cominciando dal risciacquo. Che cosa non va? Ditelo nell’ordine giusto. Poi leggi i passi del foglio, due volte.",
+      "stuck": "Il bambino fa i gesti mentre tu rileggi e si ferma a ogni figura. Al posto dei numeri può mettere dei puntini: uno, due, tre, quattro."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Che cosa è cambiato? Segna le parole giuste",
+     "instruction": "Cerchia le 3 differenze nell'immagine in basso, poi metti una crocetta accanto alle parole delle cose che sono cambiate.",
+     "core": "gioco-delle-differenze-g1414",
+     "spare": true,
+     "together": "Tre stelle e un desiderio: la classe trova tre cose riuscite bene in questa lezione e una da riprovare domani. Scrivile alla lavagna e lasciale lì per chi torna.",
+     "script": {
+      "say": "«Trovate le differenze e cerchiatele. Poi leggete le parole sotto: segnate solo quelle delle cose che sono cambiate. Alcune parole stanno lì per confondervi.»",
+      "first": "Metti sulla cattedra un libro, una gomma e una penna. La classe chiude gli occhi e tu ne sposti una. Scrivi alla lavagna i tre nomi: quale si segna?",
+      "stuck": "L’alunno dice ad alta voce il nome della cosa cambiata e ne cerca la prima sillaba tra le parole. Se una parola è difficile, la leggete insieme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-1",
+   "slug": "supplenza-italiano-classe-prima-settimana-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 1",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 1",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-animali-k044",
+     "spare": true,
+     "together": "Buongiorno in tanti modi: ditelo cantando, sussurrando, come chi si è appena svegliato. Chi conosce il saluto in un’altra lingua lo insegna alla classe. Poi ognuno saluta il vicino nel modo che preferisce.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Uguali o diverse? Ascolto due parole",
+     "instruction": "Ascolta bene l’inizio. Uguali o diverse? Colora il cerchio.",
+     "core": "consapevolezza-fonologica-k914",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte.",
+     "hard": "consapevolezza-fonologica-difficile-k914-11",
+     "easy": "consapevolezza-fonologica-facile-k914-6",
+     "script": {
+      "say": "«Vi dico due parole. Qualche volta sono gemelle, qualche volta cambia solo il primo suono. Se serve, chiedetemi di ripeterle.»",
+      "first": "Provate con i pollici: «bocca – bocca», «bocca – rocca». Ripeti la seconda coppia lentamente. Dove è cambiata la parola?",
+      "stuck": "Ripeti la coppia più piano, con un foglio davanti alla bocca. Il bambino ridice le due parole, poi decide."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Storie in sequenza: numera le vignette",
+     "instruction": "Guarda che cosa cambia in ogni storia e scrivi i numeri nei riquadri per mettere le vignette in ordine.",
+     "core": "storie-in-sequenza-k379",
+     "hard": "storie-in-sequenza-difficile-k379-12",
+     "easy": "storie-in-sequenza-facile-k379-7",
+     "script": {
+      "say": "«Queste vignette raccontano una storia senza parole, ma si sono mescolate. Guardate che cosa cambia da una all’altra.»",
+      "first": "Bevi un sorso d’acqua: bicchiere pieno, bicchiere a metà, bicchiere vuoto. Quale viene prima? Così si guarda anche la prima fila.",
+      "stuck": "Il bambino cerca la prima e l’ultima. Quelle di mezzo trovano posto dopo. Chi non scrive i numeri fa i puntini."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta il coniglio a trovare il cavolo",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada del coniglio fino al cavolo.",
+     "core": "percorsi-e-labirinti-g1420-6",
+     "spare": true,
+     "together": "Il cappello che passa: fate girare un astuccio mentre tu batti il ritmo. Quando ti fermi, chi lo ha in mano dice il nome di una cosa che vede. Poi il ritmo riparte.",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-2",
+   "slug": "supplenza-italiano-classe-prima-settimana-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 2",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 2",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Tennis al parco",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-12",
+     "spare": true,
+     "together": "Vocali con il corpo: la A a braccia e gambe aperte, la I dritta con le braccia in alto, la O con le braccia in cerchio. Per la E e la U inventate voi la forma. Poi tu ne dici una e tutti la fanno.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "instruction": "Parole corte e lunghe: batti, colora i cerchi e scrivi il numero.",
+     "core": "divisione-in-sillabe-k541",
+     "pause": "Camminate intorno alla vostra sedia, una volta di qua e una volta di là, senza toccarla.",
+     "hard": "divisione-in-sillabe-difficile-k541-11",
+     "easy": "divisione-in-sillabe-facile-k541-6",
+     "script": {
+      "say": "«Diciamo il nome della figura e lo spezziamo con le mani. Un battito, un cerchio colorato.»",
+      "first": "La prima la fate insieme: dite il nome, battete, contate sulle dita, colorate. Dove va scritto il numero vanno bene anche le stanghette.",
+      "stuck": "Al posto delle mani si usa il mento: il dorso della mano lo sfiora, la parola si dice lenta e il mento scende a ogni pezzetto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Chi? Dove? Che cosa succede?",
+     "instruction": "Ascolta la storia. Trova la risposta tra tre figure e cerchiala.",
+     "core": "comprensione-del-testo-k742",
+     "hard": "comprensione-del-testo-difficile-k742-11",
+     "easy": "comprensione-del-testo-facile-k742-6",
+     "script": {
+      "say": "«Vi leggo una storia corta. Ascoltatela con calma: dopo vi chiedo chi c’era, dove eravamo e che cosa è successo.»",
+      "first": "Leggi la storia due volte, la prima senza domande. Poi una domanda alla volta: chi risponde fa anche vedere la figura.",
+      "stuck": "Rileggi soltanto la frase in cui sta la risposta. Il bambino alza la mano quando la sente passare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Disegno guidato: ripassa e poi disegna una coppa gelato",
+     "instruction": "Ripassa con la matita la figura grigia, poi disegnala da solo nel riquadro vuoto accanto.",
+     "core": "disegno-guidato-k402-12",
+     "spare": true,
+     "together": "Specchio di bocche: tu dici una vocale senza voce e la classe la indovina guardando le labbra. Dopo cinque volte lo fa un bambino, poi provate con due vocali di seguito.",
+     "script": {
+      "say": "«Prima la matita impara la strada sul disegno grigio. Poi ci prova da sola nello spazio vuoto.»",
+      "first": "Seguite il contorno grigio con il dito, senza fermarvi. Da dove conviene cominciare?",
+      "stuck": "Per la seconda volta basta la forma più grande. Gli occhi e gli altri particolari arrivano dopo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-3",
+   "slug": "supplenza-italiano-classe-prima-settimana-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 3",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 3",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-forme-k069",
+     "spare": true,
+     "together": "Silenzio, arriva un suono: fai un suono lungo, «mmm», e cammina tra i banchi. Quando ti fermi, il bambino più vicino dice una parola che comincia così. Va bene anche se la dice il suo compagno di banco.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-538",
+     "title": "Quale non fa rima? Trova l’intruso",
+     "instruction": "Tre figure: due fanno rima. Cerchia l’intruso.",
+     "core": "parole-in-rima-k538",
+     "pause": "Scrivete nell’aria la prima lettera del vostro nome, grande come una porta. Poi piccola come una formica.",
+     "hard": "parole-in-rima-difficile-k538-11",
+     "easy": "parole-in-rima-facile-k538-6",
+     "script": {
+      "say": "«In ogni riga c’è un nome che non canta come gli altri. Diteli piano, ascoltate la coda della parola e trovatelo.»",
+      "first": "Prova con tre parole dette da te: «fratello, cancello, matita». Chi ha sentito quella che non c’entra si tocca l’orecchio.",
+      "stuck": "Il bambino dice due nomi per volta: cantano insieme? Quando ha trovato la coppia, l’altro resta fuori da sé."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "title": "Libro di storie o libro che spiega?",
+     "instruction": "Ascolta la frase. Da quale libro viene? Colora il cerchio.",
+     "core": "classificare-categorie-k744-2",
+     "hard": "classificare-categorie-difficile-k744-13",
+     "easy": "classificare-categorie-facile-k744-8",
+     "script": {
+      "say": "«Vi leggo una frase alla volta. Può stare in un libro che racconta una storia o in un libro che spiega com’è fatto il mondo. Decidete, e poi dite da che cosa l’avete capito.»",
+      "first": "Prendi due libri dalla biblioteca di classe, uno per tipo. Leggi una riga di ciascuno senza mostrare la copertina: da quale dei due viene?",
+      "stuck": "Chiedi: «Questo può succedere davvero?» Se l’alunno esita, ripeti la frase con la voce di chi racconta e poi con la voce di chi spiega."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Differenze allo specchio: piega e controlla",
+     "instruction": "L'immagine 2 è come allo specchio: cerchia le 4 cose o posti vuoti ancora diversi, metti una crocetta per ognuno, poi piega sulla linea e controlla.",
+     "core": "gioco-delle-differenze-g1415-14",
+     "spare": true,
+     "together": "La borsa magica: fai finta di tirare fuori qualcosa da una borsa e mostra come si usa: un ombrello, un martello. La classe dice che cos’è. Poi pescano i bambini.",
+     "script": {
+      "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
+      "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-4",
+   "slug": "supplenza-italiano-classe-prima-settimana-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 4",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 4",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-12",
+     "spare": true,
+     "together": "L’ascensore della voce: la tua mano sale e scende. I bambini tengono una vocale e la voce segue la mano, acuta in alto e grave in basso. Poi la mano la muove uno di loro.",
+     "script": {
+      "say": "«Due disegni quasi uguali: in quello di sotto manca qualcosa. Cerchiate il posto vuoto e fate una crocetta per ogni cosa trovata. Le caselle vi dicono quante sono.»",
+      "first": "Metti in fila cinque cose sulla cattedra. La classe le guarda e chiude gli occhi, tu ne togli una. Che cosa manca? Chi lo sa racconta dov’era.",
+      "stuck": "Si guarda un pezzetto alla volta: prima in alto a sinistra, poi in alto a destra, poi sotto. Con la mano si copre il resto del disegno."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Lo stesso suono all’inizio?",
+     "instruction": "Ascolta solo l’inizio. È lo stesso suono? Colora sotto sì o no.",
+     "core": "suoni-iniziali-k535",
+     "pause": "Sbadigliate come un leone, allungatevi come un gatto, scuotetevi come un cane bagnato.",
+     "hard": "suoni-iniziali-difficile-k535-11",
+     "easy": "suoni-iniziali-facile-k535-6",
+     "script": {
+      "say": "«Ascoltate soltanto l’inizio, il primissimo suono. È lo stesso per tutte e due? Prima lo diciamo, poi coloriamo.»",
+      "first": "Di’ «sssapone» e «sssedia». Che cosa fa la bocca all’inizio? Poi «sssapone» e «mmmela». Usate i suoni, non i nomi delle lettere.",
+      "stuck": "Il bambino tiene lungo il primo suono e si ferma lì: «mmm…». Poi fa lo stesso con l’altra parola e confronta la bocca."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "title": "I tre porcellini: racconto con le figure",
+     "instruction": "Ascolta la fiaba. Che cosa succede prima? Scrivi da 1 a 6.",
+     "core": "storie-in-sequenza-k941",
+     "hard": "storie-in-sequenza-difficile-k941-11",
+     "easy": "storie-in-sequenza-facile-k941-6",
+     "script": {
+      "say": "«Vi racconto una fiaba con tre fratellini e un lupo che soffia forte. Poi le figure vanno messe in ordine come nella storia.»",
+      "first": "Racconta la fiaba con le voci, con i fogli ancora girati. Tutti soffiano con il lupo. Poi girate il foglio: quale figura viene per prima?",
+      "stuck": "Il bambino racconta con il dito sulla figura: «Prima… e poi…». Al posto dei numeri vanno bene i puntini."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta la barchetta fino all'orsetto",
+     "instruction": "Aiuta la barchetta a scendere lungo il ruscello fino all'orsacchiotto sul pontile. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407",
+     "spare": true,
+     "together": "La ninna nanna delle matite: cantate o canticchiate una melodia che tutti conoscono, e a ogni giro una fila mette via le matite. Con l’ultima matita finisce anche la canzone.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-5",
+   "slug": "supplenza-italiano-classe-prima-settimana-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 5",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 5",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-forme-k044",
+     "spare": true,
+     "together": "La ragnatela di sillabe: scrivi alla lavagna MA, LE, SI, NO, LU sparse. Un bambino ne unisce due con una linea e la classe legge che cosa è nato. Esiste? Se non esiste, che animale potrebbe essere?",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "title": "Indovina che cos’è: io descrivo",
+     "instruction": "Ascolta i tre indizi. Che cos’è? Cerchia la figura.",
+     "core": "indovina-la-parola-k928",
+     "hard": "indovina-la-parola-difficile-k928-11",
+     "easy": "indovina-la-parola-facile-k928-6",
+     "script": {
+      "say": "«Un indizio solo non basta: servono tutti. Ascoltateli fino in fondo e poi cercate.»",
+      "first": "Pensa a una cosa dell’aula e dai tre indizi, lentamente. Chi crede di averla trovata tiene le mani sotto il banco fino al terzo.",
+      "stuck": "Ripeti gli indizi uno per uno. A ogni indizio l’alunno copre con un dito la figura che non va bene."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-710",
+     "title": "Le vocali A, E, O in stampato maiuscolo",
+     "instruction": "O AO E AO E E OA OEA E AO OA E 2 Leggi le vocali in fila, prima avanti e poi indietro. E A O E O A E 3 Guarda la vocale e scrivila nei quadretti.",
+     "core": "lettera-della-settimana-g1710-3",
+     "pause": "Salite una scala che non c’è: dieci gradini con le ginocchia alte. In cima salutate e scendete in punta di piedi.",
+     "hard": "lettera-della-settimana-difficile-g1710-12",
+     "easy": "lettera-della-settimana-facile-g1710-7",
+     "script": {
+      "say": "«La bocca sa già tutto: dite il nome della figura, piano, e tenete lunga la vocale con cui comincia. Quella si cerchia. In fondo al foglio le scrivete, grandi e con calma.»",
+      "first": "Scrivi alla lavagna le cinque vocali. Tu apri la bocca senza voce, la classe indovina quale stai dicendo e la indica. Poi dite insieme i nomi delle prime figure.",
+      "stuck": "Allunga tu quella vocale e fai guardare le tue labbra. L’alunno fa la stessa bocca e la ritrova sul foglio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta l'ape a raccogliere tutti i girasoli",
+     "instruction": "Porta l'ape al miele e raccogli ogni girasole, senza ripassare sulla stessa strada. Segna un cerchio per ogni girasole.",
+     "core": "percorsi-e-labirinti-g1424-6",
+     "spare": true,
+     "together": "Strega comanda lettera: «Strega comanda… la M!» Ognuno la cerca con gli occhi, su un cartellone, su un quaderno, e la indica. Provate anche con la L, la S e la N.",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-6",
+   "slug": "supplenza-italiano-classe-prima-settimana-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 6",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 6",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Orso sul fiume",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-13",
+     "spare": true,
+     "together": "Il mercato senza nomi: «Vorrei una cosa gialla, lunga, che si sbuccia». Chi indovina chiede la prossima, descrivendola senza dire come si chiama. Sei richieste bastano.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "title": "Qual è il problema? Come si risolve?",
+     "instruction": "Ascolta il problema. Quale soluzione è buona? Cerchia il numero.",
+     "core": "storie-in-sequenza-k942",
+     "hard": "storie-in-sequenza-difficile-k942-11",
+     "easy": "storie-in-sequenza-facile-k942-6",
+     "script": {
+      "say": "«A qualcuno è successo un guaio. Prima diciamo qual è, poi vi leggo tre soluzioni: quale aiuta davvero?»",
+      "first": "Fai rotolare la penna sotto un armadio: «La mano non ci arriva. Che cosa posso fare?» Raccogli due idee. Poi leggi il primo problema e le tre soluzioni, mostrando il numero con le dita.",
+      "stuck": "Dopo ogni soluzione chiedi: «E adesso il guaio c’è ancora?» Se il bambino ne inventa una migliore, va benissimo: ditela a tutti."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "title": "Coppie in rima",
+     "instruction": "Collega con una linea ogni immagine a quella con cui fa rima.",
+     "core": "consapevolezza-fonologica-k232",
+     "pause": "Le mani spingono una contro l’altra, forte, e poi lasciano andare. Fatelo quattro volte respirando piano.",
+     "script": {
+      "say": "«Ogni figura cerca la sua compagna. Non si somigliano: è la fine del nome che suona uguale. Prima diciamo tutti i nomi, poi tiriamo le linee.»",
+      "first": "Fai scorrere il dito sulle figure e ditele insieme. Quale nome finisce come il primo? Seguite la strada con il dito, poi con la matita.",
+      "stuck": "Resta su una figura sola. Il bambino la dice, poi la prova accanto a ogni altra. Se una linea va storta si ripassa la strada giusta con un altro colore."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Labirinto degli animali",
+     "instruction": "Parti dall'alto e traccia la strada nel labirinto fino ad arrivare al traguardo.",
+     "core": "labirinti-animali-k242",
+     "spare": true,
+     "together": "Vero, per scherzo: racconta la tua mattina con una cosa impossibile dentro, per esempio «e poi ho dato un passaggio a una balena». Chi la scopre ne racconta una sua.",
+     "script": {
+      "say": "«Si parte dall’alto e si scende fino al traguardo. Il dito fa l’esploratore, la matita viene dopo.»",
+      "first": "Appoggiate il dito sulla partenza. Scendete fino al primo bivio e scegliete insieme dove provare.",
+      "stuck": "Il bambino copre con una mano la parte di labirinto che non gli serve ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-7",
+   "slug": "supplenza-italiano-classe-prima-settimana-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 7",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 7",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-parti-del-corpo-k069-2",
+     "spare": true,
+     "together": "Il postino delle sillabe: scrivi dieci sillabe su dieci foglietti, per esempio ME, LO, SA, NE. Il postino ne consegna due a un compagno, che le legge ad alta voce nell’ordine che vuole. Poi cambia postino.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "La stessa sillaba: MA di mano, MA di matita",
+     "instruction": "Ascolta la fine. Quale parola finisce allo stesso modo? Cerchiala.",
+     "core": "divisione-in-sillabe-k111",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete soltanto gli occhi, due giri.",
+     "hard": "divisione-in-sillabe-difficile-k111-11",
+     "easy": "divisione-in-sillabe-facile-k111-6",
+     "script": {
+      "say": "«Oggi conta la fine della parola, l’ultimo pezzetto. Lo dico più forte: quale altra parola finisce così?»",
+      "first": "Battete «baratto-LO» e fermatevi con le mani unite sull’ultimo pezzetto. Quale parola finisce allo stesso modo: «gelo» o «barca»? Poi leggi la prima riga.",
+      "stuck": "Il bambino dice la parola e tiene le mani chiuse sull’ultimo battito: quel pezzetto lo ripete da solo. Poi prova le figure una alla volta."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Che cosa vorrà dire? Parole mai sentite",
+     "instruction": "Che cosa vuol dire la parola? Cerchia il numero giusto.",
+     "core": "vocabolario-illustrato-k926",
+     "hard": "vocabolario-illustrato-difficile-k926-11",
+     "easy": "vocabolario-illustrato-facile-k926-6",
+     "script": {
+      "say": "«In ogni frase c’è una parola che forse non avete mai sentito. Vi leggo tre spiegazioni: quale va bene?»",
+      "first": "Di’ «Entro quatto quatto, per non svegliare nessuno». Come cammina uno quatto quatto? Fatelo. Le altre parole della frase aiutano.",
+      "stuck": "Rileggi la frase e al posto della parola strana metti una spiegazione alla volta. Il bambino sente quale ci sta. Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta la tartaruga a trovare l'anguria",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada della tartaruga fino all'anguria.",
+     "core": "percorsi-e-labirinti-g1420-8",
+     "spare": true,
+     "together": "Il coro dei mestieri: la classe si divide in quattro gruppi. Ognuno ripete piano una parola: «ruota», «vento», «pioggia», «tetto». Tu dirigi: entra un gruppo, poi l’altro. Che temporale!",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-8",
+   "slug": "supplenza-italiano-classe-prima-settimana-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 8",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 8",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-vita-marina-bn-k044-2",
+     "spare": true,
+     "together": "Motori accesi: dite «rrr» piano, in salita, in discesa. Poi a ogni frenata un bambino dice una parola con quel suono, dovunque stia: in testa, in mezzo, in coda. Chi lo dice in un altro modo va benissimo.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "instruction": "Ascolta l’inizio. Come va avanti? Cerchia il numero.",
+     "core": "storie-in-sequenza-k940",
+     "hard": "storie-in-sequenza-difficile-k940-11",
+     "easy": "storie-in-sequenza-facile-k940-6",
+     "script": {
+      "say": "«Facciamo i detective. Vi leggo come comincia e poi tre modi di andare avanti. Uno solo segue gli indizi.»",
+      "first": "Vai verso la porta con la mano tesa: che cosa farò? «Come lo sapete?» Poi leggi il primo inizio e le tre continuazioni, tenendo su un dito, due dita, tre dita.",
+      "stuck": "Rileggi l’inizio e chiedi che cosa si sa già. Poi rileggi una continuazione alla volta: «Può succedere?» Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-714",
+     "title": "Lettera M e lettera L: sillabe e prime parole",
+     "instruction": "Trova la sillaba, leggi le parole e copiale. M MA ME MI MO MU L LA LE LI LO LU 1 Di’ il nome della figura. Con quale sillaba comincia? Cerchia la sillaba. MO MU ME LE LI LU ME MU MI MU ME MI MU ME MO 2 Leggi la parola e cerchia la sua figura. LAMA LI LE LU OLIO MELA 3 Leggi la parola e copiala: una lettera per quadretto.",
+     "core": "lettera-della-settimana-g1714-3",
+     "pause": "Alzatevi e sedetevi tre volte, ogni volta più lentamente. La terza deve durare dieci secondi.",
+     "hard": "lettera-della-settimana-difficile-g1714-12",
+     "easy": "lettera-della-settimana-facile-g1714-7",
+     "script": {
+      "say": "«Le consonanti di oggi le conoscete. Da sole fanno poca strada: appena arriva una vocale si parte. Leggete con il dito sotto, una sillaba alla volta.»",
+      "first": "Due alunni vengono davanti: uno è la M, l’altro è una vocale. Si avvicinano piano e la classe allunga il suono finché si toccano. Cambia la vocale, poi cambia la consonante.",
+      "stuck": "Torna alla riga delle sillabe in alto sul foglio. Si legge quella, due volte, e solo dopo si guarda la figura."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Differenze allo specchio: piega e controlla",
+     "instruction": "L'immagine 2 è come allo specchio: cerchia le 4 cose o posti vuoti ancora diversi, metti una crocetta per ognuno, poi piega sulla linea e controlla.",
+     "core": "gioco-delle-differenze-g1415-15",
+     "spare": true,
+     "together": "L’ultima sillaba sparisce: di’ «pata…» e aspetta. «…ta!» Fallo con sei parole. Poi lascia via la prima: «…tita». Questa è più difficile, e la risposta può non essere una sola.",
+     "script": {
+      "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
+      "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-9",
+   "slug": "supplenza-italiano-classe-prima-settimana-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 9",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 9",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-13",
+     "spare": true,
+     "together": "Parola d’ordine: scegliete una parola di tre sillabe. Per tutta la mattina chi vuole dire qualcosa di importante la dice prima. Ripetetela insieme con tre voci diverse, così nessuno la dimentica.",
+     "script": {
+      "say": "«Due disegni quasi uguali: in quello di sotto manca qualcosa. Cerchiate il posto vuoto e fate una crocetta per ogni cosa trovata. Le caselle vi dicono quante sono.»",
+      "first": "Metti in fila cinque cose sulla cattedra. La classe le guarda e chiude gli occhi, tu ne togli una. Che cosa manca? Chi lo sa racconta dov’era.",
+      "stuck": "Si guarda un pezzetto alla volta: prima in alto a sinistra, poi in alto a destra, poi sotto. Con la mano si copre il resto del disegno."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Parole lunghe e parole corte",
+     "instruction": "Batti la parola. Quanti battiti senti? Colora il cerchio.",
+     "core": "divisione-in-sillabe-k904-2",
+     "pause": "Fate finta di cogliere le mele: una in alto a destra, una in alto a sinistra, e poi giù nel cestino.",
+     "hard": "divisione-in-sillabe-difficile-k904-15",
+     "easy": "divisione-in-sillabe-facile-k904-10",
+     "script": {
+      "say": "«Quanti battiti ha questa parola? Dite che cosa vedete, battetelo con le mani e cercate i puntini che vanno bene.»",
+      "first": "Battete insieme «re» e «coccodrillo»: una parola cortissima per un signore importante, una lunghissima per un animale. Poi guardate i puntini in alto e fate la prima figura.",
+      "stuck": "L’alunno posa sul banco un gettone, o un pezzetto di carta, per ogni battito. Poi li conta."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "G1-713",
+     "title": "Leggo le prime parole con le figure",
+     "instruction": "Le parole si somigliano: trova e scrivi quella giusta.",
+     "core": "sillabe-da-leggere-g1713-3",
+     "hard": "sillabe-da-leggere-difficile-g1713-12",
+     "easy": "sillabe-da-leggere-facile-g1713-7",
+     "script": {
+      "say": "«Guardate le figure e leggete le parole fino in fondo. Certe si somigliano tanto: cambia una lettera, ma ogni lettera conta. Scegliete soltanto quando siete sicuri.»",
+      "first": "Scrivi alla lavagna LINO e LINA, una sotto l’altra. Dove sono diverse? Leggetele insieme e mettete un dito sotto la lettera che cambia. Poi fate uguale con la prima figura.",
+      "stuck": "L’alunno legge una parola alla volta e dopo ognuna guarda la figura: «È lei?» Quelle che non vanno bene si coprono con la gomma."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un procione partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-8",
+     "spare": true,
+     "together": "Biglietto per la porta: per uscire dalla classe ognuno dice al compagno una parola con la sillaba TA, TE, TI, TO o TU. Chi non la trova ne prende in prestito una.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-10",
+   "slug": "supplenza-italiano-classe-prima-settimana-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 10",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 10",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-abbigliamento-bn-k039-4",
+     "spare": true,
+     "together": "Il fumetto muto: disegna alla lavagna due facce e due nuvolette vuote. Che cosa si dicono? Raccogli quattro dialoghi, a coppie, con le voci. I più timidi prestano soltanto la faccia.",
+     "script": {
+      "say": "«In ogni fila una figura non è come le altre. Guardatele tutte, una dopo l’altra, e cerchiate quella diversa.»",
+      "first": "Disegna alla lavagna cinque cerchietti: uno ha un puntino dentro. Chi lo trova alza la mano senza dire niente. Poi un bambino spiega che cosa ha di diverso.",
+      "stuck": "Il dito va da una figura alla successiva: «Uguale… uguale… uguale… questa no». La prima fila si può fare a voce alta in due."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:two-meanings",
+     "type": "K-909",
+     "title": "Una parola, due figure",
+     "instruction": "Ascolta la frase. Di quale figura si parla? Cerchiala.",
+     "core": "vocabolario-illustrato-k909",
+     "hard": "vocabolario-illustrato-difficile-k909-11",
+     "easy": "vocabolario-illustrato-facile-k909-6",
+     "script": {
+      "say": "«Due figure si chiamano nello stesso modo, ma sono cose diverse. Ascoltate tutta la frase: di quale parlo?»",
+      "first": "Mostra una gomma per cancellare. E quella che sta intorno alla ruota di una bicicletta, come si chiama? Poi di’: «La gomma è bucata». Quale delle due? Così si ascolta anche la prima riga.",
+      "stuck": "Il bambino mette un dito su ognuna delle due figure con lo stesso nome. Rileggi la frase: quale dito resta?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-716",
+     "title": "Lettera S e lettera N: sillabe e parole",
+     "instruction": "Trova la sillaba, leggi le parole e copiale. S SA SE SI SO SU N NA NE NI NO NU 1 Di’ il nome della figura. Con quale sillaba comincia? Cerchia la sillaba. SE SI SU NI NA NU SE SI SO NI NE NU NI NU NO 2 Leggi la parola e cerchia la sua figura. SALE NU NI NO NASO MELONE 3 Leggi la parola e copiala: una lettera per quadretto.",
+     "core": "lettera-della-settimana-g1716-3",
+     "pause": "Girate i polsi, poi i gomiti, poi le spalle. Lasciate cadere le braccia, molli come la pasta cotta.",
+     "hard": "lettera-della-settimana-difficile-g1716-12",
+     "easy": "lettera-della-settimana-facile-g1716-7",
+     "script": {
+      "say": "«La S soffia e la N canta nel naso. Dite le figure a voce bassa e ascoltate dove sono questi due suoni. Quando leggete una parola non correte: arrivateci in fondo.»",
+      "first": "Di’ alcune sillabe con la S e con la N. Per la S tutti fanno strisciare una mano sul banco, per la N toccano il naso. Poi le sillabe le dice un alunno.",
+      "stuck": "Copri la parola con un foglietto e scoprila una sillaba alla volta. La voce va avanti soltanto quando si vede."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Riporta a casa l'orso polare",
+     "instruction": "Aiuta l'orso polare ad arrivare all'igloo. Non passare né da un tricheco né da un buco nel ghiaccio.",
+     "core": "percorsi-e-labirinti-g1425",
+     "spare": true,
+     "together": "Statue parlanti: tre bambini si mettono in posa come in una fotografia. La classe dice che cosa sta succedendo. Poi tocchi una statua e lei dice una frase.",
+     "script": {
+      "say": "«Su certe strade c’è un pericolo: di lì non si passa. Guardate bene prima di partire, e scegliete una strada tranquilla.»",
+      "first": "Leggi ad alta voce che cosa bisogna evitare. La classe cerca con gli occhi dove si trova e lo indica. Poi ognuno comincia dalla partenza con il dito.",
+      "stuck": "Le strade con un pericolo si chiudono con una piccola croce. Su quelle che restano si prova una alla volta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-11",
+   "slug": "supplenza-italiano-classe-prima-settimana-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 11",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 11",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Criceto in camera",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-16",
+     "spare": true,
+     "together": "Cambio vocale: di’ «Una mosca volava sul muro» e ripetetela usando soltanto la A, poi soltanto la I. Alla fine ditela com’era. Quale volta è stata la più buffa?",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:sound-dictation",
+     "type": "G1-163",
+     "title": "Dettato di sillabe e prime parole, classe prima",
+     "instruction": "VINO PINO NANO MANO TANA LANA 2 Ascolta e scrivi le parole.",
+     "core": "scatole-dei-suoni-g1163-2",
+     "pause": "In piedi: fatevi alti come la L, larghi come la M, tondi come la O. Poi seduti, comodi.",
+     "hard": "scatole-dei-suoni-difficile-g1163-11",
+     "easy": "scatole-dei-suoni-facile-g1163-8",
+     "script": {
+      "say": "«Oggi vi detto io. Dico ogni pezzo due volte: la prima si ascolta con la matita posata, la seconda si scrive. Chi ha un dubbio lascia lo spazio vuoto e ci torniamo.»",
+      "first": "Prova senza foglio: di’ una parola corta, tutti la ripetono e contano i suoni sulle dita, poi la scrivono nell’aria. Solo adesso cominci con quello che c’è nella pagina «Per l’insegnante».",
+      "stuck": "Ripeti la parola guardando l’alunno, lenta ma intera. Lui la dice a voce bassa mentre scrive, un suono per ogni lettera. Alla fine rileggete insieme."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Classifica per categoria",
+     "instruction": "Unisci con una linea ogni immagine al gruppo a cui appartiene.",
+     "core": "vocabolario-illustrato-k235",
+     "script": {
+      "say": "«Qui ci sono dei gruppi e tante figure che cercano casa. Dove va questa? Dite sempre anche perché.»",
+      "first": "Metti sulla cattedra una matita, una penna e un fazzoletto. Quali stanno insieme? E perché? Poi guardate i gruppi del foglio e collegate la prima figura.",
+      "stuck": "Chiedi a che cosa serve la cosa, o dove vive l’animale. Se le linee si incrociano, si segue la strada con il dito."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Labirinto degli animali",
+     "instruction": "Parti dall'alto e traccia la strada nel labirinto fino ad arrivare al traguardo.",
+     "core": "labirinti-frutta-k242",
+     "spare": true,
+     "together": "Il baule dei suoni: «Nel baule entrano solo parole con la F.» I bambini propongono e tu apri o chiudi il coperchio con le braccia. Poi cambia la lettera: D, B oppure Z.",
+     "script": {
+      "say": "«Si parte dall’alto e si scende fino al traguardo. Il dito fa l’esploratore, la matita viene dopo.»",
+      "first": "Appoggiate il dito sulla partenza. Scendete fino al primo bivio e scegliete insieme dove provare.",
+      "stuck": "Il bambino copre con una mano la parte di labirinto che non gli serve ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-12",
+   "slug": "supplenza-italiano-classe-prima-settimana-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 12",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 12",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-professioni-k057-4",
+     "spare": true,
+     "together": "La storia dei rumori: racconta una passeggiata nel freddo: passi sulla neve, il vento, un cancello, un cane lontano. A ogni cosa la classe fa il suo rumore. Poi un bambino racconta il ritorno.",
+     "script": {
+      "say": "«Ogni figura ha perso la sua ombra. L’ombra è tutta nera, si vede solo il contorno. Tirate una linea da ogni figura alla sua.»",
+      "first": "Tieni una mano davanti alla parete o davanti a un foglio bianco, con una luce dietro se c’è. Si vedono le dita, ma non le unghie. Che cosa resta di una cosa, nella sua ombra?",
+      "stuck": "Si sceglie un particolare che sporge, come una punta o una coda, e lo si cerca tra le ombre. Prima il dito, poi la matita."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Storie in sequenza: numera le vignette",
+     "instruction": "Guarda che cosa cambia in ogni storia e scrivi i numeri nei riquadri per mettere le vignette in ordine.",
+     "core": "storie-in-sequenza-k379-2",
+     "hard": "storie-in-sequenza-difficile-k379-14",
+     "easy": "storie-in-sequenza-facile-k379-9",
+     "script": {
+      "say": "«Queste vignette raccontano una storia senza parole, ma si sono mescolate. Guardate che cosa cambia da una all’altra.»",
+      "first": "Bevi un sorso d’acqua: bicchiere pieno, bicchiere a metà, bicchiere vuoto. Quale viene prima? Così si guarda anche la prima fila.",
+      "stuck": "Il bambino cerca la prima e l’ultima. Quelle di mezzo trovano posto dopo. Chi non scrive i numeri fa i puntini."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-719",
+     "title": "Lettera R e lettera V: sillabe e parole",
+     "instruction": "Trova la sillaba, leggi le parole e copiale. R RA RE RI RO RU V VA VE VI VO VU 1 Di’ il nome della figura. Con quale sillaba comincia? Cerchia la sillaba. VA VU VE VA VE VO RI RO RE RE RU RO RA RI RE 2 Leggi la parola e cerchia la sua figura. UOVA RA RI RO ROSA UVA 3 Leggi la parola e copiala: una lettera per quadretto.",
+     "core": "lettera-della-settimana-g1719-3",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte.",
+     "hard": "lettera-della-settimana-difficile-g1719-12",
+     "easy": "lettera-della-settimana-facile-g1719-7",
+     "script": {
+      "say": "«La R gira come un motorino, la V fa tremare le labbra. Dite sempre la parola prima di leggerla o di scriverla: la voce vi aiuta a non perdere pezzi.»",
+      "first": "Un giro di voci: ognuno dice una sillaba con la R e la passa a chi vuole. Chi non riesce ancora a far girare la R la dice come gli viene, e va bene. Poi scrivi alla lavagna VERO e leggetelo insieme.",
+      "stuck": "L’alunno dice il suono e soltanto dopo scrive la lettera, una alla volta. Se ne salta una, rileggete la parola con il dito."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare una tartaruga passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-14",
+     "spare": true,
+     "together": "Ancora una frase: leggi una storia e fermati nel punto più bello. «Un’altra frase?» Leggine una sola. Poi ancora una. Chi chiede dice prima che cosa si aspetta.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-13",
+   "slug": "supplenza-italiano-classe-prima-settimana-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 13",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 13",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-rettili-e-anfibi-k039-5",
+     "spare": true,
+     "together": "L’intervista: un bambino fa finta di essere un pupazzo di neve. Gli altri gli chiedono che cosa mangia, chi ha incontrato, di che cosa ha paura. Dopo tre domande il pupazzo cambia.",
+     "script": {
+      "say": "«In ogni fila una figura non è come le altre. Guardatele tutte, una dopo l’altra, e cerchiate quella diversa.»",
+      "first": "Disegna alla lavagna cinque cerchietti: uno ha un puntino dentro. Chi lo trova alza la mano senza dire niente. Poi un bambino spiega che cosa ha di diverso.",
+      "stuck": "Il dito va da una figura alla successiva: «Uguale… uguale… uguale… questa no». La prima fila si può fare a voce alta in due."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "title": "Unisco e cambio una sillaba",
+     "instruction": "Cambia la prima sillaba. Che parola diventa? Cerchia la figura.",
+     "core": "divisione-in-sillabe-k912",
+     "pause": "Camminate intorno alla vostra sedia, una volta di qua e una volta di là, senza toccarla.",
+     "hard": "divisione-in-sillabe-difficile-k912-11",
+     "easy": "divisione-in-sillabe-facile-k912-6",
+     "script": {
+      "say": "«Facciamo una magia: togliamo il primo pezzetto a una parola e ne mettiamo un altro. Che parola nasce?»",
+      "first": "Di’ «ca-ro», batti i due pezzetti, poi cambia: via «ca», arriva «mu». La dicono tutti insieme. Dopo passate alla prima figura.",
+      "stuck": "Due pugni sul banco, uno per pezzetto. Quando cambia il primo pezzetto si cambia mano, e poi si dicono tutti e due di seguito."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947",
+     "title": "Passo dopo passo: ricette e istruzioni con le figure",
+     "instruction": "Ascolta i passi. Che cosa si fa prima? Scrivi da 1 a 4.",
+     "core": "leggi-ed-esegui-k947-2",
+     "hard": "leggi-ed-esegui-difficile-k947-13",
+     "easy": "leggi-ed-esegui-facile-k947-8",
+     "script": {
+      "say": "«Per fare una cosa ci vogliono i passi giusti, uno dopo l’altro. Io li leggo e voi li ritrovate nelle figure.»",
+      "first": "Fai finta di lavarti i denti cominciando dal risciacquo. Che cosa non va? Ditelo nell’ordine giusto. Poi leggi i passi del foglio, due volte.",
+      "stuck": "Il bambino fa i gesti mentre tu rileggi e si ferma a ogni figura. Al posto dei numeri può mettere dei puntini: uno, due, tre, quattro."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Sul fiume",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-13",
+     "spare": true,
+     "together": "Tutti i modi di dire bello: «Che bel disegno!» E se non potessimo dire bello? Splendido, curioso, allegro… Ogni parola nuova si prova su un lavoro appeso in classe.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-14",
+   "slug": "supplenza-italiano-classe-prima-settimana-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 14",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 14",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-14",
+     "spare": true,
+     "together": "Catena di sillabe: di’ «pane». Chi è accanto cerca una parola che comincia con la fine della tua: «nebbia». Se la catena si rompe, la aggiusta tutta la classe insieme.",
+     "script": {
+      "say": "«Due disegni quasi uguali: in quello di sotto manca qualcosa. Cerchiate il posto vuoto e fate una crocetta per ogni cosa trovata. Le caselle vi dicono quante sono.»",
+      "first": "Metti in fila cinque cose sulla cattedra. La classe le guarda e chiude gli occhi, tu ne togli una. Che cosa manca? Chi lo sa racconta dov’era.",
+      "stuck": "Si guarda un pezzetto alla volta: prima in alto a sinistra, poi in alto a destra, poi sotto. Con la mano si copre il resto del disegno."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "title": "Libro di storie o libro che spiega?",
+     "instruction": "Ascolta la frase. Da quale libro viene? Colora il cerchio.",
+     "core": "classificare-categorie-k744-4",
+     "hard": "classificare-categorie-difficile-k744-14",
+     "easy": "classificare-categorie-facile-k744-9",
+     "script": {
+      "say": "«Vi leggo una frase alla volta. Può stare in un libro che racconta una storia o in un libro che spiega com’è fatto il mondo. Decidete, e poi dite da che cosa l’avete capito.»",
+      "first": "Prendi due libri dalla biblioteca di classe, uno per tipo. Leggi una riga di ciascuno senza mostrare la copertina: da quale dei due viene?",
+      "stuck": "Chiedi: «Questo può succedere davvero?» Se l’alunno esita, ripeti la frase con la voce di chi racconta e poi con la voce di chi spiega."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-720",
+     "title": "Lettera P e lettera T: sillabe e parole",
+     "instruction": "Trova la sillaba, leggi le parole e copiale. P PA PE PI PO PU T TA TE TI TO TU 1 Di’ il nome della figura. Con quale sillaba comincia? Cerchia la sillaba. PA PU PO PO PE PA TU TO TE TA TU TI TI TE TU 2 Leggi la parola e cerchia la sua figura. TOPO PO PU PE APE MATITA 3 Leggi la parola e copiala: una lettera per quadretto.",
+     "core": "lettera-della-settimana-g1720-3",
+     "pause": "Scrivete nell’aria la prima lettera del vostro nome, grande come una porta. Poi piccola come una formica.",
+     "hard": "lettera-della-settimana-difficile-g1720-12",
+     "easy": "lettera-della-settimana-facile-g1720-7",
+     "script": {
+      "say": "«La P e la T sono due scoppi: se mettete la mano davanti alla bocca li sentite. Cercateli nei nomi delle figure, poi guardate le lettere: sono proprio loro.»",
+      "first": "Un foglietto sottile davanti alle labbra: dite «pa», «ta», «ma». Con quali il foglietto si muove? Scrivi alla lavagna TAPIRO e leggetelo battendo una mano per sillaba.",
+      "stuck": "Dite il nome della figura spezzato, come chi parla in una galleria. L’alunno ripete il primo pezzo, lo ritrova tra le sillabe in alto sul foglio e poi va avanti."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta il pesce fino al corallo senza pericoli",
+     "instruction": "Aiuta il pesce ad arrivare al corallo. Non prendere strade dove c'è uno squalo o una medusa.",
+     "core": "percorsi-e-labirinti-g1425-6",
+     "spare": true,
+     "together": "Fiocchi di parole: ogni bambino strappa un pezzetto di carta da buttare e ci disegna o scrive una cosa d’inverno. Appoggiatele tutte sulla cattedra e leggetene dieci.",
+     "script": {
+      "say": "«Su certe strade c’è un pericolo: di lì non si passa. Guardate bene prima di partire, e scegliete una strada tranquilla.»",
+      "first": "Leggi ad alta voce che cosa bisogna evitare. La classe cerca con gli occhi dove si trova e lo indica. Poi ognuno comincia dalla partenza con il dito.",
+      "stuck": "Le strade con un pericolo si chiudono con una piccola croce. Su quelle che restano si prova una alla volta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-15",
+   "slug": "supplenza-italiano-classe-prima-settimana-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 15",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 15",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-colazione-k057-5",
+     "spare": true,
+     "together": "La lettera sul palmo: a coppie, uno scrive con il dito una lettera sul palmo del compagno. L’altro la riconosce senza guardare. Chi preferisce la scrive sul banco, grande. Poi si cambia.",
+     "script": {
+      "say": "«Ogni figura ha perso la sua ombra. L’ombra è tutta nera, si vede solo il contorno. Tirate una linea da ogni figura alla sua.»",
+      "first": "Tieni una mano davanti alla parete o davanti a un foglio bianco, con una luce dietro se c’è. Si vedono le dita, ma non le unghie. Che cosa resta di una cosa, nella sua ombra?",
+      "stuck": "Si sceglie un particolare che sporge, come una punta o una coda, e lo si cerca tra le ombre. Prima il dito, poi la matita."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-questions",
+     "type": "G1-687",
+     "title": "Ascolto e comprensione: storie d’inverno",
+     "instruction": "Ascolta la storia e metti le figure in ordine.",
+     "core": "comprensione-del-testo-g1687-3",
+     "hard": "comprensione-del-testo-difficile-g1687-12",
+     "easy": "comprensione-del-testo-facile-g1687-7",
+     "script": {
+      "say": "«Adesso si sta comodi e si ascolta: la storia la leggo io. Le matite riposano fino alla fine. Poi la rileggo, e allora lavoriamo sul foglio.»",
+      "first": "La storia sta nella pagina «Per l’insegnante». Leggi il titolo e chiedi che tempo farà là dentro. Dopo la prima lettura ognuno dice al vicino una cosa che si ricorda.",
+      "stuck": "Rileggi solo il pezzetto che serve, non tutta la storia. L’alunno appoggia il dito sulla figura e racconta a modo suo che cosa è successo lì."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Uguali o diverse? Ascolto due parole",
+     "instruction": "Ascolta bene l’inizio. Uguali o diverse? Colora il cerchio.",
+     "core": "consapevolezza-fonologica-k914-2",
+     "pause": "Sbadigliate come un leone, allungatevi come un gatto, scuotetevi come un cane bagnato.",
+     "hard": "consapevolezza-fonologica-difficile-k914-14",
+     "easy": "consapevolezza-fonologica-facile-k914-9",
+     "script": {
+      "say": "«Vi dico due parole. Qualche volta sono gemelle, qualche volta cambia solo il primo suono. Se serve, chiedetemi di ripeterle.»",
+      "first": "Provate con i pollici: «bocca – bocca», «bocca – rocca». Ripeti la seconda coppia lentamente. Dove è cambiata la parola?",
+      "stuck": "Ripeti la coppia più piano, con un foglio davanti alla bocca. Il bambino ridice le due parole, poi decide."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta il kayak fino alla baita",
+     "instruction": "Porta il kayak sull'acqua fino alla baita. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407-6",
+     "spare": true,
+     "together": "Chi bussa? Batti sul banco in tre modi: piano, in fretta, pesante. Chi sarà alla porta? La classe gli dà una voce e una frase da dire.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-16",
+   "slug": "supplenza-italiano-classe-prima-settimana-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 16",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 16",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "title": "Sudoku di immagini",
+     "instruction": "Ogni fila, colonna e riquadro vuole tutte e quattro le immagini: completa le celle vuote.",
+     "core": "logica-visiva-spazio-bn-g1158-6",
+     "spare": true,
+     "together": "Radio Classe: tre bambini fanno il giornale radio con una notizia ciascuno, vista o sentita a scuola. Il microfono è una riga. Gli altri ascoltano e alla fine ripetono una notizia.",
+     "script": {
+      "say": "«In ogni fila, in ogni colonna e in ogni riquadro ci vanno tutte e quattro le immagini, una volta sola. Disegnate quelle che mancano, anche in modo molto semplice.»",
+      "first": "Cercate insieme il punto dove ci sono già più immagini: lì è più facile. Quali immagini vedete? Quale non può andare in quella casella, perché nella fila c’è già?",
+      "stuck": "Di’ con l’alunno i nomi delle quattro immagini sotto la griglia. Quelle che nella fila ci sono già si coprono con un dito. Che cosa resta?"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-sequencing",
+     "type": "G1-400",
+     "title": "Storie in sequenza: che cosa succede dopo?",
+     "instruction": "Guarda le tre vignette di ogni storia e cerchia, tra quelle qui sotto, la vignetta che va nella cornice con il punto di domanda.",
+     "core": "storie-in-sequenza-g1400-4",
+     "hard": "storie-in-sequenza-difficile-g1400-13",
+     "easy": "storie-in-sequenza-facile-g1400-8",
+     "script": {
+      "say": "«Queste storie non hanno parole, e l’ultima vignetta è nascosta. Guardate che cosa cambia da una all’altra: come andranno avanti?»",
+      "first": "Soffia in un sacchetto di carta una volta, due volte, tre volte, e fermati. Che cosa succederà adesso? E che cosa invece non può succedere? Con lo stesso ragionamento guardate la prima storia.",
+      "stuck": "L’alunno racconta le vignette con il dito, una frase ciascuna. Arrivato al punto di domanda, continua la frase a voce e poi cerca il disegno che la racconta."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-724",
+     "title": "Lettera F e lettera D: sillabe e parole",
+     "instruction": "Trova la sillaba, leggi le parole e copiale. F FA FE FI FO FU D DA DE DI DO DU 1 Di’ il nome della figura. Con quale sillaba comincia? Cerchia la sillaba. FO FI FU DI DO DE FI FU FO DA DU DI DO DI DU 2 Leggi la parola e cerchia la sua figura. DIVANO FI FO FA DITO SEDIA 3 Leggi la parola e copiala: una lettera per quadretto.",
+     "core": "lettera-della-settimana-g1724-3",
+     "pause": "Salite una scala che non c’è: dieci gradini con le ginocchia alte. In cima salutate e scendete in punta di piedi.",
+     "hard": "lettera-della-settimana-difficile-g1724-12",
+     "easy": "lettera-della-settimana-facile-g1724-7",
+     "script": {
+      "say": "«Dite ogni nome due volte: la prima normale, la seconda lunga lunga. Così i pezzi si separano e sapete da quale cominciare.»",
+      "first": "Scrivi FA e DA alla lavagna, lontane tra loro. Di’ dieci parole, per esempio «favola», «dama», «famiglia», «davanti». La classe indica ogni volta la sillaba da cui comincia la parola.",
+      "stuck": "Mano sulla gola: con una delle due lettere la gola trema, con l’altra passa solo aria. Con la mano lì si riprova la figura."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Quante differenze ci sono? Conta e scrivi",
+     "instruction": "Cerchia ogni differenza che trovi nell'immagine in basso (qualcosa può anche mancare), poi scrivi nel riquadro quante ne hai trovate.",
+     "core": "gioco-delle-differenze-g1413-16",
+     "spare": true,
+     "together": "L’eco dispettosa: di’ una frase e la classe la ripete al contrario di come l’hai detta: se sussurri, parla forte; se sei veloce, va lenta. Finite con un sussurro vostro.",
+     "script": {
+      "say": "«Nessuno vi dice quante sono le differenze: dovete scoprirlo voi. Cerchiatele nel disegno di sotto e alla fine scrivete il numero.»",
+      "first": "Alla lavagna fai due faccine quasi uguali: la seconda ha un cappello e non ha le sopracciglia. La classe trova le differenze. Siamo sicuri di averle tutte? Come si controlla?",
+      "stuck": "Il foglio si divide a metà con una linea leggera e si cerca prima da una parte. Un cerchio per ogni differenza, così alla fine si contano i cerchi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-17",
+   "slug": "supplenza-italiano-classe-prima-settimana-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 17",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 17",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Cosa riempie il vuoto?",
+     "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
+     "core": "logica-visiva-campeggio-k068-4",
+     "spare": true,
+     "together": "Grandi e piccole: scrivi alla lavagna in alto A, D, E, N, R in maiuscolo e in basso le stesse in minuscolo, mescolate. A turno un bambino unisce una coppia. Quali si somigliano? Quali per niente?",
+     "script": {
+      "say": "«In ogni fila c’è sempre la stessa immagine. In una fila manca un pezzo: quale? Cercatelo tra le tre immagini e cerchiatelo.»",
+      "first": "Metti in fila sulla cattedra tre matite, e sotto tre gomme. Sotto ancora metti una penna, lascia uno spazio vuoto e metti un’altra penna. Che cosa va nello spazio?",
+      "stuck": "Leggete insieme la fila ad alta voce, con il dito su ogni immagine, e fermatevi davanti al vuoto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "title": "La lingua del robot: che parola è?",
+     "instruction": "Ascolta bene tutta la parola del robot. Cerchia la figura.",
+     "core": "consapevolezza-fonologica-k908-2",
+     "hard": "consapevolezza-fonologica-difficile-k908-14",
+     "easy": "consapevolezza-fonologica-facile-k908-9",
+     "script": {
+      "say": "«Il robot parla a scatti e nessuno lo capisce. Voi siete gli interpreti: ascoltate i pezzi e dite la parola come la diciamo noi.»",
+      "first": "Parla come il robot: «fff… agiolo». Ripetilo due volte e aspetta. Poi dite insieme la parola giusta e passate alla prima riga.",
+      "stuck": "Accorcia la pausa ogni volta che ripeti. Se ancora non viene, fai nominare le figure e poi rifai la voce del robot."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-315",
+     "title": "Copia lo stampato maiuscolo",
+     "instruction": "Guarda la parola in maiuscolo e riscrivila.",
+     "core": "parole-tratteggiate-giocattoli-k315",
+     "pause": "Le mani spingono una contro l’altra, forte, e poi lasciano andare. Fatelo quattro volte respirando piano.",
+     "hard": "parole-tratteggiate-difficile-uccelli-2-k315-211",
+     "easy": "parole-tratteggiate-facile-animali-bn-3-k315-13",
+     "script": {
+      "say": "«Qui si copia in maiuscolo. La parola sta lì davanti: guardatela bene, ditela piano e riscrivetela. Chi sa già leggerla la legge, gli altri la chiedono a me.»",
+      "first": "Scrivi una parola alla lavagna, per esempio SALE, e mostra che cosa fai: guardo, dico, scrivo, controllo. Poi ne scrivi un’altra con una lettera sbagliata: la classe fa da correttore.",
+      "stuck": "L’alunno tiene un dito della mano libera sulla lettera che sta copiando e lo sposta quando l’ha scritta. Così non perde il posto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta il gabbiano a trovare la barca",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada del gabbiano fino alla barca.",
+     "core": "percorsi-e-labirinti-g1420-9",
+     "spare": true,
+     "together": "Trova il titolo: racconta in tre frasi qualcosa che è successo oggi in classe. Che titolo gli diamo? Scrivi alla lavagna i tre migliori e scegliete con la mano.",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-18",
+   "slug": "supplenza-italiano-classe-prima-settimana-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 18",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 18",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-aula-k044-3",
+     "spare": true,
+     "together": "Duro o dolce: di’ parole con la C e con la G, per esempio «casa», «cipolla», «gola», «gelso». Suono duro: pugni chiusi. Suono dolce: mani aperte. Le ultime quattro le trova la classe.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-725",
+     "title": "Lettera B e lettera Z: sillabe e parole",
+     "instruction": "Ascolta le sillabe, leggi le parole e copiale. B BA BE BI BO BU 1 Ascolta e cerchia la sillaba che senti. BU ZU BI Z ZA ZE ZI ZO ZU BU BI BA ZI ZA BI BO BI ZO ZI ZU ZO 2 Leggi la parola e cerchia la sua figura. ZAINO ZE BI BE BALENA TOPO 3 Leggi la parola e copiala: una lettera per quadretto.",
+     "core": "lettera-della-settimana-g1725-3",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete soltanto gli occhi, due giri.",
+     "hard": "lettera-della-settimana-difficile-g1725-12",
+     "easy": "lettera-della-settimana-facile-g1725-7",
+     "script": {
+      "say": "«Questa volta servono orecchie e matita insieme. Prima si ascolta, poi si guarda bene, e soltanto dopo la matita si muove.»",
+      "first": "Leggi ad alta voce la riga delle sillabe in alto, poi chiedi a un alunno di farti da maestro: lui indica, tu leggi. Sbaglia una volta apposta e vedi chi se ne accorge.",
+      "stuck": "Ripeti la sillaba due volte, breve, guardando l’alunno. Poi lui la ridice e cerca nelle righe in alto: in quale sta quella lettera?"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-401",
+     "title": "Inizio, svolgimento e conclusione di una storia",
+     "instruction": "Guarda l'inizio e la conclusione di ogni storia e disegna nel riquadro centrale che cosa succede nello svolgimento.",
+     "core": "storie-in-sequenza-g1401-2",
+     "hard": "storie-in-sequenza-difficile-g1401-13",
+     "easy": "storie-in-sequenza-facile-g1401-8",
+     "script": {
+      "say": "«Sappiamo come comincia e sappiamo come finisce. Quello che è successo in mezzo lo disegnate voi. Bastano poche linee, purché si capisca.»",
+      "first": "Racconta: «Uno scoiattolo vede una ghianda in cima a un ramo. Alla fine la mangia seduto per terra.» Che cosa sarà successo in mezzo? Raccogli tre risposte diverse, tutte buone.",
+      "stuck": "Prima delle matite, le parole: «All’inizio… Poi… Alla fine…». L’alunno dice la frase di mezzo e disegna soltanto quella."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Coppie di immagini: trova la differenza",
+     "instruction": "Ogni riga mostra lo stesso particolare due volte: cerchia l'unica cosa diversa nell'immagine a destra e metti una crocetta nella casella.",
+     "core": "gioco-delle-differenze-k400-5",
+     "spare": true,
+     "together": "Cerca tra le righe: apri un libro sotto gli occhi di un gruppetto e chiedi di trovare una parola corta, per esempio «e», «la», «il». Ogni gruppetto ha mezzo minuto e un’altra parola.",
+     "script": {
+      "say": "«In ogni riga ci sono due figure quasi gemelle. C’è una cosa sola che non torna: dov’è?»",
+      "first": "Due bambini si mettono nella stessa posa, uno però tiene un braccio piegato. Che cosa cambia? Poi la prima coppia del foglio.",
+      "stuck": "Coprite metà delle due figure. Se da quella parte sono uguali, la differenza sta nell’altra metà."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-19",
+   "slug": "supplenza-italiano-classe-prima-settimana-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 19",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 19",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "title": "Sudoku con le figure",
+     "instruction": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+     "core": "logica-visiva-g1471-2",
+     "spare": true,
+     "together": "Strade di corsivo: disegna nell’aria onde, montagne arrotondate e lacci. La classe segue con il dito, prima grande e poi sempre più piccolo, fino a disegnarli con la punta del dito sul banco.",
+     "script": {
+      "say": "«Ogni animale ha un numero, scritto in alto. In ogni riga, in ogni colonna e in ogni riquadro ci deve essere una volta sola. Cominciate dove manca poco.»",
+      "first": "Disegna alla lavagna una riga di quattro caselle con dentro 1, 3 e 4 e una vuota. Chi manca? E se il numero che manca fosse già in quella colonna? Allora si guarda da un’altra parte.",
+      "stuck": "L’alunno dice i numeri da 1 a 4 e tocca quelli che nella riga ci sono già. Quello che non ha toccato è il candidato."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:letter-identification",
+     "type": "G1-726",
+     "title": "Lettere b, d, p: non le confondo più",
+     "instruction": "Quale lettera manca: b, d o p?",
+     "core": "conoscenza-delle-lettere-g1726-3",
+     "pause": "Alzatevi e sedetevi tre volte, ogni volta più lentamente. La terza deve durare dieci secondi.",
+     "hard": "conoscenza-delle-lettere-difficile-g1726-12",
+     "easy": "conoscenza-delle-lettere-facile-g1726-7",
+     "script": {
+      "say": "«Tre lettere fanno confusione perché sono quasi la stessa figura girata. Prima di decidere guardate due cose: dov’è la pancia e dove va l’asta.»",
+      "first": "Pugni chiusi e pollici in su: le nocche si toccano e nasce un letto. La mano sinistra è la b, la destra è la d. Disegna il letto alla lavagna e lascialo lì per tutta l’ora.",
+      "stuck": "L’alunno ripassa la lettera con il dito e dice: «prima l’asta, poi la pancia» oppure il contrario. I due pugni sul banco aiutano a controllare."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581",
+     "title": "La cicala e la formica: favole con la morale",
+     "instruction": "Racconta la favola in ordine e trova la morale.",
+     "core": "comprensione-del-testo-g1581-3",
+     "hard": "comprensione-del-testo-difficile-g1581-12",
+     "easy": "comprensione-del-testo-facile-g1581-7",
+     "script": {
+      "say": "«Una favola è una storia corta, e alla fine ci lascia un pensiero. Oggi c’è un contadino con una gallina speciale. Ve la leggo due volte. Poi cerchiamo insieme quel pensiero.»",
+      "first": "La favola sta nella pagina «Per l’insegnante». Leggila con due voci diverse. Alla fine non spiegare niente: chiedi che cosa avrebbero fatto loro.",
+      "stuck": "Chiedi chi alla fine è contento e chi no, e perché. Dalla risposta al pensiero della favola il passo è corto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Alla fattoria",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-10",
+     "spare": true,
+     "together": "Il segreto della lavagna: scrivi una parola e coprila con un foglio. Scopri la prima lettera, poi la seconda. A ogni lettera la classe dice che cosa potrebbe diventare.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-20",
+   "slug": "supplenza-italiano-classe-prima-settimana-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 20",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 20",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Divertimento in soggiorno",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-18",
+     "spare": true,
+     "together": "Suoni di famiglia: scrivi alla lavagna GN, GLI e SCI in tre angoli. Di’ una parola come «castagna», «coniglio», «sciare». Tutti indicano l’angolo giusto. Poi le parole le portano i bambini.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Chi? Dove? Che cosa succede?",
+     "instruction": "Ascolta la storia. Trova la risposta tra tre figure e cerchiala.",
+     "core": "comprensione-del-testo-k742-2",
+     "hard": "comprensione-del-testo-difficile-k742-15",
+     "easy": "comprensione-del-testo-facile-k742-10",
+     "script": {
+      "say": "«Vi leggo una storia corta. Ascoltatela con calma: dopo vi chiedo chi c’era, dove eravamo e che cosa è successo.»",
+      "first": "Leggi la storia due volte, la prima senza domande. Poi una domanda alla volta: chi risponde fa anche vedere la figura.",
+      "stuck": "Rileggi soltanto la frase in cui sta la risposta. Il bambino alza la mano quando la sente passare."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-051",
+     "title": "CA, CO, CU, CHI, CHE: il suono duro della C",
+     "instruction": "Quale pezzo manca? Scegli, leggi e copia.",
+     "core": "lettera-della-settimana-g1051-3-cacocuchiche",
+     "pause": "Fate finta di cogliere le mele: una in alto a destra, una in alto a sinistra, e poi giù nel cestino.",
+     "hard": "lettera-della-settimana-difficile-g1051-12-cacocuchiche",
+     "easy": "lettera-della-settimana-facile-g1051-10-cacocuchiche",
+     "script": {
+      "say": "«Oggi torna un suono che avete già imparato, e che si fa scrivere a modo suo. Dite il nome della figura, ascoltatelo e guardate bene quali lettere ci vogliono.»",
+      "first": "Di’ il nome di una cosa che si vede in classe e mangiati un pezzo: «…vagna». Che cosa manca? La classe lo rimette a posto. Fatelo con altre due cose.",
+      "stuck": "Cercate sul foglio una parola già scritta con lo stesso suono e leggetela insieme. Quel pezzetto l’alunno lo guarda, lo dice e lo riporta al suo posto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Disegno guidato: ripassa e poi disegna un tamburo",
+     "instruction": "Ripassa con la matita la figura grigia, poi disegnala da solo nel riquadro vuoto accanto.",
+     "core": "disegno-guidato-k402-8",
+     "spare": true,
+     "together": "Sogni da montagna: cominciate tutti insieme «Ho sognato uno gnomo che…» e ognuno finisce la frase per il vicino. Tre sogni si raccontano a tutta la classe.",
+     "script": {
+      "say": "«Prima la matita impara la strada sul disegno grigio. Poi ci prova da sola nello spazio vuoto.»",
+      "first": "Seguite il contorno grigio con il dito, senza fermarvi. Da dove conviene cominciare?",
+      "stuck": "Per la seconda volta basta la forma più grande. Gli occhi e gli altri particolari arrivano dopo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-21",
+   "slug": "supplenza-italiano-classe-prima-settimana-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 21",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 21",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-meteo-g1157-4",
+     "spare": true,
+     "together": "La lista della spesa pazza: «Al mercato ho comprato una cintura». Chi viene dopo ripete e aggiunge qualcosa di impossibile: «una cintura e un vulcano». Arrivate a sei cose, aiutandovi.",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056",
+     "title": "Suoni duri e dolci: C e G con le vocali",
+     "instruction": "Con la H il suono resta duro: trova la parola. Con H il suono resta duro: chi, che, ghi, ghe.",
+     "core": "regole-di-ortografia-g1056-3",
+     "pause": "Girate i polsi, poi i gomiti, poi le spalle. Lasciate cadere le braccia, molli come la pasta cotta.",
+     "hard": "regole-di-ortografia-difficile-g1056-12",
+     "easy": "regole-di-ortografia-facile-g1056-7",
+     "script": {
+      "say": "«La C e la G cambiano voce secondo chi sta dopo. Guardate sempre la seconda lettera e poi leggete: è un suono duro o un suono dolce?»",
+      "first": "Scrivi alla lavagna CA, CI, CHI, GO, GE, GHE. Chi sente un suono duro batte il pugno piano sul banco, chi lo sente dolce apre la mano. Poi chiedi: «Da che cosa si capiva?»",
+      "stuck": "L’alunno copre la prima lettera e dice che cosa vede dopo. Se c’è una H, il suono resta duro. Poi scopre e legge tutto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "title": "Qual è il problema? Come si risolve?",
+     "instruction": "Ascolta il problema. Quale soluzione è buona? Cerchia il numero.",
+     "core": "storie-in-sequenza-k942-2",
+     "hard": "storie-in-sequenza-difficile-k942-14",
+     "easy": "storie-in-sequenza-facile-k942-9",
+     "script": {
+      "say": "«A qualcuno è successo un guaio. Prima diciamo qual è, poi vi leggo tre soluzioni: quale aiuta davvero?»",
+      "first": "Fai rotolare la penna sotto un armadio: «La mano non ci arriva. Che cosa posso fare?» Raccogli due idee. Poi leggi il primo problema e le tre soluzioni, mostrando il numero con le dita.",
+      "stuck": "Dopo ogni soluzione chiedi: «E adesso il guaio c’è ancora?» Se il bambino ne inventa una migliore, va benissimo: ditela a tutti."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il granchio a raccogliere tutte le conchiglie",
+     "instruction": "Porta il granchio al castello di sabbia e raccogli ogni conchiglia, senza ripassare sulla stessa strada. Segna un cerchio per ogni conchiglia.",
+     "core": "percorsi-e-labirinti-g1424-7",
+     "spare": true,
+     "together": "Lettore invisibile: un bambino si mette alle tue spalle e legge una riga del libro che hai in mano. Gli altri, a occhi chiusi, ascoltano e poi dicono che cosa hanno visto nella testa.",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-22",
+   "slug": "supplenza-italiano-classe-prima-settimana-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 22",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 22",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-uccelli-b-n-2-k039-6",
+     "spare": true,
+     "together": "L’acqua in tutte le sue parole: scrivi ACQUA al centro della lavagna e chiedi chi sono i suoi parenti: acquario, acquazzone, acquarello. Leggeteli e cercate il pezzetto che torna sempre.",
+     "script": {
+      "say": "«In ogni fila una figura non è come le altre. Guardatele tutte, una dopo l’altra, e cerchiate quella diversa.»",
+      "first": "Disegna alla lavagna cinque cerchietti: uno ha un puntino dentro. Chi lo trova alza la mano senza dire niente. Poi un bambino spiega che cosa ha di diverso.",
+      "stuck": "Il dito va da una figura alla successiva: «Uguale… uguale… uguale… questa no». La prima fila si può fare a voce alta in due."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:dictation",
+     "type": "G1-053",
+     "title": "Dettato di parole con C e G: suono duro e dolce",
+     "instruction": "Ascolta e scrivi otto parole più lunghe, poi controlla.",
+     "core": "dettato-muto-g1053-3-cg",
+     "hard": "dettato-muto-difficile-g1053-12-cg",
+     "easy": "dettato-muto-facile-g1053-10-cg",
+     "script": {
+      "say": "«Ascoltate tutta la parola, ditela a bassa voce, scrivetela e rileggetela. Alla fine ognuno sarà il correttore di sé stesso.»",
+      "first": "Il testo da dettare è nella pagina «Per l’insegnante». Prima di cominciare fai la prova con una parola sola alla lavagna: la scrivono due alunni, uno da una parte e uno dall’altra, e la classe confronta.",
+      "stuck": "Di’ la parola a sillabe, una alla volta, e aspetta. Se manca ancora una lettera, chiedi che cosa sente lì in mezzo, senza dirgli quale lettera è."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-051",
+     "title": "Parole con GLI: foglia, coniglio, aglio",
+     "instruction": "GLIA, GLIO o GLIE? Scegli, leggi e copia.",
+     "core": "lettera-della-settimana-g1051-3-gli",
+     "pause": "In piedi: fatevi alti come la L, larghi come la M, tondi come la O. Poi seduti, comodi.",
+     "hard": "lettera-della-settimana-difficile-g1051-12-gli",
+     "easy": "lettera-della-settimana-facile-g1051-10-gli",
+     "script": {
+      "say": "«Oggi torna un suono che avete già imparato, e che si fa scrivere a modo suo. Dite il nome della figura, ascoltatelo e guardate bene quali lettere ci vogliono.»",
+      "first": "Di’ il nome di una cosa che si vede in classe e mangiati un pezzo: «…vagna». Che cosa manca? La classe lo rimette a posto. Fatelo con altre due cose.",
+      "stuck": "Cercate sul foglio una parola già scritta con lo stesso suono e leggetela insieme. Quel pezzetto l’alunno lo guarda, lo dice e lo riporta al suo posto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Completa il disegno di un dinosauro",
+     "instruction": "Guarda la figura completa, disegna le linee che mancano sulla seconda figura, poi fai un disegno tutto tuo qui sotto.",
+     "core": "disegno-guidato-k403-8",
+     "spare": true,
+     "together": "Cinque quadri: disegna alla lavagna cinque cornici vuote. La classe decide che cosa c’è in ognuna e tu lo scrivi sotto in una parola. È la mostra della vostra classe.",
+     "script": {
+      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
+      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
+      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-23",
+   "slug": "supplenza-italiano-classe-prima-settimana-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 23",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 23",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Tigre nella giungla",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-19",
+     "spare": true,
+     "together": "Detective della frase: di’ una frase e poi ripetila cambiando una sola parola. Chi se ne accorge dice qual era prima. Quattro frasi le prepari tu, due le prepara una coppia.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Che cosa vorrà dire? Parole mai sentite",
+     "instruction": "Che cosa vuol dire la parola? Cerchia il numero giusto.",
+     "core": "vocabolario-illustrato-k926-2",
+     "hard": "vocabolario-illustrato-difficile-k926-14",
+     "easy": "vocabolario-illustrato-facile-k926-9",
+     "script": {
+      "say": "«In ogni frase c’è una parola che forse non avete mai sentito. Vi leggo tre spiegazioni: quale va bene?»",
+      "first": "Di’ «Entro quatto quatto, per non svegliare nessuno». Come cammina uno quatto quatto? Fatelo. Le altre parole della frase aiutano.",
+      "stuck": "Rileggi la frase e al posto della parola strana metti una spiegazione alla volta. Il bambino sente quale ci sta. Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:similar-sounds",
+     "type": "G1-699",
+     "title": "Suoni simili: V o F, P o B, T o D, M o N",
+     "instruction": "Quale lettera manca all’inizio della parola?",
+     "core": "suoni-iniziali-g1699-3",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte.",
+     "hard": "suoni-iniziali-difficile-g1699-12",
+     "easy": "suoni-iniziali-facile-g1699-7",
+     "script": {
+      "say": "«Certe lettere si somigliano quando si sentono. Le orecchie da sole possono sbagliare, quindi fatevi aiutare dalla gola: trema o non trema?»",
+      "first": "Tutti con una mano sulla gola: «vvv», «fff». Che cosa cambia? E con la bocca chiusa: «mmm». Poi provate i primi suoni del foglio nello stesso modo, prima di prendere la matita.",
+      "stuck": "Dite il nome della figura in tutti e due i modi, quello giusto e quello sbagliato. Quale parola esiste? Quella lettera si cerchia."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aiuta l'anatra a nuotare fino al pallone da spiaggia",
+     "instruction": "Aiuta l'anatra a nuotare nel fiume fino al pallone da spiaggia. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407-7",
+     "spare": true,
+     "together": "Parola lunga, parola corta: uno dice una parola e chi è accanto ne cerca una più lunga. Quando non si trova più niente si riparte da una parola cortissima. Battete le sillabe solo nei casi difficili.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-24",
+   "slug": "supplenza-italiano-classe-prima-settimana-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 24",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 24",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-animali-della-fattoria-bn-g1157-5",
+     "spare": true,
+     "together": "Una o due? Di’ parole come «gatto», «luna», «tetto», «rana». Doppia: due colpi di tacco. Lettera sola: un colpo. Alla fine ditele tutte in fila, senza colpi, sentendo la differenza.",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:copy-words-and-sentences",
+     "type": "G1-054",
+     "title": "Copiare in corsivo: brevi frasi senza errori",
+     "instruction": "Leggi, copri, scrivi e controlla: due frasi.",
+     "core": "corsivo-g1054-3-corsivo",
+     "hard": "corsivo-difficile-g1054-12-corsivo",
+     "easy": "corsivo-facile-g1054-10-corsivo",
+     "script": {
+      "say": "«Il corsivo ama la calma. Prima si legge, poi si scrive e alla fine si confronta con il modello, parola per parola. Meglio una riga fatta bene che tre di corsa.»",
+      "first": "Prima la mano: pugni stretti e dita aperte, cinque volte. Poi un’onda lunga nell’aria, senza staccare. Scrivi alla lavagna due parole in corsivo e fai vedere dove la matita si alza e dove no.",
+      "stuck": "Si copia una parola per volta. Chi non ricorda come si unisce una lettera la cerca sull’alfabetiere della classe e la ripassa con il dito. Chi si stanca finisce la riga e posa la matita."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-051",
+     "title": "Parole con CU, QU e CQU: cuore, quaderno, acqua",
+     "instruction": "Che cosa manca? Scegli, leggi e copia.",
+     "core": "lettera-della-settimana-g1051-3-cucqu",
+     "pause": "Camminate intorno alla vostra sedia, una volta di qua e una volta di là, senza toccarla.",
+     "hard": "lettera-della-settimana-difficile-g1051-12-cucqu",
+     "easy": "lettera-della-settimana-facile-g1051-10-cucqu",
+     "script": {
+      "say": "«Oggi torna un suono che avete già imparato, e che si fa scrivere a modo suo. Dite il nome della figura, ascoltatelo e guardate bene quali lettere ci vogliono.»",
+      "first": "Di’ il nome di una cosa che si vede in classe e mangiati un pezzo: «…vagna». Che cosa manca? La classe lo rimette a posto. Fatelo con altre due cose.",
+      "stuck": "Cercate sul foglio una parola già scritta con lo stesso suono e leggetela insieme. Quel pezzetto l’alunno lo guarda, lo dice e lo riporta al suo posto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un koala partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-9",
+     "spare": true,
+     "together": "La lettera che pesa: di’ «pala» e «palla», «sete» e «sette». La classe alza una mano per la prima parola e due per la seconda. Poi mescola l’ordine e vedi chi se ne accorge.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-25",
+   "slug": "supplenza-italiano-classe-prima-settimana-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 25",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 25",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-15",
+     "spare": true,
+     "together": "Scioglilingua a tre velocità: «Trentatré trentini entrarono a Trento». Prima lentissimo, una parola alla volta, poi normale, poi chi vuole prova di corsa. Inciampare fa parte del gioco.",
+     "script": {
+      "say": "«Due disegni quasi uguali: in quello di sotto manca qualcosa. Cerchiate il posto vuoto e fate una crocetta per ogni cosa trovata. Le caselle vi dicono quante sono.»",
+      "first": "Metti in fila cinque cose sulla cattedra. La classe le guarda e chiude gli occhi, tu ne togli una. Che cosa manca? Chi lo sa racconta dov’era.",
+      "stuck": "Si guarda un pezzetto alla volta: prima in alto a sinistra, poi in alto a destra, poi sotto. Con la mano si copre il resto del disegno."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:first-double-consonants",
+     "type": "G1-806",
+     "title": "Le doppie: gatto, palla, pizza",
+     "instruction": "Quale doppia manca? Completa e dividi in sillabe.",
+     "core": "regole-di-ortografia-g1806-2",
+     "pause": "Scrivete nell’aria la prima lettera del vostro nome, grande come una porta. Poi piccola come una formica.",
+     "hard": "regole-di-ortografia-difficile-g1806-11",
+     "easy": "regole-di-ortografia-facile-g1806-8",
+     "script": {
+      "say": "«Su una consonante doppia la voce si appoggia un momento, come chi prende la rincorsa. Dite la parola e ascoltate se succede. Poi prendete la matita.»",
+      "first": "In piedi: di’ dei nomi, alcuni con la doppia e alcuni senza, come «nonna», «nave», «rosso», «viso». Dove la sentono, tutti fanno un saltello sul posto.",
+      "stuck": "Dite la parola tirando in fuori i due pugni, come un elastico, proprio dove la voce si ferma. Se l’elastico non si tira, lì c’è una lettera sola."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "instruction": "Ascolta l’inizio. Come va avanti? Cerchia il numero.",
+     "core": "storie-in-sequenza-k940-2",
+     "hard": "storie-in-sequenza-difficile-k940-14",
+     "easy": "storie-in-sequenza-facile-k940-9",
+     "script": {
+      "say": "«Facciamo i detective. Vi leggo come comincia e poi tre modi di andare avanti. Uno solo segue gli indizi.»",
+      "first": "Vai verso la porta con la mano tesa: che cosa farò? «Come lo sapete?» Poi leggi il primo inizio e le tre continuazioni, tenendo su un dito, due dita, tre dita.",
+      "stuck": "Rileggi l’inizio e chiedi che cosa si sa già. Poi rileggi una continuazione alla volta: «Può succedere?» Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la farfalla fino alla rosa senza pericoli",
+     "instruction": "Aiuta la farfalla ad arrivare alla rosa. Non prendere strade dove c'è un ragno o una vespa.",
+     "core": "percorsi-e-labirinti-g1425-7",
+     "spare": true,
+     "together": "La pioggia di parole: dai un tema, «primavera». Per un minuto i bambini dicono tutto quello che viene in mente, tu scrivi senza fermarti. Poi si cerchiano le tre parole più belle.",
+     "script": {
+      "say": "«Su certe strade c’è un pericolo: di lì non si passa. Guardate bene prima di partire, e scegliete una strada tranquilla.»",
+      "first": "Leggi ad alta voce che cosa bisogna evitare. La classe cerca con gli occhi dove si trova e lo indica. Poi ognuno comincia dalla partenza con il dito.",
+      "stuck": "Le strade con un pericolo si chiudono con una piccola croce. Su quelle che restano si prova una alla volta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-26",
+   "slug": "supplenza-italiano-classe-prima-settimana-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 26",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 26",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "title": "Sudoku con le figure",
+     "instruction": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+     "core": "logica-visiva-g1471-3",
+     "spare": true,
+     "together": "Frasi in piedi: scrivi cinque parole di una frase su cinque fogli e dalle a cinque bambini. Gli altri li mettono in ordine con la voce: «Tu vai prima!» Ultimo entra un bambino che fa il punto.",
+     "script": {
+      "say": "«Ogni animale ha un numero, scritto in alto. In ogni riga, in ogni colonna e in ogni riquadro ci deve essere una volta sola. Cominciate dove manca poco.»",
+      "first": "Disegna alla lavagna una riga di quattro caselle con dentro 1, 3 e 4 e una vuota. Chi manca? E se il numero che manca fosse già in quella colonna? Allora si guarda da un’altra parte.",
+      "stuck": "L’alunno dice i numeri da 1 a 4 e tocca quelli che nella riga ci sono già. Quello che non ha toccato è il candidato."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:blends-start",
+     "type": "G1-715",
+     "title": "Gruppi di consonanti: TR, BR, ST, STR",
+     "instruction": "Quali consonanti mancano? Completa le parole.",
+     "core": "consapevolezza-fonologica-g1715-2",
+     "hard": "consapevolezza-fonologica-difficile-g1715-11",
+     "easy": "consapevolezza-fonologica-facile-g1715-8",
+     "script": {
+      "say": "«Ci sono parole che partono con due o tre consonanti di corsa. Si sentono tutte, anche se sono veloci. Non lasciatene indietro nessuna.»",
+      "first": "Di’ «fff…» e aggiungi «…rrr», poi «…ittata». Chi indovina la parola? Rifallo con «sss… ppp… ecchio». Poi guardate insieme la prima figura e ditene il nome al rallentatore.",
+      "stuck": "Un dito per ogni consonante dell’inizio. Quante ne senti? Se sul foglio ce n’è una di meno o una diversa, le dita se ne accorgono."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "title": "Leggere con GN, GLI e SC: brevi storie",
+     "instruction": "Leggi la storia e rispondi a tre domande.",
+     "core": "sillabe-da-leggere-g1052-3-gnglisc",
+     "pause": "Sbadigliate come un leone, allungatevi come un gatto, scuotetevi come un cane bagnato.",
+     "hard": "sillabe-da-leggere-difficile-g1052-12-gnglisc",
+     "easy": "sillabe-da-leggere-facile-g1052-10-gnglisc",
+     "script": {
+      "say": "«Le risposte di oggi stanno nel testo, non nella testa. Leggete una volta tutto, piano. Poi leggete la domanda e tornate a cercare la riga.»",
+      "first": "Leggete insieme il titolo: di chi parlerà la storia? Poi un alunno legge la prima frase, un altro la seconda, e gli altri seguono con il dito. Chi non vuole leggere a voce alta segue e basta.",
+      "stuck": "L’alunno legge una frase, tu leggi quella dopo. Arrivati in fondo, rileggi la domanda e chiedi: «In quale frase lo dice?»"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Alla fattoria",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-11",
+     "spare": true,
+     "together": "Punto, virgola, statua: leggi una pagina ad alta voce. A ogni punto i bambini battono una mano sul banco. Se leggi senza fermarti, che cosa succede? Provate.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-27",
+   "slug": "supplenza-italiano-classe-prima-settimana-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 27",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 27",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-utensili-da-cucina-k069-6",
+     "spare": true,
+     "together": "Uno, tanti: lancia una parola, «fiore», e chi la riprende la rilancia al plurale: «fiori». Poi tocca a lui. Provate anche «città»: che cosa succede?",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:capital-letter",
+     "type": "G1-718",
+     "title": "Maiuscola e punto: leggo la frase",
+     "instruction": "Due frasi attaccate: dove va il punto?",
+     "core": "maiuscole-e-punteggiatura-g1718-2",
+     "hard": "maiuscole-e-punteggiatura-difficile-g1718-11",
+     "easy": "maiuscole-e-punteggiatura-facile-g1718-8",
+     "script": {
+      "say": "«Ogni frase ha una porta per entrare e una per uscire: la lettera grande e il punto. Cercatele. Se ne manca una, tocca a voi.»",
+      "first": "Scrivi alla lavagna «il mare è blu» e guarda la classe come se fosse tutto a posto. Chi protesta viene a sistemare. Poi leggi due frasi attaccate e chiedi dove riprendere fiato.",
+      "stuck": "Leggi tu ad alta voce, e l’alunno alza la mano quando la voce si ferma. Lì c’è il punto, e subito dopo si ricomincia in grande."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "title": "Leggi le parole divise in sillabe e trova il disegno",
+     "instruction": "Leggi ogni parola sillaba per sillaba. Cerca il suo disegno in alto e scrivi il suo numero nel riquadro.",
+     "core": "sillabe-da-leggere-g1334-4",
+     "pause": "Salite una scala che non c’è: dieci gradini con le ginocchia alte. In cima salutate e scendete in punta di piedi.",
+     "hard": "sillabe-da-leggere-difficile-g1334-13",
+     "easy": "sillabe-da-leggere-facile-g1334-8",
+     "script": {
+      "say": "«Le parole sono già fatte a pezzi: leggete un pezzo, poi l’altro, e alla fine ditele tutte d’un fiato. In alto c’è il disegno con il suo numero: quale va bene?»",
+      "first": "Scrivi alla lavagna «ca-mi-no». Un alunno legge lento come una tartaruga, un altro la dice alla velocità di sempre. Poi provate con un nome della classe.",
+      "stuck": "Con due dita si fa una finestrella che lascia vedere una sillaba sola. Arrivato in fondo, l’alunno ripete la parola senza guardare e cerca il disegno."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Coppie di immagini: trova la differenza",
+     "instruction": "Ogni riga mostra lo stesso particolare due volte: cerchia l'unica cosa diversa nell'immagine a destra e metti una crocetta nella casella.",
+     "core": "gioco-delle-differenze-k400-6",
+     "spare": true,
+     "together": "Il gioco dell’articolo bugiardo: di’ «il mela», «lo zaino», «la sole». Chi sente l’errore tira un filo immaginario e dice la coppia giusta. Alcune sono giuste: attenzione.",
+     "script": {
+      "say": "«In ogni riga ci sono due figure quasi gemelle. C’è una cosa sola che non torna: dov’è?»",
+      "first": "Due bambini si mettono nella stessa posa, uno però tiene un braccio piegato. Che cosa cambia? Poi la prima coppia del foglio.",
+      "stuck": "Coprite metà delle due figure. Se da quella parte sono uguali, la differenza sta nell’altra metà."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-28",
+   "slug": "supplenza-italiano-classe-prima-settimana-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 28",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 28",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-creature-della-foresta-k044-5",
+     "spare": true,
+     "together": "Nomi, chi ne ha? Scegli una categoria: nomi di persone, di animali, di cose, di città. A turno ognuno ne dice uno. Dopo otto nomi cambia la categoria. Nessuno resta senza: si può chiedere aiuto.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-249",
+     "title": "Riordina la frase",
+     "instruction": "Le parole sono in disordine. Riordinale e scrivi la frase sulla riga, con la maiuscola all'inizio e il segno giusto alla fine.",
+     "core": "frasi-in-disordine-aula-b-n-g1249-4",
+     "hard": "frasi-in-disordine-difficile-aula-b-n-g1249-2",
+     "easy": "frasi-in-disordine-facile-vita-marina-bn-g1249-2",
+     "script": {
+      "say": "«Le parole si sono mescolate. Cercate chi fa qualcosa, poi che cosa fa. La lettera grande vi aiuta a partire, il segno vi dice dove si finisce.»",
+      "first": "Dai a cinque alunni un foglietto con una parola ciascuno: «Il», «nonno», «legge», «un», «libro.» Si mettono in fila davanti e la classe li sposta finché la frase si capisce.",
+      "stuck": "L’alunno numera le parole con la matita prima di scriverle, poi legge nell’ordine dei numeri. Se suona male, si cambia soltanto un numero."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "title": "Brevi storie con le doppie, classe prima",
+     "instruction": "Leggi la storia e rispondi a tre domande.",
+     "core": "sillabe-da-leggere-g1052-3-doppie",
+     "pause": "Le mani spingono una contro l’altra, forte, e poi lasciano andare. Fatelo quattro volte respirando piano.",
+     "hard": "sillabe-da-leggere-difficile-g1052-12-doppie",
+     "easy": "sillabe-da-leggere-facile-g1052-10-doppie",
+     "script": {
+      "say": "«Le risposte di oggi stanno nel testo, non nella testa. Leggete una volta tutto, piano. Poi leggete la domanda e tornate a cercare la riga.»",
+      "first": "Leggete insieme il titolo: di chi parlerà la storia? Poi un alunno legge la prima frase, un altro la seconda, e gli altri seguono con il dito. Chi non vuole leggere a voce alta segue e basta.",
+      "stuck": "L’alunno legge una frase, tu leggi quella dopo. Arrivati in fondo, rileggi la domanda e chiedi: «In quale frase lo dice?»"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Al parco",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-12",
+     "spare": true,
+     "together": "L’oggetto racconta: prendi una gomma consumata. «Una volta ero grande…» Continua tu per due frasi, poi la gomma passa di mano e ognuno aggiunge qualcosa della sua vita.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-29",
+   "slug": "supplenza-italiano-classe-prima-settimana-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 29",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 29",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "title": "Sudoku con le figure",
+     "instruction": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+     "core": "logica-visiva-g1471-4",
+     "spare": true,
+     "together": "Il verbo che gira: «Io ho un’idea.» Il bambino accanto continua: «Tu hai un’idea.» E poi «lui ha», «lei ha», «noi abbiamo». Arrivati a «loro hanno», si ricomincia con un’altra cosa.",
+     "script": {
+      "say": "«Ogni animale ha un numero, scritto in alto. In ogni riga, in ogni colonna e in ogni riquadro ci deve essere una volta sola. Cominciate dove manca poco.»",
+      "first": "Disegna alla lavagna una riga di quattro caselle con dentro 1, 3 e 4 e una vuota. Chi manca? E se il numero che manca fosse già in quella colonna? Allora si guarda da un’altra parte.",
+      "stuck": "L’alunno dice i numeri da 1 a 4 e tocca quelli che nella riga ci sono già. Quello che non ha toccato è il candidato."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "title": "Leggi e colora: due frasi",
+     "instruction": "Ogni riquadro ha due frasi. Leggile tutte e due e colora solo le figure che dice ogni frase, con il colore giusto.",
+     "core": "leggi-e-colora-cucina-bn-g1409",
+     "hard": "leggi-e-colora-difficile-casa-bn-g1409-2",
+     "easy": "leggi-e-colora-facile-casa-e-natura-bn-g1409",
+     "script": {
+      "say": "«Prima si legge tutta la frase, poi si prendono i pastelli. Dice quale figura, quante e di che colore: se vi manca una di queste tre cose, tornate a leggere.»",
+      "first": "Scrivi alla lavagna una consegna e fatela tutti in silenzio: «Alza due dita». Poi un’altra: «Tocca il banco con un gomito». Chi non è sicuro guarda la frase, non il vicino.",
+      "stuck": "L’alunno sottolinea il numero con una riga e il colore con il pastello giusto. Poi cerca la figura e conta prima di colorare."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:articles",
+     "type": "K-307",
+     "title": "Gli articoli: il, lo, la o l'?",
+     "instruction": "Cerchia l'articolo giusto: il, lo, la o l'.",
+     "core": "articoli-determinativi-casa-bn-2-k307-4",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete soltanto gli occhi, due giri.",
+     "easy": "articoli-determinativi-facile-animali-bn-4-k307-2",
+     "script": {
+      "say": "«Ogni nome ha la sua parolina davanti. Dite il nome della figura con tutte e scegliete. Poi controllate come comincia la parola: a volte servono le prime due lettere.»",
+      "first": "Indica alcune cose dell’aula. La classe risponde con la parolina e il nome insieme: «la porta», «lo zaino», «l’armadio». Poi prova a dirne una sbagliata e aspetta le risate.",
+      "stuck": "Di’ tu il nome con due paroline diverse e lascia scegliere. Chi sta imparando l’italiano ripete ad alta voce la coppia giusta, tutta intera."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un ippopotamo partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-12",
+     "spare": true,
+     "together": "Muto come un’H: di’ parole con l’H e parole senza, per esempio «hanno», «anno», «hotel», «ape». I bambini scrivono nell’aria l’H quando c’è. Poi chiedi: si sentiva?",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-30",
+   "slug": "supplenza-italiano-classe-prima-settimana-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 30",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 30",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Tacchino in fattoria",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-11",
+     "spare": true,
+     "together": "Lo scaffale degli inizi: prendi quattro libri e leggi la prima frase di ognuno. La classe vota con la mano quale storia vorrebbe continuare. Leggi mezza pagina del libro scelto.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:accents",
+     "type": "G1-059",
+     "title": "E o è? Quando serve l’accento",
+     "instruction": "Scrivi e oppure è nella frase.",
+     "core": "regole-di-ortografia-g1059-2",
+     "hard": "regole-di-ortografia-difficile-g1059-11",
+     "easy": "regole-di-ortografia-facile-g1059-8",
+     "script": {
+      "say": "«Un segno piccolo cambia tutto: è l’accento. Leggete fino in fondo e chiedetevi: questa parola unisce due cose o dice com’è una cosa?»",
+      "first": "Mani che si stringono per la «e» che unisce, mano che sale per la «è» con l’accento. Di’ sei frasi e guarda le mani. Poi cominciate il foglio insieme.",
+      "stuck": "Prova a mettere «era» al posto della parola: «La minestra era salata». Se la frase funziona ancora, ci vuole l’accento. Se non funziona, la parola unisce."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-052",
+     "title": "Leggere con QU, CU e CQU: brevi storie",
+     "instruction": "Leggi la storia e rispondi a tre domande.",
+     "core": "sillabe-da-leggere-g1052-3-qucucqu",
+     "pause": "Alzatevi e sedetevi tre volte, ogni volta più lentamente. La terza deve durare dieci secondi.",
+     "hard": "sillabe-da-leggere-difficile-g1052-12-qucucqu",
+     "easy": "sillabe-da-leggere-facile-g1052-10-qucucqu",
+     "script": {
+      "say": "«Le risposte di oggi stanno nel testo, non nella testa. Leggete una volta tutto, piano. Poi leggete la domanda e tornate a cercare la riga.»",
+      "first": "Leggete insieme il titolo: di chi parlerà la storia? Poi un alunno legge la prima frase, un altro la seconda, e gli altri seguono con il dito. Chi non vuole leggere a voce alta segue e basta.",
+      "stuck": "L’alunno legge una frase, tu leggi quella dopo. Arrivati in fondo, rileggi la domanda e chiedi: «In quale frase lo dice?»"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il lemure a raccogliere tutte le banane",
+     "instruction": "Porta il lemure alla palma e raccogli ogni banana, senza ripassare sulla stessa strada. Segna un cerchio per ogni banana.",
+     "core": "percorsi-e-labirinti-g1424-8",
+     "spare": true,
+     "together": "Il personaggio misterioso: pensa al protagonista di una storia che la classe conosce. I bambini fanno domande e tu rispondi soltanto sì o no. Poi il personaggio lo pensa un bambino.",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-31",
+   "slug": "supplenza-italiano-classe-prima-settimana-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 31",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 31",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-dinosauri-g1157-6",
+     "spare": true,
+     "together": "Lo sapevi che…? Apri un libro che spiega e leggi due frasi vere su un animale. La classe inventa una terza frase, falsa. Dite le tre frasi a un gruppo: quale non è vera?",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739",
+     "title": "Leggo e capisco: dieci righe con domande",
+     "instruction": "Leggi la storia e rispondi alle domande.",
+     "core": "comprensione-del-testo-g1739-3",
+     "hard": "comprensione-del-testo-difficile-g1739-12",
+     "easy": "comprensione-del-testo-facile-g1739-7",
+     "script": {
+      "say": "«Le righe sono numerate: servono per ritrovare le cose. Leggete fino in fondo senza fermarvi, poi passate alle domande. La risposta ha sempre una riga.»",
+      "first": "Leggete il testo a turno, una riga per uno, chi vuole. Poi fai una domanda facile e chiedi solo il numero della riga in cui sta scritto.",
+      "stuck": "Dividi il testo in due con una linea di matita. L’alunno legge la prima parte e risponde alle domande che può, poi passa alla seconda."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:to-be-and-to-have",
+     "type": "G1-062",
+     "title": "Il verbo avere: schede per la classe prima",
+     "instruction": "Scrivi ho, hai, ha, abbiamo, avete, hanno.",
+     "core": "presente-dei-verbi-g1062-3-avere",
+     "pause": "Fate finta di cogliere le mele: una in alto a destra, una in alto a sinistra, e poi giù nel cestino.",
+     "hard": "presente-dei-verbi-difficile-g1062-11-avere",
+     "easy": "presente-dei-verbi-facile-g1062-7-avere",
+     "script": {
+      "say": "«Il verbo avere cambia con la persona, e quattro volte comincia con una H che non si sente. Leggete prima la tabella, poi copritela e provate.»",
+      "first": "Gioco degli oggetti: un alunno alza un astuccio e dice «Io ho un astuccio», lo passa e dice «Tu hai un astuccio». Poi due insieme: «Noi abbiamo…». Le forme con la H le scrivi tu alla lavagna.",
+      "stuck": "Trasforma la persona in un gesto: io, la mano sul petto; tu, la mano verso il compagno; loro, la mano lontana. Dopo il gesto, la forma arriva quasi da sola."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Che cosa è cambiato? Segna le parole giuste",
+     "instruction": "Cerchia le 3 differenze nell'immagine in basso, poi metti una crocetta accanto alle parole delle cose che sono cambiate.",
+     "core": "gioco-delle-differenze-g1414-9",
+     "spare": true,
+     "together": "Didascalie al volo: un gruppo si mette in posa davanti alla classe. Gli altri dettano una frase che spiega che cosa si vede. Tu la scrivi sotto di loro, come in un libro.",
+     "script": {
+      "say": "«Trovate le differenze e cerchiatele. Poi leggete le parole sotto: segnate solo quelle delle cose che sono cambiate. Alcune parole stanno lì per confondervi.»",
+      "first": "Metti sulla cattedra un libro, una gomma e una penna. La classe chiude gli occhi e tu ne sposti una. Scrivi alla lavagna i tre nomi: quale si segna?",
+      "stuck": "L’alunno dice ad alta voce il nome della cosa cambiata e ne cerca la prima sillaba tra le parole. Se una parola è difficile, la leggete insieme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-32",
+   "slug": "supplenza-italiano-classe-prima-settimana-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 32",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 32",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-16",
+     "spare": true,
+     "together": "L’alfabeto delle cose: partite dalla A e cercate in classe qualcosa per ogni lettera: astuccio, banco, cestino… Quando una lettera non vuole saperne si salta e si torna dopo.",
+     "script": {
+      "say": "«Due disegni quasi uguali: in quello di sotto manca qualcosa. Cerchiate il posto vuoto e fate una crocetta per ogni cosa trovata. Le caselle vi dicono quante sono.»",
+      "first": "Metti in fila cinque cose sulla cattedra. La classe le guarda e chiude gli occhi, tu ne togli una. Che cosa manca? Chi lo sa racconta dov’era.",
+      "stuck": "Si guarda un pezzetto alla volta: prima in alto a sinistra, poi in alto a destra, poi sotto. Con la mano si copre il resto del disegno."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:text-features",
+     "type": "G1-746",
+     "title": "Titolo, figura e didascalia",
+     "instruction": "Quale didascalia va con ogni figura?",
+     "core": "comprensione-del-testo-g1746-3",
+     "hard": "comprensione-del-testo-difficile-g1746-12",
+     "easy": "comprensione-del-testo-facile-g1746-7",
+     "script": {
+      "say": "«Nei libri che spiegano, anche quello che sta intorno al testo parla: il titolo in alto, la riga sotto la figura. Oggi guardiamo proprio quello.»",
+      "first": "Apri un libro della classe e copri il titolo di una pagina con una mano. La classe guarda la figura, ascolta una frase e propone un titolo. Poi scoprite quello vero.",
+      "stuck": "Per il titolo chiedi: «Va bene per tutto o solo per un pezzetto?» Per la riga sotto la figura: «Parla proprio di quello che si vede qui?»"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:who-does-the-action",
+     "type": "G1-061",
+     "title": "I verbi al presente in classe prima: io, tu, noi",
+     "instruction": "Scrivi la fine del verbo: -o, -i, -a, -iamo, -ano.",
+     "core": "presente-dei-verbi-g1061-3-presente",
+     "pause": "Girate i polsi, poi i gomiti, poi le spalle. Lasciate cadere le braccia, molli come la pasta cotta.",
+     "hard": "presente-dei-verbi-difficile-g1061-11-presente",
+     "easy": "presente-dei-verbi-facile-g1061-7-presente",
+     "script": {
+      "say": "«Chi fa che cosa? In italiano lo dice la coda del verbo. La persona e la coda devono andare d’accordo: controllate sempre tutte e due.»",
+      "first": "Fai qualcosa davanti a tutti, per esempio camminare. «Io cammino.» Un alunno lo fa con te: «Noi camminiamo.» Poi lo fa lui da solo e la classe glielo dice: «Tu cammini.»",
+      "stuck": "Leggi la frase con due code diverse. Quale si dice davvero? L’alunno la ripete tutta intera e poi guarda la fine del verbo."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la macchinina fino al garage senza pericoli",
+     "instruction": "Aiuta la macchinina ad arrivare al garage. Non prendere strade dove c'è una pozzanghera o un mucchio di sassi.",
+     "core": "percorsi-e-labirinti-g1425-8",
+     "spare": true,
+     "together": "In fila per lettera: otto bambini vengono davanti e si mettono in ordine alfabetico con il nome. Se due cominciano con la stessa lettera, stanno vicini come vogliono. La classe controlla.",
+     "script": {
+      "say": "«Su certe strade c’è un pericolo: di lì non si passa. Guardate bene prima di partire, e scegliete una strada tranquilla.»",
+      "first": "Leggi ad alta voce che cosa bisogna evitare. La classe cerca con gli occhi dove si trova e lo indica. Poi ognuno comincia dalla partenza con il dito.",
+      "stuck": "Le strade con un pericolo si chiudono con una piccola croce. Su quelle che restano si prova una alla volta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-33",
+   "slug": "supplenza-italiano-classe-prima-settimana-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 33",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 33",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "title": "Sudoku con le figure",
+     "instruction": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+     "core": "logica-visiva-g1471-5",
+     "spare": true,
+     "together": "Contrari in scena: a coppie, uno mostra con il corpo una parola e l’altro il suo contrario: sveglio e addormentato, coraggioso e pauroso. Gli altri dicono le due parole.",
+     "script": {
+      "say": "«Ogni animale ha un numero, scritto in alto. In ogni riga, in ogni colonna e in ogni riquadro ci deve essere una volta sola. Cominciate dove manca poco.»",
+      "first": "Disegna alla lavagna una riga di quattro caselle con dentro 1, 3 e 4 e una vuota. Chi manca? E se il numero che manca fosse già in quella colonna? Allora si guarda da un’altra parte.",
+      "stuck": "L’alunno dice i numeri da 1 a 4 e tocca quelli che nella riga ci sono già. Quello che non ha toccato è il candidato."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:info-text-key-details",
+     "type": "G1-745",
+     "title": "Testo informativo: la rondine e altri animali",
+     "instruction": "Rispondi alle domande e completa la scheda.",
+     "core": "comprensione-del-testo-g1745-3",
+     "hard": "comprensione-del-testo-difficile-g1745-12",
+     "easy": "comprensione-del-testo-facile-g1745-7",
+     "script": {
+      "say": "«Questo testo non racconta una storia: spiega. Leggetelo come chi vuole scoprire qualcosa, e con la matita segnate piano dove trovate una risposta.»",
+      "first": "Scrivi alla lavagna il nome dell’animale e tre domande: dove vive, che cosa mangia, che cosa fa. Che cosa sappiamo già? Dopo la lettura si controlla chi aveva ragione.",
+      "stuck": "Leggi tu la domanda e una frase sola del testo. «La risposta è qui dentro?» Se non c’è, passate alla frase dopo."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-337",
+     "title": "Sinonimi e contrari: cerchia il contrario",
+     "instruction": "Leggi la parola. Fra le tre parole sotto, una vuol dire il contrario. Cerchia quella, non quella che vuol dire la stessa cosa.",
+     "core": "i-contrari-g1337-3",
+     "pause": "In piedi: fatevi alti come la L, larghi come la M, tondi come la O. Poi seduti, comodi.",
+     "hard": "i-contrari-difficile-g1337-13",
+     "easy": "i-contrari-facile-g1337-8",
+     "script": {
+      "say": "«Attenzione alle trappole: due parole che stanno bene insieme non sono per forza contrarie. Noi cerchiamo quella che dice proprio l’opposto.»",
+      "first": "Con il corpo: «Quando dico su, voi…». Andate avanti con aperto, grande, davanti. Poi a voce: «Il contrario di sporco? E di presto?»",
+      "stuck": "Metti la parola in una frase piccola e poi girala: «La strada non è stretta, è…». Chi non conosce una parola la chiede, e tu la fai vedere con le mani."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Al lago",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-14",
+     "spare": true,
+     "together": "Cartolina per domani: fatti dettare tre frasi per la classe di domani. Che cosa deve ricordare? Rileggetele insieme e controllate maiuscole e punti prima di lasciarle sulla lavagna.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itita1-settimana-34",
+   "slug": "supplenza-italiano-classe-prima-settimana-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe prima: settimana 34",
+   "metaTitle": "Supplenza di italiano, classe prima, settimana 34",
+   "metaDescription": "Supplenza di italiano, classe prima, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Camper al lago",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-14",
+     "spare": true,
+     "together": "La parola più bella: ognuno pensa a una parola che quest’anno gli è piaciuto leggere o scrivere. La dice alla classe e chi vuole viene a scriverla alla lavagna. Alla fine leggetele tutte.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "title": "Ordine alfabetico",
+     "instruction": "Usa la striscia dell'alfabeto. Numera le parole da 1 a 6 in ordine alfabetico, poi scrivile in ordine sulle righe.",
+     "core": "ordine-alfabetico-abbigliamento-bn-g1245-4",
+     "pause": "Il dito ha lavorato: agitate le mani, chiudetele a pugno e apritele come fiori. Cinque volte.",
+     "hard": "ordine-alfabetico-difficile-spiaggia-bn-g1245-2",
+     "easy": "ordine-alfabetico-facile-vita-marina-bn-g1245-2",
+     "script": {
+      "say": "«Le parole vogliono mettersi in fila come nel vocabolario. Comanda la prima lettera. La striscia in alto vi dice chi passa prima.»",
+      "first": "Recitate l’alfabeto seguendolo sul foglio con il dito. Poi vengono davanti tre alunni con iniziali diverse e si mettono in ordine con il loro nome. La classe controlla.",
+      "stuck": "Si cerchia la prima lettera di ogni parola e si cerca quella sulla striscia, cominciando dalla A. La prima che si incontra riceve il numero 1."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786",
+     "title": "Leggo tre volte: brevi testi da rileggere",
+     "instruction": "Leggi le parole a gruppi, sopra gli archi.",
+     "core": "comprensione-del-testo-g1786-3",
+     "hard": "comprensione-del-testo-difficile-g1786-12",
+     "easy": "comprensione-del-testo-facile-g1786-7",
+     "script": {
+      "say": "«Lo stesso testo, tre volte, e ogni volta viene meglio. La prima per capire, la seconda per non inciampare, la terza come se qualcuno vi ascoltasse alla radio.»",
+      "first": "Leggi tu le prime righe in due modi: prima come un robot, poi con la voce viva. Che cosa è cambiato? Poi tutti insieme, sottovoce, la prima frase.",
+      "stuck": "Leggete in coppia, tu e l’alunno, con la tua voce un po’ più bassa. Alla terza volta la tua voce sparisce e resta la sua."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un pinguino passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-15",
+     "spare": true,
+     "together": "Il libro preferito: ognuno dice il titolo, o anche solo il personaggio, di un libro letto in classe quest’anno. Il più nominato torna sulla cattedra: rileggetene una pagina tutti insieme.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    }
+   ]
+  },
+  {
    "id": "itmatk-early",
    "slug": "supplenza-matematica-infanzia-5-anni-autunno",
    "status": "live",

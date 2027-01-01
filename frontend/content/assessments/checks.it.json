@@ -11423,6 +11423,3866 @@
      "observeLine": "Parte {part}: un ricordo da raccontare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
     }
    }
+  },
+  {
+   "unit": "it1-ita-r-v-p-t",
+   "slug": "sillabe-r-v-p-t-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "R e V: rana, vaso",
+     "type": "G1-719",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "P e T: pane, topo",
+     "type": "G1-720",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dettato di sillabe: scrivo quello che sento",
+     "type": "G1-163",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Parole da riconoscere: IN, SÌ, CON, PAPÀ",
+     "type": "G1-717",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b9e04f363222a44a",
+       "86f6b078ff76a73c",
+       "cc535b009ad07531"
+      ],
+      [
+       "98fcef749640e42e",
+       "f0aed2f1e0808630",
+       "670f3ab15ca3a6db"
+      ],
+      [
+       "293b1836e83cca80",
+       "046c90912de0602e"
+      ],
+      [
+       "c30662706ccd9e79",
+       "aaeedb04e3d25b88",
+       "71b8fda2de1363b9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e59521444ebbd459",
+       "80b752f96eb2b84b",
+       "561c2db11456fed8"
+      ],
+      [
+       "e80a57ff9855f216",
+       "910b02fa28b0a92b",
+       "db91a740fd3e5aba"
+      ],
+      [
+       "a0f071695f336d0e",
+       "d2bf2306a9ef9cc4"
+      ],
+      [
+       "2750ab65332bd76f",
+       "8ab7fa7e80e8ddec",
+       "ee4a969d8333eec2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "lettere",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "parola",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere una pagina. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-f-d-b-z",
+   "slug": "sillabe-f-d-b-z-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "F e D: foglia, dado",
+     "type": "G1-724",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "B e Z: barca, zaino",
+     "type": "G1-725",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Suoni che si somigliano: V o F, P o B, T o D, M o N",
+     "type": "G1-699",
+     "tasks": 4
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Dettato di parole in stampato maiuscolo",
+     "type": "G1-723",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6da249327789dce5",
+       "eabf4d5c152e8eeb"
+      ],
+      [
+       "309f051ea1aa8c34",
+       "00d0ca0f27253af3"
+      ],
+      [
+       "7e2224de2c8928f8",
+       "6c1f3cf0df57c1c7",
+       "c754838d215ac605",
+       "20c9eba6467ff8a6"
+      ],
+      [
+       "97b2fd0c66e14763",
+       "2255e334acd52c2b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "fd1c3e66aceb19a1",
+       "1a00b4b70d5066b5"
+      ],
+      [
+       "5355ebd21c5418bb",
+       "92d98e7f011a565c"
+      ],
+      [
+       "8433850c406d5067",
+       "838a17661adb3eb4",
+       "cb82dabe0e8b962b",
+       "44174f0667ec940f"
+      ],
+      [
+       "d8b23939a816a071",
+       "a371cb94f55f4dbb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "consonanti",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "sillabe",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "storia",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere un libretto. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-storie-inverno",
+   "slug": "storie-d-inverno-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ascolto una storia e tengo a mente",
+     "type": "G1-687",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Prima, poi, alla fine: metto in ordine",
+     "type": "G1-400",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "11955be5ff156309",
+       "a488cf5158db6271",
+       "623c4299841acc1a",
+       "347a23c4886abb47"
+      ],
+      [
+       "91ae22687c37385f",
+       "6ee472de430d51d3",
+       "db28f10d75abc0ad"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "363ffca2840abe89",
+       "ad7965ba55856507",
+       "452217ab87a46709",
+       "a14a04ae27616df3"
+      ],
+      [
+       "48f0c174befc51a7",
+       "f5b1fa902a9e7b89",
+       "23c082ff3df8fb9a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-804",
+    "level": 2,
+    "taskA": "racconto-sequenze",
+    "taskB": "racconto-burattini",
+    "points": [
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "personaggi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voce",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare una storia. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-minuscolo",
+   "slug": "stampato-minuscolo-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Maiuscolo e minuscolo: abbina le lettere",
+     "type": "K-222",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Una parola, tre vestiti: MELA, mela, mela",
+     "type": "K-115",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "b, d, p: non le confondo più",
+     "type": "G1-726",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sillabe che si chiudono: al, on, or, vol",
+     "type": "G1-051",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "2449fd98306edee2",
+       "d1258362520d108b",
+       "1354d66dc0b97b06",
+       "459a15dcebf1d8c1"
+      ],
+      [
+       "397f4ab1363c8574",
+       "9649f8370b7b4e15",
+       "17a5edb16a8d0350"
+      ],
+      [
+       "b29bf30bcae53b49",
+       "c9e04abf20bf5b92",
+       "3fa870db10aa2929"
+      ],
+      [
+       "6a6fbb7ea39faf0a",
+       "8b8776e1a8ca967d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "537a12e07c2d6b4e",
+       "1942c0e6268bfc7c",
+       "0fafcbf7e5a5f514",
+       "1d8e7e4419e8ce1c"
+      ],
+      [
+       "f3cf61bfd9688bcd",
+       "82d90de986026309",
+       "2ca1a1dad1aca231"
+      ],
+      [
+       "c771c60363cfcaf6",
+       "5ff285f637936bcc",
+       "41f99ec0766ac5d7"
+      ],
+      [
+       "67c782caefdf459a",
+       "87a336cd5992ec01"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "coppie",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "capita",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere in stampato minuscolo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-c-g",
+   "slug": "suoni-c-e-g-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "CA, CO, CU, CHI, CHE: casa, chiave",
+     "type": "G1-051",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "La lettera accanto cambia il suono: C e G",
+     "type": "G1-056",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Dettato: parole con C e G",
+     "type": "G1-053",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "e11ab74df2633edd",
+       "7785d4b8190f6963",
+       "6f703bbed460911c",
+       "e334ee67fcc13fd6"
+      ],
+      [
+       "9a7b0951a50da0db",
+       "c9e5f88699bf7fa7",
+       "7bd14c003e2c794a"
+      ],
+      [
+       "c5a680ad2baefd1d",
+       "57c54997ee0797d7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "f9d0f706178478b5",
+       "e72bf1f0486080ef",
+       "7b5f56d47f9b0479",
+       "6ca8bedeb076133b"
+      ],
+      [
+       "b823408fadded993",
+       "4f8e6a124263f6c1",
+       "218adbda2fd9305f"
+      ],
+      [
+       "335e22dfc7a395c4",
+       "f3bd6709baf3b702"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "minuscolo",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "duro-dolce",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "senso",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere un libretto in minuscolo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-corsivo",
+   "slug": "corsivo-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Lettere corsive che salgono: i, u, t, r, s",
+     "type": "K-116",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Unisco le lettere corsive: le parole intere",
+     "type": "K-117",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d3b9a33ebbf7980e",
+       "d2acc8c800c22e04",
+       "e4f67da41e2d2c4e",
+       "567f2b5bbc00b50e"
+      ],
+      [
+       "7002998d046a65a3",
+       "4b5132bcc7878b72",
+       "b43999901a5ce5cf"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c6d06d88651799b6",
+       "cfdf2c1e5494a27d",
+       "472ae97732e65f50",
+       "81ebb6b0a4c7a67b"
+      ],
+      [
+       "d51f2fcaac171729",
+       "e9acc287f0634c77",
+       "44234e5e5983e9aa"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-054",
+    "level": 2,
+    "taskA": "copia-gufo",
+    "taskB": "copia-rana",
+    "points": [
+     {
+      "id": "forma",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "legami",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "copia",
+      "kind": "content",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it1-ita-gn-gli-sc",
+   "slug": "gn-gli-sc-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "GN: gnomo, ragno, cigno",
+     "type": "G1-051",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Leggo con GN, GLI e SC",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Dettato: parole con GN, GLI, SC",
+     "type": "G1-053",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "050bdbd38eb623b7",
+       "35ec9f43886f4410",
+       "146b0ff5da89d573",
+       "349b84f6f53d52ee"
+      ],
+      [
+       "88b2d09300359d81",
+       "ce61ecaa5b0b97ba"
+      ],
+      [
+       "8fb827bcbbbef0d5",
+       "f7c3434e228233f5",
+       "495b2aef0a6ce69b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5e4168aa38c46619",
+       "d0d5c5f5f8e9b7b6",
+       "baefb1c630dcd494",
+       "7f1ccec42248a9f4"
+      ],
+      [
+       "219bfcb78ef6fe29",
+       "200f217d2c3b69f0"
+      ],
+      [
+       "e466d149f6c79af3",
+       "9d07a8c59949b374",
+       "66391a1edd60a5d0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "un-suono",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "storia",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere parole con GN, GLI e SC. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-qu-cu",
+   "slug": "qu-cu-cqu-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "QU: quadro, aquila, cinque",
+     "type": "G1-051",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Leggo una storia: Il cuoco e i cinque pesci",
+     "type": "G1-052",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Dettato: parole con QU, CU, CQU",
+     "type": "G1-053",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6887797447b8e6e0",
+       "95bec0b73d4e2a2f",
+       "9554dd7f36a07cd8",
+       "0b77d7c527db06fb"
+      ],
+      [
+       "0fe3b4d54fa4bb2c",
+       "7332591ae8731ef5"
+      ],
+      [
+       "58eeee3610618260",
+       "e2f633be20a5f001"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "708787c86f2ee540",
+       "ada78accd45376ae",
+       "4ba54cf973d7c58d",
+       "89d2e2c049fe7ecf"
+      ],
+      [
+       "71e877936063f73a",
+       "71aa4fc530d45a61"
+      ],
+      [
+       "b41d9184ac869655",
+       "3d3f204742a844a4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "scioltezza",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "domanda",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere una pagina tutta di seguito. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-doppie",
+   "slug": "doppie-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sento la doppia: gatto, palla, pizza",
+     "type": "G1-806",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Pala o palla? Una lettera cambia tutto",
+     "type": "G1-005",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Divido in sillabe: gat-to, pal-la",
+     "type": "G1-305",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Dettato: parole con le doppie",
+     "type": "G1-053",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9676a6a99bc30a6b",
+       "27c7b2014e40663d",
+       "5919d9237fe7685a"
+      ],
+      [
+       "af88aff573cc03bb",
+       "d9a168146ef22482"
+      ],
+      [
+       "b3dee7d7a2e04380",
+       "4af046c1f6f44cc8"
+      ],
+      [
+       "5d0e539c86860d6d",
+       "9c2ff802de504b08"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a6d956bdb55295a8",
+       "16daf0f56277fb44",
+       "0817c7bca9bc1e71"
+      ],
+      [
+       "c7b4530fd9617094",
+       "df0015a189a78e93"
+      ],
+      [
+       "7ff107921b0a2990",
+       "7532038d24e0e907"
+      ],
+      [
+       "960cfeb5e5c915c2",
+       "529a8afb4eaff2ab"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "vede",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "racconta",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere parole con le doppie. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-gruppi",
+   "slug": "gruppi-consonantici-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "TR, BR, ST, STR: sento tutte le consonanti",
+     "type": "G1-715",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Unisci le sillabe e scrivi la parola",
+     "type": "G1-331",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Leggi a pezzi e trova il disegno",
+     "type": "G1-334",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "54fce42ffe17a8cf",
+       "8b0402d6216370f0",
+       "7b5839f43af6ec2b"
+      ],
+      [
+       "412dc8f4087626fe",
+       "8c2216425331c85f"
+      ],
+      [
+       "f49dec2b6914bd41",
+       "74d11984427e36e6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "39f8fccbdfa97428",
+       "56f71a12a575c35d",
+       "c2268c14a9404443"
+      ],
+      [
+       "ddf7aa30a6e59c0c",
+       "3c2ef799f361b234"
+      ],
+      [
+       "0be9650409a39d8e",
+       "520b398c35cbdde2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "gruppo",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "doppia",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "frase",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere parole con i gruppi di consonanti. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-frasi",
+   "slug": "la-frase-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Leggo la frase: maiuscola e punto",
+     "type": "G1-718",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Riordina la frase",
+     "type": "G1-249",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Completa la frase con la parola giusta",
+     "type": "G1-350",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Chi? Che cosa? Dove? Le domande della frase",
+     "type": "G1-353",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ce08d92dea47c5b6",
+       "a56daf249774a030"
+      ],
+      [
+       "38ec20212a14925f",
+       "a9b3fd20b495758f"
+      ],
+      [
+       "f55d6cc918d040b7",
+       "767c3d8e8c5e14b6"
+      ],
+      [
+       "0d1a0d9f47e07211",
+       "6bde4c998effe0b3",
+       "7fbad5e51dbf512f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "20a6b2c584c76c4e",
+       "4b0490915227f706"
+      ],
+      [
+       "c086a778ccc89b95",
+       "540e0a6f11a121b4"
+      ],
+      [
+       "f9108dce767d23e0",
+       "b37f30ff07ab7b44"
+      ],
+      [
+       "2a95a5207d77ad34",
+       "121eeb48857634ba",
+       "8e338e99e3cb0089"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-708",
+    "level": 2,
+    "taskA": "frase-corre",
+    "taskB": "frase-nuota",
+    "points": [
+     {
+      "id": "frase",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "spazi",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it1-ita-nomi",
+   "slug": "nomi-e-articoli-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nomi e verbi: chi è e che cosa fa",
+     "type": "G1-293",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Quale articolo? Il, lo, la",
+     "type": "K-307",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Uno e tanti: gatto, gatti",
+     "type": "K-287",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "La catena: un gatto nero, due gatti neri",
+     "type": "G1-057",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Io salto, tu salti, lei salta",
+     "type": "G1-061",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "8eab46ccf881d63f",
+       "040f3161f93a4bcc"
+      ],
+      [
+       "9b28bbe63c925d1a",
+       "cf77977a101961e3",
+       "b23de4dd73e6456e"
+      ],
+      [
+       "52f5a09acdf3a98a",
+       "b39421963184cfb8",
+       "46d0c4648c9b4591"
+      ],
+      [
+       "df2cc01f86fe5d00",
+       "18e87196bd97599f"
+      ],
+      [
+       "bc73ae8d77ffffd8",
+       "903b26539768ca3f",
+       "18572a6216829134"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "8a158f9f818c2a56",
+       "1232498922afd9ac"
+      ],
+      [
+       "d5460115e11ce734",
+       "a58d046896e27dfe",
+       "2204207a4dbf0cd2"
+      ],
+      [
+       "042162ec17412acd",
+       "c70f550c151303d8",
+       "e581d68bc468b16b"
+      ],
+      [
+       "d1bdb8a68b45e829",
+       "9c2120be169ee529"
+      ],
+      [
+       "356ebf082ac9c1e0",
+       "534c08c3ad8331d7",
+       "b9dad3d5ad9f78d2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-h-accento-apostrofo",
+   "slug": "h-accento-apostrofo-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "È con l’accento, e senza accento",
+     "type": "G1-059",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Io ho, tu hai, lui ha: il verbo avere",
+     "type": "G1-062",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ho o o? Ha o a? Hanno o anno?",
+     "type": "G3-062",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "C’è o ci sono? Guardo la stanza",
+     "type": "G1-186",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "L’apostrofo: leggo l’ape, l’uva, l’orso",
+     "type": "G1-052",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "692d7c37d989aab3",
+       "3ea6499b36578215"
+      ],
+      [
+       "d1995cab52625896",
+       "c0e51612dc278080"
+      ],
+      [
+       "c2b2cab8634fd98d",
+       "c771d9d82db95c7d",
+       "779fa7fd31051252"
+      ],
+      [
+       "2d7f287c438ac0eb",
+       "7efeedb6d5737379"
+      ],
+      [
+       "711cb07f45a360af",
+       "6a3597163c3970f4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "57d53c79ee4f3ebd",
+       "b62f73ae592eff32"
+      ],
+      [
+       "5602d5f8bd1588f2",
+       "db4e105bf613f782"
+      ],
+      [
+       "778706c5bd6c1374",
+       "7492e260542aa0b3",
+       "afeeaba3b369991a"
+      ],
+      [
+       "7d5c1c555ad24635",
+       "b9a1cd69b11b5266"
+      ],
+      [
+       "9c6bb56d3d377f84",
+       "beb9de441a876aa0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "pagina-mai-letta",
+    "taskB": "pagina-da-scoprire",
+    "points": [
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "intonazione",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere guardando i segni piccoli. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-leggere-storie",
+   "slug": "leggere-storie-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Leggo dieci righe e trovo la risposta",
+     "type": "G1-739",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Chi, dove, che cosa succede",
+     "type": "G1-734",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Non capisco una parola: che cosa faccio?",
+     "type": "G1-747",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a2747678e4fbab52",
+       "054351906af2d0ce"
+      ],
+      [
+       "0bd405322152c774",
+       "77ec71b1f998a811"
+      ],
+      [
+       "55f687ffc1db655b",
+       "7aa77ff939fcf478"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ae42520c213490de",
+       "043ef2c3926d9b1c"
+      ],
+      [
+       "37137e43cde22bd9",
+       "a9c22f099107d00d"
+      ],
+      [
+       "84e2e97726b64091",
+       "a9f94ce666efb88f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-786",
+    "level": 2,
+    "taskA": "lettura-nuova",
+    "taskB": "lettura-mai-vista",
+    "points": [
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "gruppi",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "capisce",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere ad alta voce. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-informazioni",
+   "slug": "testi-informativi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Storia o informazione? Due testi sul riccio",
+     "type": "G1-744",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Leggo un testo sulla rondine",
+     "type": "G1-745",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Titolo, figura e didascalia",
+     "type": "G1-746",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "27dfea2c2ac16a98",
+       "78da8826e48259bd"
+      ],
+      [
+       "3f7a49be87602859",
+       "b8d6458f260481fe"
+      ],
+      [
+       "4b7320d4bedc2a24",
+       "a907ec9460a7f004"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "052e9d91f213a66e",
+       "0b3437cf4e551de8"
+      ],
+      [
+       "2916183b8020ac43",
+       "33e57119c22c6316"
+      ],
+      [
+       "f08db02703865907",
+       "d1ad3d6fdb349b59"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-748",
+    "level": 2,
+    "taskA": "tre-fatti-gatto",
+    "taskB": "tre-fatti-cane",
+    "points": [
+     {
+      "id": "fatti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legge",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it1-ita-parole",
+   "slug": "lessico-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I contrari: alto e basso, aperto e chiuso",
+     "type": "G1-337",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "I sinonimi: due parole per la stessa figura",
+     "type": "G1-395",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Metto insieme le parole e spiego perché",
+     "type": "G2-651",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Parole per dire come sto",
+     "type": "G1-582",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Famiglie di parole: fiore, fioraio, fioriera",
+     "type": "G1-397",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1cd68ede269c3fc4",
+       "8516609796d3556a"
+      ],
+      [
+       "994003f8abe3f1fe",
+       "7ac63c4891602358"
+      ],
+      [
+       "60134d2d0eb8a0e6",
+       "6d49c49e29ba365c"
+      ],
+      [
+       "aa37b70f4bc16d95",
+       "a49df2cf6a866d62"
+      ],
+      [
+       "aa904f4813be5e04",
+       "d7ecb261ee03bd3f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "84f3b4faacf3e9ee",
+       "277de93985990b68"
+      ],
+      [
+       "1f3971ba7f5246a3",
+       "181814ac8dd41eca"
+      ],
+      [
+       "6449d4182770804f",
+       "48a3f507a7d3a088"
+      ],
+      [
+       "08b87ff8a7b04437",
+       "a6c1928595e44437"
+      ],
+      [
+       "c9fe34dd2651deea",
+       "3ebde7a287f47673"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-alfabeto",
+   "slug": "alfabeto-italiano-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "J, K, W, X, Y: le lettere venute da lontano",
+     "type": "G1-727",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Il treno dell’alfabeto",
+     "type": "K-530",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Metti in ordine alfabetico",
+     "type": "G1-245",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "c6579176001c701e",
+       "d0ff5621363bdfe3"
+      ],
+      [
+       "ff6962bae36b9567",
+       "b3a4a1f753dfb013"
+      ],
+      [
+       "e76e33c2295c3f7c",
+       "cd52b2a5e94818c2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "ff8230c25bf24867",
+       "1e001115e0714c2d"
+      ],
+      [
+       "b24c37311b67a9b6",
+       "afa9ccc9ab8a3761"
+      ],
+      [
+       "f42df719039aebf0",
+       "fa00d513b0fbe74a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-scrivo",
+   "slug": "scrivere-testi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Una lista e un messaggio",
+     "type": "G1-741",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "E, ma, perché: unisco due frasi",
+     "type": "G1-594",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Rileggo e correggo il mio testo",
+     "type": "G1-742",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d05bd97c20879e61",
+       "581572978d0dbd0f"
+      ],
+      [
+       "c3cd3973b3464ad8",
+       "d930f2a92aa63586"
+      ],
+      [
+       "e20a7e526c4ea305",
+       "15406243571b7c69",
+       "25a5f9ccf8c1e9e0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "96fc518c64173153",
+       "ee28e6a8d66b315c"
+      ],
+      [
+       "7b906fd9c855f62e",
+       "7306419e92ced545"
+      ],
+      [
+       "6ca56196294a3136",
+       "bf1e8b6d2f66c276",
+       "6fa6b859422ad0a6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-750",
+    "level": 2,
+    "taskA": "storia-topo",
+    "taskB": "storia-foca",
+    "points": [
+     {
+      "id": "storia",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legge",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it1-ita-fine-anno",
+   "slug": "biblioteca-e-fine-anno-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Prendo un libro in prestito",
+     "type": "G1-803",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Il programma della festa di fine anno",
+     "type": "G1-007",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5461d34db29009f4",
+       "123b5a9bdb296dbb"
+      ],
+      [
+       "45d58fa3803ae608",
+       "7f3bf37c9da5343b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3d6832dd268b9c14",
+       "9c20dc66f728f731"
+      ],
+      [
+       "a855e0ceefd91fb7",
+       "4744b2bf78b9826e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-732",
+    "level": 2,
+    "taskA": "idea-festa",
+    "taskB": "idea-angolo",
+    "points": [
+     {
+      "id": "ascolta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "idea",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: parlare in gruppo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
   }
  ]
 }

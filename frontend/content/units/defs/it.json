@@ -6922,6 +6922,2077 @@
      ]
     }
    ]
+  },
+  {
+   "id": "it1-ita-r-v-p-t",
+   "slug": "sillabe-r-v-p-t-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Le lettere R, V, P, T",
+   "metaTitle": "Sillabe con R, V, P e T: schede classe prima",
+   "metaDescription": "Leggere e scrivere in classe prima: {L} lezioni in {W} settimane con R, V, P, T, le sillabe da unire, il primo dettato di sillabe e i libretti delle tappe 4 e 5.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#r-e-v-rana-vaso",
+     "types": [
+      "G1-719"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#p-e-t-pane-topo",
+     "types": [
+      "G1-720"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:sound-dictation",
+     "types": [
+      "G1-163"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "core": {
+      "G1-163": 1
+     }
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#parole-da-riconoscere-in-si-con",
+     "types": [
+      "G1-717"
+     ],
+     "tool": "heart-words",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappe-4-e",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "titles": {
+      "K-628": "Libretti della tappa 4 e della tappa 5"
+     },
+     "prefer": [
+      "libretti-k628-illupoeiltopo",
+      "libretti-k628-unapera",
+      "libretti-k628-piove",
+      "libretti-k628-lanaveva",
+      "libretti-k628-unrumore",
+      "libretti-k628-inmare",
+      "libretti-k628-ilpirata",
+      "libretti-k628-lamotononva",
+      "libretti-k628-vieni",
+      "libretti-k628-laneve"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-f-d-b-z",
+   "slug": "sillabe-f-d-b-z-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Le lettere F, D, B, Z",
+   "metaTitle": "Sillabe con F, D, B e Z: schede classe prima",
+   "metaDescription": "Le lettere F, D, B e Z in stampato maiuscolo: {L} lezioni in {W} settimane con sillabe e parole, i suoni che si somigliano, il dettato e i libretti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#f-e-d-foglia-dado",
+     "types": [
+      "G1-724"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#b-e-z-barca-zaino",
+     "types": [
+      "G1-725"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:similar-sounds",
+     "types": [
+      "G1-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-723"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappe-6-e",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "titles": {
+      "K-628": "Libretti della tappa 6 e della tappa 7"
+     },
+     "prefer": [
+      "libretti-k628-fidodovesono",
+      "libretti-k628-lozaino",
+      "libretti-k628-ilnido",
+      "libretti-k628-labanana",
+      "libretti-k628-lafoto",
+      "libretti-k628-unabete",
+      "libretti-k628-ilfiume",
+      "libretti-k628-ebuio",
+      "libretti-k628-ziiezie",
+      "libretti-k628-labiro",
+      "libretti-k628-ildono",
+      "libretti-k628-lafata"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-ita-storie-inverno",
+   "slug": "storie-d-inverno-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Storie d’inverno: ascolto, racconto, recito",
+   "metaTitle": "Storie e poesie d’inverno in classe prima: UDA",
+   "metaDescription": "Storie d’inverno in classe prima: {L} lezioni in {W} settimane per ascoltare, riordinare le vignette, imparare una poesia e scrivere un biglietto d’auguri.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:story-questions",
+     "types": [
+      "G1-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-400",
+      "G1-401"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:greeting-card",
+     "types": [
+      "G1-006"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:show-a-story-your-way",
+     "types": [
+      "G1-804"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-ita-minuscolo",
+   "slug": "stampato-minuscolo-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Lo stampato minuscolo",
+   "metaTitle": "Stampato minuscolo in classe prima: schede e UDA",
+   "metaDescription": "Dallo stampato maiuscolo al minuscolo in classe prima: {L} lezioni in {W} settimane per abbinare le lettere, distinguere b, d e p, leggere al, or, on.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "conoscenza-delle-lettere-k222-4"
+     ],
+     "avoid": [
+      "conoscenza-delle-lettere-k222",
+      "conoscenza-delle-lettere-k222-2",
+      "conoscenza-delle-lettere-k222-3",
+      "conoscenza-delle-lettere-k222-5"
+     ]
+    },
+    {
+     "point": "K:letter-case",
+     "id": "K:letter-case#una-parola-tre-vestiti-mela-mela",
+     "types": [
+      "K-115"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-115": 1
+     }
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "G1-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#sillabe-che-si-chiudono-al-on",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-sillabechiuse",
+      "lettera-della-settimana-g1051-2-sillabechiuse",
+      "lettera-della-settimana-g1051-3-sillabechiuse",
+      "lettera-della-settimana-g1051-4-sillabechiuse",
+      "lettera-della-settimana-g1051-5-sillabechiuse",
+      "lettera-della-settimana-facile-g1051-6-sillabechiuse",
+      "lettera-della-settimana-facile-g1051-7-sillabechiuse",
+      "lettera-della-settimana-facile-g1051-8-sillabechiuse",
+      "lettera-della-settimana-facile-g1051-9-sillabechiuse",
+      "lettera-della-settimana-facile-g1051-10-sillabechiuse",
+      "lettera-della-settimana-difficile-g1051-11-sillabechiuse",
+      "lettera-della-settimana-difficile-g1051-12-sillabechiuse",
+      "lettera-della-settimana-difficile-g1051-13-sillabechiuse",
+      "lettera-della-settimana-difficile-g1051-14-sillabechiuse",
+      "lettera-della-settimana-difficile-g1051-15-sillabechiuse"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#abbina-parola-e-immagine",
+     "types": [
+      "K-225"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "vocabolario-illustrato-k225-2",
+      "vocabolario-illustrato-k225-3"
+     ],
+     "avoid": [
+      "vocabolario-illustrato-k225",
+      "vocabolario-illustrato-k225-4",
+      "vocabolario-illustrato-k225-5"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappa-8-in",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-628": "Libretti della tappa 8 in stampato minuscolo"
+     },
+     "prefer": [
+      "libretti-k628-ilvento",
+      "libretti-k628-latalpa",
+      "libretti-k628-unorso",
+      "libretti-k628-ildente",
+      "libretti-k628-sulponte",
+      "libretti-k628-ilverme"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-c-g",
+   "slug": "suoni-c-e-g-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "C e G: suoni duri e suoni dolci",
+   "metaTitle": "CA CO CU, CI CE e GHI GHE: schede classe prima",
+   "metaDescription": "I suoni di C e G in classe prima: {L} lezioni in {W} settimane su ca, co, cu, chi, che, ci, ce, ga, go, gu, ghi, ghe, gi, ge, con schede e dettato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 3,
+     "prefer": [
+      "lettera-della-settimana-g1051-cacocuchiche",
+      "lettera-della-settimana-g1051-2-cacocuchiche",
+      "lettera-della-settimana-g1051-3-cacocuchiche",
+      "lettera-della-settimana-g1051-4-cacocuchiche",
+      "lettera-della-settimana-g1051-5-cacocuchiche",
+      "lettera-della-settimana-facile-g1051-6-cacocuchiche",
+      "lettera-della-settimana-facile-g1051-7-cacocuchiche",
+      "lettera-della-settimana-facile-g1051-8-cacocuchiche",
+      "lettera-della-settimana-facile-g1051-9-cacocuchiche",
+      "lettera-della-settimana-facile-g1051-10-cacocuchiche",
+      "lettera-della-settimana-difficile-g1051-11-cacocuchiche",
+      "lettera-della-settimana-difficile-g1051-12-cacocuchiche",
+      "lettera-della-settimana-difficile-g1051-13-cacocuchiche",
+      "lettera-della-settimana-difficile-g1051-14-cacocuchiche",
+      "lettera-della-settimana-difficile-g1051-15-cacocuchiche"
+     ],
+     "titles": {
+      "G1-051": "CA, CO, CU, CHI, CHE: il suono duro della C"
+     }
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#cerchia-la-sillaba-leggi-la-tabella",
+     "types": [
+      "G1-330",
+      "G1-332"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-330"
+     ],
+     "exitType": "G1-332"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ga-go-gu-ghi-ghe-gatto",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-gagogughighe",
+      "lettera-della-settimana-g1051-2-gagogughighe",
+      "lettera-della-settimana-g1051-3-gagogughighe",
+      "lettera-della-settimana-g1051-4-gagogughighe",
+      "lettera-della-settimana-g1051-5-gagogughighe",
+      "lettera-della-settimana-facile-g1051-6-gagogughighe",
+      "lettera-della-settimana-facile-g1051-7-gagogughighe",
+      "lettera-della-settimana-facile-g1051-8-gagogughighe",
+      "lettera-della-settimana-facile-g1051-9-gagogughighe",
+      "lettera-della-settimana-facile-g1051-10-gagogughighe",
+      "lettera-della-settimana-difficile-g1051-11-gagogughighe",
+      "lettera-della-settimana-difficile-g1051-12-gagogughighe",
+      "lettera-della-settimana-difficile-g1051-13-gagogughighe",
+      "lettera-della-settimana-difficile-g1051-14-gagogughighe",
+      "lettera-della-settimana-difficile-g1051-15-gagogughighe"
+     ],
+     "titles": {
+      "G1-051": "GA, GO, GU, GHI, GHE: il suono duro della G"
+     }
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "costruzione-di-parole-k231",
+      "costruzione-di-parole-k231-5",
+      "costruzione-di-parole-k224",
+      "costruzione-di-parole-k224-3"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ci-ce-cia-cio-ciu-cesto",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-ciceciaciociu",
+      "lettera-della-settimana-g1051-2-ciceciaciociu",
+      "lettera-della-settimana-g1051-3-ciceciaciociu",
+      "lettera-della-settimana-g1051-4-ciceciaciociu",
+      "lettera-della-settimana-g1051-5-ciceciaciociu",
+      "lettera-della-settimana-facile-g1051-6-ciceciaciociu",
+      "lettera-della-settimana-facile-g1051-7-ciceciaciociu",
+      "lettera-della-settimana-facile-g1051-8-ciceciaciociu",
+      "lettera-della-settimana-facile-g1051-9-ciceciaciociu",
+      "lettera-della-settimana-facile-g1051-10-ciceciaciociu",
+      "lettera-della-settimana-difficile-g1051-11-ciceciaciociu",
+      "lettera-della-settimana-difficile-g1051-12-ciceciaciociu",
+      "lettera-della-settimana-difficile-g1051-13-ciceciaciociu",
+      "lettera-della-settimana-difficile-g1051-14-ciceciaciociu",
+      "lettera-della-settimana-difficile-g1051-15-ciceciaciociu"
+     ],
+     "titles": {
+      "G1-051": "CI, CE, CIA, CIO, CIU: il suono dolce della C"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#gi-ge-gia-gio-giu-gelato",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-gigegiagiogiu",
+      "lettera-della-settimana-g1051-2-gigegiagiogiu",
+      "lettera-della-settimana-g1051-3-gigegiagiogiu",
+      "lettera-della-settimana-g1051-4-gigegiagiogiu",
+      "lettera-della-settimana-g1051-5-gigegiagiogiu",
+      "lettera-della-settimana-facile-g1051-6-gigegiagiogiu",
+      "lettera-della-settimana-facile-g1051-7-gigegiagiogiu",
+      "lettera-della-settimana-facile-g1051-8-gigegiagiogiu",
+      "lettera-della-settimana-facile-g1051-9-gigegiagiogiu",
+      "lettera-della-settimana-facile-g1051-10-gigegiagiogiu",
+      "lettera-della-settimana-difficile-g1051-11-gigegiagiogiu",
+      "lettera-della-settimana-difficile-g1051-12-gigegiagiogiu",
+      "lettera-della-settimana-difficile-g1051-13-gigegiagiogiu",
+      "lettera-della-settimana-difficile-g1051-14-gigegiagiogiu",
+      "lettera-della-settimana-difficile-g1051-15-gigegiagiogiu"
+     ],
+     "titles": {
+      "G1-051": "GI, GE, GIA, GIO, GIU: il suono dolce della G"
+     }
+    },
+    {
+     "point": "1:letters-that-change-sound",
+     "types": [
+      "G1-056"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:dictation",
+     "types": [
+      "G1-053"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "dettato-muto-g1053-cg",
+      "dettato-muto-g1053-2-cg",
+      "dettato-muto-g1053-3-cg",
+      "dettato-muto-g1053-4-cg",
+      "dettato-muto-g1053-5-cg",
+      "dettato-muto-facile-g1053-6-cg",
+      "dettato-muto-facile-g1053-7-cg",
+      "dettato-muto-facile-g1053-8-cg",
+      "dettato-muto-facile-g1053-9-cg",
+      "dettato-muto-facile-g1053-10-cg",
+      "dettato-muto-difficile-g1053-11-cg",
+      "dettato-muto-difficile-g1053-12-cg",
+      "dettato-muto-difficile-g1053-13-cg",
+      "dettato-muto-difficile-g1053-14-cg",
+      "dettato-muto-difficile-g1053-15-cg"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappe-9-e",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-628": "Libretti della tappa 9 e della tappa 10"
+     },
+     "prefer": [
+      "libretti-k628-lachiave",
+      "libretti-k628-ilpulcino",
+      "libretti-k628-ilgufo",
+      "libretti-k628-ilgelato",
+      "libretti-k628-allago",
+      "libretti-k628-lalumaca",
+      "libretti-k628-ilmago",
+      "libretti-k628-ilgirino",
+      "libretti-k628-ilcamion",
+      "libretti-k628-ilbacio",
+      "libretti-k628-unamagia",
+      "libretti-k628-lavaligia"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-ita-corsivo",
+   "slug": "corsivo-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Scrivo in corsivo",
+   "metaTitle": "Corsivo in classe prima: schede delle lettere e UDA",
+   "metaDescription": "Il corsivo in classe prima: {L} lezioni in {W} settimane per partire dal punto giusto, scrivere le lettere per gesti, unirle e copiare frasi senza errori.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:cursive-letters",
+     "types": [
+      "K-116"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "corsivo-k116-iutrs",
+      "corsivo-k116-2-iutrs",
+      "corsivo-k116-3-iutrs",
+      "corsivo-k116-4-iutrs",
+      "corsivo-k116-5-iutrs",
+      "corsivo-facile-k116-6-iutrs",
+      "corsivo-facile-k116-7-iutrs",
+      "corsivo-facile-k116-8-iutrs",
+      "corsivo-facile-k116-9-iutrs",
+      "corsivo-facile-k116-10-iutrs",
+      "corsivo-difficile-k116-11-iutrs",
+      "corsivo-difficile-k116-12-iutrs",
+      "corsivo-difficile-k116-13-iutrs",
+      "corsivo-difficile-k116-14-iutrs",
+      "corsivo-difficile-k116-15-iutrs"
+     ],
+     "core": {
+      "K-116": 1
+     }
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#lettere-corsive-rotonde-c-a-o",
+     "types": [
+      "K-116"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "corsivo-k116-caodgq",
+      "corsivo-k116-2-caodgq",
+      "corsivo-k116-3-caodgq",
+      "corsivo-k116-4-caodgq",
+      "corsivo-k116-5-caodgq",
+      "corsivo-facile-k116-6-caodgq",
+      "corsivo-facile-k116-7-caodgq",
+      "corsivo-facile-k116-8-caodgq",
+      "corsivo-facile-k116-9-caodgq",
+      "corsivo-facile-k116-10-caodgq",
+      "corsivo-difficile-k116-11-caodgq",
+      "corsivo-difficile-k116-12-caodgq",
+      "corsivo-difficile-k116-13-caodgq",
+      "corsivo-difficile-k116-14-caodgq",
+      "corsivo-difficile-k116-15-caodgq"
+     ],
+     "core": {
+      "K-116": 1
+     },
+     "titles": {
+      "K-116": "Corsivo: le lettere c, a, o, d, g, q"
+     }
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#lettere-corsive-con-l-occhiello-e",
+     "types": [
+      "K-116"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "corsivo-k116-elbhf",
+      "corsivo-k116-2-elbhf",
+      "corsivo-k116-3-elbhf",
+      "corsivo-k116-4-elbhf",
+      "corsivo-k116-5-elbhf",
+      "corsivo-facile-k116-6-elbhf",
+      "corsivo-facile-k116-7-elbhf",
+      "corsivo-facile-k116-8-elbhf",
+      "corsivo-facile-k116-9-elbhf",
+      "corsivo-facile-k116-10-elbhf",
+      "corsivo-difficile-k116-11-elbhf",
+      "corsivo-difficile-k116-12-elbhf",
+      "corsivo-difficile-k116-13-elbhf",
+      "corsivo-difficile-k116-14-elbhf",
+      "corsivo-difficile-k116-15-elbhf"
+     ],
+     "core": {
+      "K-116": 1
+     },
+     "titles": {
+      "K-116": "Corsivo: le lettere e, l, b, h, f"
+     }
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "K:cursive-letters#lettere-corsive-a-ponti-m-n",
+     "types": [
+      "K-116"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "corsivo-k116-mnvzp",
+      "corsivo-k116-2-mnvzp",
+      "corsivo-k116-3-mnvzp",
+      "corsivo-k116-4-mnvzp",
+      "corsivo-k116-5-mnvzp",
+      "corsivo-facile-k116-6-mnvzp",
+      "corsivo-facile-k116-7-mnvzp",
+      "corsivo-facile-k116-8-mnvzp",
+      "corsivo-facile-k116-9-mnvzp",
+      "corsivo-facile-k116-10-mnvzp",
+      "corsivo-difficile-k116-11-mnvzp",
+      "corsivo-difficile-k116-12-mnvzp",
+      "corsivo-difficile-k116-13-mnvzp",
+      "corsivo-difficile-k116-14-mnvzp",
+      "corsivo-difficile-k116-15-mnvzp"
+     ],
+     "core": {
+      "K-116": 1
+     },
+     "titles": {
+      "K-116": "Corsivo: le lettere m, n, v, z, p"
+     }
+    },
+    {
+     "point": "K:cursive-joins",
+     "types": [
+      "K-117"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "types": [
+      "G1-054"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "corsivo-g1054-corsivo",
+      "corsivo-g1054-2-corsivo",
+      "corsivo-g1054-3-corsivo",
+      "corsivo-g1054-4-corsivo",
+      "corsivo-g1054-5-corsivo",
+      "corsivo-facile-g1054-6-corsivo",
+      "corsivo-facile-g1054-7-corsivo",
+      "corsivo-facile-g1054-8-corsivo",
+      "corsivo-facile-g1054-9-corsivo",
+      "corsivo-facile-g1054-10-corsivo",
+      "corsivo-difficile-g1054-11-corsivo",
+      "corsivo-difficile-g1054-12-corsivo",
+      "corsivo-difficile-g1054-13-corsivo",
+      "corsivo-difficile-g1054-14-corsivo",
+      "corsivo-difficile-g1054-15-corsivo"
+     ]
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "it1-ita-gn-gli-sc",
+   "slug": "gn-gli-sc-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "GN, GLI, SC: suoni difficili",
+   "metaTitle": "GN, GLI, SC in classe prima: schede dei suoni e UDA",
+   "metaDescription": "GN, GLI e SC in classe prima: {L} lezioni in {W} settimane con le schede dei suoni, le parole da leggere, una breve storia, il dettato e i libretti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-gn",
+      "lettera-della-settimana-g1051-2-gn",
+      "lettera-della-settimana-g1051-3-gn",
+      "lettera-della-settimana-g1051-4-gn",
+      "lettera-della-settimana-g1051-5-gn",
+      "lettera-della-settimana-facile-g1051-6-gn",
+      "lettera-della-settimana-facile-g1051-7-gn",
+      "lettera-della-settimana-facile-g1051-8-gn",
+      "lettera-della-settimana-facile-g1051-9-gn",
+      "lettera-della-settimana-facile-g1051-10-gn",
+      "lettera-della-settimana-difficile-g1051-11-gn",
+      "lettera-della-settimana-difficile-g1051-12-gn",
+      "lettera-della-settimana-difficile-g1051-13-gn",
+      "lettera-della-settimana-difficile-g1051-14-gn",
+      "lettera-della-settimana-difficile-g1051-15-gn"
+     ],
+     "titles": {
+      "G1-051": "Parole con GN: gnomo, ragno, cigno"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#gli-foglia-coniglio-maglia",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-gli",
+      "lettera-della-settimana-g1051-2-gli",
+      "lettera-della-settimana-g1051-3-gli",
+      "lettera-della-settimana-g1051-4-gli",
+      "lettera-della-settimana-g1051-5-gli",
+      "lettera-della-settimana-facile-g1051-6-gli",
+      "lettera-della-settimana-facile-g1051-7-gli",
+      "lettera-della-settimana-facile-g1051-8-gli",
+      "lettera-della-settimana-facile-g1051-9-gli",
+      "lettera-della-settimana-facile-g1051-10-gli",
+      "lettera-della-settimana-difficile-g1051-11-gli",
+      "lettera-della-settimana-difficile-g1051-12-gli",
+      "lettera-della-settimana-difficile-g1051-13-gli",
+      "lettera-della-settimana-difficile-g1051-14-gli",
+      "lettera-della-settimana-difficile-g1051-15-gli"
+     ],
+     "titles": {
+      "G1-051": "Parole con GLI: foglia, coniglio, aglio"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#sci-sce-o-schi-sche-pesce",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-sc",
+      "lettera-della-settimana-g1051-2-sc",
+      "lettera-della-settimana-g1051-3-sc",
+      "lettera-della-settimana-g1051-4-sc",
+      "lettera-della-settimana-g1051-5-sc",
+      "lettera-della-settimana-facile-g1051-6-sc",
+      "lettera-della-settimana-facile-g1051-7-sc",
+      "lettera-della-settimana-facile-g1051-8-sc",
+      "lettera-della-settimana-facile-g1051-9-sc",
+      "lettera-della-settimana-facile-g1051-10-sc",
+      "lettera-della-settimana-difficile-g1051-11-sc",
+      "lettera-della-settimana-difficile-g1051-12-sc",
+      "lettera-della-settimana-difficile-g1051-13-sc",
+      "lettera-della-settimana-difficile-g1051-14-sc",
+      "lettera-della-settimana-difficile-g1051-15-sc"
+     ],
+     "titles": {
+      "G1-051": "SCI, SCE o SCHI, SCHE? Parole con SC"
+     }
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-311"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-311": "Suoni difficili: il suono SC"
+     },
+     "prefer": [
+      "lettera-della-settimana-g1311-3-sc",
+      "lettera-della-settimana-g1311-2-gli",
+      "lettera-della-settimana-g1311"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#leggo-con-gn-gli-e-sc",
+     "types": [
+      "G1-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "sillabe-da-leggere-g1052-gnglisc",
+      "sillabe-da-leggere-g1052-2-gnglisc",
+      "sillabe-da-leggere-g1052-3-gnglisc",
+      "sillabe-da-leggere-g1052-4-gnglisc",
+      "sillabe-da-leggere-g1052-5-gnglisc",
+      "sillabe-da-leggere-facile-g1052-6-gnglisc",
+      "sillabe-da-leggere-facile-g1052-7-gnglisc",
+      "sillabe-da-leggere-facile-g1052-8-gnglisc",
+      "sillabe-da-leggere-facile-g1052-9-gnglisc",
+      "sillabe-da-leggere-facile-g1052-10-gnglisc",
+      "sillabe-da-leggere-difficile-g1052-11-gnglisc",
+      "sillabe-da-leggere-difficile-g1052-12-gnglisc",
+      "sillabe-da-leggere-difficile-g1052-13-gnglisc",
+      "sillabe-da-leggere-difficile-g1052-14-gnglisc",
+      "sillabe-da-leggere-difficile-g1052-15-gnglisc"
+     ]
+    },
+    {
+     "point": "1:dictation",
+     "id": "1:dictation#dettato-parole-con-gn-gli-sc",
+     "types": [
+      "G1-053"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "dettato-muto-g1053-gnglisc",
+      "dettato-muto-g1053-2-gnglisc",
+      "dettato-muto-g1053-3-gnglisc",
+      "dettato-muto-g1053-4-gnglisc",
+      "dettato-muto-g1053-5-gnglisc",
+      "dettato-muto-facile-g1053-6-gnglisc",
+      "dettato-muto-facile-g1053-7-gnglisc",
+      "dettato-muto-facile-g1053-8-gnglisc",
+      "dettato-muto-facile-g1053-9-gnglisc",
+      "dettato-muto-facile-g1053-10-gnglisc",
+      "dettato-muto-difficile-g1053-11-gnglisc",
+      "dettato-muto-difficile-g1053-12-gnglisc",
+      "dettato-muto-difficile-g1053-13-gnglisc",
+      "dettato-muto-difficile-g1053-14-gnglisc",
+      "dettato-muto-difficile-g1053-15-gnglisc"
+     ],
+     "titles": {
+      "G1-053": "Dettato di parole con GN, GLI e SC"
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappa-11",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-628": "Libretti della tappa 11"
+     },
+     "prefer": [
+      "libretti-k628-ilragno",
+      "libretti-k628-lasciarpa",
+      "libretti-k628-ilpesce",
+      "libretti-k628-ilsogno",
+      "libretti-k628-inmontagna",
+      "libretti-k628-lognomo"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-qu-cu",
+   "slug": "qu-cu-cqu-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "QU, CU, CQU: parole da ricordare",
+   "metaTitle": "QU, CU e CQU in classe prima: schede e regole",
+   "metaDescription": "QU, CU e CQU in classe prima: {L} lezioni in {W} settimane con la regola della Q, le parole con cu, la famiglia di acqua, una storia e il dettato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#qu-quadro-aquila-cinque",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-qu",
+      "lettera-della-settimana-g1051-2-qu",
+      "lettera-della-settimana-g1051-3-qu",
+      "lettera-della-settimana-g1051-4-qu",
+      "lettera-della-settimana-g1051-5-qu",
+      "lettera-della-settimana-facile-g1051-6-qu",
+      "lettera-della-settimana-facile-g1051-7-qu",
+      "lettera-della-settimana-facile-g1051-8-qu",
+      "lettera-della-settimana-facile-g1051-9-qu",
+      "lettera-della-settimana-facile-g1051-10-qu",
+      "lettera-della-settimana-difficile-g1051-11-qu",
+      "lettera-della-settimana-difficile-g1051-12-qu",
+      "lettera-della-settimana-difficile-g1051-13-qu",
+      "lettera-della-settimana-difficile-g1051-14-qu",
+      "lettera-della-settimana-difficile-g1051-15-qu"
+     ],
+     "titles": {
+      "G1-051": "Parole con QU: quadro, cinque, aquilone"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#cuore-con-la-c-acqua-con",
+     "types": [
+      "G1-051"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-g1051-cucqu",
+      "lettera-della-settimana-g1051-2-cucqu",
+      "lettera-della-settimana-g1051-3-cucqu",
+      "lettera-della-settimana-g1051-4-cucqu",
+      "lettera-della-settimana-g1051-5-cucqu",
+      "lettera-della-settimana-facile-g1051-6-cucqu",
+      "lettera-della-settimana-facile-g1051-7-cucqu",
+      "lettera-della-settimana-facile-g1051-8-cucqu",
+      "lettera-della-settimana-facile-g1051-9-cucqu",
+      "lettera-della-settimana-facile-g1051-10-cucqu",
+      "lettera-della-settimana-difficile-g1051-11-cucqu",
+      "lettera-della-settimana-difficile-g1051-12-cucqu",
+      "lettera-della-settimana-difficile-g1051-13-cucqu",
+      "lettera-della-settimana-difficile-g1051-14-cucqu",
+      "lettera-della-settimana-difficile-g1051-15-cucqu"
+     ],
+     "titles": {
+      "G1-051": "Parole con CU, QU e CQU: cuore, quaderno, acqua"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#leggo-una-storia-il-cuoco-e",
+     "types": [
+      "G1-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "sillabe-da-leggere-g1052-qucucqu",
+      "sillabe-da-leggere-g1052-2-qucucqu",
+      "sillabe-da-leggere-g1052-3-qucucqu",
+      "sillabe-da-leggere-g1052-4-qucucqu",
+      "sillabe-da-leggere-g1052-5-qucucqu",
+      "sillabe-da-leggere-facile-g1052-6-qucucqu",
+      "sillabe-da-leggere-facile-g1052-7-qucucqu",
+      "sillabe-da-leggere-facile-g1052-8-qucucqu",
+      "sillabe-da-leggere-facile-g1052-9-qucucqu",
+      "sillabe-da-leggere-facile-g1052-10-qucucqu",
+      "sillabe-da-leggere-difficile-g1052-11-qucucqu",
+      "sillabe-da-leggere-difficile-g1052-12-qucucqu",
+      "sillabe-da-leggere-difficile-g1052-13-qucucqu",
+      "sillabe-da-leggere-difficile-g1052-14-qucucqu",
+      "sillabe-da-leggere-difficile-g1052-15-qucucqu"
+     ],
+     "titles": {
+      "G1-052": "Leggere con QU, CU e CQU: brevi storie"
+     }
+    },
+    {
+     "point": "1:dictation",
+     "id": "1:dictation#dettato-parole-con-qu-cu-cqu",
+     "types": [
+      "G1-053"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "dettato-muto-g1053-qucucqu",
+      "dettato-muto-g1053-2-qucucqu",
+      "dettato-muto-g1053-3-qucucqu",
+      "dettato-muto-g1053-4-qucucqu",
+      "dettato-muto-g1053-5-qucucqu",
+      "dettato-muto-facile-g1053-6-qucucqu",
+      "dettato-muto-facile-g1053-7-qucucqu",
+      "dettato-muto-facile-g1053-8-qucucqu",
+      "dettato-muto-facile-g1053-9-qucucqu",
+      "dettato-muto-facile-g1053-10-qucucqu",
+      "dettato-muto-difficile-g1053-11-qucucqu",
+      "dettato-muto-difficile-g1053-12-qucucqu",
+      "dettato-muto-difficile-g1053-13-qucucqu",
+      "dettato-muto-difficile-g1053-14-qucucqu",
+      "dettato-muto-difficile-g1053-15-qucucqu"
+     ],
+     "titles": {
+      "G1-053": "Dettato di parole con QU, CU e CQU"
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappa-12",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-628": "Libretti della tappa 12"
+     },
+     "prefer": [
+      "libretti-k628-unaquilone",
+      "libretti-k628-acqua",
+      "libretti-k628-unacquario",
+      "libretti-k628-ilcuoco",
+      "libretti-k628-laquercia",
+      "libretti-k628-quandopiove"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-doppie",
+   "slug": "doppie-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Le doppie: palla, gatto, pizza",
+   "metaTitle": "Le doppie in classe prima: schede e giochi di ascolto",
+   "metaDescription": "Le doppie in classe prima: {L} lezioni in {W} settimane per sentire la doppia, distinguere pala e palla, dividere in sillabe, leggere e scrivere.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:first-double-consonants",
+     "types": [
+      "G1-806"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-806": 1
+     }
+    },
+    {
+     "point": "1:tuli-tuuli-tulli",
+     "types": [
+      "G1-005"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#divido-in-sillabe-gat-to-pal",
+     "types": [
+      "G1-305",
+      "G1-325"
+     ],
+     "tool": "syllable-splitter",
+     "activity": "domino-two-part.two-syllable.rf-1-3-e",
+     "planDays": 2,
+     "prefer": [
+      "divisione-in-sillabe-inverno-g1305-2",
+      "divisione-in-sillabe-animali-g1305",
+      "divisione-in-sillabe-facile-in-giro-per-casa-g1305",
+      "divisione-in-sillabe-difficile-musica-g1305",
+      "divisione-in-sillabe-verdure-g1325-4",
+      "divisione-in-sillabe-facile-giocattoli-g1325",
+      "divisione-in-sillabe-difficile-al-supermercato-g1325-2"
+     ]
+    },
+    {
+     "point": "1:dictation",
+     "id": "1:dictation#dettato-parole-con-le-doppie",
+     "types": [
+      "G1-053"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "dettato-muto-g1053-doppie",
+      "dettato-muto-g1053-2-doppie",
+      "dettato-muto-g1053-3-doppie",
+      "dettato-muto-g1053-4-doppie",
+      "dettato-muto-g1053-5-doppie",
+      "dettato-muto-facile-g1053-6-doppie",
+      "dettato-muto-facile-g1053-7-doppie",
+      "dettato-muto-facile-g1053-8-doppie",
+      "dettato-muto-facile-g1053-9-doppie",
+      "dettato-muto-facile-g1053-10-doppie",
+      "dettato-muto-difficile-g1053-11-doppie",
+      "dettato-muto-difficile-g1053-12-doppie",
+      "dettato-muto-difficile-g1053-13-doppie",
+      "dettato-muto-difficile-g1053-14-doppie",
+      "dettato-muto-difficile-g1053-15-doppie"
+     ],
+     "titles": {
+      "G1-053": "Dettato di parole con le doppie"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#leggo-una-storia-pippo-e-il",
+     "types": [
+      "G1-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "sillabe-da-leggere-g1052-doppie",
+      "sillabe-da-leggere-g1052-2-doppie",
+      "sillabe-da-leggere-g1052-3-doppie",
+      "sillabe-da-leggere-g1052-4-doppie",
+      "sillabe-da-leggere-g1052-5-doppie",
+      "sillabe-da-leggere-facile-g1052-6-doppie",
+      "sillabe-da-leggere-facile-g1052-7-doppie",
+      "sillabe-da-leggere-facile-g1052-8-doppie",
+      "sillabe-da-leggere-facile-g1052-9-doppie",
+      "sillabe-da-leggere-facile-g1052-10-doppie",
+      "sillabe-da-leggere-difficile-g1052-11-doppie",
+      "sillabe-da-leggere-difficile-g1052-12-doppie",
+      "sillabe-da-leggere-difficile-g1052-13-doppie",
+      "sillabe-da-leggere-difficile-g1052-14-doppie",
+      "sillabe-da-leggere-difficile-g1052-15-doppie"
+     ],
+     "titles": {
+      "G1-052": "Brevi storie con le doppie, classe prima"
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappa-13",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-628": "Libretti della tappa 13"
+     },
+     "prefer": [
+      "libretti-k628-lapizza",
+      "libretti-k628-ilgattino",
+      "libretti-k628-ilcappello",
+      "libretti-k628-sultetto",
+      "libretti-k628-ilbottone",
+      "libretti-k628-lacoccinella"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-ita-gruppi",
+   "slug": "gruppi-consonantici-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Due e tre consonanti insieme",
+   "metaTitle": "Gruppi consonantici TR, BR, ST, STR: classe prima",
+   "metaDescription": "I gruppi consonantici in classe prima: {L} lezioni in {W} settimane con tr, br, dr, gr, fr, st, sp, str, le sillabe da unire, una storia e i libretti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:blends-start",
+     "types": [
+      "G1-715"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-715": 1
+     }
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#unisci-le-sillabe-e-scrivi-la",
+     "types": [
+      "G1-331"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#sillabe-complesse-leggo-a-voce-alta",
+     "types": [
+      "G1-333"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#leggi-a-pezzi-e-trova-il",
+     "types": [
+      "G1-334"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#leggo-una-storia-la-festa-del",
+     "types": [
+      "G1-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "sillabe-da-leggere-g1052-gruppi",
+      "sillabe-da-leggere-g1052-2-gruppi",
+      "sillabe-da-leggere-g1052-3-gruppi",
+      "sillabe-da-leggere-g1052-4-gruppi",
+      "sillabe-da-leggere-g1052-5-gruppi",
+      "sillabe-da-leggere-facile-g1052-6-gruppi",
+      "sillabe-da-leggere-facile-g1052-7-gruppi",
+      "sillabe-da-leggere-facile-g1052-8-gruppi",
+      "sillabe-da-leggere-facile-g1052-9-gruppi",
+      "sillabe-da-leggere-facile-g1052-10-gruppi",
+      "sillabe-da-leggere-difficile-g1052-11-gruppi",
+      "sillabe-da-leggere-difficile-g1052-12-gruppi",
+      "sillabe-da-leggere-difficile-g1052-13-gruppi",
+      "sillabe-da-leggere-difficile-g1052-14-gruppi",
+      "sillabe-da-leggere-difficile-g1052-15-gruppi"
+     ],
+     "titles": {
+      "G1-052": "Brevi storie con TR, DR, GR, ST e STR"
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappa-14",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-628": "Libretti della tappa 14"
+     },
+     "prefer": [
+      "libretti-k628-ildrago",
+      "libretti-k628-lestelle",
+      "libretti-k628-unmostro",
+      "libretti-k628-iltrenoparte",
+      "libretti-k628-lafesta",
+      "libretti-k628-ascuolapresto"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-frasi",
+   "slug": "la-frase-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "La frase: leggo, capisco, scrivo",
+   "metaTitle": "La frase in classe prima: schede e UDA di italiano",
+   "metaDescription": "La frase in classe prima: {L} lezioni in {W} settimane per lasciare gli spazi, riordinare una frase, leggere ed eseguire, scrivere la frase di una figura.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-730": 1
+     }
+    },
+    {
+     "point": "K:capital-letter",
+     "types": [
+      "G1-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-718": 1
+     }
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-501"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#riordina-la-frase",
+     "types": [
+      "G1-249",
+      "G1-302"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G1-302": "Riordina la frase: trova l’inizio"
+     }
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-242",
+      "G1-341"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "leggi-e-colora-animali-bn-g1242-51",
+      "leggi-e-colora-animali-bn-2-g1242-52"
+     ]
+    },
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-375"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-nomi",
+   "slug": "nomi-e-articoli-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Nomi e articoli: il, lo, la, uno, tanti",
+   "metaTitle": "Nomi e articoli in classe prima: schede e UDA",
+   "metaDescription": "Nomi e articoli in classe prima: {L} lezioni in {W} settimane per trovare nomi e verbi, scegliere il, lo, la, i, gli, le e passare da uno a tanti con le figure.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-307",
+      "K-306"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noEasy": [],
+     "titles": {
+      "K-307": "Gli articoli: il, lo, la o l’?"
+     }
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "articoli-determinativi-frutta-g1292",
+      "articoli-determinativi-istruzione-bn-g1292-4"
+     ]
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-287",
+      "K-302"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:agreement-chain",
+     "types": [
+      "G1-057"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-057": 1
+     }
+    },
+    {
+     "point": "1:who-does-the-action",
+     "types": [
+      "G1-061"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-061": 1
+     }
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-h-accento-apostrofo",
+   "slug": "h-accento-apostrofo-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "H, accento, apostrofo",
+   "metaTitle": "Ho o o, è o e, l’apostrofo in classe prima: schede",
+   "metaDescription": "H, accento e apostrofo in classe prima: {L} lezioni in {W} settimane per scrivere è ed e, ho e o, c’è e ci sono e per leggere l’ape e un po’.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:accents",
+     "types": [
+      "G1-059"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-059": 1
+     }
+    },
+    {
+     "point": "1:to-be-and-to-have",
+     "types": [
+      "G1-062"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-062": 1
+     }
+    },
+    {
+     "point": "3:homophones",
+     "types": [
+      "G3-062"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G3-062": 1
+     },
+     "prefer": [
+      "regole-di-ortografia-g3062-hoo",
+      "regole-di-ortografia-g3062-2-hoo",
+      "regole-di-ortografia-g3062-3-hoo",
+      "regole-di-ortografia-g3062-4-hoo",
+      "regole-di-ortografia-g3062-5-hoo",
+      "regole-di-ortografia-facile-g3062-6-hoo",
+      "regole-di-ortografia-facile-g3062-7-hoo",
+      "regole-di-ortografia-facile-g3062-8-hoo",
+      "regole-di-ortografia-facile-g3062-9-hoo",
+      "regole-di-ortografia-facile-g3062-10-hoo",
+      "regole-di-ortografia-difficile-g3062-11-hoo",
+      "regole-di-ortografia-difficile-g3062-12-hoo",
+      "regole-di-ortografia-difficile-g3062-13-hoo",
+      "regole-di-ortografia-difficile-g3062-14-hoo",
+      "regole-di-ortografia-difficile-g3062-15-hoo"
+     ],
+     "titles": {
+      "G3-062": "Ho o «o»? Ha o «a»? L’H in classe prima"
+     }
+    },
+    {
+     "point": "1:there-is-there-are",
+     "types": [
+      "G1-186"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-186": 1
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#l-apostrofo-leggo-l-ape-l",
+     "types": [
+      "G1-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "sillabe-da-leggere-g1052-apostrofo",
+      "sillabe-da-leggere-g1052-2-apostrofo",
+      "sillabe-da-leggere-g1052-3-apostrofo",
+      "sillabe-da-leggere-g1052-4-apostrofo",
+      "sillabe-da-leggere-g1052-5-apostrofo",
+      "sillabe-da-leggere-facile-g1052-6-apostrofo",
+      "sillabe-da-leggere-facile-g1052-7-apostrofo",
+      "sillabe-da-leggere-facile-g1052-8-apostrofo",
+      "sillabe-da-leggere-facile-g1052-9-apostrofo",
+      "sillabe-da-leggere-facile-g1052-10-apostrofo",
+      "sillabe-da-leggere-difficile-g1052-11-apostrofo",
+      "sillabe-da-leggere-difficile-g1052-12-apostrofo",
+      "sillabe-da-leggere-difficile-g1052-13-apostrofo",
+      "sillabe-da-leggere-difficile-g1052-14-apostrofo",
+      "sillabe-da-leggere-difficile-g1052-15-apostrofo"
+     ],
+     "titles": {
+      "G1-052": "L’apostrofo in classe prima: l’ape, l’orso, un po’"
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappe-15-e",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-628": "Libretti della tappa 15"
+     },
+     "prefer": [
+      "libretti-k628-lombrello",
+      "libretti-k628-hounsegreto",
+      "libretti-k628-unpodisale",
+      "libretti-k628-dovelaltra",
+      "libretti-k628-leco",
+      "libretti-k628-perche",
+      "libretti-k628-lelicottero",
+      "libretti-k628-unavventura"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-leggere-storie",
+   "slug": "leggere-storie-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Leggo storie: chi, dove, che cosa",
+   "metaTitle": "Leggere e capire una storia in classe prima: schede",
+   "metaDescription": "Leggere e capire storie in classe prima: {L} lezioni in {W} settimane su personaggi, luoghi e fatti, parole difficili, letture ripetute e un piccolo teatro.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:purpose-and-prediction",
+     "types": [
+      "G1-884"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "tool": null,
+     "activity": "picture-story.read.rl-k-1",
+     "planDays": 2
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:characters-and-setting-in-a-play",
+     "types": [
+      "G1-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-informazioni",
+   "slug": "testi-informativi-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Leggo per sapere: gli animali",
+   "metaTitle": "Testo informativo in classe prima: schede animali",
+   "metaDescription": "Primi testi informativi in classe prima: {L} lezioni in {W} settimane su storia o informazione, riccio e rondine, didascalie e tre fatti da scrivere.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:story-or-fact-text",
+     "types": [
+      "G1-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:info-text-key-details",
+     "types": [
+      "G1-745"
+     ],
+     "tool": null,
+     "activity": "atlas-fact-files.key-detail.ri-k-1",
+     "planDays": 1,
+     "prefer": [
+      "comprensione-del-testo-g1745-2",
+      "comprensione-del-testo-g1745"
+     ]
+    },
+    {
+     "point": "1:text-features",
+     "types": [
+      "G1-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-parole",
+   "slug": "lessico-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Parole che si somigliano, parole contrarie",
+   "metaTitle": "Contrari, sinonimi e lessico in classe prima: schede",
+   "metaDescription": "Il lessico in classe prima: {L} lezioni in {W} settimane con contrari, sinonimi, categorie, parole per le emozioni e famiglie di parole, con le figure.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-337",
+      "G1-307"
+     ],
+     "tool": null,
+     "activity": "opposites.antonyms.k-l-5-b",
+     "planDays": 1
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:words-by-category",
+     "types": [
+      "G2-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:feeling-and-sense-words",
+     "types": [
+      "G1-582"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-alfabeto",
+   "slug": "alfabeto-italiano-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "L’alfabeto: 21 lettere e cinque amiche",
+   "metaTitle": "Alfabeto italiano e straniero in classe prima: schede",
+   "metaDescription": "L’alfabeto in classe prima: {L} lezioni con le 21 lettere italiane e J, K, W, X, Y, il treno delle lettere, l’ordine alfabetico e le parole lampo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#j-k-w-x-y-le",
+     "types": [
+      "G1-727"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-530",
+      "K-309"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-530": "Il treno dell’alfabeto: le lettere in ordine"
+     }
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-245",
+      "G1-262"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it1-ita-scrivo",
+   "slug": "scrivere-testi-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Scrivo di me e invento storie",
+   "metaTitle": "Primi testi in classe prima: scrivere di sé, storie",
+   "metaDescription": "Scrivere i primi testi in classe prima: {L} lezioni in {W} settimane, da mi chiamo e mi piace alla lista, al messaggio e alla storia in tre vignette.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-506"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-506": "La mappa della storia: prima penso, poi scrivo"
+     }
+    },
+    {
+     "point": "1:story-writing",
+     "id": "1:story-writing#la-mia-storia-in-tre-vignette",
+     "types": [
+      "G1-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-fine-anno",
+   "slug": "biblioteca-e-fine-anno-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "La biblioteca e la festa di fine anno",
+   "metaTitle": "Fine anno in classe prima: libri, lettura e festa",
+   "metaDescription": "Fine anno in classe prima: {L} lezioni per prendere un libro in prestito, ricordare il cammino di lettura e preparare il programma della festa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:borrow-a-library-book",
+     "types": [
+      "G1-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:reading-bingo",
+     "types": [
+      "G1-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-reading-story",
+     "types": [
+      "G1-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:talk-rules",
+     "id": "1:talk-rules#ascolto-e-aggiungo-la-mia-idea",
+     "types": [
+      "G1-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:spring-party-programme",
+     "types": [
+      "G1-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 1
   }
  ],
  "plans": [
@@ -7069,6 +9140,40 @@
     "itp-mat-ritmi",
     "itp-mat-pesante-leggero",
     "itp-mat-bottega"
+   ]
+  },
+  {
+   "id": "plan-1-literacy",
+   "slug": "programmazione-annuale-italiano-classe-prima",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Italiano in classe prima: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di italiano, classe prima",
+   "metaDescription": "Programmazione annuale di italiano per la classe prima: {units} unità di apprendimento settimana per settimana, dalle vocali ai primi testi, con verifiche.",
+   "units": [
+    "it1-ita-vocali",
+    "it1-ita-parlare",
+    "it1-ita-m-l-s-n",
+    "it1-ita-rime",
+    "it1-ita-r-v-p-t",
+    "it1-ita-f-d-b-z",
+    "it1-ita-storie-inverno",
+    "it1-ita-minuscolo",
+    "it1-ita-c-g",
+    "it1-ita-corsivo",
+    "it1-ita-gn-gli-sc",
+    "it1-ita-qu-cu",
+    "it1-ita-doppie",
+    "it1-ita-gruppi",
+    "it1-ita-frasi",
+    "it1-ita-nomi",
+    "it1-ita-h-accento-apostrofo",
+    "it1-ita-leggere-storie",
+    "it1-ita-informazioni",
+    "it1-ita-parole",
+    "it1-ita-alfabeto",
+    "it1-ita-scrivo",
+    "it1-ita-fine-anno"
    ]
   }
  ],

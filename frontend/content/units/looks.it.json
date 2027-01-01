@@ -4,23 +4,76 @@
  "looks": {
   "1": {
    "unit": {
-    "slug": "misurare-lunghezze-e-pesi-classe-prima",
-    "title": "Misuro lunghezze e confronto pesi",
-    "src": "/teaching-looks/it/g1-unit.6372d88f.webp",
+    "slug": "numeri-da-0-a-10-classe-prima",
+    "title": "I numeri da 0 a 10",
+    "src": "/teaching-looks/it/g1-unit.e1326229.webp",
     "width": 640,
     "height": 906
    },
    "pack": {
     "slug": "supplenza-matematica-classe-prima-autunno",
     "title": "Supplenza di matematica, classe prima: autunno",
-    "src": "/teaching-looks/it/g1-pack.4a880084.webp",
+    "src": "/teaching-looks/it/g1-pack.9446f4e0.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "programmazione-annuale-matematica-classe-prima",
+    "title": "Matematica in classe prima: programmazione annuale di 34 settimane",
+    "src": "/teaching-looks/it/g1-plan.901bd660.webp",
     "width": 640,
     "height": 906
    },
    "check": {
-    "slug": "misurare-lunghezze-e-pesi-classe-prima",
-    "title": "Misuro lunghezze e confronto pesi",
-    "src": "/teaching-looks/it/g1-check.946adeb0.webp",
+    "slug": "numeri-da-0-a-10-classe-prima",
+    "title": "I numeri da 0 a 10",
+    "src": "/teaching-looks/it/g1-check.abdc6b37.webp",
+    "width": 640,
+    "height": 906
+   }
+  },
+  "P": {
+   "unit": {
+    "slug": "accoglienza-scuola-infanzia-3-anni",
+    "title": "Benvenuti, piccoli e grandi",
+    "src": "/teaching-looks/it/gp-unit.0c7db37c.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "programmazione-annuale-temi-scuola-infanzia-3-4-anni",
+    "title": "Un anno di temi alla scuola dell’infanzia",
+    "src": "/teaching-looks/it/gp-plan.213d0803.webp",
+    "width": 640,
+    "height": 906
+   }
+  },
+  "K": {
+   "unit": {
+    "slug": "dove-sono-grandezze-scuola-infanzia",
+    "title": "Dove sono? Quanto sono grande?",
+    "src": "/teaching-looks/it/gk-unit.73b42c74.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-autunno",
+    "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: autunno",
+    "src": "/teaching-looks/it/gk-pack.1690f936.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "programmazione-annuale-matematica-infanzia-5-anni",
+    "title": "Numeri, forme e misure, 5 anni: programmazione annuale di 34 settimane",
+    "src": "/teaching-looks/it/gk-plan.29b5b057.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "dove-sono-grandezze-scuola-infanzia",
+    "title": "Dove sono? Quanto sono grande?",
+    "src": "/teaching-looks/it/gk-check.24a0109d.webp",
     "width": 640,
     "height": 906
    }

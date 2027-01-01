@@ -134,7 +134,17 @@
       "INF25.2.C2"
      ]
     }
-   ]
+   ],
+   "settimana": {
+    "cerchio": "Una pietra liscia per ogni bambino passa dal davanzale al cestino. La portiamo in giro, diciamo i nomi e contiamo con una carezza sulla mano.",
+    "filastrocca": "Nostra, un dito alla volta: «Uno il nasino, due le mani, / tre saltelli come i cani. / Quattro ruote ha il carrettino, / cinque dita ha il mio guantino!»",
+    "fuori": "In cortile raccogliamo una pigna grande per ciascuno: ne abbiamo una per tutti? Le pigne restano nel secchio.",
+    "gioco": "La casetta aspetta ospiti: cinque orsetti, qualche piatto, qualche bicchiere, e ogni giorno ne manca uno.",
+    "mani": "Un cartellone lungo con una mano dipinta per ogni bambino. Chi arriva domani la trova pronta da riempire.",
+    "libro": "Un libro di figure dove si conta fino a tre. Ci fermiamo, tocchiamo, voltiamo pagina quando lo dice un bambino.",
+    "osservo": "Osserviamo dove i bambini contano da soli: sui gradini, a tavola, con i mattoncini. Non correggiamo la fila dei numeri, la ripetiamo con loro.",
+    "cura": "A tavola un incaricato mette un bicchiere davanti a ogni sedia. Poi si guarda insieme se qualcuno è rimasto senza."
+   }
   },
   {
    "id": "itp-mat-forme",
@@ -272,7 +282,17 @@
       "INF25.5.C3"
      ]
     }
-   ]
+   ],
+   "settimana": {
+    "cerchio": "Due tappeti, uno rotondo e uno quadrato: ogni mattina una cosa nuova cerca il tappeto che le somiglia.",
+    "filastrocca": "Nostra, con le mani che costruiscono: «Metto un blocco e un altro ancora, / la mia torre cresce ora. / Metto il tetto, piano piano… / se poi cade, diamo una mano!»",
+    "fuori": "Facciamo il giro della scuola in cerca di cose rotonde: una ruota, un tombino, il fondo di un secchio. Il dito le segue tutte intorno.",
+    "gioco": "L’angolo delle costruzioni diventa grande il doppio: blocchi, tubi, scatole e un’assicella. Quello che è in piedi resta in piedi fino a domani.",
+    "mani": "Timbri con scatole e tubi su un foglio lungo quanto il tavolo, girandoci intorno.",
+    "libro": "Un libro di case e di ponti: chi ci abita, chi ci passa sopra?",
+    "osservo": "Osserviamo come un bambino comincia: mette in fila, impila, chiude un recinto. Gli diciamo quello che vediamo, non che cosa dovrebbe diventare.",
+    "cura": "Ogni blocco ha la sua sagoma disegnata sullo scaffale: riordinare è l’ultimo gioco."
+   }
   },
   {
    "id": "itp-mat-ritmi",
@@ -282,7 +302,7 @@
    "subject": "theme",
    "month": "February",
    "metaTitle": "Ritmi e sequenze a 3 e 4 anni: scuola dell’infanzia",
-   "metaDescription": "Ritmi e sequenze a 3 e 4 anni: {L} attività con foglie e pigne, festoni e lanterne, righe sulle calze, battiti di mani e linee, da toccare e da ballare.",
+   "metaDescription": "Ritmi e sequenze a 3 e 4 anni: {L} attività con foglie e pigne, festoni e lanterne, righe sulle sciarpe, battiti di mani e linee, da toccare e da ballare.",
    "weeks": 1,
    "why": "Un ritmo è qualcosa che ritorna. I bambini lo trovano nella musica, nei vestiti e nella natura molto prima di avere le parole per dirlo.",
    "points": [
@@ -359,7 +379,7 @@
      "id": "tema-ritmi",
      "title": "Righe e pallini intorno a noi",
      "goal": "Cerchiamo i motivi insieme ai bambini e disegniamo quelli che ci mostrano.",
-     "activity": "Chi ha le righe sulle calze oggi?",
+     "activity": "Nella cesta delle stoffe: chi trova le righe?",
      "types": [
       "K-182"
      ],
@@ -395,19 +415,32 @@
      "id": "tema-ritmi",
      "title": "Linee nell’aria e sulla carta",
      "goal": "Disegniamo grandi linee nell’aria e nella sabbia prima di dare una matita.",
-     "activity": "Balliamo con un nastro: come cade una stella filante?",
+     "activity": "Balliamo con un foulard: come scende una foglia?",
      "types": [
       "K-423"
      ],
      "pages": [
-      "disegni-tratteggiati-facile-k423-2"
+      "disegni-tratteggiati-facile-k423-3"
      ],
      "lines": [
       "INF25.4.C6",
       "INF25.2.O3"
-     ]
+     ],
+     "titles": {
+      "disegni-tratteggiati-facile-k423-3": "La corona del re"
+     }
     }
-   ]
+   ],
+   "settimana": {
+    "cerchio": "Mani, ginocchia, mani, ginocchia: il saluto di questa settimana si batte. Ogni giorno un bambino sceglie il gesto nuovo.",
+    "filastrocca": "Nostra, passo pesante e passo leggero: «Tum tum, piano piano, / passa il treno e va lontano. / Tum tum, forte forte, / apre tutte le sue porte!»",
+    "fuori": "Camminiamo su un cordolo o su una riga di gesso: un passo lungo, uno corto, uno lungo. Le nostre impronte che disegno fanno?",
+    "gioco": "Una cesta di pigne, tappi larghi e fazzoletti di stoffa: chi vuole comincia una fila, un altro la continua.",
+    "mani": "Il festone di carnevale: cerchi di carta grandi, uno scuro e uno chiaro, da infilare in tanti giorni.",
+    "libro": "Un libro con una frase che torna a ogni pagina. Dopo due volte la dicono i bambini.",
+    "osservo": "Osserviamo chi sente il ritmo con i piedi prima di dirlo con la voce: basta seguirlo.",
+    "cura": "Prima di dormire o di riposare, la stessa carezza sulla schiena: lunga, corta, lunga, corta."
+   }
   },
   {
    "id": "itp-mat-pesante-leggero",
@@ -540,7 +573,7 @@
      "strand": "motor",
      "point": "K:act-out-verbs",
      "id": "tema-pesante-leggero",
-     "title": "Striscio come un serpente, cammino in punta di piedi",
+     "title": "Passi da gigante, passi di piuma",
      "goal": "Ci muoviamo anche noi e mostriamo che il corpo può essere pesante e leggero.",
      "activity": "Passi pesanti da elefante con il tamburo, passi leggeri da topolino con il campanellino.",
      "types": [
@@ -556,7 +589,17 @@
       "INF25.4.O2"
      ]
     }
-   ]
+   ],
+   "settimana": {
+    "cerchio": "Due zainetti girano nel cerchio: uno pieno di libri, uno di carta. Le braccia raccontano prima della bocca.",
+    "filastrocca": "Nostra, prima giganti e poi piume: «Passo pesante, l’elefante / fa tremare tutte le piante. / Passo leggero, la farfalla / si riposa sulla palla.»",
+    "fuori": "La carriola piena di terra e la carriola vuota: chi la spinge? Poi il vento di marzo prende una piuma e lascia stare il sasso.",
+    "gioco": "La gruccia con i due sacchetti resta appesa tutta la settimana, con un cesto di cose da provare.",
+    "mani": "Travasi con l’acqua sui grembiuli di plastica: tazze, brocche, un imbuto. Si versa per il piacere di versare.",
+    "libro": "Un libro di animali grandissimi e piccolissimi: ci stendiamo per terra per vedere quanto è lungo un cucciolo.",
+    "osservo": "Osserviamo chi solleva con prudenza e chi si butta: mettiamo noi le cose pesanti in basso e vicino al muro.",
+    "cura": "Ognuno porta il proprio zaino fino all’armadietto. Se è troppo pesante si apre e si guarda insieme che cosa c’è dentro."
+   }
   },
   {
    "id": "itp-mat-bottega",
@@ -692,7 +735,17 @@
       "INF25.1.C4"
      ]
     }
-   ]
+   ],
+   "settimana": {
+    "cerchio": "La bottega apre con una domanda: che cosa vendiamo oggi? Una cosa la porta un bambino dal giardino, una la scegliamo noi.",
+    "filastrocca": "Nostra, uno chiede e tutti rispondono: «Buongiorno, bottegaio, che cosa mi dai? / Un cappello per la pioggia, se piove mai! / Quanti sassi ti devo dare? / Uno, due, tre: e puoi andare!»",
+    "fuori": "Dieci cerchi in fila sull’erba e un dado gigante: si salta, si conta forte, si suona la campana.",
+    "gioco": "La bottega ha un banco, un cestino e sassi grossi per pagare: i soldi veri restano fuori dai giochi dei piccoli.",
+    "mani": "Frutta di carta e di stoffa per la vetrina.",
+    "libro": "Un libro di figure sul mercato: che cosa comprerebbe l’orso? E chi lo aiuta a portare la borsa?",
+    "osservo": "Osserviamo chi preferisce vendere, chi comprare, chi guardare da dietro il banco. I ruoli si scambiano quando lo chiedono i bambini.",
+    "cura": "Chiudere bottega è un lavoro vero: si spazza, si piega il telo, si gira il cartello sulla luna."
+   }
   }
  ]
 }

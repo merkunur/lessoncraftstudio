@@ -353,5 +353,19 @@
  "wrNearly_K_literacy": "Ci sta arrivando",
  "wrSecure_K_literacy": "Da solo",
  "wrFullGuide_K_literacy": "L’elenco completo con gli esempi è nelle pagine per l’insegnante.",
- "tpEasyHarder_K": "Proponi la scheda più difficile di «{title}» a chi ha voglia di continuare."
+ "tpEasyHarder_K": "Proponi la scheda più difficile di «{title}» a chi ha voglia di continuare.",
+ "yearCheckTitle_K_math": "Osservazione: numeri, forme e misure, {time}",
+ "yearPageMetaTitle_K_math": "Osservazione matematica infanzia 5 anni: griglia e schede",
+ "obsNoFigures_K_math": "1",
+ "obsNoFigures_K_thinking": "1",
+ "wrColPoint_K_math": "Osserva",
+ "wrColPoint_K_thinking": "Osserva",
+ "wrNotYet_K_math": "Con aiuto",
+ "wrNotYet_K_thinking": "Con aiuto",
+ "wrNearly_K_math": "Ci sta arrivando",
+ "wrNearly_K_thinking": "Ci sta arrivando",
+ "wrSecure_K_math": "Da solo",
+ "wrSecure_K_thinking": "Da solo",
+ "wrFullGuide_K_math": "L’elenco completo con gli esempi è nelle pagine per l’insegnante.",
+ "wrFullGuide_K_thinking": "L’elenco completo con gli esempi è nelle pagine per l’insegnante."
 }

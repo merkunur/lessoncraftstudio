@@ -899,6 +899,1017 @@
    "weeks": 2
   },
   {
+   "id": "itk-mat-dove-sono",
+   "slug": "dove-sono-grandezze-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Dove sono? Quanto sono grande?",
+   "metaTitle": "Concetti topologici e grandezze: UDA scuola dell’infanzia",
+   "metaDescription": "Concetti topologici, 5 anni: {L} attività in {W} settimane con giochi e schede su sopra e sotto, dentro e fuori, destra e sinistra, grande e piccolo, lungo e corto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "tool": null,
+     "activity": "parking-tower.place-by-relation.k-g-a-1",
+     "planDays": 1
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#dentro-e-fuori-destra-e-sinistra",
+     "types": [
+      "K-067",
+      "K-065"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:gym-course-on-paper",
+     "types": [
+      "K-090"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:build-like-the-picture",
+     "types": [
+      "K-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#lungo-e-corto-trovo-tutti-i",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "tool": null,
+     "activity": "choice-board.compare-length.k-md-2",
+     "planDays": 1
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "tool": null,
+     "activity": "choice-board.sort-count.k-md-b-3",
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-quanti-sono",
+   "slug": "contare-da-0-a-10-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Quanti sono? Conto da 0 a 10",
+   "metaTitle": "Contare fino a 10 a 5 anni: attività e schede infanzia",
+   "metaDescription": "Contare alla scuola dell’infanzia: {L} attività in {W} settimane per contare amici, salti e cose, vedere quanti sono senza contare e scoprire lo zero.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "P:how-many-are-we",
+     "types": [
+      "K-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ],
+     "tool": "ten-frame",
+     "activity": "ten-frame.how-many.0-10.animals",
+     "planDays": 1
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "tool": "number-talk-easel",
+     "activity": "choice-board.how-many-group.k-c-c-b-5",
+     "planDays": 1
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-005",
+      "K-011"
+     ],
+     "tool": null,
+     "activity": "ten-frame.count-to-10.make-n.animals",
+     "planDays": 1
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-piu-meno",
+   "slug": "di-piu-di-meno-uguale-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Di più, di meno, lo stesso numero",
+   "metaTitle": "Di più, di meno, uguale: schede infanzia, 5 anni",
+   "metaDescription": "Confrontare le quantità a 5 anni: {L} attività in {W} settimane per fare le coppie, dire di più, di meno o lo stesso numero e scoprire che cosa è cambiato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641",
+      "K-010"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#dove-sono-di-piu-dove-sono",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "tool": null,
+     "activity": "choice-board.which-more.k-c-c-6",
+     "planDays": 1
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "tool": "estimation-jar",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-mat-forme",
+   "slug": "forme-e-costruzioni-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Cerchi, quadrati e costruzioni",
+   "metaTitle": "Forme geometriche infanzia, 5 anni: UDA e schede",
+   "metaDescription": "Forme geometriche alla scuola dell’infanzia: {L} attività in {W} settimane con cerchio, quadrato, triangolo e rettangolo, tangram, timbri e lo specchio.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "tool": "shape-stretcher",
+     "activity": "choice-board.shape-id.k-g-a-2",
+     "planDays": 2,
+     "noHard": [
+      "K-368"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "tool": null,
+     "activity": "choice-board.count-sides.k-g-b-4",
+     "planDays": 1
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:draw-shapes",
+     "types": [
+      "K-372"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-ritmi",
+   "slug": "ritmi-e-percorsi-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Ritmi, sequenze e percorsi",
+   "metaTitle": "Ritmi e sequenze: UDA e schede scuola dell’infanzia",
+   "metaDescription": "Ritmi e sequenze a 5 anni: {L} attività in {W} settimane per continuare e inventare una fila con foglie, colori e gesti, e guidare un’ape con le frecce.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#completo-la-sequenza",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#grande-e-piccolo-su-e-giu",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:nature-pattern-mat",
+     "types": [
+      "K-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:patterns-around-us",
+     "types": [
+      "K-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-numeri",
+   "slug": "numeri-da-0-a-10-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "I numeri intorno a me, da 0 a 10",
+   "metaTitle": "Numeri da 0 a 10 infanzia: UDA, giochi e schede",
+   "metaDescription": "Numeri da 0 a 10 alla scuola dell’infanzia: {L} attività in {W} settimane per cercare i numeri per strada, tracciarli in grande e metterli in fila.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-467": 1
+     },
+     "noHard": [
+      "K-467"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#traccio-i-numeri-da-5-a",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "noEasy": [
+      "K-237"
+     ],
+     "noHard": [
+      "K-237"
+     ]
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ],
+     "tool": "choral-counting",
+     "activity": "choice-board.next-number.k-cc-a-2",
+     "planDays": 2
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-021": 1,
+      "K-022": 1
+     },
+     "noHard": [
+      "K-021",
+      "K-022"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "id": "K:before-after-back#conto-all-indietro-dieci-nove-otto",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-mat-numeri-nascosti",
+   "slug": "scomporre-i-numeri-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Numeri nascosti: quanti sono sotto?",
+   "metaTitle": "Scomporre i numeri fino a 10: scuola dell’infanzia",
+   "metaDescription": "Scomporre i numeri a 5 anni: {L} attività in {W} settimane con bottoni nascosti nella mano, la casetta dei topini e dieci dita da dividere in due gruppi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-454": 1,
+      "K-636": 1
+     },
+     "noHard": [
+      "K-454"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#quanti-sono-nascosti-nella-mano",
+     "types": [
+      "K-635"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#le-casette-dei-numeri",
+     "types": [
+      "K-456"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-456": 1
+     },
+     "noHard": [
+      "K-456"
+     ]
+    },
+    {
+     "point": "1:make-10",
+     "id": "1:make-10#dieci-dita-quante-sono-piegate",
+     "types": [
+      "K-457"
+     ],
+     "tool": null,
+     "activity": "numberbond.make-ten.k-oa-a-4",
+     "planDays": 1,
+     "noHard": [
+      "K-457"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-mat-aggiungo-tolgo",
+   "slug": "aggiungere-togliere-dividere-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Aggiungo, tolgo, divido",
+   "metaTitle": "Aggiungere e togliere: UDA e schede scuola infanzia",
+   "metaDescription": "Aggiungere e togliere a 5 anni, senza segni: {L} attività in {W} settimane con birilli, rane e storie da recitare, e una focaccia da dividere a metà.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "K-451"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#piccole-storie-con-i-numeri",
+     "types": [
+      "K-643",
+      "K-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#uno-a-te-uno-a-me",
+     "types": [
+      "K-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-misuro",
+   "slug": "misurare-e-pesare-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Misuro con mani, piedi e bilancia",
+   "metaTitle": "Misurare e pesare: UDA e schede scuola dell’infanzia",
+   "metaDescription": "Misurare e pesare alla scuola dell’infanzia: {L} attività in {W} settimane con mani, piedi e mattoncini, la bilancia della gruccia e i travasi con l’acqua.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:measure-fair",
+     "types": [
+      "K-956"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-tempo-dati",
+   "slug": "giorni-settimana-calendario-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Il giorno, la settimana e le nostre raccolte",
+   "metaTitle": "La giornata e i primi grafici: UDA infanzia 5 anni",
+   "metaDescription": "Il tempo alla scuola dell’infanzia: {L} attività in {W} settimane con il giorno e la notte, i nomi dei giorni, le stanghette e il primo grafico.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-337": 1
+     },
+     "noHard": [
+      "K-321",
+      "K-337"
+     ]
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-oltre-dieci",
+   "slug": "numeri-fino-a-20-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Oltre il dieci: i numeri fino a 20",
+   "metaTitle": "Numeri fino a 20: schede scuola dell’infanzia, 5 anni",
+   "metaDescription": "Oltre il 10 per gioco, a 5 anni: {L} attività in {W} settimane per contare passi e tappi, vedere dieci e ancora un po’ e allungare la fila dei numeri.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#undici-dodici-tredici-conto-fino-a",
+     "types": [
+      "K-640"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#traccio-i-numeri-da-11-a",
+     "types": [
+      "K-253"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#quale-numero-manca-la-fila-fino",
+     "types": [
+      "K-020"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-mat-giochi-bottega",
+   "slug": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Giochi da tavolo e bottega",
+   "metaTitle": "Giochi matematici e bottega: UDA scuola dell’infanzia",
+   "metaDescription": "Giochi con i numeri a 5 anni: {L} attività in {W} settimane con il gioco dell’oca, i dadi, le coppie e una bottega dove si paga con gli euro.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:odd-even-pairing",
+     "types": [
+      "K-016"
+     ],
+     "tool": "pair-gate",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-rag-guarda-pensa",
+   "slug": "guarda-confronta-ragiona-scuola-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Guardo, confronto, ragiono",
+   "metaTitle": "Giochi di logica infanzia, 5 anni: schede e attività",
+   "metaDescription": "Giochi di logica a 5 anni: {L} attività in {W} settimane con uguale e diverso, differenze, ombre, labirinti, quadretti da copiare e il gioco di Kim.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-039": 1
+     }
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "gioco-delle-differenze-k397-15",
+      "gioco-delle-differenze-facile-k397-2",
+      "gioco-delle-differenze-difficile-k397-20",
+      "gioco-delle-differenze-k399",
+      "gioco-delle-differenze-facile-k399-7",
+      "gioco-delle-differenze-difficile-k399-21"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-057": 1,
+      "K-069": 1
+     },
+     "noHard": [
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-405": 1
+     },
+     "titles": {
+      "K-405": "Aiuta l’agnellino ad arrivare al mucchio di fieno"
+     }
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-286": 1
+     },
+     "noHard": [
+      "K-286"
+     ]
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
    "id": "it1-mat-amici-del-10",
    "slug": "amici-del-10-classe-prima",
    "status": "live",
@@ -2641,6 +3652,485 @@
     }
    ],
    "weeks": 1
+  },
+  {
+   "id": "itp-mat-quanti-siamo",
+   "slug": "quanti-siamo-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Quanti siamo oggi?",
+   "metaTitle": "Contare giocando a 3 e 4 anni: scuola dell’infanzia",
+   "metaDescription": "Contare giocando a 3 e 4 anni: 6 attività per contarci all’appello, saltare, battere le mani, apparecchiare e dire filastrocche con i numeri.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "K:finish-the-rhyme#tema-quanti-siamo",
+     "pages": [
+      "parole-in-rima-facile-k187-7"
+     ],
+     "standards": [
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "P:how-many-are-we#tema-quanti-siamo",
+     "pages": [
+      "contare-immagini-facile-k157-6",
+      "contare-immagini-k157"
+     ],
+     "titles": {
+      "contare-immagini-facile-k157-6": "Quanti siamo oggi? Facciamo l’appello (3 anni)",
+      "contare-immagini-k157": "Quanti siamo oggi? Facciamo l’appello (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#tema-quanti-siamo",
+     "pages": [
+      "contare-immagini-facile-k088-7"
+     ],
+     "standards": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "K:one-to-one#tema-quanti-siamo",
+     "pages": [
+      "contare-immagini-animali-k012"
+     ],
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#tema-quanti-siamo",
+     "pages": [
+      "le-emozioni-facile-k713-7"
+     ],
+     "standards": [
+      "INF25.1.C4",
+      "INF25.1.O3"
+     ],
+     "standardsRel": {
+      "INF25.1.C4": "teaches",
+      "INF25.1.O3": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#tema-quanti-siamo",
+     "pages": [
+      "leggi-ed-esegui-facile-k086-7"
+     ],
+     "standards": [
+      "INF25.1.O3",
+      "INF25.2.C2"
+     ],
+     "standardsRel": {
+      "INF25.1.O3": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-forme",
+   "slug": "forme-e-costruzioni-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Forme e costruzioni",
+   "metaTitle": "Forme e costruzioni a 3 e 4 anni: scuola dell’infanzia",
+   "metaDescription": "Forme e costruzioni a 3 e 4 anni: 6 attività per cercare cose rotonde e quadrate, costruire torri e ponti, fare timbri con le scatole e inventare un percorso.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "K:listen-and-follow-directions#tema-forme",
+     "pages": [
+      "leggi-e-colora-facile-k933-7"
+     ],
+     "standards": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "K:scene-search#tema-forme",
+     "pages": [
+      "figure-geometriche-piane-facile-k371-4"
+     ],
+     "standards": [
+      "INF25.5.C5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "P:build-like-the-picture#tema-forme",
+     "pages": [
+      "forme-geometriche-facile-k153-6",
+      "forme-geometriche-k153"
+     ],
+     "titles": {
+      "forme-geometriche-facile-k153-6": "Costruisco come nella figura (3 anni)",
+      "forme-geometriche-k153": "Costruisco come nella figura (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:faces-of-solids",
+     "id": "K:faces-of-solids#tema-forme",
+     "pages": [
+      "forme-geometriche-facile-k822-7"
+     ],
+     "standards": [
+      "INF25.5.C5",
+      "INF25.5.O4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "K:build-towers-bridges#tema-forme",
+     "pages": [
+      "sequenze-e-cicli-di-vita-facile-k749-7"
+     ],
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#tema-forme",
+     "pages": [
+      "mappe-e-punti-cardinali-facile-k152-6",
+      "mappe-e-punti-cardinali-k152"
+     ],
+     "titles": {
+      "mappe-e-punti-cardinali-facile-k152-6": "Il percorso motorio: sopra, sotto, attraverso (3 anni)",
+      "mappe-e-punti-cardinali-k152": "Il percorso motorio: sopra, sotto, attraverso (4 anni)"
+     },
+     "standards": [
+      "INF25.2.C2",
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-ritmi",
+   "slug": "ritmi-e-sequenze-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Ritmi: ancora e ancora",
+   "metaTitle": "Ritmi e sequenze a 3 e 4 anni: scuola dell’infanzia",
+   "metaDescription": "Ritmi e sequenze a 3 e 4 anni: 6 attività con foglie e pigne, festoni e lanterne, righe sulle sciarpe, battiti di mani e linee, da toccare e da ballare.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#tema-ritmi",
+     "pages": [
+      "parole-in-rima-facile-k910-7"
+     ],
+     "standards": [
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "P:nature-pattern-mat#tema-ritmi",
+     "pages": [
+      "sequenze-e-ritmi-facile-k154-6",
+      "sequenze-e-ritmi-k154"
+     ],
+     "titles": {
+      "sequenze-e-ritmi-facile-k154-6": "Pigna, foglia, pigna, foglia: il ritmo del bosco (3 anni)",
+      "sequenze-e-ritmi-k154": "Pigna, foglia, pigna, foglia: il ritmo del bosco (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "P:lantern-patterns#tema-ritmi",
+     "pages": [
+      "sequenze-e-ritmi-facile-k986-6",
+      "sequenze-e-ritmi-k986"
+     ],
+     "titles": {
+      "sequenze-e-ritmi-facile-k986-6": "Il festone di carnevale: che colore viene adesso? (3 anni)",
+      "sequenze-e-ritmi-k986": "Il festone di carnevale: che colore viene adesso? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "K:patterns-around-us#tema-ritmi",
+     "pages": [
+      "sequenze-e-ritmi-facile-k182-7"
+     ],
+     "standards": [
+      "INF25.5.C4"
+     ],
+     "standardsRel": {
+      "INF25.5.C4": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "K:natural-made#tema-ritmi",
+     "pages": [
+      "classifichiamo-le-scienze-facile-k214-2"
+     ],
+     "standards": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-ritmi",
+     "pages": [
+      "disegni-tratteggiati-facile-k423-3"
+     ],
+     "titles": {
+      "disegni-tratteggiati-facile-k423-3": "La corona del re"
+     },
+     "standards": [
+      "INF25.4.C6",
+      "INF25.2.O3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-pesante-leggero",
+   "slug": "grande-piccolo-pesante-leggero-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Grande e piccolo, pesante e leggero",
+   "metaTitle": "Grande e piccolo, pesante e leggero: 3 e 4 anni",
+   "metaDescription": "Grande e piccolo, pesante e leggero a 3 e 4 anni: 7 attività per sollevare, pesare, travasare, provare che cosa galleggia e camminare come elefanti e topolini.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "K:opposites#tema-pesante-leggero",
+     "pages": [
+      "i-contrari-facile-k351-2"
+     ],
+     "standards": [
+      "INF25.4.O2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#tema-pesante-leggero",
+     "pages": [
+      "misurazione-facile-animali-k038"
+     ],
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:weigh-with-a-balance",
+     "id": "K:weigh-with-a-balance#tema-pesante-leggero",
+     "pages": [
+      "misurazione-facile-k135-7"
+     ],
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#tema-pesante-leggero",
+     "pages": [
+      "misurazione-facile-k885-6",
+      "misurazione-k885"
+     ],
+     "titles": {
+      "misurazione-facile-k885-6": "Dove ci sta più acqua? (3 anni)",
+      "misurazione-k885": "Dove ci sta più acqua? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#tema-pesante-leggero",
+     "pages": [
+      "confronto-grandezze-giocattoli-k032"
+     ],
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "K:sink-float#tema-pesante-leggero",
+     "pages": [
+      "esperimento-galleggia-o-affonda-k384"
+     ],
+     "standards": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#tema-pesante-leggero",
+     "pages": [
+      "i-sinonimi-facile-k935-7"
+     ],
+     "standards": [
+      "INF25.2.C2",
+      "INF25.4.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-bottega",
+   "slug": "la-bottega-e-i-giochi-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "La bottega e i giochi",
+   "metaTitle": "La bottega e i giochi a 3 e 4 anni: numeri nel gioco",
+   "metaDescription": "I numeri nel gioco a 3 e 4 anni: 6 attività per aprire una bottega, apparecchiare per la festa, tirare il dado, muovere le pedine e inventare un gioco nuovo.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#tema-bottega",
+     "pages": [
+      "conoscenza-delle-lettere-facile-k905-7"
+     ],
+     "standards": [
+      "INF25.4.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "K:plan-count-measure#tema-bottega",
+     "pages": [
+      "confronto-quantita-facile-k781-7"
+     ],
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#tema-bottega",
+     "pages": [
+      "confronto-quantita-facile-animali-dello-zoo-k641"
+     ],
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "K:moves-on-a-track#tema-bottega",
+     "pages": [
+      "linea-dei-numeri-facile-k160-7"
+     ],
+     "standards": [
+      "INF25.5.O5",
+      "INF25.1.O3"
+     ],
+     "standardsRel": {
+      "INF25.5.O5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#tema-bottega",
+     "pages": [
+      "contare-immagini-facile-k796-6",
+      "contare-immagini-k796"
+     ],
+     "titles": {
+      "contare-immagini-facile-k796-6": "La ricetta con i disegni: cuciniamo insieme (3 anni)",
+      "contare-immagini-k796": "La ricetta con i disegni: cuciniamo insieme (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "K:invent-a-game#tema-bottega",
+     "pages": [
+      "leggi-ed-esegui-facile-k100-7"
+     ],
+     "standards": [
+      "INF25.1.O3",
+      "INF25.1.C4"
+     ]
+    }
+   ]
   }
  ],
  "plans": [
@@ -2669,6 +4159,29 @@
    ]
   },
   {
+   "id": "plan-k-math",
+   "slug": "programmazione-annuale-matematica-infanzia-5-anni",
+   "grade": "K",
+   "subject": "math",
+   "title": "Numeri, forme e misure, 5 anni: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione matematica infanzia 5 anni, per settimane",
+   "metaDescription": "Matematica alla scuola dell’infanzia, 5 anni: programmazione di {weeks} settimane con {units} unità, dal contare i presenti alle forme, alle misure, alla bottega.",
+   "units": [
+    "itk-mat-dove-sono",
+    "itk-mat-quanti-sono",
+    "itk-mat-piu-meno",
+    "itk-mat-forme",
+    "itk-mat-ritmi",
+    "itk-mat-numeri",
+    "itk-mat-numeri-nascosti",
+    "itk-mat-aggiungo-tolgo",
+    "itk-mat-misuro",
+    "itk-mat-tempo-dati",
+    "itk-mat-oltre-dieci",
+    "itk-mat-giochi-bottega"
+   ]
+  },
+  {
    "id": "plan-1-math",
    "slug": "programmazione-annuale-matematica-classe-prima",
    "grade": "1",
@@ -2693,6 +4206,22 @@
     "it1-mat-calcolo-100",
     "it1-mat-euro",
     "it1-mat-dati-caso"
+   ]
+  },
+  {
+   "id": "plan-p-theme",
+   "slug": "programmazione-annuale-temi-scuola-infanzia-3-4-anni",
+   "grade": "P",
+   "subject": "theme",
+   "title": "Un anno di temi alla scuola dell’infanzia",
+   "metaTitle": "Programmazione annuale infanzia: {units} temi per 3 e 4 anni",
+   "metaDescription": "{units} temi settimanali per la scuola dell’infanzia, 3 e 4 anni, da ottobre a maggio: parole, primi numeri, natura e movimento, con le schede di ogni settimana.",
+   "units": [
+    "itp-mat-quanti-siamo",
+    "itp-mat-forme",
+    "itp-mat-ritmi",
+    "itp-mat-pesante-leggero",
+    "itp-mat-bottega"
    ]
   }
  ],

@@ -3321,6 +3321,1667 @@
      "together": "Che cosa porto con me? Ognuno pensa a un gioco o a una parola di quest’anno che vuole ricordare e la dice, la mostra o la fa. Poi un grande applauso per tutti."
     }
    ]
+  },
+  {
+   "id": "itmatk-early",
+   "slug": "supplenza-matematica-infanzia-5-anni-autunno",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: autunno",
+   "metaTitle": "Attività di supplenza, matematica, infanzia 5 anni, autunno",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062",
+     "spare": true,
+     "together": "La sedia vuota: metti una sedia in mezzo al cerchio e un cuscino. «Metti il cuscino sotto la sedia. Adesso dietro. Adesso dove vuoi tu, e gli altri dicono dov’è.» Quattro o cinque bambini, poi il cuscino lo comanda la sezione."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "pause": "In piedi! Sopra: mani sulla testa. Sotto: mani ai piedi. In mezzo: mani sulla pancia. Dillo sempre più in fretta, poi lento lento, e giù seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "spare": true,
+     "together": "Tutto a casa sua: «Rimettiamo a posto tre cose.» Ognuno le sceglie, le porta e dice dove abitano: sopra lo scaffale, nella scatola. Poi in cerchio, un respiro lungo e ci si saluta."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-middle",
+   "slug": "supplenza-matematica-infanzia-5-anni-inverno",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: inverno",
+   "metaTitle": "Attività di supplenza, matematica, infanzia 5 anni, inverno",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061",
+     "spare": true,
+     "together": "Il passaparola dei battiti: batti le mani tre volte. Il bambino accanto ripete, poi quello dopo, e i battiti fanno il giro del cerchio. Arrivano ancora in tre? Riprova con due, poi con quattro."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "pause": "Fate le statue di ghiaccio, poi scioglietevi piano piano: prima le dita, poi le braccia, poi tutto il corpo fino alla sedia."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "spare": true,
+     "together": "Il silenzio che cresce: contate insieme fino a dieci, ogni numero più piano di quello prima. Al dieci si muovono solo le labbra. Restate un momento ad ascoltare la stanza."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-late",
+   "slug": "supplenza-matematica-infanzia-5-anni-primavera",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: primavera",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, primavera",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Il cesto misterioso: metti in un cesto sette mattoncini, contandoli ad alta voce con i bambini. Togline due senza nasconderli. Quanti sono rimasti nel cesto? Si guarda e si conta. Poi un bambino fa la stessa cosa."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "pause": "Cinque salti da rana, quattro da coniglio, tre da cavallo, due da gatto, uno lunghissimo da canguro. Poi si torna al tavolo."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numbers-around-us",
+     "type": "K-955"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "spare": true,
+     "together": "Il numero di oggi: scegliete insieme il numero della giornata. Tanti salti, tanti battiti, tanti ciao con la mano. Poi ognuno saluta il suo vicino."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-1",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 1",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 1",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "differenze-k397-18$",
+     "title": "Trova le 3 grandi differenze: Divertimento in soggiorno",
+     "spare": true,
+     "together": "Dove si è messo? Un pupazzo cambia posto mentre i bambini si coprono gli occhi: su una mensola, dentro una scatola, dietro la porta. Chi lo vede non lo indica: dice dov’è. Poi lo nasconde un bambino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "spare": true,
+     "together": "La coperta dei saluti: tenete un telo tutti insieme per il bordo. In alto… in basso… fermi! Chi vuole passa sotto e saluta dall’altra parte."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-2",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 2",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 2",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "guidato-k396$",
+     "title": "Come disegnare un gatto passo dopo passo",
+     "spare": true,
+     "together": "Giganti e formiche: camminate con passi da gigante fino al muro, tornate con passi da formica. Quali passi erano di più? Riprovate con passi da gatto. Chi non cammina muove due dita sul tavolo."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il dinosauro giocattolo ad arrivare alla torta"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-066",
+     "spare": true,
+     "together": "Piccolo piccolo, grande grande: fatevi piccoli come un seme, poi grandi come una casa. Tre volte, sempre più lenti. L’ultima volta restate semi e ascoltate il silenzio."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-3",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 3",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 3",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": "differenze-k395$",
+     "title": "Trova le 5 differenze: Cane in giardino",
+     "spare": true,
+     "together": "Grande come…: mostra un libro. «Trovate una cosa più grande e mettetevi vicino. Adesso una più piccola.» Ognuno la tocca e torna in cerchio. Le cose si confrontano tra loro, i bambini no."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "spare": true,
+     "together": "Vicino e lontano: scegli un oggetto. «Andate lontano dalla porta. Venite vicino alla finestra. Vicini vicini al tappeto.» Quando siete tutti sul tappeto, sedetevi e raccontate un gioco di oggi."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-4",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 4",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 4",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Il trenino passa: un trenino di bambini va sotto il tavolo, attorno alla sedia, accanto alla finestra. Tu dici la strada mentre la fanno. Al secondo viaggio la dice il capotreno."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-size-extremes",
+     "type": "K-040",
+     "spare": true,
+     "together": "L’ultima cosa: quattro cose della sezione stanno in fila. Che cosa c’è all’inizio? E alla fine? Un bambino le mescola, un altro le rimette com’erano. Poi tornano al loro posto."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-5",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 5",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 5",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "La fila delle scatole: prendi tre scatole di grandezza diversa. I bambini le mettono in fila. Aggiungine una quarta: dove va? Spostatele finché tutti sono d’accordo. Alla fine provate se entrano una nell’altra."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "pause": "Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il prato",
+     "spare": true,
+     "together": "Quanto è lungo un ciao? Dite un ciao cortissimo e poi uno che dura quanto un respiro. Provate con «buon pomeriggio». Chi vuole saluta con un gesto lungo."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-6",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 6",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 6",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062",
+     "spare": true,
+     "together": "Tutti i rossi: sul tappeto metti dieci cose della sezione. «Raccogliamo tutte quelle rosse.» Poi: «Tutte quelle che rotolano.» La terza regola la pensa un bambino, senza dirla. Chi la scopre?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "pause": "Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "spare": true,
+     "together": "La regola della porta: per prepararsi si alza «chi ha le maniche lunghe», poi «chi ha una tasca». Continua finché sono tutti in piedi. L’ultima regola la dice un bambino."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-7",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 7",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 7",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": "-k395-6$",
+     "title": "Trova le 5 differenze: Lontra allo stagno",
+     "spare": true,
+     "together": "Conta e siediti: tutti in piedi. Contate insieme fino a dieci, e al dieci ci si siede. Poi di nuovo, e questa volta il cinque lo dice solo il muro: si tace e si va avanti. Siete arrivati ancora insieme?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "pause": "Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-065",
+     "spare": true,
+     "together": "Dieci cose in ordine: contate insieme mentre rimettete a posto dieci cose. L’ultimo numero lo dite tutti, forte. Guardate la stanza: che cosa è cambiato?"
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-8",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 8",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 8",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-23$",
+     "title": "Come disegnare un elicottero passo dopo passo",
+     "spare": true,
+     "together": "Dita veloci: mostra tre dita per un attimo e nascondi la mano. Quante erano? Poi quattro, due, cinque. Una volta mostra il pugno chiuso: quante dita? Nessuna. Poi le dita le mostra un bambino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "pause": "Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:move-and-count",
+     "type": "K-088"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Zero rumori: battete cinque volte, poi quattro, tre, due, una. E adesso? Zero battiti. Restate fermi a sentire com’è lo zero."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-9",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 9",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 9",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061",
+     "spare": true,
+     "together": "Balliamo in due: canta o fai suonare un ritmo e camminate. Quando ti fermi, ognuno tocca la mano di un compagno. Qualcuno resta solo? Allora gioca con te. Cantate ancora e cambiate compagno."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "pause": "Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "spare": true,
+     "together": "Ce n’è per tutti? Distribuisci un foglio a ogni bambino: bastano? Ognuno disegna una cosa sola di questa mattina, in grande, e la porta sul tappeto."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-10",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 10",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 10",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-24$",
+     "title": "Come disegnare una pianta passo dopo passo",
+     "spare": true,
+     "together": "Più o meno mattoncini: metti sei mattoncini vicini e quattro lontani tra loro. Dove sono di più? Prima si vota con il pollice, poi si mettono a due a due. La fila lunga aveva ragione?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "pause": "In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il gattino ad arrivare al latte"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059",
+     "spare": true,
+     "together": "Una in meno: cinque cose sul vassoio. Ogni volta che canti, un bambino ne porta via una. Quante ne restano? Quando il vassoio è vuoto, si applaude e si va."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-11",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 11",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 11",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "spare": true,
+     "together": "L’autobus: quattro bambini siedono sulle sedie dell’autobus. Alla fermata ne sale uno. Quanti sono? Alla fermata dopo ne scende uno. Si continua finché tutti quelli che vogliono hanno viaggiato."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "spare": true,
+     "together": "La pioggia: un dito sul palmo, poi due, poi tre, poi tutta la mano. Il temporale arriva e se ne va nello stesso modo, un dito alla volta, fino al silenzio."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-12",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 12",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 12",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-22$",
+     "title": "Come disegnare un cervo passo dopo passo",
+     "spare": true,
+     "together": "Il dito sulla forma: disegna lentamente nell’aria un triangolo. Tutti lo seguono con il dito. Che cos’era? Ora un cerchio: quando finisce? Poi disegna un bambino, grande quanto il braccio."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:faces-of-solids",
+     "type": "K-822",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "spare": true,
+     "together": "Un cerchio perfetto: datevi la mano e fate un cerchio largo, poi strettissimo. Diventa un uovo? Un fagiolo? Tornate rotondi e salutatevi al centro."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-13",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 13",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 13",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-19$",
+     "title": "Trova le 3 grandi differenze: Tigre nella giungla",
+     "spare": true,
+     "together": "Forme per terra: con un nastro fai un grande quadrato. Dentro ci stanno tutti? I bambini camminano sui lati e a ogni punta fanno un salto. Quanti salti? Poi cambiate il quadrato in un triangolo."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "spare": true,
+     "together": "La torre di tutti: ognuno mette un pezzo su un’unica costruzione e dice dove lo mette: sopra, accanto, davanti. Guardatela da lontano. Come si chiama?"
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-14",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 14",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 14",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-19$",
+     "title": "Come disegnare un pellicano passo dopo passo",
+     "spare": true,
+     "together": "Che cosa rotola? Prendi un barattolo, un libro, una palla e una scatola. Prima si indovina, poi si prova su un tavolo inclinato. Che cosa rotola in ogni direzione? Che cosa scivola soltanto?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:move-and-count",
+     "type": "K-088"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "spare": true,
+     "together": "Statue con gli angoli: quando batti le mani, tutti fanno una statua piena di punte. Al secondo battito una statua tonda. Poi sciogliete le statue e sedetevi."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-15",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 15",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 15",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": "-k395-5$",
+     "title": "Trova le 5 differenze: Cigno sullo stagno",
+     "spare": true,
+     "together": "In piedi, seduto: il primo bambino si alza, il secondo resta seduto, il terzo si alza… Il cerchio diventa una siepe con un ritmo. E chi chiude il cerchio, che cosa fa? Poi provate: due in piedi, uno seduto."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "pause": "Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "spare": true,
+     "together": "Ninna nanna a due tempi: ditela piano, mano destra sul cuore, mano sinistra sul cuore. Destra, sinistra. Ancora più piano. Si dondola e si finisce."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-16",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 16",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 16",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-25$",
+     "title": "Come disegnare un serpente passo dopo passo",
+     "spare": true,
+     "together": "Il ritmo segreto: batti ginocchia, mani, mani, ginocchia, mani, mani. Chi ha capito si unisce. Quando ci sono tutti, cambia una cosa e aspetta che se ne accorgano. Il prossimo ritmo è di un bambino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "pause": "Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "spare": true,
+     "together": "La fila colorata: per uscire dal cerchio, scegliete una regola che si ripete: uno saltella, uno cammina, uno saltella. Chi sarà il prossimo?"
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-17",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 17",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 17",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "spare": true,
+     "together": "Il robot in giardino: un bambino è il robot, un altro lo guida: «Due passi avanti. Gira verso la finestra. Un passo.» Per terra c’è un cuscino, che è uno stagno. Dopo tre comandi si cambia guida."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:faces-of-solids",
+     "type": "K-822",
+     "pause": "Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:arrow-code-paths",
+     "type": "K-958"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "spare": true,
+     "together": "Torna a casa, robot: guida un bambino al suo posto con le parole: «Tre passi avanti, gira, un passo.» Poi è lui che guida te. Fatelo in quattro o cinque."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-18",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 18",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 18",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-20$",
+     "title": "Come disegnare un'aragosta passo dopo passo",
+     "spare": true,
+     "together": "La collana parlata: di’ «sole, luna, sole, luna» e lascia che il cerchio continui, una parola a testa. Quando il giro è finito provate con «sole, sole, luna». È più difficile? Rallentate."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "pause": "Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:patterns-around-us",
+     "type": "K-182"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "spare": true,
+     "together": "Indovina il passo: un bambino cammina con un ritmo suo, due passi e un salto. Gli altri guardano, poi lo seguono. Dopo tre bambini, tutti camminano piano fino al tappeto."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-19",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 19",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 19",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "I numeri della stanza: ogni bambino cerca con gli occhi un numero, senza alzarsi. Lo dice, e gli altri lo trovano. Che cosa racconta quel numero: un’ora, una pagina, un giorno? Lasciatene uno come mistero."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "pause": "Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numbers-around-us",
+     "type": "K-955"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "spare": true,
+     "together": "Il conto dei saluti: contate quanti siete, un numero a testa, girando in cerchio. Qual è l’ultimo numero? Ditelo tutti insieme e fate altrettanti passi verso la porta, insieme."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-20",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 20",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 20",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154",
+     "spare": true,
+     "together": "La fila si gira: cinque bambini stanno in fila davanti alla porta. «Il secondo saluta. Il quinto fa un inchino.» Poi la fila si volta dall’altra parte: chi è il secondo adesso?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "pause": "In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:zero",
+     "type": "K-129"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Primo, secondo, terzo: che cosa abbiamo fatto per primo oggi? E per secondo? E per terzo? Un dito per ogni cosa. La quarta è quella che faremo adesso."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-21",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 21",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 21",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059",
+     "spare": true,
+     "together": "Il razzo: accucciati, contate all’indietro da dieci, sempre più in alto con il corpo, e allo zero… via! Al secondo volo si parte da cinque. Al terzo contate sottovoce, per non svegliare la luna."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Tre, due, uno, via: fate sparire le cose dai tavoli prima che tu arrivi a zero, contando lentissimo da dieci. Zero! Tutti con le mani in alto."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-22",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 22",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 22",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "guidato-k403$",
+     "title": "Completa il disegno di un cavallo",
+     "spare": true,
+     "together": "Quanti sotto il foulard? Conta cinque bottoni grandi con i bambini. Nascondine alcuni sotto un foulard e lascia gli altri sul tappeto. Quanti sono sotto? Si dice, poi si guarda. Tre giri, poi nasconde un bambino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:patterns-around-us",
+     "type": "K-182"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "spare": true,
+     "together": "La mano che dorme: chiudete una mano, le dita dormono. Se ne sveglia una, poi un’altra… quante dormono ancora? Quando sono tutte sveglie, si saluta."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-23",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 23",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 23",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Facciamo sette: tutti con due mani in alto. «Fatemi vedere sette dita. Chi le mostra in un altro modo?» Cercate tutti i modi del cerchio. Poi fate vedere quattro dita, con una mano o con tutte e due."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Mano contro mano: ognuno guarda le sue mani e le appoggia su quelle di un compagno, palmo contro palmo. Quante dita si toccano? Contatele a due a due. Chi preferisce appoggia le mani sul tavolo."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-24",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 24",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 24",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154",
+     "spare": true,
+     "together": "Ospiti in casa: due sedie e un lenzuolo fanno una casa. Dentro ci sono tre bambini. Toc toc: ne arrivano altri due. Quanti sono? Uno torna in giardino. Raccontate ogni volta che cosa è successo."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:whole-and-half",
+     "type": "K-087",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:find-the-change",
+     "type": "K-161"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Che cosa è rimasto? Guardate i tavoli: tre matite, due pastelli. Riportatele a posto una alla volta e raccontate: «Erano tre, ne porto via una.» Fino a niente."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-25",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 25",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 25",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": "-k395-8$",
+     "title": "Trova le 5 differenze: Lezione di geografia",
+     "spare": true,
+     "together": "Lo stagno delle rane: sei bambini sono rane su un tappeto. «Due rane saltano nell’acqua.» Quante restano sul tappeto? Contate, poi la storia la inventa un bambino e le rane fanno quello che dice."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "pause": "Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Racconto con i numeri: comincia tu: «Un gatto incontra due cani…» Ogni bambino aggiunge un animale. Alla fine contate quanti sono in giardino e date a tutti la buonanotte."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-26",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 26",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 26",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:faces-of-solids",
+     "type": "K-822",
+     "spare": true,
+     "together": "Uno a testa: due pupazzi hanno fame e hai sei mattoncini, che sono panini. I bambini ti dicono come darli. Alla fine i pupazzi ne hanno altrettanti? E se i panini fossero sette? Ogni idea vale: ascoltatele tutte."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:whole-and-half",
+     "type": "K-087",
+     "pause": "Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:patterns-around-us",
+     "type": "K-182"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "spare": true,
+     "together": "Metà e metà: metà cerchio canta la prima parte di una canzone che sapete, l’altra metà la seconda. Poi scambiatevi. L’ultima volta tutti interi."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-27",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 27",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 27",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Pesante come una pietra: tutti sollevano un sacco invisibile. È pieno di sassi! Poi pieno di piume. Mettete a confronto due cose vere della sezione: chi vuole le solleva, una per mano, e dice che cosa sente."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:estimate-with-hands-and-feet",
+     "type": "K-180",
+     "pause": "Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numbers-around-us",
+     "type": "K-955"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Leggeri fino alla fila: diventate palloncini. Pianissimo, senza peso, ognuno vola al suo posto e si posa. L’ultimo soffio di vento, e tutti sono a terra."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-28",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 28",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 28",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "spare": true,
+     "together": "Quanto è lungo il muro? Provate con le braccia aperte: bambini in fila, mano contro mano. Quanti ne servono? Prima indovinate. Restano ancora dei pezzi di muro? Si aggiunge un bambino alla volta."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:weigh-with-a-balance",
+     "type": "K-135",
+     "pause": "Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:move-and-count",
+     "type": "K-088"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Quanti piedi mancano? Dal tappeto alla porta: indovinate quanti passi. Poi fateli tutti insieme e contate. Avete indovinato vicino? Tornate indietro con passi più corti."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-29",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 29",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 29",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": "-k395-7$",
+     "title": "Trova le 5 differenze: Pellicano sulla spiaggia",
+     "spare": true,
+     "together": "Acqua che non c’è: hai in mano una brocca immaginaria. Riempi il bicchiere del bambino accanto, piano, fino all’orlo. Il bicchiere passa con attenzione. Poi si beve e il giro ricomincia con un secchio."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:pour-and-compare",
+     "type": "K-134",
+     "pause": "Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il prato fiorito",
+     "spare": true,
+     "together": "Il bicchiere pieno: camminate intorno al tappeto come se portaste un bicchiere colmo. Nessuna goccia! Posatelo piano per terra e sedetevi accanto."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-30",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 30",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 30",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Quanto dura un minuto? Guardate l’orologio con la lancetta che corre, o conta tu sottovoce fino a sessanta. In un minuto si resta zitti. È lungo? Adesso un minuto di saltelli. È durato di più?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:my-day",
+     "type": "K-886",
+     "pause": "In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:find-the-change",
+     "type": "K-161"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "spare": true,
+     "together": "Prima e adesso: che cosa era diverso stamattina? La luce, le giacche, i tavoli. Tre cose bastano. Guardate dalla finestra: dov’è il sole adesso?"
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-31",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 31",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 31",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Il treno dei giorni: sette bambini sono i sette giorni, in fila. Li chiamate insieme, lunedì per primo. «Chi viene dopo giovedì?» Fa un passo avanti. Poi la fila riparte da un altro giorno."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:how-long-does-it-take",
+     "type": "K-138",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:arrow-code-paths",
+     "type": "K-958"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Domani, che giorno è? Dite insieme il giorno di oggi e quello di domani. Scegliete una cosa da lasciare pronta per domani e mettetela sul tavolo."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-32",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 32",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 32",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-21$",
+     "title": "Come disegnare una coppa gelato passo dopo passo",
+     "spare": true,
+     "together": "Quale vi piace? Metti sul tappeto tre cose: una palla, un libro, un pennello. Ogni bambino mette il suo mattoncino davanti a quella che preferisce. Tre file: qual è la più lunga? Che cosa vi dice?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:make-a-picture-graph",
+     "type": "K-823",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Un voto per il gioco più bello: ognuno porta un mattoncino vicino al gioco di oggi che rifarebbe. Quale fila è cresciuta di più? Raccontatelo all’insegnante che torna: lasciate le file per terra."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-33",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 33",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 33",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Dieci e ancora: dieci bambini si mettono in fila. Ne arriva uno: undici. Ne arriva un altro: dodici. Tutti contano. Fin dove arriviamo? Poi la fila torna a sedersi e il numero scende."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:which-holds-more",
+     "type": "K-885",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:explain-how-i-solved",
+     "type": "K-821"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "spare": true,
+     "together": "Fin dove sappiamo contare? Un numero a testa, tutto il cerchio. Se qualcuno preferisce tacere, il numero lo dicono tutti. Fermatevi con un grande applauso, dovunque siate arrivati."
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-34",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 34",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 34",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Pari e dispari al volo: mettiti davanti a un bambino. «Uno, due, tre!» Ognuno mostra qualche dito. Contate insieme tutte le dita e mettetele a due a due: ne avanza uno? Poi si gioca a coppie."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:simple-calendar",
+     "type": "K-137",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:zero",
+     "type": "K-129"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Due per volta: per uscire dal cerchio si va a due a due, ognuno con chi gli sta accanto. Resta uno solo? Allora vai tu con lui. Un inchino di coppia ed ecco finito."
+    }
+   ]
   }
  ]
 }

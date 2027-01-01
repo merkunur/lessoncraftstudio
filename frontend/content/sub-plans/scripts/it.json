@@ -29,6 +29,11 @@
      "say": "«In ogni fila le figure vanno d’accordo tra loro, ma c’è un buco. Quale pezzo lo riempie?»",
      "first": "Un gessetto, un gessetto, un posto vuoto, un gessetto: che cosa metto qui? «Come fate a saperlo?»",
      "stuck": "Il bambino dice che cosa hanno di uguale le figure della fila. Poi prova un pezzo alla volta con il dito nel buco."
+    },
+    "itmatk-settimana-4": {
+     "say": "«A ogni fila manca un pezzo. Guardate che cosa hanno in comune le figure e scegliete chi può entrare nel posto vuoto.»",
+     "first": "Due tazze e un posto libero sul tavolo, accanto una tazza e un libro. Che cosa ci va? Perché?",
+     "stuck": "Di’ i nomi della fila e fermati davanti al vuoto. Il bambino prova ogni pezzo con la voce."
     }
    }
   },
@@ -39,6 +44,23 @@
      "first": "Fai venire davanti cinque bambini e metti tre sedie. Ogni bambino cerca una sedia: chi resta in piedi? «I bambini sono di più.» Poi fate insieme la prima riga della scheda, una linea alla volta.",
      "stuck": "Fai mettere un dito su una figura di sopra e un dito su una di sotto, e poi tirare la linea. Alla fine chiedi: «Chi è rimasto solo?»"
     }
+   },
+   "byPack": {
+    "itmatk-settimana-10": {
+     "say": "«Le due file fanno coppia: una figura di qua e una di là. Finite le coppie, guardate se qualcuno è rimasto solo.»",
+     "first": "Metti sette cucchiai vicini e quattro bicchieri molto larghi, lontani tra loro: quale fila è più lunga? E quale ne ha di più? Provate a fare le coppie.",
+     "stuck": "Una linea alla volta, partendo dal bordo del foglio. Chi ha già la compagna si copre con un dito."
+    },
+    "itmatk-settimana-14": {
+     "say": "«Le due file fanno coppia: una figura di qua e una di là. Finite le coppie, guardate se qualcuno è rimasto solo.»",
+     "first": "Metti sette cucchiai vicini e quattro bicchieri molto larghi, lontani tra loro: quale fila è più lunga? E quale ne ha di più? Provate a fare le coppie.",
+     "stuck": "Una linea alla volta, partendo dal bordo del foglio. Chi ha già la compagna si copre con un dito."
+    },
+    "itmatk-settimana-17": {
+     "say": "«Le due file fanno coppia: una figura di qua e una di là. Finite le coppie, guardate se qualcuno è rimasto solo.»",
+     "first": "Metti sette cucchiai vicini e quattro bicchieri molto larghi, lontani tra loro: quale fila è più lunga? E quale ne ha di più? Provate a fare le coppie.",
+     "stuck": "Una linea alla volta, partendo dal bordo del foglio. Chi ha già la compagna si copre con un dito."
+    }
    }
   },
   "K:count-sides": {
@@ -47,6 +69,28 @@
      "say": "«Passate il dito sul bordo di ogni figura. Quando il dito gira, comincia un altro lato. Quanti lati ha la figura? Scrivete il numero.»",
      "first": "Disegna alla lavagna il contorno di una grossa L. Fai un segno sul lato da cui parti e conta con la classe, un lato per ogni pezzo dritto. Sono sei.",
      "stuck": "Fagli mettere un puntino sul lato da cui comincia: quando ci torna, ha finito. Può anche fare un trattino su ogni lato già contato."
+    }
+   },
+   "byPack": {
+    "itmatk-settimana-13": {
+     "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+     "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+     "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+    },
+    "itmatk-settimana-22": {
+     "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+     "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+     "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+    },
+    "itmatk-settimana-25": {
+     "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+     "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+     "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+    },
+    "itmatk-settimana-28": {
+     "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+     "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+     "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
     }
    }
   },
@@ -123,6 +167,33 @@
      "first": "Leggete ad alta voce la striscia in fondo: undici, dodici, tredici… Fermatevi a sedici e chiedete chi viene dopo. Poi si parte.",
      "stuck": "Ogni numero raggiunto si barra nella striscia. Il primo che non è barrato è quello da cercare nel disegno."
     }
+   },
+   "byPack": {
+    "itmatk-settimana-20": {
+     "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+     "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+     "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+    },
+    "itmatk-settimana-24": {
+     "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+     "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+     "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+    },
+    "itmatk-settimana-29": {
+     "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+     "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+     "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+    },
+    "itmatk-settimana-32": {
+     "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+     "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+     "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+    },
+    "itmatk-settimana-34": {
+     "say": "«Un disegno si è nascosto tra i puntini. Seguite i numeri in ordine, dal punto arancione, finché ne avete voglia.»",
+     "first": "Leggete insieme i primi cinque numeri e uniteli con il dito. Che cosa potrebbe diventare?",
+     "stuck": "Dopo il dieci i numeri si leggono in due. Una pausa va bene: il disegno aspetta."
+    }
    }
   },
   "1:picture-analogies": {
@@ -173,6 +244,13 @@
      "first": "Chiama davanti quattro bambini. La classe li conta. Ne arriva un altro: quanti sono? Poi uno torna al posto: e adesso? Prima di cominciare leggi ad alta voce l’etichetta della prima riga.",
      "stuck": "Chi ricomincia sempre da uno può coprire le figure con la mano e dire: «Qui sono sei, e una in più…». Va bene anche contare di nuovo tutto."
     }
+   },
+   "byPack": {
+    "itmatk-settimana-25": {
+     "say": "«Contate le figure. Su questo foglio ne arriva sempre una. Disegnatela: quante sono adesso?»",
+     "first": "Otto dita alzate, e se ne alza ancora uno. Quante sono? Si vede succedere; dopo si legge il primo cartellino.",
+     "stuck": "Leggi tu il cartellino e fallo diventare una storia: «Ne arriva una». Il bambino disegna, poi riconta."
+    }
    }
   },
   "K:count-forward-missing": {
@@ -181,6 +259,13 @@
      "say": "«I numeri sono in fila, ma qualcuno è sparito. Leggete la striscia con il dito, piano. Dove c’è un buco, scrivete il numero che manca.»",
      "first": "Scrivi alla lavagna 4, 5, 6, 7, poi cancella il 6. Leggete la fila a voce alta: al posto vuoto tutti battono le mani, e poi dicono il numero.",
      "stuck": "Si riparte dall’inizio della striscia e si conta a voce bassa fino al buco. La linea dei numeri appesa in classe si può guardare quanto si vuole."
+    }
+   },
+   "byPack": {
+    "itmatk-settimana-23": {
+     "say": "«La fila dei numeri ha dei buchi. Contate dall’inizio ad alta voce: quando la voce arriva a un posto vuoto, sapete chi ci abitava.»",
+     "first": "Contate insieme fino a dieci e lascia fuori un numero apposta. Ti correggono? Scrivi quello che mancava in grande su un foglio.",
+     "stuck": "Il filo dei numeri della sezione è un aiuto permesso. Se scrivere è faticoso, il bambino lo dice e tu fai i puntini da ripassare."
     }
    }
   },
@@ -254,6 +339,28 @@
      "say": "«Attenzione: la bandierina non sta sempre dalla stessa parte! Cercatela, e da lì contate i posti. Poi fate sulla figura il segno che vedete nel gettone.»",
      "first": "Cinque bambini in fila, tu con un foglio in mano a un capo: «Chi è il secondo?» Vai all’altro capo e ripeti la domanda. Adesso è un altro! Leggi poi insieme alla classe i gettoni della prima fila.",
      "stuck": "Una freccetta disegnata sopra la fila, dalla bandierina in avanti, ricorda da che parte si conta."
+    },
+    "K-320": {
+     "say": "«Tutti in fila dietro la bandierina: lì c’è il primo. Contate i posti e fate il segno che vedete sul gettone.»",
+     "first": "Quattro bambini in fila. Chi è il primo? E il terzo? Poi cercate la bandierina sul foglio: da lì si comincia sempre.",
+     "stuck": "Il dito parte dalla bandierina e a ogni figura la voce dice «primo, secondo, terzo». Quando arriva al posto giusto si ferma."
+    }
+   },
+   "byPack": {
+    "itmatk-settimana-21": {
+     "say": "«Attenzione alla bandierina: può stare da una parte o dall’altra. Il primo posto è quello accanto a lei.»",
+     "first": "Una fila di quattro sedie e un fazzoletto come bandierina. Chi è il secondo? Sposta il fazzoletto dall’altra parte e chiedi di nuovo.",
+     "stuck": "Prima di contare il bambino mette un dito sulla bandierina e dice da che parte si va."
+    },
+    "itmatk-settimana-25": {
+     "say": "«Attenzione alla bandierina: può stare da una parte o dall’altra. Il primo posto è quello accanto a lei.»",
+     "first": "Una fila di quattro sedie e un fazzoletto come bandierina. Chi è il secondo? Sposta il fazzoletto dall’altra parte e chiedi di nuovo.",
+     "stuck": "Prima di contare il bambino mette un dito sulla bandierina e dice da che parte si va."
+    },
+    "itmatk-settimana-28": {
+     "say": "«Attenzione alla bandierina: può stare da una parte o dall’altra. Il primo posto è quello accanto a lei.»",
+     "first": "Una fila di quattro sedie e un fazzoletto come bandierina. Chi è il secondo? Sposta il fazzoletto dall’altra parte e chiedi di nuovo.",
+     "stuck": "Prima di contare il bambino mette un dito sulla bandierina e dice da che parte si va."
     }
    }
   },
@@ -485,6 +592,21 @@
      "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
      "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
      "stuck": "Una striscia di carta sotto la fila copre il resto. Quando è finita, la striscia scende di un gradino."
+    },
+    "itmatk-settimana-5": {
+     "say": "«Il disegno piccolo vuole diventare grande. I quadretti sono gli stessi, solo più larghi: colorate una fila, poi quella dopo.»",
+     "first": "Contate insieme la prima fila del disegno piccolo: quanti vuoti, quanti pieni? Poi il dito trova lo stesso posto nella griglia grande.",
+     "stuck": "Un foglio piegato copre le file che vengono dopo, sul piccolo e sul grande. Si scopre una fila per volta."
+    },
+    "itmatk-settimana-8": {
+     "say": "«Il disegno piccolo vuole diventare grande. I quadretti sono gli stessi, solo più larghi: colorate una fila, poi quella dopo.»",
+     "first": "Contate insieme la prima fila del disegno piccolo: quanti vuoti, quanti pieni? Poi il dito trova lo stesso posto nella griglia grande.",
+     "stuck": "Un foglio piegato copre le file che vengono dopo, sul piccolo e sul grande. Si scopre una fila per volta."
+    },
+    "itmatk-settimana-13": {
+     "say": "«Il disegno piccolo vuole diventare grande. I quadretti sono gli stessi, solo più larghi: colorate una fila, poi quella dopo.»",
+     "first": "Contate insieme la prima fila del disegno piccolo: quanti vuoti, quanti pieni? Poi il dito trova lo stesso posto nella griglia grande.",
+     "stuck": "Un foglio piegato copre le file che vengono dopo, sul piccolo e sul grande. Si scopre una fila per volta."
     }
    }
   },
@@ -535,6 +657,11 @@
      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+    },
+    "K-062": {
+     "say": "«Si somigliano tutte, ma due sono proprio identiche. Trovate le gemelle.»",
+     "first": "Tre matite: due uguali e una diversa. Quali sono le gemelle? Che cosa avete guardato per saperlo?",
+     "stuck": "Il bambino sceglie una figura e la porta con il dito vicino alle altre: uguale? Se no, ne sceglie un’altra."
     }
    },
    "byPack": {
@@ -632,9 +759,49 @@
      "say": "«In ogni riga ci sono due figure quasi gemelle. C’è una cosa sola che non torna: dov’è?»",
      "first": "Due bambini si mettono nella stessa posa, uno però tiene un braccio piegato. Che cosa cambia? Poi la prima coppia del foglio.",
      "stuck": "Coprite metà delle due figure. Se da quella parte sono uguali, la differenza sta nell’altra metà."
+    },
+    "K-395": {
+     "say": "«Due disegni quasi uguali. Cinque cose però sono cambiate: cercatele senza fretta, anche in due.»",
+     "first": "Arrotola una manica mentre i bambini chiudono gli occhi. Che cosa è cambiato? Poi si cerca la prima differenza insieme.",
+     "stuck": "Una cosa per volta: il bambino nomina una cosa del primo disegno e la cerca nel secondo. C’è? È la stessa?"
+    },
+    "K-061": {
+     "say": "«Queste due immagini erano uguali. Poi qualcuno ha cambiato qualcosa a destra: scopritelo.»",
+     "first": "Cambia posto a due cose sul tavolo mentre tutti si girano. Chi se ne accorge? Poi si guarda l’immagine a sinistra, con calma.",
+     "stuck": "Conta con il bambino le cose di sinistra e quelle di destra, una per una, con il dito."
     }
    },
    "byPack": {
+    "ititak-settimana-2": {
+     "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+     "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+     "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+    },
+    "ititak-settimana-8": {
+     "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+     "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+     "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+    },
+    "ititak-settimana-14": {
+     "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+     "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+     "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+    },
+    "ititak-settimana-20": {
+     "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+     "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+     "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+    },
+    "ititak-settimana-26": {
+     "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+     "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+     "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+    },
+    "ititak-settimana-32": {
+     "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+     "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+     "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+    },
     "ititak-settimana-4": {
      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
@@ -664,6 +831,41 @@
      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+    },
+    "ititak-settimana-18": {
+     "say": "«In ogni riga ci sono due figure quasi gemelle. C’è una cosa sola che non torna: dov’è?»",
+     "first": "Due bambini si mettono nella stessa posa, uno però tiene un braccio piegato. Che cosa cambia? Poi la prima coppia del foglio.",
+     "stuck": "Coprite metà delle due figure. Se da quella parte sono uguali, la differenza sta nell’altra metà."
+    },
+    "itmatk-settimana-1": {
+     "say": "«Sotto è cambiato qualcosa di grande. Guardate sopra, guardate sotto, e cerchiate dove i disegni non vanno d’accordo.»",
+     "first": "Tre cose sul tavolo; i bambini chiudono gli occhi e tu ne giri una. Quale? Poi si guarda il foglio per un minuto, senza matita.",
+     "stuck": "Un foglio bianco copre metà di tutti e due i disegni. Si confronta quello che resta, poi il foglio si sposta."
+    },
+    "itmatk-settimana-13": {
+     "say": "«Sotto è cambiato qualcosa di grande. Guardate sopra, guardate sotto, e cerchiate dove i disegni non vanno d’accordo.»",
+     "first": "Tre cose sul tavolo; i bambini chiudono gli occhi e tu ne giri una. Quale? Poi si guarda il foglio per un minuto, senza matita.",
+     "stuck": "Un foglio bianco copre metà di tutti e due i disegni. Si confronta quello che resta, poi il foglio si sposta."
+    },
+    "itmatk-settimana-5": {
+     "say": "«Nel disegno di sotto sono rimasti dei posti vuoti. Che cosa c’era lì? Cercate e cerchiate.»",
+     "first": "Una fila di quattro cose sul tappeto e una se ne va: resta il buco. Chi c’era? Poi il primo posto vuoto si cerca insieme.",
+     "stuck": "Il dito tocca una cosa sopra e poi lo stesso posto sotto. Se il dito cade nel vuoto, ecco un posto da cerchiare."
+    },
+    "itmatk-settimana-27": {
+     "say": "«Nel disegno di sotto sono rimasti dei posti vuoti. Che cosa c’era lì? Cercate e cerchiate.»",
+     "first": "Una fila di quattro cose sul tappeto e una se ne va: resta il buco. Chi c’era? Poi il primo posto vuoto si cerca insieme.",
+     "stuck": "Il dito tocca una cosa sopra e poi lo stesso posto sotto. Se il dito cade nel vuoto, ecco un posto da cerchiare."
+    },
+    "itmatk-settimana-11": {
+     "say": "«Le figure stanno a due a due e sembrano gemelle, ma in ogni coppia c’è una cosa sola che cambia.»",
+     "first": "Disegna su un foglio grande due case uguali e a una dimentica la porta. Che cosa manca? Poi la prima coppia.",
+     "stuck": "Si guarda prima in alto, poi in mezzo, poi in basso, sulle due figure insieme."
+    },
+    "itmatk-settimana-17": {
+     "say": "«Le figure stanno a due a due e sembrano gemelle, ma in ogni coppia c’è una cosa sola che cambia.»",
+     "first": "Disegna su un foglio grande due case uguali e a una dimentica la porta. Che cosa manca? Poi la prima coppia.",
+     "stuck": "Si guarda prima in alto, poi in mezzo, poi in basso, sulle due figure insieme."
     }
    }
   },
@@ -696,6 +898,23 @@
      "say": "«Conto alla rovescia! Si parte da 10 e si torna indietro fino a 1. Unite i numeri: 10, 9, 8… Il resto del disegno c’è già.»",
      "first": "Contate insieme all’indietro, prima piano e poi più svelti. All’1 tutti saltano in piedi. Poi seduti: la matita sul 10.",
      "stuck": "La striscia in fondo è già in ordine: si legge da sinistra e si barra un numero alla volta."
+    }
+   },
+   "byPack": {
+    "itmatk-settimana-23": {
+     "say": "«Questa volta i numeri scendono, come per il lancio di un razzo. Si comincia dal dieci.»",
+     "first": "Contate all’indietro insieme, prima forte e poi piano. Il dito trova il dieci e il numero che viene dopo, scendendo.",
+     "stuck": "Dieci dita alzate, e a ogni numero se ne chiude uno: quelle che restano dicono dove andare."
+    },
+    "itmatk-settimana-27": {
+     "say": "«Questa volta i numeri scendono, come per il lancio di un razzo. Si comincia dal dieci.»",
+     "first": "Contate all’indietro insieme, prima forte e poi piano. Il dito trova il dieci e il numero che viene dopo, scendendo.",
+     "stuck": "Dieci dita alzate, e a ogni numero se ne chiude uno: quelle che restano dicono dove andare."
+    },
+    "itmatk-settimana-31": {
+     "say": "«Questa volta i numeri scendono, come per il lancio di un razzo. Si comincia dal dieci.»",
+     "first": "Contate all’indietro insieme, prima forte e poi piano. Il dito trova il dieci e il numero che viene dopo, scendendo.",
+     "stuck": "Dieci dita alzate, e a ogni numero se ne chiude uno: quelle che restano dicono dove andare."
     }
    }
   },
@@ -734,6 +953,11 @@
      "say": "«Trovate la strada e coloratela tutta. Alla fine si vede bene da lontano.»",
      "first": "Fate il percorso con il dito, poi scegliete un colore per la strada. Il resto del disegno si colora se c’è tempo.",
      "stuck": "Con la matita il bambino mette dei puntini dove vuole passare. Dopo li unisce colorando."
+    },
+    "K-411": {
+     "say": "«Il trenino segue i numeri: a ogni incrocio va dove c’è quello che viene dopo.»",
+     "first": "Contate insieme ad alta voce e cercate i primi tre numeri della strada. Il dito fa il treno.",
+     "stuck": "Dite il numero a cui siete arrivati e quello che segue. Il filo dei numeri appeso in sezione aiuta."
     }
    },
    "byPack": {
@@ -771,6 +995,41 @@
      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+    },
+    "ititak-settimana-32": {
+     "say": "«Trovate la strada e coloratela tutta. Alla fine si vede bene da lontano.»",
+     "first": "Fate il percorso con il dito, poi scegliete un colore per la strada. Il resto del disegno si colora se c’è tempo.",
+     "stuck": "Con la matita il bambino mette dei puntini dove vuole passare. Dopo li unisce colorando."
+    },
+    "itmatk-settimana-2": {
+     "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita.»",
+     "first": "Trovate insieme la partenza e l’arrivo. Poi tutti fanno il viaggio nell’aria.",
+     "stuck": "La matita si può fermare a ogni curva. Se esce di strada, si riprende da lì."
+    },
+    "itmatk-settimana-10": {
+     "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita.»",
+     "first": "Trovate insieme la partenza e l’arrivo. Poi tutti fanno il viaggio nell’aria.",
+     "stuck": "La matita si può fermare a ogni curva. Se esce di strada, si riprende da lì."
+    },
+    "itmatk-early": {
+     "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita.»",
+     "first": "Trovate insieme la partenza e l’arrivo. Poi tutti fanno il viaggio nell’aria.",
+     "stuck": "La matita si può fermare a ogni curva. Se esce di strada, si riprende da lì."
+    },
+    "itmatk-late": {
+     "say": "«Qualche strada è chiusa. Se il dito trova un muro, torna indietro e prova da un’altra parte.»",
+     "first": "Il dito va avanti fino al primo incrocio. Da che parte si potrebbe andare? Provatene una insieme.",
+     "stuck": "Una crocetta piccola sulla strada chiusa ricorda che di lì non si passa."
+    },
+    "itmatk-settimana-5": {
+     "say": "«Nel prato qualcuno ha fame, e la cosa buona sta dall’altra parte. Trovategli la strada e coloratela tutta.»",
+     "first": "Prima il viaggio si fa con il dito, senza pastelli. Poi ognuno sceglie il colore della strada.",
+     "stuck": "Puntini di matita lungo la strada giusta, poi si colora da un puntino all’altro."
+    },
+    "itmatk-settimana-29": {
+     "say": "«Nel prato qualcuno ha fame, e la cosa buona sta dall’altra parte. Trovategli la strada e coloratela tutta.»",
+     "first": "Prima il viaggio si fa con il dito, senza pastelli. Poi ognuno sceglie il colore della strada.",
+     "stuck": "Puntini di matita lungo la strada giusta, poi si colora da un puntino all’altro."
     }
    }
   },
@@ -1141,6 +1400,375 @@
      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+    }
+   },
+   "byPack": {
+    "ititak-settimana-1": {
+     "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+     "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+     "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+    },
+    "ititak-settimana-9": {
+     "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+     "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+     "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+    },
+    "ititak-settimana-17": {
+     "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+     "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+     "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+    },
+    "ititak-settimana-25": {
+     "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+     "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+     "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+    },
+    "ititak-settimana-33": {
+     "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+     "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+     "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+    },
+    "itmatk-settimana-2": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-8": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-10": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-12": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-14": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-16": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-18": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    },
+    "itmatk-settimana-32": {
+     "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+     "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+     "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+    }
+   }
+  },
+  "K:grows-along": {
+   "byType": {
+    "K-131": {
+     "say": "«C’è un adulto, c’è un bambino o una bambina, c’è una bambola, e ognuno ha le sue cose. Di chi sono? Guardate la grandezza, non il colore.»",
+     "first": "Metti sul tappeto un guantino della bambola e un guanto tuo. A chi vanno? Provali per scherzo al contrario: come si vede che non va?",
+     "stuck": "Metti due dita larghe quanto la figura e portale sulle altre: è più grande, più piccola, giusta? Si parla sempre delle cose, mai dei bambini."
+    }
+   }
+  },
+  "K:compare-with-a-strip": {
+   "byType": {
+    "K-164": {
+     "say": "«Queste code sono di stoffa, per i travestimenti. Partono tutte dalla stessa linea. Ascoltate bene: qualche volta cerco la più lunga e qualche volta un’altra.»",
+     "first": "Stendi due nastri, prima storti e poi con i capi pari. Quale arriva più lontano? Poi un dito percorre la prima coda del foglio.",
+     "stuck": "Un filo appoggiato sulla coda ne prende la misura. Portalo sulla coda vicina: avanza o manca?"
+    }
+   }
+  },
+  "K:build-by-steps": {
+   "byType": {
+    "K-106": {
+     "say": "«Una casa di cubi non nasce tutta in una volta. Guardate i pezzi: che cosa hanno messo per primo e che cosa per ultimo?»",
+     "first": "Ritaglia prima tu le tre figure di ogni scheda. In cerchio costruisci una torre di tre mattoncini di colori diversi, senza parlare, poi smontala: quale avevi messo per primo? E quale per ultimo? Ora i bambini mettono in fila le figure e le incollano.",
+     "stuck": "Dite insieme che cosa c’è in ciascuna figura: dove i pezzi sono meno? Chi vuole ritagliare da sé usa le forbici a punta tonda, a un solo tavolo, quello dove ti siedi tu."
+    }
+   }
+  },
+  "K:what-is-in-the-wrong-place": {
+   "byType": {
+    "K-140": {
+     "say": "«In questo armadio qualcuno ha riordinato in fretta. Cercate quello che non sta dove dovrebbe e ditemi perché.»",
+     "first": "Metti un foulard nella scatola dei pastelli e aspetta che qualcuno protesti. Come se ne sono accorti? Poi si guarda il primo ripiano.",
+     "stuck": "Tocca le cose una per una e di’ il nome ad alta voce. Il dito si ferma quando il nome suona strano."
+    }
+   }
+  },
+  "K:plan-count-measure": {
+   "byType": {
+    "K-781": {
+     "say": "«Gli orsetti fanno festa e la tavola è pronta… oppure no? Guardate se ognuno ha la sua parte.»",
+     "first": "Quattro bambini seduti e qualche piatto di plastica: basta per tutti? Si distribuiscono e si vede. Poi il primo gruppo di orsetti.",
+     "stuck": "Un dito sull’orsetto e uno sulla sua cosa, poi l’orsetto dopo. Chi resta con un dito solo ti ha dato la risposta."
+    }
+   }
+  },
+  "K:count-and-mark": {
+   "byType": {
+    "K-772": {
+     "say": "«Alla fattoria si contano gli animali, e nessuno va contato due volte. Come facciamo a ricordarci quali abbiamo già contato?»",
+     "first": "Tre bambini fanno le rane. Contali toccando una spalla: chi è contato si siede. Lo stesso si fa sul foglio, con un segno di matita.",
+     "stuck": "Il bambino copre con un tappo grande ogni animale contato. Quando non ne resta nessuno scoperto, il numero detto per ultimo è quello giusto."
+    }
+   }
+  },
+  "K:move-and-count": {
+   "byType": {
+    "K-088": {
+     "say": "«Oggi il dado comanda e il corpo ubbidisce. Prima contate i puntini, poi fate la mossa tante volte quanti sono. Alla fine colorate altrettante caselle.»",
+     "first": "In piedi, con spazio intorno. Mostra tre dita: tre passi sul posto, contati insieme. Se sul foglio il dado è vuoto, si tira un dado grande; se non c’è, i puntini li mostri tu con le dita.",
+     "stuck": "Fate la mossa insieme, lentamente, e a ogni mossa si colora subito una casella. Chi non salta batte le mani: vale lo stesso. Il numero lo scrive chi ne ha voglia."
+    }
+   }
+  },
+  "K:check-more-fewer-same": {
+   "byType": {
+    "K-128": {
+     "say": "«L’inverno è pieno di cose che vanno a due a due. Tirate le linee finché si può. Poi vi faccio la domanda.»",
+     "first": "Disponi quattro fogli davanti a due bambini. Ce n’è uno per ciascuno? Che cosa avanza? Poi la prima coppia si unisce insieme.",
+     "stuck": "Rileggi la domanda da capo dopo che le linee ci sono tutte. Il bambino ti mostra chi è rimasto senza linea."
+    }
+   }
+  },
+  "K:fair-shares": {
+   "byType": {
+    "K-130": {
+     "say": "«È ora di merenda e i biscotti si dividono: uno a te, uno a me. Alla fine controlliamo se i piatti ne hanno lo stesso numero.»",
+     "first": "Dieci mattoncini e due pupazzi: distribuiscili uno per volta e lascia che i bambini dicano a chi tocca. E se tu ne dessi due al primo?",
+     "stuck": "Il bambino fa la stessa cosa con i mattoncini veri, su due fogli bianchi, e solo dopo prende la matita."
+    }
+   }
+  },
+  "K:faces-of-solids": {
+   "byType": {
+    "K-822": {
+     "say": "«Le cose lasciano un’impronta, come le scarpe nella neve. Quale cosa e quale forma vanno insieme? Ascoltate prima la domanda.»",
+     "first": "Appoggia un rotolo di nastro adesivo su un foglio e gira intorno con la matita. Sollevalo: che cosa è rimasto? Prima di guardare si indovina.",
+     "stuck": "Fai toccare la base di una cosa vera e seguirne il bordo con un dito. Il dito ha trovato delle punte?"
+    }
+   }
+  },
+  "K:position-words": {
+   "byType": {
+    "K-066": {
+     "say": "«Qui i mezzi di trasporto stanno su tre file: una su, una in mezzo, una giù. Oggi ci interessa soltanto quella di mezzo.»",
+     "first": "Tre bambini fanno il condominio: uno in piedi, uno in ginocchio, uno seduto. Chi abita in mezzo? Poi il dito scorre lungo la fila di mezzo del foglio.",
+     "stuck": "Due strisce di carta coprono la fila su e quella giù. Quello che si vede è da cerchiare."
+    },
+    "K-065": {
+     "say": "«Una linea divide il foglio in due stanze. A noi serve la stanza di sinistra: cerchiate tutta la frutta che ci abita.»",
+     "first": "Tutti dalla stessa parte, con gli occhi verso di te: si alza la mano sinistra e si saluta. Legate un nastro al polso, così si ricorda. Poi quella mano si appoggia sul foglio, dalla sua parte.",
+     "stuck": "Il bambino mette la mano con il nastro sul foglio e guarda da che parte della linea è finita."
+    }
+   }
+  },
+  "K:compare-size-extremes": {
+   "byType": {
+    "K-040": {
+     "say": "«In questo parcheggio ci sono mezzi grandi e mezzi piccoli. Cerchiate i grandi, i piccoli possono dormire.»",
+     "first": "Due scatole, una grande e una piccola, e qualcuno mostra con le braccia quale è quale. Poi cercate sul foglio il primo mezzo grande.",
+     "stuck": "Confrontate due figure vicine: quale occupa più posto? Si cerchia quella e si passa alle due dopo."
+    }
+   }
+  },
+  "K:mirror-image": {
+   "byType": {
+    "K-108": {
+     "say": "«Le farfalle hanno un’ala di qua e una di là. Guardatele bene: sono uguali, come davanti allo specchio, oppure no?»",
+     "first": "Metti le mani una accanto all’altra, con i pollici che si toccano. Sono due ali uguali? Adesso piega un dito: che cosa cambia?",
+     "stuck": "Copri un’ala con un foglio. Il bambino dice che cosa vede sull’altra: il colore, i disegni. Poi il foglio si sposta."
+    }
+   }
+  },
+  "P:nature-pattern-mat": {
+   "byType": {
+    "K-154": {
+     "say": "«Qualcuno ha messo in fila le cose del bosco con un ordine preciso. Ditelo ad alta voce, come una canzone, e sentirete che cosa viene dopo.»",
+     "first": "Due pezzi, sempre gli stessi: matita, gomma, matita, gomma. Dilli battendo il tempo e fermati. Chi continua? Poi la prima fila del foglio.",
+     "stuck": "Ripetete la fila dall’inizio, sempre dalla prima figura. Un dito cammina sotto mentre la voce dice i nomi."
+    }
+   }
+  },
+  "K:patterns-around-us": {
+   "byType": {
+    "K-182": {
+     "say": "«Nelle cose di tutti i giorni si nasconde qualcosa che torna sempre uguale. Trovatelo con gli occhi e ditelo con la voce.»",
+     "first": "Cerca nella stanza una coperta a righe, una tenda, un pavimento. Leggete insieme quello che si ripete, puntandolo con il dito.",
+     "stuck": "Il bambino dice i colori uno dopo l’altro, piano. Dove la voce inciampa, lì conviene guardare meglio."
+    }
+   }
+  },
+  "K:whole-and-half": {
+   "byType": {
+    "K-087": {
+     "say": "«Metà vuol dire due parti uguali. Se una parte è più grande dell’altra, non è metà: guardatele bene.»",
+     "first": "Piega un foglio a caso e poi piegalo di nuovo, bordo contro bordo. In quale dei due modi le parti sono uguali? Come si può controllare?",
+     "stuck": "Il bambino ricalca una parte con il dito e poi l’altra: hanno la stessa forma e la stessa grandezza?"
+    }
+   }
+  },
+  "K:numbers-around-us": {
+   "byType": {
+    "K-955": {
+     "say": "«I numeri abitano dappertutto: sul telecomando, sulle pagine dei libri, sulla bilancia. Che cosa ci vogliono dire quelli del foglio?»",
+     "first": "Ognuno cerca un numero nella stanza e lo indica. A che cosa serve? Poi guardate la prima figura e dite che cos’è.",
+     "stuck": "Copri i numeri vicini e lasciane vedere uno solo. Il bambino lo segue con il dito e lo cerca sul filo dei numeri."
+    }
+   }
+  },
+  "K:zero": {
+   "byType": {
+    "K-129": {
+     "say": "«Contate quello che c’è. Qualche volta non c’è proprio niente, e anche per il niente esiste un numero.»",
+     "first": "Chiudi tre bottoni grandi in una scatola e toglili uno per volta. A ogni bottone chiedi quanti ne restano. E alla fine?",
+     "stuck": "Il bambino mette sul tavolo quello che vede sul foglio con dei mattoncini. Se il tavolo resta vuoto, il numero è lo zero."
+    }
+   }
+  },
+  "K:numeral-formation": {
+   "byType": {
+    "K-467": {
+     "say": "«Prima si conta e poi si ripassa il numero, piano, come se la matita camminasse su un sentiero.»",
+     "first": "Scrivi un grande due nell’aria, con tutto il braccio, e fallo rifare. Da dove parte? Poi si contano le figure della prima riga.",
+     "stuck": "Il numero si segue due volte con il dito prima di prendere la matita. Un tratto storto si lascia dov’è."
+    }
+   }
+  },
+  "K:find-the-change": {
+   "byType": {
+    "K-161": {
+     "say": "«Ci sono un prima e un dopo. Che cosa è successo nel frattempo? È arrivato qualcuno o è andato via qualcuno?»",
+     "first": "Tre cucchiai sul tavolo, occhi chiusi, e ne aggiungi tre. Che cosa è cambiato, e di quanto? Poi si guarda la prima riga: com’era e com’è.",
+     "stuck": "Fate le coppie: una cosa di prima con una cosa di dopo, unite con il dito. Quello che avanza è la risposta."
+    }
+   }
+  },
+  "K:explain-how-i-solved": {
+   "byType": {
+    "K-821": {
+     "say": "«Vi leggo una storia due volte. La prima si ascolta e basta. Alla seconda contate come volete: con le dita, con i bottoni, con un disegno.»",
+     "first": "Racconta: «Sul davanzale due piccioni. Ne arriva un altro». Quanti? Tre bambini dicono come hanno fatto, ognuno a modo suo.",
+     "stuck": "La storia si recita: un pupazzo per ogni cosa che arriva o va via. Poi il bambino sceglie il disegno che somiglia al suo modo di contare."
+    }
+   }
+  },
+  "K:estimate-with-hands-and-feet": {
+   "byType": {
+    "K-180": {
+     "say": "«Si può misurare anche senza metro, con le mani e con i piedi. Prima provate a indovinare, poi contate.»",
+     "first": "Quante mani è lungo questo scaffale? Raccogli tre idee, poi le mani si mettono una dietro l’altra, senza buchi. Quante erano?",
+     "stuck": "Ritaglia una strisciolina lunga quanto la mano o il piede del foglio e falla camminare senza buchi, da un capo all’altro. A ogni passo della striscia si dice un numero."
+    }
+   }
+  },
+  "K:weigh-with-a-balance": {
+   "byType": {
+    "K-135": {
+     "say": "«La bilancia ha due piatti e non dice bugie: quello con la cosa più pesante va giù. Ascoltate quale cosa vi chiedo.»",
+     "first": "Allarga le braccia e fai la bilancia: in una mano una borsa piena, nell’altra una piuma. Da che parte ti pieghi? Poi si guarda la prima bilancia.",
+     "stuck": "Il bambino fa la bilancia con le braccia e si piega come nella figura. La mano che scende tiene la cosa più pesante."
+    }
+   }
+  },
+  "K:pour-and-compare": {
+   "byType": {
+    "K-134": {
+     "say": "«L’acqua cambia bicchiere. È diventata di più o è rimasta la stessa? Guardate se qualcuno ne ha aggiunta.»",
+     "first": "Su un vassoio, con poca acqua e bicchieri di plastica, travasa da un bicchiere basso a uno stretto. È di più? Rimettila nel primo bicchiere e guardate. Poi asciuga e porta via tutto.",
+     "stuck": "Raccontate la figura con «prima» e «poi». È arrivata altra acqua? Se no, è sempre quella. Se il bambino dice «di più», non correggere: rifate la prova."
+    }
+   }
+  },
+  "K:which-holds-more": {
+   "byType": {
+    "K-885": {
+     "say": "«Immaginiamo di riempire tutto fino all’orlo. Ascoltate la domanda fino alla fine, e solo dopo cercate con gli occhi.»",
+     "first": "Mostra un vasetto dello yogurt e una bottiglia di plastica. Quanti vasetti per riempirla? Se puoi, prova con poca acqua sopra il lavandino.",
+     "stuck": "Chiedi: «Se verso questo in quello, trabocca o c’è ancora posto?» Il bambino lo fa vedere con le mani."
+    }
+   }
+  },
+  "K:my-day": {
+   "byType": {
+    "K-886": {
+     "say": "«La giornata comincia quando ci svegliamo e finisce quando dormiamo. Ascoltate che cosa succede e pensate a quando.»",
+     "first": "Fate la giornata con il corpo: ci si stira, si mangia, si gioca, si sbadiglia. In che momento del giorno siamo adesso?",
+     "stuck": "Guardate il cielo: dov’è il sole? Chiedi che cosa viene prima e che cosa dopo. Non tutti fanno le stesse cose alla stessa ora: se il bambino spiega bene, ascoltalo."
+    }
+   }
+  },
+  "K:how-long-does-it-take": {
+   "byType": {
+    "K-138": {
+     "say": "«Certe cose finiscono in un attimo, altre durano a lungo. Ascoltate bene se vi chiedo quella che dura di più o quella che dura di meno.»",
+     "first": "Uno batte le mani una volta, un altro gira intorno al tappeto. Chi ha finito prima? Che cosa è durato di più? Poi la prima domanda.",
+     "stuck": "Il bambino fa finta di fare tutte e due le cose, e tu conti piano. Per quale hai contato di più?"
+    }
+   }
+  },
+  "K:make-a-picture-graph": {
+   "byType": {
+    "K-823": {
+     "say": "«Qualcuno ha raccolto tante cose durante una passeggiata. Che cosa hanno raccolto di più? Le colonne lo raccontano, se ogni casella vale una cosa sola.»",
+     "first": "Fate una colonna vera: tre libri in fila e accanto cinque mattoncini, che partono dalla stessa linea. Dove ce ne sono di più? Come si vede?",
+     "stuck": "Una cosa alla volta: un segno sopra, e la sua casella. Per confrontare, appoggia un foglio in cima a una colonna: quale lo supera? Quale resta sotto?"
+    }
+   }
+  },
+  "K:simple-calendar": {
+   "byType": {
+    "K-137": {
+     "say": "«I giorni camminano in fila e lunedì è il primo. Cercate oggi e poi contate, un salto per ogni notte.»",
+     "first": "Dite insieme i sette giorni battendo sulle ginocchia. Che giorno è oggi? E domani? Mettete il dito su quello del foglio.",
+     "stuck": "Il dito parte da oggi e fa un salto: «una notte». Oggi non si conta. Leggi tu i nomi dei giorni, tutte le volte che serve."
+    }
+   }
+  },
+  "K:what-is-missing": {
+   "byType": {
+    "K-768": {
+     "say": "«Guardate bene tutte le cose e provate a tenerle a mente. Poi qualcuna sparisce: quale?»",
+     "first": "Gioca una volta dal vero: tre cose sotto un fazzoletto, una esce di nascosto. Chi manca? Poi una metà del foglio resta coperta mentre si guarda l’altra.",
+     "stuck": "Dite i nomi in fila due volte, come una conta. La seconda volta il bambino controlla se ogni nome c’è ancora."
+    }
+   }
+  },
+  "K:arrow-code-paths": {
+   "byType": {
+    "K-958": {
+     "say": "«L’ape legge le frecce e si muove di una casella alla volta. Il vostro dito è l’ape.»",
+     "first": "In piedi: di’ «avanti, a destra, avanti» e fate un passo per ogni parola. Poi il dito sull’ape e la prima freccia, tutti insieme.",
+     "stuck": "Dopo ogni passo il bambino copre la freccia già usata. Se la destra e la sinistra si confondono, basta guardare da che parte va la punta."
+    }
+   }
+  },
+  "K:count-how-many": {
+   "byType": {
+    "K-027": {
+     "say": "«Le figure stanno in fila, ordinate come le uova nella scatola. Contatele tutte senza saltarne una.»",
+     "first": "Metti sei mattoncini su due righe e contateli insieme: una riga, poi quella sotto. Dove si comincia? Dove si finisce?",
+     "stuck": "Una striscia di carta sotto la riga che si sta contando. Il numero si dice, e tu lo scrivi per chi lo vuole ricopiare."
+    }
+   }
+  },
+  "K:scene-search": {
+   "byType": {
+    "K-059": {
+     "say": "«Nel riquadro c’è una figura. Le sue gemelle si sono nascoste in mezzo alle altre: quante ne trovate?»",
+     "first": "Mostra un pastello rosso. Dove sono gli altri rossi nella stanza? Poi si guarda bene la figura del riquadro e si cerca la prima gemella.",
+     "stuck": "Si cerca una riga per volta, da un lato all’altro, con il dito che non salta."
     }
    }
   }

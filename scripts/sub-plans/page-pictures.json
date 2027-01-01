@@ -8209,6 +8209,38 @@
    ],
    "words": []
   },
+  "calcolo-con-immagini-k161-3": {
+   "pictures": [
+    "car",
+    "crayon",
+    "dice",
+    "train"
+   ],
+   "words": [
+    "libri",
+    "luna",
+    "matita",
+    "nuvola",
+    "occhi",
+    "pastelli",
+    "tavolo"
+   ]
+  },
+  "calcolo-con-immagini-k161-4": {
+   "pictures": [
+    "book",
+    "train"
+   ],
+   "words": [
+    "libri",
+    "luna",
+    "matita",
+    "nuvola",
+    "occhi",
+    "tavolo",
+    "tazze"
+   ]
+  },
   "calcolo-mentale-g1214-4": {
    "pictures": [],
    "words": []
@@ -9596,6 +9628,251 @@
    ],
    "words": []
   },
+  "confronto-grandezze-k131-2": {
+   "pictures": [],
+   "words": [
+    "bambola",
+    "cappelli",
+    "giacca",
+    "guanti"
+   ]
+  },
+  "confronto-grandezze-k131-3": {
+   "pictures": [],
+   "words": [
+    "bambola",
+    "calzino",
+    "cappelli",
+    "guanti"
+   ]
+  },
+  "confronto-grandezze-k131-4": {
+   "pictures": [],
+   "words": [
+    "bambola",
+    "cappelli",
+    "cappello",
+    "guanti"
+   ]
+  },
+  "confronto-grandezze-k131-5": {
+   "pictures": [],
+   "words": [
+    "bambola",
+    "cappelli",
+    "guanti",
+    "sciarpa"
+   ]
+  },
+  "confronto-grandezze-veicoli-k040": {
+   "pictures": [
+    "airplane"
+   ],
+   "words": []
+  },
+  "confronto-quantita-cibo-bn-k641-5": {
+   "pictures": [
+    "bread",
+    "burrito",
+    "cheese",
+    "cheeseburger",
+    "chocolate",
+    "cookie",
+    "cupcake",
+    "pizza",
+    "pretzel",
+    "turkey"
+   ],
+   "words": []
+  },
+  "confronto-quantita-colazione-k641-4": {
+   "pictures": [
+    "bagel",
+    "cereal",
+    "donut",
+    "melon",
+    "milk",
+    "raspberry",
+    "smoothie"
+   ],
+   "words": []
+  },
+  "confronto-quantita-k128-2": {
+   "pictures": [
+    "beanie",
+    "snowman"
+   ],
+   "words": [
+    "cappelli",
+    "cappello",
+    "occhi",
+    "orso",
+    "pollice",
+    "pupazzi di neve",
+    "sciarpa",
+    "sciarpe",
+    "slitte"
+   ]
+  },
+  "confronto-quantita-k128-3": {
+   "pictures": [
+    "beanie",
+    "mitten"
+   ],
+   "words": [
+    "cappelli",
+    "cappello",
+    "muffole",
+    "occhi",
+    "orso",
+    "pollice",
+    "sciarpa",
+    "sciarpe",
+    "slitte"
+   ]
+  },
+  "confronto-quantita-k128-4": {
+   "pictures": [
+    "mitten",
+    "snowman"
+   ],
+   "words": [
+    "cappelli",
+    "cappello",
+    "muffole",
+    "occhi",
+    "orso",
+    "pollice",
+    "pupazzi di neve",
+    "sciarpa",
+    "sciarpe",
+    "slitte"
+   ]
+  },
+  "confronto-quantita-k128-5": {
+   "pictures": [
+    "beanie",
+    "mitten",
+    "snowman"
+   ],
+   "words": [
+    "cappelli",
+    "cappello",
+    "muffole",
+    "occhi",
+    "orso",
+    "pollice",
+    "pupazzi di neve",
+    "sciarpa",
+    "sciarpe",
+    "slitte"
+   ]
+  },
+  "confronto-quantita-k130": {
+   "pictures": [],
+   "words": [
+    "biscotto",
+    "bocca",
+    "piatti",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k130-2": {
+   "pictures": [],
+   "words": [
+    "biscotto",
+    "bocca",
+    "piatti",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k130-3": {
+   "pictures": [],
+   "words": [
+    "biscotto",
+    "bocca",
+    "piatti",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k130-4": {
+   "pictures": [],
+   "words": [
+    "biscotto",
+    "bocca",
+    "piatti",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k130-5": {
+   "pictures": [],
+   "words": [
+    "biscotto",
+    "bocca",
+    "piatti",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k781": {
+   "pictures": [
+    "plate"
+   ],
+   "words": [
+    "dito",
+    "matita",
+    "nuvola",
+    "piatti",
+    "piatto",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k781-2": {
+   "pictures": [
+    "glass"
+   ],
+   "words": [
+    "bicchiere",
+    "bicchieri",
+    "dito",
+    "matita",
+    "nuvola",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k781-3": {
+   "pictures": [],
+   "words": [
+    "dito",
+    "matita",
+    "nuvola",
+    "pollice",
+    "tazza",
+    "tazze"
+   ]
+  },
+  "confronto-quantita-k781-4": {
+   "pictures": [],
+   "words": [
+    "dito",
+    "matita",
+    "panini",
+    "panino",
+    "pollice"
+   ]
+  },
+  "confronto-quantita-k781-5": {
+   "pictures": [
+    "spoon"
+   ],
+   "words": [
+    "cucchiai",
+    "cucchiaio",
+    "dito",
+    "matita",
+    "nuvola",
+    "pollice"
+   ]
+  },
   "confronto-quantita-uccelli-b-n-2-k641-3": {
    "pictures": [
     "chicken",
@@ -10458,6 +10735,13 @@
    ],
    "words": []
   },
+  "contare-immagini-animali-k059": {
+   "pictures": [
+    "camel",
+    "fox"
+   ],
+   "words": []
+  },
   "contare-immagini-cucina-bn-k445": {
    "pictures": [
     "bottle",
@@ -10466,11 +10750,144 @@
    ],
    "words": []
   },
+  "contare-immagini-forme-k059": {
+   "pictures": [
+    "cube",
+    "hexagon",
+    "trapezoid"
+   ],
+   "words": []
+  },
+  "contare-immagini-k088-3": {
+   "pictures": [],
+   "words": [
+    "mani",
+    "matita",
+    "nuvola",
+    "piedi",
+    "pozzanghera",
+    "ramo",
+    "tavolo"
+   ]
+  },
+  "contare-immagini-k088-4": {
+   "pictures": [],
+   "words": [
+    "ginocchia",
+    "ginocchio",
+    "mani",
+    "matita",
+    "nuvola",
+    "rana",
+    "tavolo"
+   ]
+  },
+  "contare-immagini-k088-5": {
+   "pictures": [],
+   "words": [
+    "ginocchio",
+    "mani",
+    "matita",
+    "ramo",
+    "tavolo"
+   ]
+  },
+  "contare-immagini-k129-3": {
+   "pictures": [
+    "apple",
+    "carrot",
+    "cookie"
+   ],
+   "words": [
+    "biscotti",
+    "biscotto",
+    "carote",
+    "ciotola",
+    "luna",
+    "matita",
+    "mele",
+    "nuvola",
+    "pere",
+    "piatto",
+    "pigne",
+    "pomodori"
+   ]
+  },
+  "contare-immagini-k129-4": {
+   "pictures": [
+    "apple",
+    "banana",
+    "strawberry"
+   ],
+   "words": [
+    "banane",
+    "biscotti",
+    "biscotto",
+    "ciotola",
+    "fragole",
+    "luna",
+    "matita",
+    "mele",
+    "nuvola",
+    "pere",
+    "piatto",
+    "pigne",
+    "pomodori"
+   ]
+  },
+  "contare-immagini-k772-2": {
+   "pictures": [],
+   "words": [
+    "galline",
+    "pecore",
+    "spalla"
+   ]
+  },
+  "contare-immagini-k772-3": {
+   "pictures": [
+    "rabbit"
+   ],
+   "words": [
+    "anatre",
+    "conigli",
+    "galline",
+    "spalla"
+   ]
+  },
+  "contare-immagini-k772-4": {
+   "pictures": [],
+   "words": [
+    "galline",
+    "pecore",
+    "spalla"
+   ]
+  },
+  "contare-immagini-k772-5": {
+   "pictures": [
+    "cow",
+    "rabbit"
+   ],
+   "words": [
+    "conigli",
+    "galline",
+    "mucche",
+    "spalla"
+   ]
+  },
   "contare-immagini-ospedale-k445-2": {
    "pictures": [
     "scrubs",
     "stethoscope",
     "x-ray"
+   ],
+   "words": []
+  },
+  "contare-immagini-uccelli-b-n-2-k443-3": {
+   "pictures": [
+    "bird",
+    "goose",
+    "peacock",
+    "swan"
    ],
    "words": []
   },
@@ -15426,6 +15843,44 @@
    ],
    "words": []
   },
+  "discriminazione-visiva-k768-4": {
+   "pictures": [
+    "apple",
+    "beanie",
+    "boat",
+    "book",
+    "bucket",
+    "car",
+    "carrot",
+    "leaf",
+    "orange",
+    "robot"
+   ],
+   "words": [
+    "berretto",
+    "luna",
+    "matita",
+    "mela"
+   ]
+  },
+  "discriminazione-visiva-k768-5": {
+   "pictures": [
+    "apple",
+    "banana",
+    "book",
+    "hammer",
+    "leaf",
+    "lemon",
+    "pear",
+    "plate",
+    "spoon"
+   ],
+   "words": [
+    "cucchiaio",
+    "luna",
+    "matita"
+   ]
+  },
   "discriminazione-visiva-parti-del-corpo-k069-2": {
    "pictures": [
     "cheeks",
@@ -15482,6 +15937,30 @@
    ],
    "words": []
   },
+  "discriminazione-visiva-veicoli-k061": {
+   "pictures": [
+    "bicycle",
+    "excavator",
+    "ferry",
+    "jet",
+    "rocket",
+    "sailboat",
+    "submarine",
+    "tractor",
+    "yacht"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-veicoli-k062": {
+   "pictures": [
+    "ambulance",
+    "bus",
+    "forklift",
+    "jet",
+    "yacht"
+   ],
+   "words": []
+  },
   "discriminazione-visiva-vita-marina-bn-k044-2": {
    "pictures": [
     "orca",
@@ -15519,6 +15998,12 @@
     "spiaggia"
    ]
   },
+  "disegno-guidato-k396": {
+   "pictures": [],
+   "words": [
+    "gatto"
+   ]
+  },
   "disegno-guidato-k396-14": {
    "pictures": [],
    "words": [
@@ -15547,6 +16032,46 @@
    "pictures": [],
    "words": [
     "tamburo"
+   ]
+  },
+  "disegno-guidato-k396-19": {
+   "pictures": [],
+   "words": [
+    "pellicano"
+   ]
+  },
+  "disegno-guidato-k396-20": {
+   "pictures": [],
+   "words": [
+    "aragosta"
+   ]
+  },
+  "disegno-guidato-k396-21": {
+   "pictures": [],
+   "words": [
+    "gelato"
+   ]
+  },
+  "disegno-guidato-k396-22": {
+   "pictures": [],
+   "words": [
+    "cervo"
+   ]
+  },
+  "disegno-guidato-k396-23": {
+   "pictures": [],
+   "words": [
+    "elicottero"
+   ]
+  },
+  "disegno-guidato-k396-24": {
+   "pictures": [],
+   "words": []
+  },
+  "disegno-guidato-k396-25": {
+   "pictures": [],
+   "words": [
+    "serpente"
    ]
   },
   "disegno-guidato-k401-10": {
@@ -15598,6 +16123,12 @@
    "words": [
     "matita",
     "pellicano"
+   ]
+  },
+  "disegno-guidato-k403": {
+   "pictures": [],
+   "words": [
+    "cavallo"
    ]
   },
   "disegno-guidato-k403-10": {
@@ -25526,6 +26057,100 @@
    ],
    "words": []
   },
+  "forme-geometriche-k075-5": {
+   "pictures": [
+    "parallelogram",
+    "pentagon",
+    "rectangle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-k075-6": {
+   "pictures": [
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-k106-2": {
+   "pictures": [],
+   "words": [
+    "piedi",
+    "spalle",
+    "tavolo"
+   ]
+  },
+  "forme-geometriche-k106-3": {
+   "pictures": [],
+   "words": [
+    "piedi",
+    "spalle",
+    "tavolo"
+   ]
+  },
+  "forme-geometriche-k106-4": {
+   "pictures": [],
+   "words": [
+    "piedi",
+    "spalle",
+    "tavolo"
+   ]
+  },
+  "forme-geometriche-k106-5": {
+   "pictures": [],
+   "words": [
+    "piedi",
+    "spalle",
+    "tavolo"
+   ]
+  },
+  "forme-geometriche-k822-3": {
+   "pictures": [
+    "can",
+    "dice",
+    "drum"
+   ],
+   "words": [
+    "barattolo",
+    "blocchi",
+    "luna",
+    "mano",
+    "nuvola",
+    "piatto",
+    "tamburo",
+    "timbro"
+   ]
+  },
+  "forme-geometriche-k822-4": {
+   "pictures": [
+    "dice",
+    "drum"
+   ],
+   "words": [
+    "barattolo",
+    "blocchi",
+    "luna",
+    "mano",
+    "piatto",
+    "timbro"
+   ]
+  },
+  "forme-geometriche-k822-5": {
+   "pictures": [
+    "can",
+    "dice",
+    "drum"
+   ],
+   "words": [
+    "barattolo",
+    "blocchi",
+    "luna",
+    "mano",
+    "piatto",
+    "tamburo",
+    "timbro"
+   ]
+  },
   "forsta-ljudet-k221-2": {
    "pictures": [
     "corn",
@@ -25859,6 +26484,22 @@
     "stol",
     "tand",
     "vantar"
+   ]
+  },
+  "frazioni-k087-3": {
+   "pictures": [],
+   "words": [
+    "coltello",
+    "mela",
+    "pane"
+   ]
+  },
+  "frazioni-k087-4": {
+   "pictures": [],
+   "words": [
+    "coltello",
+    "mela",
+    "pane"
    ]
   },
   "fyll-i-ratt-ord-g1350-3": {
@@ -29282,6 +29923,36 @@
    "pictures": [],
    "words": []
   },
+  "gioco-delle-differenze-k395": {
+   "pictures": [],
+   "words": [
+    "cane",
+    "giardino"
+   ]
+  },
+  "gioco-delle-differenze-k395-5": {
+   "pictures": [],
+   "words": [
+    "cigno"
+   ]
+  },
+  "gioco-delle-differenze-k395-6": {
+   "pictures": [],
+   "words": [
+    "lontra"
+   ]
+  },
+  "gioco-delle-differenze-k395-7": {
+   "pictures": [],
+   "words": [
+    "pellicano",
+    "spiaggia"
+   ]
+  },
+  "gioco-delle-differenze-k395-8": {
+   "pictures": [],
+   "words": []
+  },
   "gioco-delle-differenze-k397-11": {
    "pictures": [],
    "words": [
@@ -29317,6 +29988,16 @@
   "gioco-delle-differenze-k397-17": {
    "pictures": [],
    "words": []
+  },
+  "gioco-delle-differenze-k397-18": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k397-19": {
+   "pictures": [],
+   "words": [
+    "tigre"
+   ]
   },
   "gioco-delle-differenze-k398": {
    "pictures": [],
@@ -29371,6 +30052,14 @@
    "words": []
   },
   "gioco-delle-differenze-k400": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k400-5": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k400-6": {
    "pictures": [],
    "words": []
   },
@@ -29462,6 +30151,18 @@
     "truck"
    ],
    "words": []
+  },
+  "grafici-e-dati-k823-3": {
+   "pictures": [
+    "acorn",
+    "pinecone"
+   ],
+   "words": [
+    "ghianda",
+    "matita",
+    "pigne",
+    "raccolto"
+   ]
   },
   "grafici-e-dati-spiaggia-g1146-4": {
    "pictures": [
@@ -37491,6 +38192,27 @@
     "zaino"
    ]
   },
+  "il-calendario-k137-3": {
+   "pictures": [
+    "backpack"
+   ],
+   "words": [
+    "calendario",
+    "dito",
+    "luna",
+    "matita",
+    "piscina",
+    "pizza"
+   ]
+  },
+  "il-calendario-k886-3": {
+   "pictures": [],
+   "words": [
+    "letto",
+    "matita",
+    "nuvola"
+   ]
+  },
   "images-sequentielles-g1092-3": {
    "pictures": [],
    "words": [
@@ -37672,6 +38394,13 @@
     "règle"
    ]
   },
+  "indicatori-spaziali-frutta-k065": {
+   "pictures": [
+    "apricot",
+    "raspberry"
+   ],
+   "words": []
+  },
   "indicatori-spaziali-g1989-3": {
    "pictures": [
     "beanie",
@@ -37703,6 +38432,61 @@
     "mela",
     "tazza"
    ]
+  },
+  "indicatori-spaziali-k140-2": {
+   "pictures": [],
+   "words": [
+    "armadio",
+    "libri",
+    "occhi",
+    "scarpa",
+    "scatola",
+    "spazzolino",
+    "tamburo",
+    "tazze"
+   ]
+  },
+  "indicatori-spaziali-k140-3": {
+   "pictures": [],
+   "words": [
+    "armadio",
+    "calzino",
+    "cucchiaio",
+    "occhi",
+    "scatola"
+   ]
+  },
+  "indicatori-spaziali-k140-4": {
+   "pictures": [],
+   "words": [
+    "armadio",
+    "mela",
+    "occhi",
+    "scarpa",
+    "scatola",
+    "tazze"
+   ]
+  },
+  "indicatori-spaziali-k140-5": {
+   "pictures": [],
+   "words": [
+    "armadio",
+    "calzino",
+    "cucchiaio",
+    "libri",
+    "occhi",
+    "scatola",
+    "tamburo",
+    "tazze"
+   ]
+  },
+  "indicatori-spaziali-veicoli-k066": {
+   "pictures": [
+    "ambulance",
+    "ferry",
+    "tractor"
+   ],
+   "words": []
   },
   "indovina-la-parola-k928-4": {
    "pictures": [
@@ -59613,6 +60397,25 @@
     "orologio"
    ]
   },
+  "leggere-l-orologio-k138-3": {
+   "pictures": [
+    "beanie",
+    "hiking",
+    "toothbrush"
+   ],
+   "words": [
+    "berretto",
+    "denti",
+    "dipingere",
+    "luna",
+    "mani",
+    "matita",
+    "nuvola",
+    "piedi",
+    "piscina",
+    "scarpa"
+   ]
+  },
   "leggi-e-colora-k933-3": {
    "pictures": [],
    "words": [
@@ -64836,15 +65639,6 @@
    ],
    "words": []
   },
-  "logica-visiva-forme-k068": {
-   "pictures": [
-    "cube",
-    "pentagon",
-    "sphere",
-    "square"
-   ],
-   "words": []
-  },
   "logica-visiva-giocattoli-k068": {
    "pictures": [
     "bucket",
@@ -64853,6 +65647,39 @@
     "swing"
    ],
    "words": []
+  },
+  "logica-visiva-k958-3": {
+   "pictures": [
+    "bee",
+    "strawberry",
+    "sunflower"
+   ],
+   "words": [
+    "ape",
+    "dito",
+    "fragola",
+    "girasole",
+    "matita",
+    "nastro",
+    "nuvola",
+    "polso"
+   ]
+  },
+  "logica-visiva-k958-4": {
+   "pictures": [
+    "bee",
+    "strawberry"
+   ],
+   "words": [
+    "ape",
+    "dito",
+    "fragola",
+    "fungo",
+    "matita",
+    "nastro",
+    "nuvola",
+    "polso"
+   ]
   },
   "logica-visiva-natura-bn-k068-5": {
    "pictures": [
@@ -76688,6 +77515,145 @@
     "zucca"
    ]
   },
+  "misurazione-k134": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "bicchieri"
+   ]
+  },
+  "misurazione-k135-3": {
+   "pictures": [
+    "carrot",
+    "hammer",
+    "pinecone",
+    "pumpkin",
+    "sock"
+   ],
+   "words": [
+    "braccia",
+    "calzino",
+    "carote",
+    "gruccia",
+    "luna",
+    "mani",
+    "martello",
+    "nuvola",
+    "piatti",
+    "piatto",
+    "pigna",
+    "sacchetto",
+    "zucca"
+   ]
+  },
+  "misurazione-k164": {
+   "pictures": [],
+   "words": [
+    "braccio",
+    "cavallo",
+    "cintura",
+    "collo",
+    "coniglio",
+    "dito",
+    "gatto",
+    "nastri",
+    "nastro",
+    "scoiattolo",
+    "topo",
+    "volpe"
+   ]
+  },
+  "misurazione-k164-2": {
+   "pictures": [],
+   "words": [
+    "braccio",
+    "cavallo",
+    "cintura",
+    "collo",
+    "dito",
+    "lupo",
+    "mucca",
+    "nastri",
+    "nastro",
+    "scoiattolo",
+    "topo",
+    "volpe"
+   ]
+  },
+  "misurazione-k164-3": {
+   "pictures": [],
+   "words": [
+    "braccio",
+    "cintura",
+    "collo",
+    "coniglio",
+    "dito",
+    "gatto",
+    "lupo",
+    "mucca",
+    "nastri",
+    "nastro",
+    "scoiattolo",
+    "volpe"
+   ]
+  },
+  "misurazione-k164-4": {
+   "pictures": [],
+   "words": [
+    "braccio",
+    "cavallo",
+    "cintura",
+    "collo",
+    "coniglio",
+    "dito",
+    "gatto",
+    "lupo",
+    "mucca",
+    "nastri",
+    "nastro",
+    "topo"
+   ]
+  },
+  "misurazione-k164-5": {
+   "pictures": [],
+   "words": [
+    "braccio",
+    "cintura",
+    "collo",
+    "dito",
+    "gatto",
+    "lupo",
+    "mucca",
+    "nastri",
+    "nastro",
+    "scoiattolo",
+    "topo",
+    "volpe"
+   ]
+  },
+  "misurazione-k180-3": {
+   "pictures": [],
+   "words": [
+    "mani",
+    "mano",
+    "matita",
+    "piede",
+    "piedi",
+    "tappeto",
+    "tavolo"
+   ]
+  },
+  "misurazione-k885-3": {
+   "pictures": [],
+   "words": [
+    "brocca",
+    "cucchiaio",
+    "grembiule",
+    "luna",
+    "nuvola",
+    "tazza"
+   ]
+  },
   "mittaaminen-ajoneuvot-g1140": {
    "pictures": [
     "motorcycle",
@@ -82641,6 +83607,63 @@
    "pictures": [],
    "words": []
   },
+  "numeri-ordinali-accessori-k320-54": {
+   "pictures": [
+    "apron",
+    "backpack",
+    "belt",
+    "cap",
+    "crown",
+    "handbag",
+    "headband",
+    "mitten",
+    "ring",
+    "scarf",
+    "sock",
+    "tie",
+    "umbrella",
+    "vest"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-accessori-k336-4": {
+   "pictures": [
+    "backpack",
+    "belt",
+    "cap",
+    "crown",
+    "glove",
+    "headband",
+    "medal",
+    "necklace",
+    "scarf",
+    "sock",
+    "sunglasses",
+    "umbrella",
+    "wallet",
+    "wand",
+    "watch"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-animali-della-fattoria-k336-3": {
+   "pictures": [
+    "bee",
+    "cat",
+    "chicken",
+    "cow",
+    "dog",
+    "foal",
+    "goat",
+    "horse",
+    "llama",
+    "owl",
+    "ox",
+    "rooster",
+    "turkey"
+   ],
+   "words": []
+  },
   "numeri-ordinali-attivita-g1315-6": {
    "pictures": [
     "baking",
@@ -82652,6 +83675,24 @@
     "piano",
     "playground",
     "reading",
+    "skiing",
+    "theater",
+    "violin"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-attivita-k320-55": {
+   "pictures": [
+    "baking",
+    "baseball",
+    "biking",
+    "dancing",
+    "fishing",
+    "hiking",
+    "painting",
+    "piano",
+    "playground",
+    "puzzle",
     "skiing",
     "theater",
     "violin"
@@ -82693,6 +83734,45 @@
    ],
    "words": []
   },
+  "numeri-ordinali-in-giro-per-casa-k320-56": {
+   "pictures": [
+    "armchair",
+    "blender",
+    "carpet",
+    "computer",
+    "couch",
+    "dustpan",
+    "fence",
+    "garage",
+    "gate",
+    "grill",
+    "hose",
+    "iron",
+    "lamp",
+    "mirror",
+    "scissors",
+    "shovel",
+    "table",
+    "toothpaste"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-panetteria-k320-57": {
+   "pictures": [
+    "baguette",
+    "brownie",
+    "cake",
+    "cookie",
+    "croissant",
+    "cupcake",
+    "muffin",
+    "pretzel",
+    "tart",
+    "toast",
+    "waffle"
+   ],
+   "words": []
+  },
   "numeri-ordinali-veicoli-k336": {
    "pictures": [
     "airplane",
@@ -82711,6 +83791,25 @@
     "taxi",
     "tractor",
     "truck"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-vita-oceanica-k336-5": {
+   "pictures": [
+    "angelfish",
+    "clownfish",
+    "crab",
+    "jellyfish",
+    "manatee",
+    "octopus",
+    "pufferfish",
+    "ray",
+    "scallop",
+    "seaweed",
+    "shark",
+    "shrimp",
+    "squid",
+    "starfish"
    ],
    "words": []
   },
@@ -82733,6 +83832,26 @@
     "lizard",
     "rabbit",
     "turtle"
+   ],
+   "words": []
+  },
+  "numeri-tratteggiati-forme-k467-3": {
+   "pictures": [
+    "cone",
+    "cylinder",
+    "moon",
+    "star",
+    "trapezoid"
+   ],
+   "words": []
+  },
+  "numeri-tratteggiati-frutta-k467": {
+   "pictures": [
+    "apple",
+    "coconut",
+    "orange",
+    "pineapple",
+    "strawberry"
    ],
    "words": []
   },
@@ -88436,6 +89555,18 @@
     "pupazzo di neve"
    ]
   },
+  "percorsi-e-labirinti-k406-9": {
+   "pictures": [
+    "blocks",
+    "cake",
+    "dinosaur",
+    "macaron",
+    "popsicle"
+   ],
+   "words": [
+    "dinosauro"
+   ]
+  },
   "percorsi-e-labirinti-k407-7": {
    "pictures": [
     "duck",
@@ -88472,6 +89603,16 @@
     "porta"
    ]
   },
+  "percorsi-e-labirinti-k411": {
+   "pictures": [
+    "bluebell",
+    "cabin",
+    "deer",
+    "rabbit",
+    "train"
+   ],
+   "words": []
+  },
   "percorsi-e-labirinti-k413": {
    "pictures": [
     "boat",
@@ -88486,6 +89627,32 @@
     "castello di sabbia",
     "granchio",
     "spiaggia"
+   ]
+  },
+  "percorsi-e-labirinti-k413-7": {
+   "pictures": [
+    "hay",
+    "horse",
+    "rooster",
+    "scarecrow",
+    "wheelbarrow"
+   ],
+   "words": [
+    "cavallo",
+    "fieno"
+   ]
+  },
+  "percorsi-e-labirinti-k413-8": {
+   "pictures": [
+    "butterfly",
+    "hedgehog",
+    "ladybug",
+    "leaf",
+    "mushroom"
+   ],
+   "words": [
+    "fungo",
+    "riccio"
    ]
   },
   "perhe-ja-sukulaiset-g1385-5": {
@@ -92291,6 +93458,18 @@
    "words": [
     "razzi",
     "scatola"
+   ]
+  },
+  "problemi-con-addizioni-e-sottrazioni-k821-3": {
+   "pictures": [
+    "leaf",
+    "robin"
+   ],
+   "words": [
+    "dita",
+    "matita",
+    "nuvola",
+    "volano"
    ]
   },
   "problemi-con-addizioni-e-sottrazioni-utensili-da-cucina-g1240-3": {
@@ -104846,6 +106025,24 @@
     "sonnenbrillen"
    ]
   },
+  "schieramenti-moltiplicazione-forme-k027": {
+   "pictures": [
+    "cube",
+    "hexagon",
+    "pentagon",
+    "trapezoid"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-giocattoli-k027": {
+   "pictures": [
+    "car",
+    "rocket",
+    "swing",
+    "train"
+   ],
+   "words": []
+  },
   "schreiben-zum-bild-fahrzeuge-g2278": {
    "pictures": [
     "construction-crane",
@@ -106638,6 +107835,85 @@
     "nails"
    ]
   },
+  "sequenze-e-ritmi-k154-3": {
+   "pictures": [
+    "acorn",
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "ghianda",
+    "ghiande",
+    "mani",
+    "piedi",
+    "pigna",
+    "pigne",
+    "raccolti"
+   ]
+  },
+  "sequenze-e-ritmi-k154-4": {
+   "pictures": [
+    "acorn",
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "ghianda",
+    "ghiande",
+    "mani",
+    "piedi",
+    "pigna",
+    "pigne",
+    "raccolti"
+   ]
+  },
+  "sequenze-e-ritmi-k154-5": {
+   "pictures": [
+    "acorn",
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "ghianda",
+    "ghiande",
+    "mani",
+    "piedi",
+    "pigna",
+    "pigne",
+    "raccolti"
+   ]
+  },
+  "sequenze-e-ritmi-k182-3": {
+   "pictures": [],
+   "words": [
+    "collane",
+    "luna",
+    "mani",
+    "matite",
+    "nuvola",
+    "piedi"
+   ]
+  },
+  "sequenze-e-ritmi-k182-4": {
+   "pictures": [],
+   "words": [
+    "collane",
+    "luna",
+    "mani",
+    "matite",
+    "piedi"
+   ]
+  },
+  "sequenze-e-ritmi-k182-5": {
+   "pictures": [],
+   "words": [
+    "collane",
+    "mani",
+    "matite",
+    "nuvola",
+    "piedi"
+   ]
+  },
   "setningsbygging-g2729-3": {
    "pictures": [],
    "words": []
@@ -107150,6 +108426,49 @@
     "lollipop"
    ],
    "words": []
+  },
+  "simmetria-k108": {
+   "pictures": [],
+   "words": [
+    "braccio",
+    "coccinella",
+    "dito",
+    "farfalla",
+    "pollice"
+   ]
+  },
+  "simmetria-k108-2": {
+   "pictures": [],
+   "words": [
+    "aquilone",
+    "braccio",
+    "coccinella",
+    "dito",
+    "farfalla",
+    "pollice"
+   ]
+  },
+  "simmetria-k108-3": {
+   "pictures": [],
+   "words": [
+    "aquilone",
+    "braccio",
+    "coccinella",
+    "dito",
+    "farfalla",
+    "pollice"
+   ]
+  },
+  "simmetria-k108-4": {
+   "pictures": [],
+   "words": [
+    "aquilone",
+    "braccio",
+    "coccinella",
+    "dito",
+    "farfalla",
+    "pollice"
+   ]
   },
   "singular-plural-accessories-k302-3": {
    "pictures": [
@@ -119812,6 +121131,12 @@
     "uimapuku"
    ]
   },
+  "tabella-dei-numeri-animali-dello-zoo-bn-k019-2": {
+   "pictures": [
+    "koala"
+   ],
+   "words": []
+  },
   "tabella-dei-numeri-frutta-g1129": {
    "pictures": [
     "banana",
@@ -126729,6 +128054,29 @@
     "porte"
    ]
   },
+  "trova-gli-oggetti-k955-4": {
+   "pictures": [],
+   "words": [
+    "matita",
+    "nuvola",
+    "scarpe",
+    "scatola",
+    "tavolo",
+    "telefono"
+   ]
+  },
+  "trova-gli-oggetti-k955-5": {
+   "pictures": [],
+   "words": [
+    "autobus",
+    "calendario",
+    "luna",
+    "matita",
+    "nuvola",
+    "tavolo",
+    "telefono"
+   ]
+  },
   "tukkimerkit-k025": {
    "pictures": [],
    "words": []
@@ -127888,6 +129236,14 @@
    "pictures": [],
    "words": []
   },
+  "unisci-i-puntini-k285": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k294": {
+   "pictures": [],
+   "words": []
+  },
   "unisci-i-puntini-k294-2": {
    "pictures": [],
    "words": []
@@ -127897,6 +129253,10 @@
    "words": []
   },
   "unisci-i-puntini-k294-4": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k294-5": {
    "pictures": [],
    "words": []
   },
@@ -127925,6 +129285,10 @@
    "words": []
   },
   "unisci-i-puntini-k308-4": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k308-5": {
    "pictures": [],
    "words": []
   },

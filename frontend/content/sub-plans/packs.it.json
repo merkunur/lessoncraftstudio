@@ -3050,7 +3050,7 @@
      "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
      "core": "riproduzione-sui-quadretti-k286-4",
      "hard": "riproduzione-sui-quadretti-difficile-k286-12",
-     "easy": "riproduzione-sui-quadretti-facile-k286-7",
+     "easy": "riproduzione-sui-quadretti-facile-k286-9",
      "script": {
       "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
       "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
@@ -3290,8 +3290,8 @@
      "title": "Aiuta il pinguino ad arrivare al pupazzo di neve",
      "instruction": "Aiuta il pinguino ad arrivare al pupazzo di neve. Traccia una linea sulla strada larga senza uscire dai bordi.",
      "core": "percorsi-e-labirinti-k406-7",
-     "hard": "percorsi-e-labirinti-difficile-k406-10",
-     "easy": "percorsi-e-labirinti-facile-k406-2",
+     "hard": "percorsi-e-labirinti-difficile-k406-11",
+     "easy": "percorsi-e-labirinti-facile-k406-3",
      "script": {
       "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita, piano piano.»",
       "first": "Trovate insieme la partenza e l’arrivo. Tutti fanno il viaggio nell’aria con il dito e poi sul foglio.",
@@ -3372,7 +3372,7 @@
      "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
      "core": "riproduzione-sui-quadretti-k286-6",
      "hard": "riproduzione-sui-quadretti-difficile-k286-13",
-     "easy": "riproduzione-sui-quadretti-facile-k286-8",
+     "easy": "riproduzione-sui-quadretti-facile-k286-10",
      "script": {
       "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
       "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
@@ -3775,7 +3775,7 @@
      "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
      "core": "riproduzione-sui-quadretti-k286",
      "hard": "riproduzione-sui-quadretti-difficile-k286-14",
-     "easy": "riproduzione-sui-quadretti-facile-k286-9",
+     "easy": "riproduzione-sui-quadretti-facile-k286-11",
      "script": {
       "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
       "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
@@ -4921,7 +4921,7 @@
      "type": "K-039",
      "title": "Uguale e diverso",
      "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
-     "core": "discriminazione-visiva-animali-k039",
+     "core": "discriminazione-visiva-frutta-k039",
      "spare": true,
      "together": "Grazie, oggetto: ognuno saluta una cosa della sezione che ha usato: «Grazie, forbici». Poi la rimette al suo posto.",
      "script": {
@@ -5002,7 +5002,7 @@
      "type": "K-057",
      "title": "Abbina l'ombra",
      "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
-     "core": "abbinamenti-visivi-giocattoli-k057",
+     "core": "abbinamenti-visivi-veicoli-k057",
      "spare": true,
      "together": "Chi è andato via? I bambini chiudono gli occhi, tu ne tocchi uno che si nasconde dietro la porta aperta o dietro un mobile, dove lo vedi. Chi manca? Descrivetelo: ha una maglia a righe…",
      "script": {
@@ -5407,7 +5407,7 @@
      "type": "K-039",
      "title": "Uguale e diverso",
      "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
-     "core": "discriminazione-visiva-frutta-k039",
+     "core": "discriminazione-visiva-veicoli-bn-k039-2",
      "spare": true,
      "together": "Il saluto del robot: chiama i bambini tirando il primo suono: «Mmmm…arta!» Chi viene chiamato si alza a scatti, come un robot, e va a prepararsi.",
      "script": {
@@ -5488,7 +5488,7 @@
      "type": "K-057",
      "title": "Abbina l'ombra",
      "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
-     "core": "abbinamenti-visivi-veicoli-k057",
+     "core": "abbinamenti-visivi-fiori-k057-2",
      "spare": true,
      "together": "E dopo? Mostra l’ultima figura di un libro e chiedi che cosa succederà il giorno dopo. Tre idee. Poi il libro torna sullo scaffale.",
      "script": {
@@ -5731,7 +5731,7 @@
      "type": "K-068",
      "title": "Cosa riempie il vuoto?",
      "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
-     "core": "logica-visiva-forme-k068",
+     "core": "logica-visiva-animali-dello-zoo-k068-2",
      "spare": true,
      "together": "Un cartello per domani: decidete insieme che cosa deve ricordare la sezione di domani. Tu scrivi le parole che ti dettano, un bambino fa il disegno e lo appendete.",
      "script": {
@@ -5893,7 +5893,7 @@
      "type": "K-057",
      "title": "Abbina l'ombra",
      "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
-     "core": "abbinamenti-visivi-fiori-k057-2",
+     "core": "abbinamenti-visivi-accessori-k057-3",
      "spare": true,
      "together": "La ricetta della mattina: che cosa ci abbiamo messo oggi? «Due risate, una corsa, un pizzico di silenzio.» Ognuno aggiunge un ingrediente e tu mescoli.",
      "script": {
@@ -5925,7 +5925,7 @@
      "type": "K-399",
      "title": "Che cosa manca? Cerchia il posto vuoto",
      "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
-     "core": "gioco-delle-differenze-k399",
+     "core": "gioco-delle-differenze-k399-9",
      "spare": true,
      "together": "Ti ricordi quando…? Comincia tu con qualcosa di questa mattina: «Ti ricordi quando la palla è finita sotto l’armadio?» Ogni bambino ricorda una cosa successa a scuola, grande o piccola.",
      "script": {
@@ -5981,6 +5981,3000 @@
       "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
       "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
       "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-early",
+   "slug": "supplenza-matematica-infanzia-5-anni-autunno",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: autunno",
+   "metaTitle": "Attività di supplenza, matematica, infanzia 5 anni, autunno",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062",
+     "title": "Trova i gemelli",
+     "instruction": "Due immagini sono identiche. Trovale e cerchiale entrambe.",
+     "core": "discriminazione-visiva-giocattoli-k062",
+     "spare": true,
+     "together": "La sedia vuota: metti una sedia in mezzo al cerchio e un cuscino. «Metti il cuscino sotto la sedia. Adesso dietro. Adesso dove vuoi tu, e gli altri dicono dov’è.» Quattro o cinque bambini, poi il cuscino lo comanda la sezione.",
+     "script": {
+      "say": "«Si somigliano tutte, ma due sono proprio identiche. Trovate le gemelle.»",
+      "first": "Tre matite: due uguali e una diversa. Quali sono le gemelle? Che cosa avete guardato per saperlo?",
+      "stuck": "Il bambino sceglie una figura e la porta con il dito vicino alle altre: uguale? Se no, ne sceglie un’altra."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "title": "Piccolo, medio, grande: di chi è?",
+     "instruction": "Piccolo, medio o grande: di chi è? Unisci.",
+     "core": "confronto-grandezze-k131",
+     "pause": "In piedi! Sopra: mani sulla testa. Sotto: mani ai piedi. In mezzo: mani sulla pancia. Dillo sempre più in fretta, poi lento lento, e giù seduti.",
+     "hard": "confronto-grandezze-difficile-k131-11",
+     "easy": "confronto-grandezze-facile-k131-6",
+     "script": {
+      "say": "«C’è un adulto, c’è un bambino o una bambina, c’è una bambola, e ognuno ha le sue cose. Di chi sono? Guardate la grandezza, non il colore.»",
+      "first": "Metti sul tappeto un guantino della bambola e un guanto tuo. A chi vanno? Provali per scherzo al contrario: come si vede che non va?",
+      "stuck": "Metti due dita larghe quanto la figura e portale sulle altre: è più grande, più piccola, giusta? Si parla sempre delle cose, mai dei bambini."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "title": "Che cosa manca? Il gioco di Kim",
+     "instruction": "Ricorda le cose. Hanno cambiato posto: che cosa manca? Cerchialo.",
+     "core": "discriminazione-visiva-k768-3",
+     "hard": "discriminazione-visiva-difficile-k768-12",
+     "easy": "discriminazione-visiva-facile-k768-7",
+     "script": {
+      "say": "«Guardate bene tutte le cose e provate a tenerle a mente. Poi qualcuna sparisce: quale?»",
+      "first": "Gioca una volta dal vero: tre cose sotto un fazzoletto, una esce di nascosto. Chi manca? Poi una metà del foglio resta coperta mentre si guarda l’altra.",
+      "stuck": "Dite i nomi in fila due volte, come una conta. La seconda volta il bambino controlla se ogni nome c’è ancora."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il pulcino ad arrivare all'uovo",
+     "instruction": "Aiuta il pulcino ad arrivare all'uovo. Traccia una linea sulla strada larga senza uscire dai bordi.",
+     "core": "percorsi-e-labirinti-k406-8",
+     "spare": true,
+     "together": "Tutto a casa sua: «Rimettiamo a posto tre cose.» Ognuno le sceglie, le porta e dice dove abitano: sopra lo scaffale, nella scatola. Poi in cerchio, un respiro lungo e ci si saluta.",
+     "script": {
+      "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita.»",
+      "first": "Trovate insieme la partenza e l’arrivo. Poi tutti fanno il viaggio nell’aria.",
+      "stuck": "La matita si può fermare a ogni curva. Se esce di strada, si riprende da lì."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-middle",
+   "slug": "supplenza-matematica-infanzia-5-anni-inverno",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: inverno",
+   "metaTitle": "Attività di supplenza, matematica, infanzia 5 anni, inverno",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061",
+     "title": "Trova le differenze",
+     "instruction": "Confronta le due immagini. Cerchia ciò che è cambiato nell'immagine a destra.",
+     "core": "discriminazione-visiva-frutta-k061",
+     "spare": true,
+     "together": "Il passaparola dei battiti: batti le mani tre volte. Il bambino accanto ripete, poi quello dopo, e i battiti fanno il giro del cerchio. Arrivano ancora in tre? Riprova con due, poi con quattro.",
+     "script": {
+      "say": "«Queste due immagini erano uguali. Poi qualcuno ha cambiato qualcosa a destra: scopritelo.»",
+      "first": "Cambia posto a due cose sul tavolo mentre tutti si girano. Chi se ne accorge? Poi si guarda l’immagine a sinistra, con calma.",
+      "stuck": "Conta con il bambino le cose di sinistra e quelle di destra, una per una, con il dito."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "title": "Di più, di meno, uguale: cappelli, sciarpe e slitte",
+     "instruction": "Unisci le cose a due a due. Ascolta la domanda e cerchia.",
+     "core": "confronto-quantita-k128",
+     "pause": "Fate le statue di ghiaccio, poi scioglietevi piano piano: prima le dita, poi le braccia, poi tutto il corpo fino alla sedia.",
+     "hard": "confronto-quantita-difficile-k128-11",
+     "easy": "confronto-quantita-facile-k128-6",
+     "script": {
+      "say": "«L’inverno è pieno di cose che vanno a due a due. Tirate le linee finché si può. Poi vi faccio la domanda.»",
+      "first": "Disponi quattro fogli davanti a due bambini. Ce n’è uno per ciascuno? Che cosa avanza? Poi la prima coppia si unisce insieme.",
+      "stuck": "Rileggi la domanda da capo dopo che le linee ci sono tutte. Il bambino ti mostra chi è rimasto senza linea."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772",
+     "title": "Gli animali della fattoria: li conto uno per uno",
+     "instruction": "Metti un puntino su ogni animale. Poi cerchia la carta con lo stesso numero di punti.",
+     "core": "contare-immagini-k772",
+     "hard": "contare-immagini-difficile-k772-11",
+     "easy": "contare-immagini-facile-k772-6",
+     "script": {
+      "say": "«Alla fattoria si contano gli animali, e nessuno va contato due volte. Come facciamo a ricordarci quali abbiamo già contato?»",
+      "first": "Tre bambini fanno le rane. Contali toccando una spalla: chi è contato si siede. Lo stesso si fa sul foglio, con un segno di matita.",
+      "stuck": "Il bambino copre con un tappo grande ogni animale contato. Quando non ne resta nessuno scoperto, il numero detto per ultimo è quello giusto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "title": "L’armadio dei giochi: che cosa è fuori posto?",
+     "instruction": "Tre ripiani! Su ognuno una cosa è fuori posto. Cerchiala.",
+     "core": "indicatori-spaziali-k140",
+     "spare": true,
+     "together": "Il silenzio che cresce: contate insieme fino a dieci, ogni numero più piano di quello prima. Al dieci si muovono solo le labbra. Restate un momento ad ascoltare la stanza.",
+     "script": {
+      "say": "«In questo armadio qualcuno ha riordinato in fretta. Cercate quello che non sta dove dovrebbe e ditemi perché.»",
+      "first": "Metti un foulard nella scatola dei pastelli e aspetta che qualcuno protesti. Come se ne sono accorti? Poi si guarda il primo ripiano.",
+      "stuck": "Tocca le cose una per una e di’ il nome ad alta voce. Il dito si ferma quando il nome suona strano."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-late",
+   "slug": "supplenza-matematica-infanzia-5-anni-primavera",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: primavera",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, primavera",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "title": "Numeri ordinali: trova il posto",
+     "instruction": "Parti dalla bandierina. Conta fino al numero di ogni gettone e fai il segno che mostra.",
+     "core": "numeri-ordinali-cose-che-volano-k320-53",
+     "spare": true,
+     "together": "Il cesto misterioso: metti in un cesto sette mattoncini, contandoli ad alta voce con i bambini. Togline due senza nasconderli. Quanti sono rimasti nel cesto? Si guarda e si conta. Poi un bambino fa la stessa cosa.",
+     "script": {
+      "say": "«Tutti in fila dietro la bandierina: lì c’è il primo. Contate i posti e fate il segno che vedete sul gettone.»",
+      "first": "Quattro bambini in fila. Chi è il primo? E il terzo? Poi cercate la bandierina sul foglio: da lì si comincia sempre.",
+      "stuck": "Il dito parte dalla bandierina e a ogni figura la voce dice «primo, secondo, terzo». Quando arriva al posto giusto si ferma."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "title": "Costruzioni con i cubi: una casa passo dopo passo",
+     "instruction": "Ritaglia le figure. Incollale in ordine: come cresce la casa?",
+     "core": "forme-geometriche-k106",
+     "pause": "Cinque salti da rana, quattro da coniglio, tre da cavallo, due da gatto, uno lunghissimo da canguro. Poi si torna al tavolo.",
+     "hard": "forme-geometriche-difficile-k106-11",
+     "easy": "forme-geometriche-facile-k106-6",
+     "script": {
+      "say": "«Una casa di cubi non nasce tutta in una volta. Guardate i pezzi: che cosa hanno messo per primo e che cosa per ultimo?»",
+      "first": "Ritaglia prima tu le tre figure di ogni scheda. In cerchio costruisci una torre di tre mattoncini di colori diversi, senza parlare, poi smontala: quale avevi messo per primo? E quale per ultimo? Ora i bambini mettono in fila le figure e le incollano.",
+      "stuck": "Dite insieme che cosa c’è in ciascuna figura: dove i pezzi sono meno? Chi vuole ritagliare da sé usa le forbici a punta tonda, a un solo tavolo, quello dove ti siedi tu."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numbers-around-us",
+     "type": "K-955",
+     "title": "Dove sono i numeri? I numeri intorno a me",
+     "instruction": "Che cosa ci dice il numero? Ascolta e cerchia la figura.",
+     "core": "trova-gli-oggetti-k955-3",
+     "hard": "trova-gli-oggetti-difficile-k955-12",
+     "easy": "trova-gli-oggetti-facile-k955-7",
+     "script": {
+      "say": "«I numeri abitano dappertutto: sul telecomando, sulle pagine dei libri, sulla bilancia. Che cosa ci vogliono dire quelli del foglio?»",
+      "first": "Ognuno cerca un numero nella stanza e lo indica. A che cosa serve? Poi guardate la prima figura e dite che cos’è.",
+      "stuck": "Copri i numeri vicini e lasciane vedere uno solo. Il bambino lo segue con il dito e lo cerca sul filo dei numeri."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il tacchino ad arrivare alla pannocchia",
+     "instruction": "Aiuta il tacchino ad arrivare alla pannocchia. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-22",
+     "spare": true,
+     "together": "Il numero di oggi: scegliete insieme il numero della giornata. Tanti salti, tanti battiti, tanti ciao con la mano. Poi ognuno saluta il suo vicino.",
+     "script": {
+      "say": "«Qualche strada è chiusa. Se il dito trova un muro, torna indietro e prova da un’altra parte.»",
+      "first": "Il dito va avanti fino al primo incrocio. Da che parte si potrebbe andare? Provatene una insieme.",
+      "stuck": "Una crocetta piccola sulla strada chiusa ricorda che di lì non si passa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-1",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 1",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 1",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Divertimento in soggiorno",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-18",
+     "spare": true,
+     "together": "Dove si è messo? Un pupazzo cambia posto mentre i bambini si coprono gli occhi: su una mensola, dentro una scatola, dietro la porta. Chi lo vede non lo indica: dice dov’è. Poi lo nasconde un bambino.",
+     "script": {
+      "say": "«Sotto è cambiato qualcosa di grande. Guardate sopra, guardate sotto, e cerchiate dove i disegni non vanno d’accordo.»",
+      "first": "Tre cose sul tavolo; i bambini chiudono gli occhi e tu ne giri una. Quale? Poi si guarda il foglio per un minuto, senza matita.",
+      "stuck": "Un foglio bianco copre metà di tutti e due i disegni. Si confronta quello che resta, poi il foglio si sposta."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "title": "Piccolo, medio, grande: di chi è?",
+     "instruction": "Piccolo, medio o grande: di chi è? Unisci.",
+     "core": "confronto-grandezze-k131-2",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi.",
+     "hard": "confronto-grandezze-difficile-k131-12",
+     "easy": "confronto-grandezze-facile-k131-7",
+     "script": {
+      "say": "«C’è un adulto, c’è un bambino o una bambina, c’è una bambola, e ognuno ha le sue cose. Di chi sono? Guardate la grandezza, non il colore.»",
+      "first": "Metti sul tappeto un guantino della bambola e un guanto tuo. A chi vanno? Provali per scherzo al contrario: come si vede che non va?",
+      "stuck": "Metti due dita larghe quanto la figura e portale sulle altre: è più grande, più piccola, giusta? Si parla sempre delle cose, mai dei bambini."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "title": "Che cosa manca? Il gioco di Kim",
+     "instruction": "Ricorda le cose. Hanno cambiato posto: che cosa manca? Cerchialo.",
+     "core": "discriminazione-visiva-k768-4",
+     "hard": "discriminazione-visiva-difficile-k768-13",
+     "easy": "discriminazione-visiva-facile-k768-8",
+     "script": {
+      "say": "«Guardate bene tutte le cose e provate a tenerle a mente. Poi qualcuna sparisce: quale?»",
+      "first": "Gioca una volta dal vero: tre cose sotto un fazzoletto, una esce di nascosto. Chi manca? Poi una metà del foglio resta coperta mentre si guarda l’altra.",
+      "stuck": "Dite i nomi in fila due volte, come una conta. La seconda volta il bambino controlla se ogni nome c’è ancora."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "title": "Apparecchiamo per la festa: ce n’è per tutti?",
+     "instruction": "Ce n’è per tutti gli orsetti? Cerchia il pollice in su o in giù.",
+     "core": "confronto-quantita-k781",
+     "spare": true,
+     "together": "La coperta dei saluti: tenete un telo tutti insieme per il bordo. In alto… in basso… fermi! Chi vuole passa sotto e saluta dall’altra parte.",
+     "script": {
+      "say": "«Gli orsetti fanno festa e la tavola è pronta… oppure no? Guardate se ognuno ha la sua parte.»",
+      "first": "Quattro bambini seduti e qualche piatto di plastica: basta per tutti? Si distribuiscono e si vede. Poi il primo gruppo di orsetti.",
+      "stuck": "Un dito sull’orsetto e uno sulla sua cosa, poi l’orsetto dopo. Chi resta con un dito solo ti ha dato la risposta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-2",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 2",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 2",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un gatto passo dopo passo",
+     "instruction": "Guarda i quattro passaggi numerati e disegna il gatto nel riquadro grande: prima il contorno, poi le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k396",
+     "spare": true,
+     "together": "Giganti e formiche: camminate con passi da gigante fino al muro, tornate con passi da formica. Quali passi erano di più? Riprovate con passi da gatto. Chi non cammina muove due dita sul tavolo.",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "title": "Costruzioni con i cubi: una casa passo dopo passo",
+     "instruction": "Ritaglia le figure. Incollale in ordine: come cresce la casa?",
+     "core": "forme-geometriche-k106-2",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo.",
+     "hard": "forme-geometriche-difficile-k106-12",
+     "easy": "forme-geometriche-facile-k106-7",
+     "script": {
+      "say": "«Una casa di cubi non nasce tutta in una volta. Guardate i pezzi: che cosa hanno messo per primo e che cosa per ultimo?»",
+      "first": "Ritaglia prima tu le tre figure di ogni scheda. In cerchio costruisci una torre di tre mattoncini di colori diversi, senza parlare, poi smontala: quale avevi messo per primo? E quale per ultimo? Ora i bambini mettono in fila le figure e le incollano.",
+      "stuck": "Dite insieme che cosa c’è in ciascuna figura: dove i pezzi sono meno? Chi vuole ritagliare da sé usa le forbici a punta tonda, a un solo tavolo, quello dove ti siedi tu."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il dinosauro giocattolo ad arrivare alla torta",
+     "instruction": "Aiuta il dinosauro giocattolo ad arrivare alla torta. Traccia una linea sulla strada larga senza uscire dai bordi.",
+     "core": "percorsi-e-labirinti-k406-9",
+     "hard": "percorsi-e-labirinti-difficile-k406-12",
+     "easy": "percorsi-e-labirinti-facile-k406-4",
+     "script": {
+      "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita.»",
+      "first": "Trovate insieme la partenza e l’arrivo. Poi tutti fanno il viaggio nell’aria.",
+      "stuck": "La matita si può fermare a ogni curva. Se esce di strada, si riprende da lì."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-066",
+     "title": "Su, in mezzo, giù",
+     "instruction": "Cerchia ogni immagine nella fila DI MEZZO.",
+     "core": "indicatori-spaziali-veicoli-k066",
+     "spare": true,
+     "together": "Piccolo piccolo, grande grande: fatevi piccoli come un seme, poi grandi come una casa. Tre volte, sempre più lenti. L’ultima volta restate semi e ascoltate il silenzio.",
+     "script": {
+      "say": "«Qui i mezzi di trasporto stanno su tre file: una su, una in mezzo, una giù. Oggi ci interessa soltanto quella di mezzo.»",
+      "first": "Tre bambini fanno il condominio: uno in piedi, uno in ginocchio, uno seduto. Chi abita in mezzo? Poi il dito scorre lungo la fila di mezzo del foglio.",
+      "stuck": "Due strisce di carta coprono la fila su e quella giù. Quello che si vede è da cerchiare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-3",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 3",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 3",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "title": "Trova le 5 differenze: Cane in giardino",
+     "instruction": "Confronta l'immagine 1 con l'immagine 2 qui sotto, cerchia le 5 cose che sono diverse e metti una crocetta nella casella per ognuna.",
+     "core": "gioco-delle-differenze-k395",
+     "spare": true,
+     "together": "Grande come…: mostra un libro. «Trovate una cosa più grande e mettetevi vicino. Adesso una più piccola.» Ognuno la tocca e torna in cerchio. Le cose si confrontano tra loro, i bambini no.",
+     "script": {
+      "say": "«Due disegni quasi uguali. Cinque cose però sono cambiate: cercatele senza fretta, anche in due.»",
+      "first": "Arrotola una manica mentre i bambini chiudono gli occhi. Che cosa è cambiato? Poi si cerca la prima differenza insieme.",
+      "stuck": "Una cosa per volta: il bambino nomina una cosa del primo disegno e la cerca nel secondo. C’è? È la stessa?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "title": "Quale coda è più lunga? Confronto lungo e corto",
+     "instruction": "Guarda le tre code. Ascolta la domanda e cerchia la coda giusta.",
+     "core": "misurazione-k164",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete.",
+     "hard": "misurazione-difficile-k164-11",
+     "easy": "misurazione-facile-k164-6",
+     "script": {
+      "say": "«Queste code sono di stoffa, per i travestimenti. Partono tutte dalla stessa linea. Ascoltate bene: qualche volta cerco la più lunga e qualche volta un’altra.»",
+      "first": "Stendi due nastri, prima storti e poi con i capi pari. Quale arriva più lontano? Poi un dito percorre la prima coda del foglio.",
+      "stuck": "Un filo appoggiato sulla coda ne prende la misura. Portalo sulla coda vicina: avanza o manca?"
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "title": "L’armadio dei giochi: che cosa è fuori posto?",
+     "instruction": "Tre ripiani! Su ognuno una cosa è fuori posto. Cerchiala.",
+     "core": "indicatori-spaziali-k140-2",
+     "hard": "indicatori-spaziali-difficile-k140-11",
+     "easy": "indicatori-spaziali-facile-k140-6",
+     "script": {
+      "say": "«In questo armadio qualcuno ha riordinato in fretta. Cercate quello che non sta dove dovrebbe e ditemi perché.»",
+      "first": "Metti un foulard nella scatola dei pastelli e aspetta che qualcuno protesti. Come se ne sono accorti? Poi si guarda il primo ripiano.",
+      "stuck": "Tocca le cose una per una e di’ il nome ad alta voce. Il dito si ferma quando il nome suona strano."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "title": "Dividiamo con un amico: quanti a te, quanti a me?",
+     "instruction": "Guarda i due piatti. Hanno lo stesso numero? Cerchia il pollice.",
+     "core": "confronto-quantita-k130",
+     "spare": true,
+     "together": "Vicino e lontano: scegli un oggetto. «Andate lontano dalla porta. Venite vicino alla finestra. Vicini vicini al tappeto.» Quando siete tutti sul tappeto, sedetevi e raccontate un gioco di oggi.",
+     "script": {
+      "say": "«È ora di merenda e i biscotti si dividono: uno a te, uno a me. Alla fine controlliamo se i piatti ne hanno lo stesso numero.»",
+      "first": "Dieci mattoncini e due pupazzi: distribuiscili uno per volta e lascia che i bambini dicano a chi tocca. E se tu ne dessi due al primo?",
+      "stuck": "Il bambino fa la stessa cosa con i mattoncini veri, su due fogli bianchi, e solo dopo prende la matita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-4",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 4",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 4",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Cosa riempie il vuoto?",
+     "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
+     "core": "logica-visiva-cibo-bn-3-k068-3",
+     "spare": true,
+     "together": "Il trenino passa: un trenino di bambini va sotto il tavolo, attorno alla sedia, accanto alla finestra. Tu dici la strada mentre la fanno. Al secondo viaggio la dice il capotreno.",
+     "script": {
+      "say": "«A ogni fila manca un pezzo. Guardate che cosa hanno in comune le figure e scegliete chi può entrare nel posto vuoto.»",
+      "first": "Due tazze e un posto libero sul tavolo, accanto una tazza e un libro. Che cosa ci va? Perché?",
+      "stuck": "Di’ i nomi della fila e fermati davanti al vuoto. Il bambino prova ogni pezzo con la voce."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "title": "Apparecchiamo per la festa: ce n’è per tutti?",
+     "instruction": "Ce n’è per tutti gli orsetti? Cerchia il pollice in su o in giù.",
+     "core": "confronto-quantita-k781-2",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio.",
+     "hard": "confronto-quantita-difficile-k781-11",
+     "easy": "confronto-quantita-facile-k781-6",
+     "script": {
+      "say": "«Gli orsetti fanno festa e la tavola è pronta… oppure no? Guardate se ognuno ha la sua parte.»",
+      "first": "Quattro bambini seduti e qualche piatto di plastica: basta per tutti? Si distribuiscono e si vede. Poi il primo gruppo di orsetti.",
+      "stuck": "Un dito sull’orsetto e uno sulla sua cosa, poi l’orsetto dopo. Chi resta con un dito solo ti ha dato la risposta."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "title": "Che cosa manca? Il gioco di Kim",
+     "instruction": "Ricorda le cose. Hanno cambiato posto: che cosa manca? Cerchialo.",
+     "core": "discriminazione-visiva-k768-5",
+     "hard": "discriminazione-visiva-difficile-k768-14",
+     "easy": "discriminazione-visiva-facile-k768-9",
+     "script": {
+      "say": "«Guardate bene tutte le cose e provate a tenerle a mente. Poi qualcuna sparisce: quale?»",
+      "first": "Gioca una volta dal vero: tre cose sotto un fazzoletto, una esce di nascosto. Chi manca? Poi una metà del foglio resta coperta mentre si guarda l’altra.",
+      "stuck": "Dite i nomi in fila due volte, come una conta. La seconda volta il bambino controlla se ogni nome c’è ancora."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-size-extremes",
+     "type": "K-040",
+     "title": "Solo i grandi",
+     "instruction": "Cerchia ogni immagine GRANDE. Lascia stare quelle piccole.",
+     "core": "confronto-grandezze-veicoli-k040",
+     "spare": true,
+     "together": "L’ultima cosa: quattro cose della sezione stanno in fila. Che cosa c’è all’inizio? E alla fine? Un bambino le mescola, un altro le rimette com’erano. Poi tornano al loro posto.",
+     "script": {
+      "say": "«In questo parcheggio ci sono mezzi grandi e mezzi piccoli. Cerchiate i grandi, i piccoli possono dormire.»",
+      "first": "Due scatole, una grande e una piccola, e qualcuno mostra con le braccia quale è quale. Poi cercate sul foglio il primo mezzo grande.",
+      "stuck": "Confrontate due figure vicine: quale occupa più posto? Si cerchia quella e si passa alle due dopo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-5",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 5",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 5",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-10",
+     "spare": true,
+     "together": "La fila delle scatole: prendi tre scatole di grandezza diversa. I bambini le mettono in fila. Aggiungine una quarta: dove va? Spostatele finché tutti sono d’accordo. Alla fine provate se entrano una nell’altra.",
+     "script": {
+      "say": "«Nel disegno di sotto sono rimasti dei posti vuoti. Che cosa c’era lì? Cercate e cerchiate.»",
+      "first": "Una fila di quattro cose sul tappeto e una se ne va: resta il buco. Chi c’era? Poi il primo posto vuoto si cerca insieme.",
+      "stuck": "Il dito tocca una cosa sopra e poi lo stesso posto sotto. Se il dito cade nel vuoto, ecco un posto da cerchiare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "title": "Piccolo, medio, grande: di chi è?",
+     "instruction": "Piccolo, medio o grande: di chi è? Unisci.",
+     "core": "confronto-grandezze-k131-3",
+     "pause": "Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita.",
+     "hard": "confronto-grandezze-difficile-k131-13",
+     "easy": "confronto-grandezze-facile-k131-8",
+     "script": {
+      "say": "«C’è un adulto, c’è un bambino o una bambina, c’è una bambola, e ognuno ha le sue cose. Di chi sono? Guardate la grandezza, non il colore.»",
+      "first": "Metti sul tappeto un guantino della bambola e un guanto tuo. A chi vanno? Provali per scherzo al contrario: come si vede che non va?",
+      "stuck": "Metti due dita larghe quanto la figura e portale sulle altre: è più grande, più piccola, giusta? Si parla sempre delle cose, mai dei bambini."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "title": "Disegnalo grande il doppio",
+     "instruction": "Guarda il disegno sulla quadrettatura piccola. Colora gli stessi quadretti sulla quadrettatura grande, dove ogni quadretto è grande il doppio.",
+     "core": "riproduzione-sui-quadretti-k502",
+     "hard": "riproduzione-sui-quadretti-difficile-k502-11",
+     "easy": "riproduzione-sui-quadretti-facile-k502-6",
+     "script": {
+      "say": "«Il disegno piccolo vuole diventare grande. I quadretti sono gli stessi, solo più larghi: colorate una fila, poi quella dopo.»",
+      "first": "Contate insieme la prima fila del disegno piccolo: quanti vuoti, quanti pieni? Poi il dito trova lo stesso posto nella griglia grande.",
+      "stuck": "Un foglio piegato copre le file che vengono dopo, sul piccolo e sul grande. Si scopre una fila per volta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il prato",
+     "instruction": "Traccia la strada del cavallo fino al fieno e colora tutta la strada. Poi colora il disegno del prato.",
+     "core": "percorsi-e-labirinti-k413-7",
+     "spare": true,
+     "together": "Quanto è lungo un ciao? Dite un ciao cortissimo e poi uno che dura quanto un respiro. Provate con «buon pomeriggio». Chi vuole saluta con un gesto lungo.",
+     "script": {
+      "say": "«Nel prato qualcuno ha fame, e la cosa buona sta dall’altra parte. Trovategli la strada e coloratela tutta.»",
+      "first": "Prima il viaggio si fa con il dito, senza pastelli. Poi ognuno sceglie il colore della strada.",
+      "stuck": "Puntini di matita lungo la strada giusta, poi si colora da un puntino all’altro."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-6",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 6",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 6",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-062",
+     "title": "Trova i gemelli",
+     "instruction": "Due immagini sono identiche. Trovale e cerchiale entrambe.",
+     "core": "discriminazione-visiva-veicoli-k062",
+     "spare": true,
+     "together": "Tutti i rossi: sul tappeto metti dieci cose della sezione. «Raccogliamo tutte quelle rosse.» Poi: «Tutte quelle che rotolano.» La terza regola la pensa un bambino, senza dirla. Chi la scopre?",
+     "script": {
+      "say": "«Si somigliano tutte, ma due sono proprio identiche. Trovate le gemelle.»",
+      "first": "Tre matite: due uguali e una diversa. Quali sono le gemelle? Che cosa avete guardato per saperlo?",
+      "stuck": "Il bambino sceglie una figura e la porta con il dito vicino alle altre: uguale? Se no, ne sceglie un’altra."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "title": "Costruzioni con i cubi: una casa passo dopo passo",
+     "instruction": "Ritaglia le figure. Incollale in ordine: come cresce la casa?",
+     "core": "forme-geometriche-k106-3",
+     "pause": "Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano.",
+     "hard": "forme-geometriche-difficile-k106-13",
+     "easy": "forme-geometriche-facile-k106-8",
+     "script": {
+      "say": "«Una casa di cubi non nasce tutta in una volta. Guardate i pezzi: che cosa hanno messo per primo e che cosa per ultimo?»",
+      "first": "Ritaglia prima tu le tre figure di ogni scheda. In cerchio costruisci una torre di tre mattoncini di colori diversi, senza parlare, poi smontala: quale avevi messo per primo? E quale per ultimo? Ora i bambini mettono in fila le figure e le incollano.",
+      "stuck": "Dite insieme che cosa c’è in ciascuna figura: dove i pezzi sono meno? Chi vuole ritagliare da sé usa le forbici a punta tonda, a un solo tavolo, quello dove ti siedi tu."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "title": "L’armadio dei giochi: che cosa è fuori posto?",
+     "instruction": "Tre ripiani! Su ognuno una cosa è fuori posto. Cerchiala.",
+     "core": "indicatori-spaziali-k140-3",
+     "hard": "indicatori-spaziali-difficile-k140-12",
+     "easy": "indicatori-spaziali-facile-k140-7",
+     "script": {
+      "say": "«In questo armadio qualcuno ha riordinato in fretta. Cercate quello che non sta dove dovrebbe e ditemi perché.»",
+      "first": "Metti un foulard nella scatola dei pastelli e aspetta che qualcuno protesti. Come se ne sono accorti? Poi si guarda il primo ripiano.",
+      "stuck": "Tocca le cose una per una e di’ il nome ad alta voce. Il dito si ferma quando il nome suona strano."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "title": "Dividiamo con un amico: quanti a te, quanti a me?",
+     "instruction": "Guarda i due piatti. Hanno lo stesso numero? Cerchia il pollice.",
+     "core": "confronto-quantita-k130-2",
+     "spare": true,
+     "together": "La regola della porta: per prepararsi si alza «chi ha le maniche lunghe», poi «chi ha una tasca». Continua finché sono tutti in piedi. L’ultima regola la dice un bambino.",
+     "script": {
+      "say": "«È ora di merenda e i biscotti si dividono: uno a te, uno a me. Alla fine controlliamo se i piatti ne hanno lo stesso numero.»",
+      "first": "Dieci mattoncini e due pupazzi: distribuiscili uno per volta e lascia che i bambini dicano a chi tocca. E se tu ne dessi due al primo?",
+      "stuck": "Il bambino fa la stessa cosa con i mattoncini veri, su due fogli bianchi, e solo dopo prende la matita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-7",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 7",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 7",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "title": "Trova le 5 differenze: Lontra allo stagno",
+     "instruction": "Confronta l'immagine 1 con l'immagine 2 qui sotto, cerchia le 5 cose che sono diverse e metti una crocetta nella casella per ognuna.",
+     "core": "gioco-delle-differenze-k395-6",
+     "spare": true,
+     "together": "Conta e siediti: tutti in piedi. Contate insieme fino a dieci, e al dieci ci si siede. Poi di nuovo, e questa volta il cinque lo dice solo il muro: si tace e si va avanti. Siete arrivati ancora insieme?",
+     "script": {
+      "say": "«Due disegni quasi uguali. Cinque cose però sono cambiate: cercatele senza fretta, anche in due.»",
+      "first": "Arrotola una manica mentre i bambini chiudono gli occhi. Che cosa è cambiato? Poi si cerca la prima differenza insieme.",
+      "stuck": "Una cosa per volta: il bambino nomina una cosa del primo disegno e la cerca nel secondo. C’è? È la stessa?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "title": "Apparecchiamo per la festa: ce n’è per tutti?",
+     "instruction": "Ce n’è per tutti gli orsetti? Cerchia il pollice in su o in giù.",
+     "core": "confronto-quantita-k781-3",
+     "pause": "Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte.",
+     "hard": "confronto-quantita-difficile-k781-12",
+     "easy": "confronto-quantita-facile-k781-7",
+     "script": {
+      "say": "«Gli orsetti fanno festa e la tavola è pronta… oppure no? Guardate se ognuno ha la sua parte.»",
+      "first": "Quattro bambini seduti e qualche piatto di plastica: basta per tutti? Si distribuiscono e si vede. Poi il primo gruppo di orsetti.",
+      "stuck": "Un dito sull’orsetto e uno sulla sua cosa, poi l’orsetto dopo. Chi resta con un dito solo ti ha dato la risposta."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772",
+     "title": "Gli animali della fattoria: li conto uno per uno",
+     "instruction": "Metti un puntino su ogni animale. Poi cerchia la carta con lo stesso numero di punti.",
+     "core": "contare-immagini-k772-2",
+     "hard": "contare-immagini-difficile-k772-12",
+     "easy": "contare-immagini-facile-k772-7",
+     "script": {
+      "say": "«Alla fattoria si contano gli animali, e nessuno va contato due volte. Come facciamo a ricordarci quali abbiamo già contato?»",
+      "first": "Tre bambini fanno le rane. Contali toccando una spalla: chi è contato si siede. Lo stesso si fa sul foglio, con un segno di matita.",
+      "stuck": "Il bambino copre con un tappo grande ogni animale contato. Quando non ne resta nessuno scoperto, il numero detto per ultimo è quello giusto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:position-words",
+     "type": "K-065",
+     "title": "Sinistra e destra",
+     "instruction": "Cerchia ogni immagine a SINISTRA della linea.",
+     "core": "indicatori-spaziali-frutta-k065",
+     "spare": true,
+     "together": "Dieci cose in ordine: contate insieme mentre rimettete a posto dieci cose. L’ultimo numero lo dite tutti, forte. Guardate la stanza: che cosa è cambiato?",
+     "script": {
+      "say": "«Una linea divide il foglio in due stanze. A noi serve la stanza di sinistra: cerchiate tutta la frutta che ci abita.»",
+      "first": "Tutti dalla stessa parte, con gli occhi verso di te: si alza la mano sinistra e si saluta. Legate un nastro al polso, così si ricorda. Poi quella mano si appoggia sul foglio, dalla sua parte.",
+      "stuck": "Il bambino mette la mano con il nastro sul foglio e guarda da che parte della linea è finita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-8",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 8",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 8",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un elicottero passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-23",
+     "spare": true,
+     "together": "Dita veloci: mostra tre dita per un attimo e nascondi la mano. Quante erano? Poi quattro, due, cinque. Una volta mostra il pugno chiuso: quante dita? Nessuna. Poi le dita le mostra un bambino.",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "title": "Quale coda è più lunga? Confronto lungo e corto",
+     "instruction": "Guarda le tre code. Ascolta la domanda e cerchia la coda giusta.",
+     "core": "misurazione-k164-2",
+     "pause": "Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti.",
+     "hard": "misurazione-difficile-k164-12",
+     "easy": "misurazione-facile-k164-7",
+     "script": {
+      "say": "«Queste code sono di stoffa, per i travestimenti. Partono tutte dalla stessa linea. Ascoltate bene: qualche volta cerco la più lunga e qualche volta un’altra.»",
+      "first": "Stendi due nastri, prima storti e poi con i capi pari. Quale arriva più lontano? Poi un dito percorre la prima coda del foglio.",
+      "stuck": "Un filo appoggiato sulla coda ne prende la misura. Portalo sulla coda vicina: avanza o manca?"
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:move-and-count",
+     "type": "K-088",
+     "title": "Salto, batto le mani e conto",
+     "instruction": "Tira il dado. Fai la mossa. Colora le caselle e scrivi il numero.",
+     "core": "contare-immagini-k088-3",
+     "hard": "contare-immagini-difficile-k088-12",
+     "easy": "contare-immagini-facile-k088-7",
+     "script": {
+      "say": "«Oggi il dado comanda e il corpo ubbidisce. Prima contate i puntini, poi fate la mossa tante volte quanti sono. Alla fine colorate altrettante caselle.»",
+      "first": "In piedi, con spazio intorno. Mostra tre dita: tre passi sul posto, contati insieme. Se sul foglio il dado è vuoto, si tira un dado grande; se non c’è, i puntini li mostri tu con le dita.",
+      "stuck": "Fate la mossa insieme, lentamente, e a ogni mossa si colora subito una casella. Chi non salta batte le mani: vale lo stesso. Il numero lo scrive chi ne ha voglia."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "title": "Disegnalo grande il doppio",
+     "instruction": "Guarda il disegno sulla quadrettatura piccola. Colora gli stessi quadretti sulla quadrettatura grande, dove ogni quadretto è grande il doppio.",
+     "core": "riproduzione-sui-quadretti-k502-2",
+     "spare": true,
+     "together": "Zero rumori: battete cinque volte, poi quattro, tre, due, una. E adesso? Zero battiti. Restate fermi a sentire com’è lo zero.",
+     "script": {
+      "say": "«Il disegno piccolo vuole diventare grande. I quadretti sono gli stessi, solo più larghi: colorate una fila, poi quella dopo.»",
+      "first": "Contate insieme la prima fila del disegno piccolo: quanti vuoti, quanti pieni? Poi il dito trova lo stesso posto nella griglia grande.",
+      "stuck": "Un foglio piegato copre le file che vengono dopo, sul piccolo e sul grande. Si scopre una fila per volta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-9",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 9",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 9",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-061",
+     "title": "Trova le differenze",
+     "instruction": "Confronta le due immagini. Cerchia ciò che è cambiato nell'immagine a destra.",
+     "core": "discriminazione-visiva-veicoli-k061",
+     "spare": true,
+     "together": "Balliamo in due: canta o fai suonare un ritmo e camminate. Quando ti fermi, ognuno tocca la mano di un compagno. Qualcuno resta solo? Allora gioca con te. Cantate ancora e cambiate compagno.",
+     "script": {
+      "say": "«Queste due immagini erano uguali. Poi qualcuno ha cambiato qualcosa a destra: scopritelo.»",
+      "first": "Cambia posto a due cose sul tavolo mentre tutti si girano. Chi se ne accorge? Poi si guarda l’immagine a sinistra, con calma.",
+      "stuck": "Conta con il bambino le cose di sinistra e quelle di destra, una per una, con il dito."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "title": "Costruzioni con i cubi: una casa passo dopo passo",
+     "instruction": "Ritaglia le figure. Incollale in ordine: come cresce la casa?",
+     "core": "forme-geometriche-k106-4",
+     "pause": "Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop.",
+     "hard": "forme-geometriche-difficile-k106-14",
+     "easy": "forme-geometriche-facile-k106-9",
+     "script": {
+      "say": "«Una casa di cubi non nasce tutta in una volta. Guardate i pezzi: che cosa hanno messo per primo e che cosa per ultimo?»",
+      "first": "Ritaglia prima tu le tre figure di ogni scheda. In cerchio costruisci una torre di tre mattoncini di colori diversi, senza parlare, poi smontala: quale avevi messo per primo? E quale per ultimo? Ora i bambini mettono in fila le figure e le incollano.",
+      "stuck": "Dite insieme che cosa c’è in ciascuna figura: dove i pezzi sono meno? Chi vuole ritagliare da sé usa le forbici a punta tonda, a un solo tavolo, quello dove ti siedi tu."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772",
+     "title": "Gli animali della fattoria: li conto uno per uno",
+     "instruction": "Metti un puntino su ogni animale. Poi cerchia la carta con lo stesso numero di punti.",
+     "core": "contare-immagini-k772-3",
+     "hard": "contare-immagini-difficile-k772-13",
+     "easy": "contare-immagini-facile-k772-8",
+     "script": {
+      "say": "«Alla fattoria si contano gli animali, e nessuno va contato due volte. Come facciamo a ricordarci quali abbiamo già contato?»",
+      "first": "Tre bambini fanno le rane. Contali toccando una spalla: chi è contato si siede. Lo stesso si fa sul foglio, con un segno di matita.",
+      "stuck": "Il bambino copre con un tappo grande ogni animale contato. Quando non ne resta nessuno scoperto, il numero detto per ultimo è quello giusto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "title": "Piccolo, medio, grande: di chi è?",
+     "instruction": "Piccolo, medio o grande: di chi è? Unisci.",
+     "core": "confronto-grandezze-k131-4",
+     "spare": true,
+     "together": "Ce n’è per tutti? Distribuisci un foglio a ogni bambino: bastano? Ognuno disegna una cosa sola di questa mattina, in grande, e la porta sul tappeto.",
+     "script": {
+      "say": "«C’è un adulto, c’è un bambino o una bambina, c’è una bambola, e ognuno ha le sue cose. Di chi sono? Guardate la grandezza, non il colore.»",
+      "first": "Metti sul tappeto un guantino della bambola e un guanto tuo. A chi vanno? Provali per scherzo al contrario: come si vede che non va?",
+      "stuck": "Metti due dita larghe quanto la figura e portale sulle altre: è più grande, più piccola, giusta? Si parla sempre delle cose, mai dei bambini."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-10",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 10",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 10",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare una pianta passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-24",
+     "spare": true,
+     "together": "Più o meno mattoncini: metti sei mattoncini vicini e quattro lontani tra loro. Dove sono di più? Prima si vota con il pollice, poi si mettono a due a due. La fila lunga aveva ragione?",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "title": "Forma le coppie: di più, di meno o uguali",
+     "instruction": "Collega ogni figura a una compagna dell’altra fila. Cerchia la fila che ne ha di più. Se le due file hanno lo stesso numero di figure, colora la stella.",
+     "core": "confronto-quantita-colazione-k641-4",
+     "pause": "In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma.",
+     "hard": "confronto-quantita-difficile-accessori-k641-5",
+     "easy": "confronto-quantita-facile-mobili-k641-5",
+     "script": {
+      "say": "«Le due file fanno coppia: una figura di qua e una di là. Finite le coppie, guardate se qualcuno è rimasto solo.»",
+      "first": "Metti sette cucchiai vicini e quattro bicchieri molto larghi, lontani tra loro: quale fila è più lunga? E quale ne ha di più? Provate a fare le coppie.",
+      "stuck": "Una linea alla volta, partendo dal bordo del foglio. Chi ha già la compagna si copre con un dito."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il gattino ad arrivare al latte",
+     "instruction": "Aiuta il gattino ad arrivare al latte. Traccia una linea sulla strada larga senza uscire dai bordi.",
+     "core": "percorsi-e-labirinti-k406-6",
+     "hard": "percorsi-e-labirinti-difficile-k406-13",
+     "easy": "percorsi-e-labirinti-facile-k406-5",
+     "script": {
+      "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita.»",
+      "first": "Trovate insieme la partenza e l’arrivo. Poi tutti fanno il viaggio nell’aria.",
+      "stuck": "La matita si può fermare a ogni curva. Se esce di strada, si riprende da lì."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059",
+     "title": "Trova e cerchia",
+     "instruction": "Trova ogni immagine uguale a quella nel riquadro. Cerchiale tutte.",
+     "core": "contare-immagini-animali-k059",
+     "spare": true,
+     "together": "Una in meno: cinque cose sul vassoio. Ogni volta che canti, un bambino ne porta via una. Quante ne restano? Quando il vassoio è vuoto, si applaude e si va.",
+     "script": {
+      "say": "«Nel riquadro c’è una figura. Le sue gemelle si sono nascoste in mezzo alle altre: quante ne trovate?»",
+      "first": "Mostra un pastello rosso. Dove sono gli altri rossi nella stanza? Poi si guarda bene la figura del riquadro e si cerca la prima gemella.",
+      "stuck": "Si cerca una riga per volta, da un lato all’altro, con il dito che non salta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-11",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 11",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 11",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Coppie di immagini: trova la differenza",
+     "instruction": "Ogni riga mostra lo stesso particolare due volte: cerchia l'unica cosa diversa nell'immagine a destra e metti una crocetta nella casella.",
+     "core": "gioco-delle-differenze-k400-5",
+     "spare": true,
+     "together": "L’autobus: quattro bambini siedono sulle sedie dell’autobus. Alla fermata ne sale uno. Quanti sono? Alla fermata dopo ne scende uno. Si continua finché tutti quelli che vogliono hanno viaggiato.",
+     "script": {
+      "say": "«Le figure stanno a due a due e sembrano gemelle, ma in ogni coppia c’è una cosa sola che cambia.»",
+      "first": "Disegna su un foglio grande due case uguali e a una dimentica la porta. Che cosa manca? Poi la prima coppia.",
+      "stuck": "Si guarda prima in alto, poi in mezzo, poi in basso, sulle due figure insieme."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "title": "Dividiamo con un amico: quanti a te, quanti a me?",
+     "instruction": "Guarda i due piatti. Hanno lo stesso numero? Cerchia il pollice.",
+     "core": "confronto-quantita-k130-3",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi.",
+     "hard": "confronto-quantita-difficile-k130-11",
+     "easy": "confronto-quantita-facile-k130-6",
+     "script": {
+      "say": "«È ora di merenda e i biscotti si dividono: uno a te, uno a me. Alla fine controlliamo se i piatti ne hanno lo stesso numero.»",
+      "first": "Dieci mattoncini e due pupazzi: distribuiscili uno per volta e lascia che i bambini dicano a chi tocca. E se tu ne dessi due al primo?",
+      "stuck": "Il bambino fa la stessa cosa con i mattoncini veri, su due fogli bianchi, e solo dopo prende la matita."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "title": "L’armadio dei giochi: che cosa è fuori posto?",
+     "instruction": "Tre ripiani! Su ognuno una cosa è fuori posto. Cerchiala.",
+     "core": "indicatori-spaziali-k140-4",
+     "hard": "indicatori-spaziali-difficile-k140-13",
+     "easy": "indicatori-spaziali-facile-k140-8",
+     "script": {
+      "say": "«In questo armadio qualcuno ha riordinato in fretta. Cercate quello che non sta dove dovrebbe e ditemi perché.»",
+      "first": "Metti un foulard nella scatola dei pastelli e aspetta che qualcuno protesti. Come se ne sono accorti? Poi si guarda il primo ripiano.",
+      "stuck": "Tocca le cose una per una e di’ il nome ad alta voce. Il dito si ferma quando il nome suona strano."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "title": "Quale coda è più lunga? Confronto lungo e corto",
+     "instruction": "Guarda le tre code. Ascolta la domanda e cerchia la coda giusta.",
+     "core": "misurazione-k164-3",
+     "spare": true,
+     "together": "La pioggia: un dito sul palmo, poi due, poi tre, poi tutta la mano. Il temporale arriva e se ne va nello stesso modo, un dito alla volta, fino al silenzio.",
+     "script": {
+      "say": "«Queste code sono di stoffa, per i travestimenti. Partono tutte dalla stessa linea. Ascoltate bene: qualche volta cerco la più lunga e qualche volta un’altra.»",
+      "first": "Stendi due nastri, prima storti e poi con i capi pari. Quale arriva più lontano? Poi un dito percorre la prima coda del foglio.",
+      "stuck": "Un filo appoggiato sulla coda ne prende la misura. Portalo sulla coda vicina: avanza o manca?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-12",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 12",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 12",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un cervo passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-22",
+     "spare": true,
+     "together": "Il dito sulla forma: disegna lentamente nell’aria un triangolo. Tutti lo seguono con il dito. Che cos’era? Ora un cerchio: quando finisce? Poi disegna un bambino, grande quanto il braccio.",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:faces-of-solids",
+     "type": "K-822",
+     "title": "Il timbro delle cose: che forma lascia?",
+     "instruction": "Guarda il timbro. Quale cosa lo ha lasciato? Cerchiala.",
+     "core": "forme-geometriche-k822-3",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo.",
+     "hard": "forme-geometriche-difficile-k822-12",
+     "easy": "forme-geometriche-facile-k822-7",
+     "script": {
+      "say": "«Le cose lasciano un’impronta, come le scarpe nella neve. Quale cosa e quale forma vanno insieme? Ascoltate prima la domanda.»",
+      "first": "Appoggia un rotolo di nastro adesivo su un foglio e gira intorno con la matita. Sollevalo: che cosa è rimasto? Prima di guardare si indovina.",
+      "stuck": "Fai toccare la base di una cosa vera e seguirne il bordo con un dito. Il dito ha trovato delle punte?"
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772",
+     "title": "Gli animali della fattoria: li conto uno per uno",
+     "instruction": "Metti un puntino su ogni animale. Poi cerchia la carta con lo stesso numero di punti.",
+     "core": "contare-immagini-k772-4",
+     "hard": "contare-immagini-difficile-k772-14",
+     "easy": "contare-immagini-facile-k772-9",
+     "script": {
+      "say": "«Alla fattoria si contano gli animali, e nessuno va contato due volte. Come facciamo a ricordarci quali abbiamo già contato?»",
+      "first": "Tre bambini fanno le rane. Contali toccando una spalla: chi è contato si siede. Lo stesso si fa sul foglio, con un segno di matita.",
+      "stuck": "Il bambino copre con un tappo grande ogni animale contato. Quando non ne resta nessuno scoperto, il numero detto per ultimo è quello giusto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "title": "Apparecchiamo per la festa: ce n’è per tutti?",
+     "instruction": "Ce n’è per tutti gli orsetti? Cerchia il pollice in su o in giù.",
+     "core": "confronto-quantita-k781-4",
+     "spare": true,
+     "together": "Un cerchio perfetto: datevi la mano e fate un cerchio largo, poi strettissimo. Diventa un uovo? Un fagiolo? Tornate rotondi e salutatevi al centro.",
+     "script": {
+      "say": "«Gli orsetti fanno festa e la tavola è pronta… oppure no? Guardate se ognuno ha la sua parte.»",
+      "first": "Quattro bambini seduti e qualche piatto di plastica: basta per tutti? Si distribuiscono e si vede. Poi il primo gruppo di orsetti.",
+      "stuck": "Un dito sull’orsetto e uno sulla sua cosa, poi l’orsetto dopo. Chi resta con un dito solo ti ha dato la risposta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-13",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 13",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 13",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Tigre nella giungla",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-19",
+     "spare": true,
+     "together": "Forme per terra: con un nastro fai un grande quadrato. Dentro ci stanno tutti? I bambini camminano sui lati e a ogni punta fanno un salto. Quanti salti? Poi cambiate il quadrato in un triangolo.",
+     "script": {
+      "say": "«Sotto è cambiato qualcosa di grande. Guardate sopra, guardate sotto, e cerchiate dove i disegni non vanno d’accordo.»",
+      "first": "Tre cose sul tavolo; i bambini chiudono gli occhi e tu ne giri una. Quale? Poi si guarda il foglio per un minuto, senza matita.",
+      "stuck": "Un foglio bianco copre metà di tutti e due i disegni. Si confronta quello che resta, poi il foglio si sposta."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "title": "Di più, di meno, uguale: cappelli, sciarpe e slitte",
+     "instruction": "Unisci le cose a due a due. Ascolta la domanda e cerchia.",
+     "core": "confronto-quantita-k128-2",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete.",
+     "hard": "confronto-quantita-difficile-k128-12",
+     "easy": "confronto-quantita-facile-k128-7",
+     "script": {
+      "say": "«L’inverno è pieno di cose che vanno a due a due. Tirate le linee finché si può. Poi vi faccio la domanda.»",
+      "first": "Disponi quattro fogli davanti a due bambini. Ce n’è uno per ciascuno? Che cosa avanza? Poi la prima coppia si unisce insieme.",
+      "stuck": "Rileggi la domanda da capo dopo che le linee ci sono tutte. Il bambino ti mostra chi è rimasto senza linea."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "title": "Disegnalo grande il doppio",
+     "instruction": "Guarda il disegno sulla quadrettatura piccola. Colora gli stessi quadretti sulla quadrettatura grande, dove ogni quadretto è grande il doppio.",
+     "core": "riproduzione-sui-quadretti-k502-3",
+     "hard": "riproduzione-sui-quadretti-difficile-k502-12",
+     "easy": "riproduzione-sui-quadretti-facile-k502-7",
+     "script": {
+      "say": "«Il disegno piccolo vuole diventare grande. I quadretti sono gli stessi, solo più larghi: colorate una fila, poi quella dopo.»",
+      "first": "Contate insieme la prima fila del disegno piccolo: quanti vuoti, quanti pieni? Poi il dito trova lo stesso posto nella griglia grande.",
+      "stuck": "Un foglio piegato copre le file che vengono dopo, sul piccolo e sul grande. Si scopre una fila per volta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "title": "Conta i lati",
+     "instruction": "Conta i lati di ogni forma. Scrivi il numero.",
+     "core": "forme-geometriche-k075-5",
+     "spare": true,
+     "together": "La torre di tutti: ognuno mette un pezzo su un’unica costruzione e dice dove lo mette: sopra, accanto, davanti. Guardatela da lontano. Come si chiama?",
+     "script": {
+      "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+      "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+      "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-14",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 14",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 14",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un pellicano passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-19",
+     "spare": true,
+     "together": "Che cosa rotola? Prendi un barattolo, un libro, una palla e una scatola. Prima si indovina, poi si prova su un tavolo inclinato. Che cosa rotola in ogni direzione? Che cosa scivola soltanto?",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "title": "Forma le coppie: di più, di meno o uguali",
+     "instruction": "Collega ogni figura a una compagna dell’altra fila. Cerchia la fila che ne ha di più. Se le due file hanno lo stesso numero di figure, colora la stella.",
+     "core": "confronto-quantita-cibo-bn-k641-5",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio.",
+     "hard": "confronto-quantita-difficile-veicoli-bn-k641-2",
+     "easy": "confronto-quantita-facile-fattoria-bn-k641-2",
+     "script": {
+      "say": "«Le due file fanno coppia: una figura di qua e una di là. Finite le coppie, guardate se qualcuno è rimasto solo.»",
+      "first": "Metti sette cucchiai vicini e quattro bicchieri molto larghi, lontani tra loro: quale fila è più lunga? E quale ne ha di più? Provate a fare le coppie.",
+      "stuck": "Una linea alla volta, partendo dal bordo del foglio. Chi ha già la compagna si copre con un dito."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:move-and-count",
+     "type": "K-088",
+     "title": "Salto, batto le mani e conto",
+     "instruction": "Tira il dado. Fai la mossa. Colora le caselle e scrivi il numero.",
+     "core": "contare-immagini-k088-4",
+     "hard": "contare-immagini-difficile-k088-13",
+     "easy": "contare-immagini-facile-k088-8",
+     "script": {
+      "say": "«Oggi il dado comanda e il corpo ubbidisce. Prima contate i puntini, poi fate la mossa tante volte quanti sono. Alla fine colorate altrettante caselle.»",
+      "first": "In piedi, con spazio intorno. Mostra tre dita: tre passi sul posto, contati insieme. Se sul foglio il dado è vuoto, si tira un dado grande; se non c’è, i puntini li mostri tu con le dita.",
+      "stuck": "Fate la mossa insieme, lentamente, e a ogni mossa si colora subito una casella. Chi non salta batte le mani: vale lo stesso. Il numero lo scrive chi ne ha voglia."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-is-in-the-wrong-place",
+     "type": "K-140",
+     "title": "L’armadio dei giochi: che cosa è fuori posto?",
+     "instruction": "Tre ripiani! Su ognuno una cosa è fuori posto. Cerchiala.",
+     "core": "indicatori-spaziali-k140-5",
+     "spare": true,
+     "together": "Statue con gli angoli: quando batti le mani, tutti fanno una statua piena di punte. Al secondo battito una statua tonda. Poi sciogliete le statue e sedetevi.",
+     "script": {
+      "say": "«In questo armadio qualcuno ha riordinato in fretta. Cercate quello che non sta dove dovrebbe e ditemi perché.»",
+      "first": "Metti un foulard nella scatola dei pastelli e aspetta che qualcuno protesti. Come se ne sono accorti? Poi si guarda il primo ripiano.",
+      "stuck": "Tocca le cose una per una e di’ il nome ad alta voce. Il dito si ferma quando il nome suona strano."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-15",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 15",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 15",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "title": "Trova le 5 differenze: Cigno sullo stagno",
+     "instruction": "Confronta l'immagine 1 con l'immagine 2 qui sotto, cerchia le 5 cose che sono diverse e metti una crocetta nella casella per ognuna.",
+     "core": "gioco-delle-differenze-k395-5",
+     "spare": true,
+     "together": "In piedi, seduto: il primo bambino si alza, il secondo resta seduto, il terzo si alza… Il cerchio diventa una siepe con un ritmo. E chi chiude il cerchio, che cosa fa? Poi provate: due in piedi, uno seduto.",
+     "script": {
+      "say": "«Due disegni quasi uguali. Cinque cose però sono cambiate: cercatele senza fretta, anche in due.»",
+      "first": "Arrotola una manica mentre i bambini chiudono gli occhi. Che cosa è cambiato? Poi si cerca la prima differenza insieme.",
+      "stuck": "Una cosa per volta: il bambino nomina una cosa del primo disegno e la cerca nel secondo. C’è? È la stessa?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:grows-along",
+     "type": "K-131",
+     "title": "Piccolo, medio, grande: di chi è?",
+     "instruction": "Piccolo, medio o grande: di chi è? Unisci.",
+     "core": "confronto-grandezze-k131-5",
+     "pause": "Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita.",
+     "hard": "confronto-grandezze-difficile-k131-14",
+     "easy": "confronto-grandezze-facile-k131-9",
+     "script": {
+      "say": "«C’è un adulto, c’è un bambino o una bambina, c’è una bambola, e ognuno ha le sue cose. Di chi sono? Guardate la grandezza, non il colore.»",
+      "first": "Metti sul tappeto un guantino della bambola e un guanto tuo. A chi vanno? Provali per scherzo al contrario: come si vede che non va?",
+      "stuck": "Metti due dita larghe quanto la figura e portale sulle altre: è più grande, più piccola, giusta? Si parla sempre delle cose, mai dei bambini."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154",
+     "title": "Pigna, foglia, pigna, foglia: il ritmo del bosco",
+     "instruction": "Trova il punto in cui la fila ricomincia. Poi continua.",
+     "core": "sequenze-e-ritmi-k154-3",
+     "hard": "sequenze-e-ritmi-difficile-k154-12",
+     "easy": "sequenze-e-ritmi-facile-k154-7",
+     "script": {
+      "say": "«Qualcuno ha messo in fila le cose del bosco con un ordine preciso. Ditelo ad alta voce, come una canzone, e sentirete che cosa viene dopo.»",
+      "first": "Due pezzi, sempre gli stessi: matita, gomma, matita, gomma. Dilli battendo il tempo e fermati. Chi continua? Poi la prima fila del foglio.",
+      "stuck": "Ripetete la fila dall’inizio, sempre dalla prima figura. Un dito cammina sotto mentre la voce dice i nomi."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "title": "Dividiamo con un amico: quanti a te, quanti a me?",
+     "instruction": "Guarda i due piatti. Hanno lo stesso numero? Cerchia il pollice.",
+     "core": "confronto-quantita-k130-4",
+     "spare": true,
+     "together": "Ninna nanna a due tempi: ditela piano, mano destra sul cuore, mano sinistra sul cuore. Destra, sinistra. Ancora più piano. Si dondola e si finisce.",
+     "script": {
+      "say": "«È ora di merenda e i biscotti si dividono: uno a te, uno a me. Alla fine controlliamo se i piatti ne hanno lo stesso numero.»",
+      "first": "Dieci mattoncini e due pupazzi: distribuiscili uno per volta e lascia che i bambini dicano a chi tocca. E se tu ne dessi due al primo?",
+      "stuck": "Il bambino fa la stessa cosa con i mattoncini veri, su due fogli bianchi, e solo dopo prende la matita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-16",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 16",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 16",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un serpente passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-25",
+     "spare": true,
+     "together": "Il ritmo segreto: batti ginocchia, mani, mani, ginocchia, mani, mani. Chi ha capito si unisce. Quando ci sono tutti, cambia una cosa e aspetta che se ne accorgano. Il prossimo ritmo è di un bambino.",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "title": "Di più, di meno, uguale: cappelli, sciarpe e slitte",
+     "instruction": "Unisci le cose a due a due. Ascolta la domanda e cerchia.",
+     "core": "confronto-quantita-k128-3",
+     "pause": "Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano.",
+     "hard": "confronto-quantita-difficile-k128-13",
+     "easy": "confronto-quantita-facile-k128-8",
+     "script": {
+      "say": "«L’inverno è pieno di cose che vanno a due a due. Tirate le linee finché si può. Poi vi faccio la domanda.»",
+      "first": "Disponi quattro fogli davanti a due bambini. Ce n’è uno per ciascuno? Che cosa avanza? Poi la prima coppia si unisce insieme.",
+      "stuck": "Rileggi la domanda da capo dopo che le linee ci sono tutte. Il bambino ti mostra chi è rimasto senza linea."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-and-mark",
+     "type": "K-772",
+     "title": "Gli animali della fattoria: li conto uno per uno",
+     "instruction": "Metti un puntino su ogni animale. Poi cerchia la carta con lo stesso numero di punti.",
+     "core": "contare-immagini-k772-5",
+     "hard": "contare-immagini-difficile-k772-15",
+     "easy": "contare-immagini-facile-k772-10",
+     "script": {
+      "say": "«Alla fattoria si contano gli animali, e nessuno va contato due volte. Come facciamo a ricordarci quali abbiamo già contato?»",
+      "first": "Tre bambini fanno le rane. Contali toccando una spalla: chi è contato si siede. Lo stesso si fa sul foglio, con un segno di matita.",
+      "stuck": "Il bambino copre con un tappo grande ogni animale contato. Quando non ne resta nessuno scoperto, il numero detto per ultimo è quello giusto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "title": "Quale coda è più lunga? Confronto lungo e corto",
+     "instruction": "Guarda le tre code. Ascolta la domanda e cerchia la coda giusta.",
+     "core": "misurazione-k164-4",
+     "spare": true,
+     "together": "La fila colorata: per uscire dal cerchio, scegliete una regola che si ripete: uno saltella, uno cammina, uno saltella. Chi sarà il prossimo?",
+     "script": {
+      "say": "«Queste code sono di stoffa, per i travestimenti. Partono tutte dalla stessa linea. Ascoltate bene: qualche volta cerco la più lunga e qualche volta un’altra.»",
+      "first": "Stendi due nastri, prima storti e poi con i capi pari. Quale arriva più lontano? Poi un dito percorre la prima coda del foglio.",
+      "stuck": "Un filo appoggiato sulla coda ne prende la misura. Portalo sulla coda vicina: avanza o manca?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-17",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 17",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 17",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Coppie di immagini: trova la differenza",
+     "instruction": "Ogni riga mostra lo stesso particolare due volte: cerchia l'unica cosa diversa nell'immagine a destra e metti una crocetta nella casella.",
+     "core": "gioco-delle-differenze-k400-6",
+     "spare": true,
+     "together": "Il robot in giardino: un bambino è il robot, un altro lo guida: «Due passi avanti. Gira verso la finestra. Un passo.» Per terra c’è un cuscino, che è uno stagno. Dopo tre comandi si cambia guida.",
+     "script": {
+      "say": "«Le figure stanno a due a due e sembrano gemelle, ma in ogni coppia c’è una cosa sola che cambia.»",
+      "first": "Disegna su un foglio grande due case uguali e a una dimentica la porta. Che cosa manca? Poi la prima coppia.",
+      "stuck": "Si guarda prima in alto, poi in mezzo, poi in basso, sulle due figure insieme."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:faces-of-solids",
+     "type": "K-822",
+     "title": "Il timbro delle cose: che forma lascia?",
+     "instruction": "Guarda il timbro. Quale cosa lo ha lasciato? Cerchiala.",
+     "core": "forme-geometriche-k822-4",
+     "pause": "Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte.",
+     "hard": "forme-geometriche-difficile-k822-13",
+     "easy": "forme-geometriche-facile-k822-8",
+     "script": {
+      "say": "«Le cose lasciano un’impronta, come le scarpe nella neve. Quale cosa e quale forma vanno insieme? Ascoltate prima la domanda.»",
+      "first": "Appoggia un rotolo di nastro adesivo su un foglio e gira intorno con la matita. Sollevalo: che cosa è rimasto? Prima di guardare si indovina.",
+      "stuck": "Fai toccare la base di una cosa vera e seguirne il bordo con un dito. Il dito ha trovato delle punte?"
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:arrow-code-paths",
+     "type": "K-958",
+     "title": "Le frecce guidano l’ape",
+     "instruction": "Segui la strada. Quale freccia manca? Cerchiala.",
+     "core": "logica-visiva-k958-3",
+     "hard": "logica-visiva-difficile-k958-12",
+     "easy": "logica-visiva-facile-k958-7",
+     "script": {
+      "say": "«L’ape legge le frecce e si muove di una casella alla volta. Il vostro dito è l’ape.»",
+      "first": "In piedi: di’ «avanti, a destra, avanti» e fate un passo per ogni parola. Poi il dito sull’ape e la prima freccia, tutti insieme.",
+      "stuck": "Dopo ogni passo il bambino copre la freccia già usata. Se la destra e la sinistra si confondono, basta guardare da che parte va la punta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "title": "Forma le coppie: di più, di meno o uguali",
+     "instruction": "Collega ogni figura a una compagna dell’altra fila. Cerchia la fila che ne ha di più. Se le due file hanno lo stesso numero di figure, colora la stella.",
+     "core": "confronto-quantita-uccelli-b-n-2-k641-3",
+     "spare": true,
+     "together": "Torna a casa, robot: guida un bambino al suo posto con le parole: «Tre passi avanti, gira, un passo.» Poi è lui che guida te. Fatelo in quattro o cinque.",
+     "script": {
+      "say": "«Le due file fanno coppia: una figura di qua e una di là. Finite le coppie, guardate se qualcuno è rimasto solo.»",
+      "first": "Metti sette cucchiai vicini e quattro bicchieri molto larghi, lontani tra loro: quale fila è più lunga? E quale ne ha di più? Provate a fare le coppie.",
+      "stuck": "Una linea alla volta, partendo dal bordo del foglio. Chi ha già la compagna si copre con un dito."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-18",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 18",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 18",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un'aragosta passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-20",
+     "spare": true,
+     "together": "La collana parlata: di’ «sole, luna, sole, luna» e lascia che il cerchio continui, una parola a testa. Quando il giro è finito provate con «sole, sole, luna». È più difficile? Rallentate.",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:plan-count-measure",
+     "type": "K-781",
+     "title": "Apparecchiamo per la festa: ce n’è per tutti?",
+     "instruction": "Ce n’è per tutti gli orsetti? Cerchia il pollice in su o in giù.",
+     "core": "confronto-quantita-k781-5",
+     "pause": "Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti.",
+     "hard": "confronto-quantita-difficile-k781-13",
+     "easy": "confronto-quantita-facile-k781-8",
+     "script": {
+      "say": "«Gli orsetti fanno festa e la tavola è pronta… oppure no? Guardate se ognuno ha la sua parte.»",
+      "first": "Quattro bambini seduti e qualche piatto di plastica: basta per tutti? Si distribuiscono e si vede. Poi il primo gruppo di orsetti.",
+      "stuck": "Un dito sull’orsetto e uno sulla sua cosa, poi l’orsetto dopo. Chi resta con un dito solo ti ha dato la risposta."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:patterns-around-us",
+     "type": "K-182",
+     "title": "Righe, piastrelle, collane: i ritmi intorno a me",
+     "instruction": "Di’ i colori e continua il bordo.",
+     "core": "sequenze-e-ritmi-k182-3",
+     "hard": "sequenze-e-ritmi-difficile-k182-12",
+     "easy": "sequenze-e-ritmi-facile-k182-7",
+     "script": {
+      "say": "«Nelle cose di tutti i giorni si nasconde qualcosa che torna sempre uguale. Trovatelo con gli occhi e ditelo con la voce.»",
+      "first": "Cerca nella stanza una coperta a righe, una tenda, un pavimento. Leggete insieme quello che si ripete, puntandolo con il dito.",
+      "stuck": "Il bambino dice i colori uno dopo l’altro, piano. Dove la voce inciampa, lì conviene guardare meglio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "title": "Le ali della farfalla: due parti uguali?",
+     "instruction": "È uguale da tutte e due le parti? Cerchia il pollice.",
+     "core": "simmetria-k108",
+     "spare": true,
+     "together": "Indovina il passo: un bambino cammina con un ritmo suo, due passi e un salto. Gli altri guardano, poi lo seguono. Dopo tre bambini, tutti camminano piano fino al tappeto.",
+     "script": {
+      "say": "«Le farfalle hanno un’ala di qua e una di là. Guardatele bene: sono uguali, come davanti allo specchio, oppure no?»",
+      "first": "Metti le mani una accanto all’altra, con i pollici che si toccano. Sono due ali uguali? Adesso piega un dito: che cosa cambia?",
+      "stuck": "Copri un’ala con un foglio. Il bambino dice che cosa vede sull’altra: il colore, i disegni. Poi il foglio si sposta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-19",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 19",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 19",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "title": "Numeri ordinali: trova il posto",
+     "instruction": "Parti dalla bandierina. Conta fino al numero di ogni gettone e fai il segno che mostra.",
+     "core": "numeri-ordinali-accessori-k320-54",
+     "spare": true,
+     "together": "I numeri della stanza: ogni bambino cerca con gli occhi un numero, senza alzarsi. Lo dice, e gli altri lo trovano. Che cosa racconta quel numero: un’ora, una pagina, un giorno? Lasciatene uno come mistero.",
+     "script": {
+      "say": "«Tutti in fila dietro la bandierina: lì c’è il primo. Contate i posti e fate il segno che vedete sul gettone.»",
+      "first": "Quattro bambini in fila. Chi è il primo? E il terzo? Poi cercate la bandierina sul foglio: da lì si comincia sempre.",
+      "stuck": "Il dito parte dalla bandierina e a ogni figura la voce dice «primo, secondo, terzo». Quando arriva al posto giusto si ferma."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-with-a-strip",
+     "type": "K-164",
+     "title": "Quale coda è più lunga? Confronto lungo e corto",
+     "instruction": "Guarda le tre code. Ascolta la domanda e cerchia la coda giusta.",
+     "core": "misurazione-k164-5",
+     "pause": "Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop.",
+     "hard": "misurazione-difficile-k164-13",
+     "easy": "misurazione-facile-k164-8",
+     "script": {
+      "say": "«Queste code sono di stoffa, per i travestimenti. Partono tutte dalla stessa linea. Ascoltate bene: qualche volta cerco la più lunga e qualche volta un’altra.»",
+      "first": "Stendi due nastri, prima storti e poi con i capi pari. Quale arriva più lontano? Poi un dito percorre la prima coda del foglio.",
+      "stuck": "Un filo appoggiato sulla coda ne prende la misura. Portalo sulla coda vicina: avanza o manca?"
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numbers-around-us",
+     "type": "K-955",
+     "title": "Dove sono i numeri? I numeri intorno a me",
+     "instruction": "Che cosa ci dice il numero? Ascolta e cerchia la figura.",
+     "core": "trova-gli-oggetti-k955-4",
+     "hard": "trova-gli-oggetti-difficile-k955-13",
+     "easy": "trova-gli-oggetti-facile-k955-8",
+     "script": {
+      "say": "«I numeri abitano dappertutto: sul telecomando, sulle pagine dei libri, sulla bilancia. Che cosa ci vogliono dire quelli del foglio?»",
+      "first": "Ognuno cerca un numero nella stanza e lo indica. A che cosa serve? Poi guardate la prima figura e dite che cos’è.",
+      "stuck": "Copri i numeri vicini e lasciane vedere uno solo. Il bambino lo segue con il dito e lo cerca sul filo dei numeri."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "title": "Di più, di meno, uguale: cappelli, sciarpe e slitte",
+     "instruction": "Unisci le cose a due a due. Ascolta la domanda e cerchia.",
+     "core": "confronto-quantita-k128-4",
+     "spare": true,
+     "together": "Il conto dei saluti: contate quanti siete, un numero a testa, girando in cerchio. Qual è l’ultimo numero? Ditelo tutti insieme e fate altrettanti passi verso la porta, insieme.",
+     "script": {
+      "say": "«L’inverno è pieno di cose che vanno a due a due. Tirate le linee finché si può. Poi vi faccio la domanda.»",
+      "first": "Disponi quattro fogli davanti a due bambini. Ce n’è uno per ciascuno? Che cosa avanza? Poi la prima coppia si unisce insieme.",
+      "stuck": "Rileggi la domanda da capo dopo che le linee ci sono tutte. Il bambino ti mostra chi è rimasto senza linea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-20",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 20",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 20",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154",
+     "title": "Pigna, foglia, pigna, foglia: il ritmo del bosco",
+     "instruction": "Trova il punto in cui la fila ricomincia. Poi continua.",
+     "core": "sequenze-e-ritmi-k154-4",
+     "spare": true,
+     "together": "La fila si gira: cinque bambini stanno in fila davanti alla porta. «Il secondo saluta. Il quinto fa un inchino.» Poi la fila si volta dall’altra parte: chi è il secondo adesso?",
+     "script": {
+      "say": "«Qualcuno ha messo in fila le cose del bosco con un ordine preciso. Ditelo ad alta voce, come una canzone, e sentirete che cosa viene dopo.»",
+      "first": "Due pezzi, sempre gli stessi: matita, gomma, matita, gomma. Dilli battendo il tempo e fermati. Chi continua? Poi la prima fila del foglio.",
+      "stuck": "Ripetete la fila dall’inizio, sempre dalla prima figura. Un dito cammina sotto mentre la voce dice i nomi."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:build-by-steps",
+     "type": "K-106",
+     "title": "Costruzioni con i cubi: una casa passo dopo passo",
+     "instruction": "Ritaglia le figure. Incollale in ordine: come cresce la casa?",
+     "core": "forme-geometriche-k106-5",
+     "pause": "In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma.",
+     "hard": "forme-geometriche-difficile-k106-15",
+     "easy": "forme-geometriche-facile-k106-10",
+     "script": {
+      "say": "«Una casa di cubi non nasce tutta in una volta. Guardate i pezzi: che cosa hanno messo per primo e che cosa per ultimo?»",
+      "first": "Ritaglia prima tu le tre figure di ogni scheda. In cerchio costruisci una torre di tre mattoncini di colori diversi, senza parlare, poi smontala: quale avevi messo per primo? E quale per ultimo? Ora i bambini mettono in fila le figure e le incollano.",
+      "stuck": "Dite insieme che cosa c’è in ciascuna figura: dove i pezzi sono meno? Chi vuole ritagliare da sé usa le forbici a punta tonda, a un solo tavolo, quello dove ti siedi tu."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:zero",
+     "type": "K-129",
+     "title": "Lo zero: non c’è niente",
+     "instruction": "Quanti ce ne sono nel piatto? Cerchia il numero.",
+     "core": "contare-immagini-k129-3",
+     "hard": "contare-immagini-difficile-k129-12",
+     "easy": "contare-immagini-facile-k129-7",
+     "script": {
+      "say": "«Contate quello che c’è. Qualche volta non c’è proprio niente, e anche per il niente esiste un numero.»",
+      "first": "Chiudi tre bottoni grandi in una scatola e toglili uno per volta. A ogni bottone chiedi quanti ne restano. E alla fine?",
+      "stuck": "Il bambino mette sul tavolo quello che vede sul foglio con dei mattoncini. Se il tavolo resta vuoto, il numero è lo zero."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Unisci i puntini da 1 a 10",
+     "instruction": "Parti dal punto arancione e unisci i puntini dall'1 al 10.",
+     "core": "unisci-i-puntini-k294-5",
+     "spare": true,
+     "together": "Primo, secondo, terzo: che cosa abbiamo fatto per primo oggi? E per secondo? E per terzo? Un dito per ogni cosa. La quarta è quella che faremo adesso.",
+     "script": {
+      "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+      "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+      "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-21",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 21",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 21",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:scene-search",
+     "type": "K-059",
+     "title": "Trova e cerchia",
+     "instruction": "Trova ogni immagine uguale a quella nel riquadro. Cerchiale tutte.",
+     "core": "contare-immagini-forme-k059",
+     "spare": true,
+     "together": "Il razzo: accucciati, contate all’indietro da dieci, sempre più in alto con il corpo, e allo zero… via! Al secondo volo si parte da cinque. Al terzo contate sottovoce, per non svegliare la luna.",
+     "script": {
+      "say": "«Nel riquadro c’è una figura. Le sue gemelle si sono nascoste in mezzo alle altre: quante ne trovate?»",
+      "first": "Mostra un pastello rosso. Dove sono gli altri rossi nella stanza? Poi si guarda bene la figura del riquadro e si cerca la prima gemella.",
+      "stuck": "Si cerca una riga per volta, da un lato all’altro, con il dito che non salta."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:fair-shares",
+     "type": "K-130",
+     "title": "Dividiamo con un amico: quanti a te, quanti a me?",
+     "instruction": "Guarda i due piatti. Hanno lo stesso numero? Cerchia il pollice.",
+     "core": "confronto-quantita-k130-5",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi.",
+     "hard": "confronto-quantita-difficile-k130-12",
+     "easy": "confronto-quantita-facile-k130-7",
+     "script": {
+      "say": "«È ora di merenda e i biscotti si dividono: uno a te, uno a me. Alla fine controlliamo se i piatti ne hanno lo stesso numero.»",
+      "first": "Dieci mattoncini e due pupazzi: distribuiscili uno per volta e lascia che i bambini dicano a chi tocca. E se tu ne dessi due al primo?",
+      "stuck": "Il bambino fa la stessa cosa con i mattoncini veri, su due fogli bianchi, e solo dopo prende la matita."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467",
+     "title": "Conta e ripassa i numeri",
+     "instruction": "Conta le figure di ogni riga. Ripassa il numero che dice quante sono.",
+     "core": "numeri-tratteggiati-frutta-k467",
+     "hard": "numeri-tratteggiati-difficile-emozioni-k467-2",
+     "easy": "numeri-tratteggiati-facile-frutta-k467-3",
+     "script": {
+      "say": "«Prima si conta e poi si ripassa il numero, piano, come se la matita camminasse su un sentiero.»",
+      "first": "Scrivi un grande due nell’aria, con tutto il braccio, e fallo rifare. Da dove parte? Poi si contano le figure della prima riga.",
+      "stuck": "Il numero si segue due volte con il dito prima di prendere la matita. Un tratto storto si lascia dov’è."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "title": "Ordinali dai due lati: parti dalla bandierina",
+     "instruction": "Cerca prima la bandierina: può stare a un capo o all'altro della fila. Parti da lì, conta fino al numero di ogni gettone e fai il segno.",
+     "core": "numeri-ordinali-animali-della-fattoria-k336-3",
+     "spare": true,
+     "together": "Tre, due, uno, via: fate sparire le cose dai tavoli prima che tu arrivi a zero, contando lentissimo da dieci. Zero! Tutti con le mani in alto.",
+     "script": {
+      "say": "«Attenzione alla bandierina: può stare da una parte o dall’altra. Il primo posto è quello accanto a lei.»",
+      "first": "Una fila di quattro sedie e un fazzoletto come bandierina. Chi è il secondo? Sposta il fazzoletto dall’altra parte e chiedi di nuovo.",
+      "stuck": "Prima di contare il bambino mette un dito sulla bandierina e dice da che parte si va."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-22",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 22",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 22",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Completa il disegno di un cavallo",
+     "instruction": "Guarda il cavallo completo, disegna le linee che mancano sul secondo cavallo, poi disegna un cavallo tutto tuo nel riquadro in basso.",
+     "core": "disegno-guidato-k403",
+     "spare": true,
+     "together": "Quanti sotto il foulard? Conta cinque bottoni grandi con i bambini. Nascondine alcuni sotto un foulard e lascia gli altri sul tappeto. Quanti sono sotto? Si dice, poi si guarda. Tre giri, poi nasconde un bambino.",
+     "script": {
+      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
+      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
+      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "title": "Conta i lati",
+     "instruction": "Conta i lati di ogni forma. Scrivi il numero.",
+     "core": "forme-geometriche-k075-6",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo.",
+     "hard": "forme-geometriche-difficile-k075-15",
+     "easy": "forme-geometriche-facile-k075-10",
+     "script": {
+      "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+      "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+      "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:patterns-around-us",
+     "type": "K-182",
+     "title": "Righe, piastrelle, collane: i ritmi intorno a me",
+     "instruction": "Di’ i colori e continua il bordo.",
+     "core": "sequenze-e-ritmi-k182-4",
+     "hard": "sequenze-e-ritmi-difficile-k182-13",
+     "easy": "sequenze-e-ritmi-facile-k182-8",
+     "script": {
+      "say": "«Nelle cose di tutti i giorni si nasconde qualcosa che torna sempre uguale. Trovatelo con gli occhi e ditelo con la voce.»",
+      "first": "Cerca nella stanza una coperta a righe, una tenda, un pavimento. Leggete insieme quello che si ripete, puntandolo con il dito.",
+      "stuck": "Il bambino dice i colori uno dopo l’altro, piano. Dove la voce inciampa, lì conviene guardare meglio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:check-more-fewer-same",
+     "type": "K-128",
+     "title": "Di più, di meno, uguale: cappelli, sciarpe e slitte",
+     "instruction": "Unisci le cose a due a due. Ascolta la domanda e cerchia.",
+     "core": "confronto-quantita-k128-5",
+     "spare": true,
+     "together": "La mano che dorme: chiudete una mano, le dita dormono. Se ne sveglia una, poi un’altra… quante dormono ancora? Quando sono tutte sveglie, si saluta.",
+     "script": {
+      "say": "«L’inverno è pieno di cose che vanno a due a due. Tirate le linee finché si può. Poi vi faccio la domanda.»",
+      "first": "Disponi quattro fogli davanti a due bambini. Ce n’è uno per ciascuno? Che cosa avanza? Poi la prima coppia si unisce insieme.",
+      "stuck": "Rileggi la domanda da capo dopo che le linee ci sono tutte. Il bambino ti mostra chi è rimasto senza linea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-23",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 23",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 23",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "title": "Numeri ordinali: trova il posto",
+     "instruction": "Parti dalla bandierina. Conta fino al numero di ogni gettone e fai il segno che mostra.",
+     "core": "numeri-ordinali-attivita-k320-55",
+     "spare": true,
+     "together": "Facciamo sette: tutti con due mani in alto. «Fatemi vedere sette dita. Chi le mostra in un altro modo?» Cercate tutti i modi del cerchio. Poi fate vedere quattro dita, con una mano o con tutte e due.",
+     "script": {
+      "say": "«Tutti in fila dietro la bandierina: lì c’è il primo. Contate i posti e fate il segno che vedete sul gettone.»",
+      "first": "Quattro bambini in fila. Chi è il primo? E il terzo? Poi cercate la bandierina sul foglio: da lì si comincia sempre.",
+      "stuck": "Il dito parte dalla bandierina e a ogni figura la voce dice «primo, secondo, terzo». Quando arriva al posto giusto si ferma."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "title": "Le ali della farfalla: due parti uguali?",
+     "instruction": "È uguale da tutte e due le parti? Cerchia il pollice.",
+     "core": "simmetria-k108-2",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete.",
+     "hard": "simmetria-difficile-k108-11",
+     "easy": "simmetria-facile-k108-6",
+     "script": {
+      "say": "«Le farfalle hanno un’ala di qua e una di là. Guardatele bene: sono uguali, come davanti allo specchio, oppure no?»",
+      "first": "Metti le mani una accanto all’altra, con i pollici che si toccano. Sono due ali uguali? Adesso piega un dito: che cosa cambia?",
+      "stuck": "Copri un’ala con un foglio. Il bambino dice che cosa vede sull’altra: il colore, i disegni. Poi il foglio si sposta."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019",
+     "title": "Numeri mancanti fino a 10",
+     "instruction": "Conta lungo la striscia. Scrivi ogni numero mancante.",
+     "core": "tabella-dei-numeri-animali-dello-zoo-bn-k019-2",
+     "hard": "tabella-dei-numeri-difficile-istruzione-bn-k019-4",
+     "easy": "tabella-dei-numeri-facile-viaggi-e-vacanze-bn-k019-4",
+     "script": {
+      "say": "«La fila dei numeri ha dei buchi. Contate dall’inizio ad alta voce: quando la voce arriva a un posto vuoto, sapete chi ci abitava.»",
+      "first": "Contate insieme fino a dieci e lascia fuori un numero apposta. Ti correggono? Scrivi quello che mancava in grande su un foglio.",
+      "stuck": "Il filo dei numeri della sezione è un aiuto permesso. Se scrivere è faticoso, il bambino lo dice e tu fai i puntini da ripassare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "title": "Unisci i puntini all'indietro da 10",
+     "instruction": "Parti dal 10 e unisci i puntini all'indietro fino all'1; il resto del disegno c'è già.",
+     "core": "unisci-i-puntini-k308-5",
+     "spare": true,
+     "together": "Mano contro mano: ognuno guarda le sue mani e le appoggia su quelle di un compagno, palmo contro palmo. Quante dita si toccano? Contatele a due a due. Chi preferisce appoggia le mani sul tavolo.",
+     "script": {
+      "say": "«Questa volta i numeri scendono, come per il lancio di un razzo. Si comincia dal dieci.»",
+      "first": "Contate all’indietro insieme, prima forte e poi piano. Il dito trova il dieci e il numero che viene dopo, scendendo.",
+      "stuck": "Dieci dita alzate, e a ogni numero se ne chiude uno: quelle che restano dicono dove andare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-24",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 24",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 24",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154",
+     "title": "Pigna, foglia, pigna, foglia: il ritmo del bosco",
+     "instruction": "Trova il punto in cui la fila ricomincia. Poi continua.",
+     "core": "sequenze-e-ritmi-k154-5",
+     "spare": true,
+     "together": "Ospiti in casa: due sedie e un lenzuolo fanno una casa. Dentro ci sono tre bambini. Toc toc: ne arrivano altri due. Quanti sono? Uno torna in giardino. Raccontate ogni volta che cosa è successo.",
+     "script": {
+      "say": "«Qualcuno ha messo in fila le cose del bosco con un ordine preciso. Ditelo ad alta voce, come una canzone, e sentirete che cosa viene dopo.»",
+      "first": "Due pezzi, sempre gli stessi: matita, gomma, matita, gomma. Dilli battendo il tempo e fermati. Chi continua? Poi la prima fila del foglio.",
+      "stuck": "Ripetete la fila dall’inizio, sempre dalla prima figura. Un dito cammina sotto mentre la voce dice i nomi."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:whole-and-half",
+     "type": "K-087",
+     "title": "L’intero e la metà",
+     "instruction": "Cerchia le forme divise in due parti uguali. Colora una metà.",
+     "core": "frazioni-k087-3",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio.",
+     "hard": "frazioni-difficile-k087-12",
+     "easy": "frazioni-facile-k087-7",
+     "script": {
+      "say": "«Metà vuol dire due parti uguali. Se una parte è più grande dell’altra, non è metà: guardatele bene.»",
+      "first": "Piega un foglio a caso e poi piegalo di nuovo, bordo contro bordo. In quale dei due modi le parti sono uguali? Come si può controllare?",
+      "stuck": "Il bambino ricalca una parte con il dito e poi l’altra: hanno la stessa forma e la stessa grandezza?"
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:find-the-change",
+     "type": "K-161",
+     "title": "Prima e dopo: che cosa è cambiato?",
+     "instruction": "Guarda prima e dopo. Ne sono arrivati o ne hanno tolti? Quanti? Cerchia il numero.",
+     "core": "calcolo-con-immagini-k161-3",
+     "hard": "calcolo-con-immagini-difficile-k161-12",
+     "easy": "calcolo-con-immagini-facile-k161-7",
+     "script": {
+      "say": "«Ci sono un prima e un dopo. Che cosa è successo nel frattempo? È arrivato qualcuno o è andato via qualcuno?»",
+      "first": "Tre cucchiai sul tavolo, occhi chiusi, e ne aggiungi tre. Che cosa è cambiato, e di quanto? Poi si guarda la prima riga: com’era e com’è.",
+      "stuck": "Fate le coppie: una cosa di prima con una cosa di dopo, unite con il dito. Quello che avanza è la risposta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Unisci i puntini da 1 a 10",
+     "instruction": "Parti dal punto arancione e unisci i puntini dall'1 al 10.",
+     "core": "unisci-i-puntini-k294",
+     "spare": true,
+     "together": "Che cosa è rimasto? Guardate i tavoli: tre matite, due pastelli. Riportatele a posto una alla volta e raccontate: «Erano tre, ne porto via una.» Fino a niente.",
+     "script": {
+      "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+      "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+      "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-25",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 25",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 25",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "title": "Trova le 5 differenze: Lezione di geografia",
+     "instruction": "Confronta l'immagine 1 con l'immagine 2 qui sotto, cerchia le 5 cose che sono diverse e metti una crocetta nella casella per ognuna.",
+     "core": "gioco-delle-differenze-k395-8",
+     "spare": true,
+     "together": "Lo stagno delle rane: sei bambini sono rane su un tappeto. «Due rane saltano nell’acqua.» Quante restano sul tappeto? Contate, poi la storia la inventa un bambino e le rane fanno quello che dice.",
+     "script": {
+      "say": "«Due disegni quasi uguali. Cinque cose però sono cambiate: cercatele senza fretta, anche in due.»",
+      "first": "Arrotola una manica mentre i bambini chiudono gli occhi. Che cosa è cambiato? Poi si cerca la prima differenza insieme.",
+      "stuck": "Una cosa per volta: il bambino nomina una cosa del primo disegno e la cerca nel secondo. C’è? È la stessa?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "title": "Conta i lati",
+     "instruction": "Conta i lati di ogni forma. Scrivi il numero.",
+     "core": "forme-geometriche-k075-3",
+     "pause": "Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita.",
+     "hard": "forme-geometriche-difficile-k075-16",
+     "easy": "forme-geometriche-facile-k075-11",
+     "script": {
+      "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+      "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+      "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443",
+     "title": "Uno in più, uno in meno",
+     "instruction": "Conta le immagini. Disegnane una in più nel riquadro vuoto. Scrivi quante sono adesso.",
+     "core": "contare-immagini-uccelli-b-n-2-k443-3",
+     "hard": "contare-immagini-difficile-veicoli-bn-k443-2",
+     "easy": "contare-immagini-facile-fattoria-bn-k443-2",
+     "script": {
+      "say": "«Contate le figure. Su questo foglio ne arriva sempre una. Disegnatela: quante sono adesso?»",
+      "first": "Otto dita alzate, e se ne alza ancora uno. Quante sono? Si vede succedere; dopo si legge il primo cartellino.",
+      "stuck": "Leggi tu il cartellino e fallo diventare una storia: «Ne arriva una». Il bambino disegna, poi riconta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "title": "Ordinali dai due lati: parti dalla bandierina",
+     "instruction": "Cerca prima la bandierina: può stare a un capo o all'altro della fila. Parti da lì, conta fino al numero di ogni gettone e fai il segno.",
+     "core": "numeri-ordinali-accessori-k336-4",
+     "spare": true,
+     "together": "Racconto con i numeri: comincia tu: «Un gatto incontra due cani…» Ogni bambino aggiunge un animale. Alla fine contate quanti sono in giardino e date a tutti la buonanotte.",
+     "script": {
+      "say": "«Attenzione alla bandierina: può stare da una parte o dall’altra. Il primo posto è quello accanto a lei.»",
+      "first": "Una fila di quattro sedie e un fazzoletto come bandierina. Chi è il secondo? Sposta il fazzoletto dall’altra parte e chiedi di nuovo.",
+      "stuck": "Prima di contare il bambino mette un dito sulla bandierina e dice da che parte si va."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-26",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 26",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 26",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:faces-of-solids",
+     "type": "K-822",
+     "title": "Il timbro delle cose: che forma lascia?",
+     "instruction": "Guarda il timbro. Quale cosa lo ha lasciato? Cerchiala.",
+     "core": "forme-geometriche-k822-5",
+     "spare": true,
+     "together": "Uno a testa: due pupazzi hanno fame e hai sei mattoncini, che sono panini. I bambini ti dicono come darli. Alla fine i pupazzi ne hanno altrettanti? E se i panini fossero sette? Ogni idea vale: ascoltatele tutte.",
+     "script": {
+      "say": "«Le cose lasciano un’impronta, come le scarpe nella neve. Quale cosa e quale forma vanno insieme? Ascoltate prima la domanda.»",
+      "first": "Appoggia un rotolo di nastro adesivo su un foglio e gira intorno con la matita. Sollevalo: che cosa è rimasto? Prima di guardare si indovina.",
+      "stuck": "Fai toccare la base di una cosa vera e seguirne il bordo con un dito. Il dito ha trovato delle punte?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:whole-and-half",
+     "type": "K-087",
+     "title": "L’intero e la metà",
+     "instruction": "Cerchia le forme divise in due parti uguali. Colora una metà.",
+     "core": "frazioni-k087-4",
+     "pause": "Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano.",
+     "hard": "frazioni-difficile-k087-13",
+     "easy": "frazioni-facile-k087-8",
+     "script": {
+      "say": "«Metà vuol dire due parti uguali. Se una parte è più grande dell’altra, non è metà: guardatele bene.»",
+      "first": "Piega un foglio a caso e poi piegalo di nuovo, bordo contro bordo. In quale dei due modi le parti sono uguali? Come si può controllare?",
+      "stuck": "Il bambino ricalca una parte con il dito e poi l’altra: hanno la stessa forma e la stessa grandezza?"
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:patterns-around-us",
+     "type": "K-182",
+     "title": "Righe, piastrelle, collane: i ritmi intorno a me",
+     "instruction": "Di’ i colori e continua il bordo.",
+     "core": "sequenze-e-ritmi-k182-5",
+     "hard": "sequenze-e-ritmi-difficile-k182-14",
+     "easy": "sequenze-e-ritmi-facile-k182-9",
+     "script": {
+      "say": "«Nelle cose di tutti i giorni si nasconde qualcosa che torna sempre uguale. Trovatelo con gli occhi e ditelo con la voce.»",
+      "first": "Cerca nella stanza una coperta a righe, una tenda, un pavimento. Leggete insieme quello che si ripete, puntandolo con il dito.",
+      "stuck": "Il bambino dice i colori uno dopo l’altro, piano. Dove la voce inciampa, lì conviene guardare meglio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "title": "Le ali della farfalla: due parti uguali?",
+     "instruction": "È uguale da tutte e due le parti? Cerchia il pollice.",
+     "core": "simmetria-k108-3",
+     "spare": true,
+     "together": "Metà e metà: metà cerchio canta la prima parte di una canzone che sapete, l’altra metà la seconda. Poi scambiatevi. L’ultima volta tutti interi.",
+     "script": {
+      "say": "«Le farfalle hanno un’ala di qua e una di là. Guardatele bene: sono uguali, come davanti allo specchio, oppure no?»",
+      "first": "Metti le mani una accanto all’altra, con i pollici che si toccano. Sono due ali uguali? Adesso piega un dito: che cosa cambia?",
+      "stuck": "Copri un’ala con un foglio. Il bambino dice che cosa vede sull’altra: il colore, i disegni. Poi il foglio si sposta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-27",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 27",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 27",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-11",
+     "spare": true,
+     "together": "Pesante come una pietra: tutti sollevano un sacco invisibile. È pieno di sassi! Poi pieno di piume. Mettete a confronto due cose vere della sezione: chi vuole le solleva, una per mano, e dice che cosa sente.",
+     "script": {
+      "say": "«Nel disegno di sotto sono rimasti dei posti vuoti. Che cosa c’era lì? Cercate e cerchiate.»",
+      "first": "Una fila di quattro cose sul tappeto e una se ne va: resta il buco. Chi c’era? Poi il primo posto vuoto si cerca insieme.",
+      "stuck": "Il dito tocca una cosa sopra e poi lo stesso posto sotto. Se il dito cade nel vuoto, ecco un posto da cerchiare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:estimate-with-hands-and-feet",
+     "type": "K-180",
+     "title": "Quanti piedi è lungo il tappeto?",
+     "instruction": "Quanti ce ne stanno fino in fondo? Indovina e cerchia. Poi misura tu.",
+     "core": "misurazione-k180-3",
+     "pause": "Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte.",
+     "hard": "misurazione-difficile-k180-12",
+     "easy": "misurazione-facile-k180-7",
+     "script": {
+      "say": "«Si può misurare anche senza metro, con le mani e con i piedi. Prima provate a indovinare, poi contate.»",
+      "first": "Quante mani è lungo questo scaffale? Raccogli tre idee, poi le mani si mettono una dietro l’altra, senza buchi. Quante erano?",
+      "stuck": "Ritaglia una strisciolina lunga quanto la mano o il piede del foglio e falla camminare senza buchi, da un capo all’altro. A ogni passo della striscia si dice un numero."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numbers-around-us",
+     "type": "K-955",
+     "title": "Dove sono i numeri? I numeri intorno a me",
+     "instruction": "Che cosa ci dice il numero? Ascolta e cerchia la figura.",
+     "core": "trova-gli-oggetti-k955-5",
+     "hard": "trova-gli-oggetti-difficile-k955-14",
+     "easy": "trova-gli-oggetti-facile-k955-9",
+     "script": {
+      "say": "«I numeri abitano dappertutto: sul telecomando, sulle pagine dei libri, sulla bilancia. Che cosa ci vogliono dire quelli del foglio?»",
+      "first": "Ognuno cerca un numero nella stanza e lo indica. A che cosa serve? Poi guardate la prima figura e dite che cos’è.",
+      "stuck": "Copri i numeri vicini e lasciane vedere uno solo. Il bambino lo segue con il dito e lo cerca sul filo dei numeri."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "title": "Unisci i puntini all'indietro da 10",
+     "instruction": "Parti dal 10 e unisci i puntini all'indietro fino all'1; il resto del disegno c'è già.",
+     "core": "unisci-i-puntini-k308-2",
+     "spare": true,
+     "together": "Leggeri fino alla fila: diventate palloncini. Pianissimo, senza peso, ognuno vola al suo posto e si posa. L’ultimo soffio di vento, e tutti sono a terra.",
+     "script": {
+      "say": "«Questa volta i numeri scendono, come per il lancio di un razzo. Si comincia dal dieci.»",
+      "first": "Contate all’indietro insieme, prima forte e poi piano. Il dito trova il dieci e il numero che viene dopo, scendendo.",
+      "stuck": "Dieci dita alzate, e a ogni numero se ne chiude uno: quelle che restano dicono dove andare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-28",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 28",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 28",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "title": "Conta i lati",
+     "instruction": "Conta i lati di ogni forma. Scrivi il numero.",
+     "core": "forme-geometriche-k075-4",
+     "spare": true,
+     "together": "Quanto è lungo il muro? Provate con le braccia aperte: bambini in fila, mano contro mano. Quanti ne servono? Prima indovinate. Restano ancora dei pezzi di muro? Si aggiunge un bambino alla volta.",
+     "script": {
+      "say": "«Ogni forma ha i suoi lati. Percorreteli uno per uno e contate. Il numero lo scrivete o lo dite a me: vanno bene tutti e due i modi.»",
+      "first": "Con un nastro o con quattro matite fai una figura per terra. Un bambino cammina o indica lungo i lati, gli altri contano.",
+      "stuck": "Un puntino sul primo lato fa da partenza. Quando il dito torna al puntino, ci si ferma."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:weigh-with-a-balance",
+     "type": "K-135",
+     "title": "La bilancia a due piatti: più pesante, più leggero",
+     "instruction": "Come sta la bilancia? Pensa e cerchia la bilancia giusta.",
+     "core": "misurazione-k135-3",
+     "pause": "Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti.",
+     "hard": "misurazione-difficile-k135-12",
+     "easy": "misurazione-facile-k135-7",
+     "script": {
+      "say": "«La bilancia ha due piatti e non dice bugie: quello con la cosa più pesante va giù. Ascoltate quale cosa vi chiedo.»",
+      "first": "Allarga le braccia e fai la bilancia: in una mano una borsa piena, nell’altra una piuma. Da che parte ti pieghi? Poi si guarda la prima bilancia.",
+      "stuck": "Il bambino fa la bilancia con le braccia e si piega come nella figura. La mano che scende tiene la cosa più pesante."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:move-and-count",
+     "type": "K-088",
+     "title": "Salto, batto le mani e conto",
+     "instruction": "Tira il dado. Fai la mossa. Colora le caselle e scrivi il numero.",
+     "core": "contare-immagini-k088-5",
+     "hard": "contare-immagini-difficile-k088-14",
+     "easy": "contare-immagini-facile-k088-9",
+     "script": {
+      "say": "«Oggi il dado comanda e il corpo ubbidisce. Prima contate i puntini, poi fate la mossa tante volte quanti sono. Alla fine colorate altrettante caselle.»",
+      "first": "In piedi, con spazio intorno. Mostra tre dita: tre passi sul posto, contati insieme. Se sul foglio il dado è vuoto, si tira un dado grande; se non c’è, i puntini li mostri tu con le dita.",
+      "stuck": "Fate la mossa insieme, lentamente, e a ogni mossa si colora subito una casella. Chi non salta batte le mani: vale lo stesso. Il numero lo scrive chi ne ha voglia."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "title": "Ordinali dai due lati: parti dalla bandierina",
+     "instruction": "Cerca prima la bandierina: può stare a un capo o all'altro della fila. Parti da lì, conta fino al numero di ogni gettone e fai il segno.",
+     "core": "numeri-ordinali-vita-oceanica-k336-5",
+     "spare": true,
+     "together": "Quanti piedi mancano? Dal tappeto alla porta: indovinate quanti passi. Poi fateli tutti insieme e contate. Avete indovinato vicino? Tornate indietro con passi più corti.",
+     "script": {
+      "say": "«Attenzione alla bandierina: può stare da una parte o dall’altra. Il primo posto è quello accanto a lei.»",
+      "first": "Una fila di quattro sedie e un fazzoletto come bandierina. Chi è il secondo? Sposta il fazzoletto dall’altra parte e chiedi di nuovo.",
+      "stuck": "Prima di contare il bambino mette un dito sulla bandierina e dice da che parte si va."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-29",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 29",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 29",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "title": "Trova le 5 differenze: Pellicano sulla spiaggia",
+     "instruction": "Confronta l'immagine 1 con l'immagine 2 qui sotto, cerchia le 5 cose che sono diverse e metti una crocetta nella casella per ognuna.",
+     "core": "gioco-delle-differenze-k395-7",
+     "spare": true,
+     "together": "Acqua che non c’è: hai in mano una brocca immaginaria. Riempi il bicchiere del bambino accanto, piano, fino all’orlo. Il bicchiere passa con attenzione. Poi si beve e il giro ricomincia con un secchio.",
+     "script": {
+      "say": "«Due disegni quasi uguali. Cinque cose però sono cambiate: cercatele senza fretta, anche in due.»",
+      "first": "Arrotola una manica mentre i bambini chiudono gli occhi. Che cosa è cambiato? Poi si cerca la prima differenza insieme.",
+      "stuck": "Una cosa per volta: il bambino nomina una cosa del primo disegno e la cerca nel secondo. C’è? È la stessa?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:pour-and-compare",
+     "type": "K-134",
+     "title": "Travasi con l’acqua: di più, di meno o uguale?",
+     "instruction": "Che cosa succede all’acqua? Alla fine è uguale o di più? Colora il cerchio.",
+     "core": "misurazione-k134",
+     "pause": "Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop.",
+     "hard": "misurazione-difficile-k134-11",
+     "easy": "misurazione-facile-k134-6",
+     "script": {
+      "say": "«L’acqua cambia bicchiere. È diventata di più o è rimasta la stessa? Guardate se qualcuno ne ha aggiunta.»",
+      "first": "Su un vassoio, con poca acqua e bicchieri di plastica, travasa da un bicchiere basso a uno stretto. È di più? Rimettila nel primo bicchiere e guardate. Poi asciuga e porta via tutto.",
+      "stuck": "Raccontate la figura con «prima» e «poi». È arrivata altra acqua? Se no, è sempre quella. Se il bambino dice «di più», non correggere: rifate la prova."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Unisci i puntini da 1 a 10",
+     "instruction": "Parti dal punto arancione e unisci i puntini dall'1 al 10.",
+     "core": "unisci-i-puntini-k294-2",
+     "hard": "unisci-i-puntini-difficile-k294-11",
+     "easy": "unisci-i-puntini-facile-k294-6",
+     "script": {
+      "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+      "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+      "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il prato fiorito",
+     "instruction": "Traccia la strada del riccio fino al fungo e colora tutta la strada. Poi colora il disegno del prato.",
+     "core": "percorsi-e-labirinti-k413-8",
+     "spare": true,
+     "together": "Il bicchiere pieno: camminate intorno al tappeto come se portaste un bicchiere colmo. Nessuna goccia! Posatelo piano per terra e sedetevi accanto.",
+     "script": {
+      "say": "«Nel prato qualcuno ha fame, e la cosa buona sta dall’altra parte. Trovategli la strada e coloratela tutta.»",
+      "first": "Prima il viaggio si fa con il dito, senza pastelli. Poi ognuno sceglie il colore della strada.",
+      "stuck": "Puntini di matita lungo la strada giusta, poi si colora da un puntino all’altro."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-30",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 30",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 30",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "title": "Numeri ordinali: trova il posto",
+     "instruction": "Parti dalla bandierina. Conta fino al numero di ogni gettone e fai il segno che mostra.",
+     "core": "numeri-ordinali-in-giro-per-casa-k320-56",
+     "spare": true,
+     "together": "Quanto dura un minuto? Guardate l’orologio con la lancetta che corre, o conta tu sottovoce fino a sessanta. In un minuto si resta zitti. È lungo? Adesso un minuto di saltelli. È durato di più?",
+     "script": {
+      "say": "«Tutti in fila dietro la bandierina: lì c’è il primo. Contate i posti e fate il segno che vedete sul gettone.»",
+      "first": "Quattro bambini in fila. Chi è il primo? E il terzo? Poi cercate la bandierina sul foglio: da lì si comincia sempre.",
+      "stuck": "Il dito parte dalla bandierina e a ogni figura la voce dice «primo, secondo, terzo». Quando arriva al posto giusto si ferma."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:my-day",
+     "type": "K-886",
+     "title": "Mattina, pomeriggio, sera e notte: la mia giornata",
+     "instruction": "Che cosa succede prima? E poi? Scrivi 1, 2 e 3.",
+     "core": "il-calendario-k886-3",
+     "pause": "In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma.",
+     "hard": "il-calendario-difficile-k886-12",
+     "easy": "il-calendario-facile-k886-7",
+     "script": {
+      "say": "«La giornata comincia quando ci svegliamo e finisce quando dormiamo. Ascoltate che cosa succede e pensate a quando.»",
+      "first": "Fate la giornata con il corpo: ci si stira, si mangia, si gioca, si sbadiglia. In che momento del giorno siamo adesso?",
+      "stuck": "Guardate il cielo: dov’è il sole? Chiedi che cosa viene prima e che cosa dopo. Non tutti fanno le stesse cose alla stessa ora: se il bambino spiega bene, ascoltalo."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:find-the-change",
+     "type": "K-161",
+     "title": "Prima e dopo: che cosa è cambiato?",
+     "instruction": "Guarda prima e dopo. Ne sono arrivati o ne hanno tolti? Quanti? Cerchia il numero.",
+     "core": "calcolo-con-immagini-k161-4",
+     "hard": "calcolo-con-immagini-difficile-k161-13",
+     "easy": "calcolo-con-immagini-facile-k161-8",
+     "script": {
+      "say": "«Ci sono un prima e un dopo. Che cosa è successo nel frattempo? È arrivato qualcuno o è andato via qualcuno?»",
+      "first": "Tre cucchiai sul tavolo, occhi chiusi, e ne aggiungi tre. Che cosa è cambiato, e di quanto? Poi si guarda la prima riga: com’era e com’è.",
+      "stuck": "Fate le coppie: una cosa di prima con una cosa di dopo, unite con il dito. Quello che avanza è la risposta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mirror-image",
+     "type": "K-108",
+     "title": "Le ali della farfalla: due parti uguali?",
+     "instruction": "È uguale da tutte e due le parti? Cerchia il pollice.",
+     "core": "simmetria-k108-4",
+     "spare": true,
+     "together": "Prima e adesso: che cosa era diverso stamattina? La luce, le giacche, i tavoli. Tre cose bastano. Guardate dalla finestra: dov’è il sole adesso?",
+     "script": {
+      "say": "«Le farfalle hanno un’ala di qua e una di là. Guardatele bene: sono uguali, come davanti allo specchio, oppure no?»",
+      "first": "Metti le mani una accanto all’altra, con i pollici che si toccano. Sono due ali uguali? Adesso piega un dito: che cosa cambia?",
+      "stuck": "Copri un’ala con un foglio. Il bambino dice che cosa vede sull’altra: il colore, i disegni. Poi il foglio si sposta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-31",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 31",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 31",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Conta lo schieramento",
+     "instruction": "Conta tutte le immagini. Scrivi quante sono in tutto.",
+     "core": "schieramenti-moltiplicazione-forme-k027",
+     "spare": true,
+     "together": "Il treno dei giorni: sette bambini sono i sette giorni, in fila. Li chiamate insieme, lunedì per primo. «Chi viene dopo giovedì?» Fa un passo avanti. Poi la fila riparte da un altro giorno.",
+     "script": {
+      "say": "«Le figure stanno in fila, ordinate come le uova nella scatola. Contatele tutte senza saltarne una.»",
+      "first": "Metti sei mattoncini su due righe e contateli insieme: una riga, poi quella sotto. Dove si comincia? Dove si finisce?",
+      "stuck": "Una striscia di carta sotto la riga che si sta contando. Il numero si dice, e tu lo scrivi per chi lo vuole ricopiare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:how-long-does-it-take",
+     "type": "K-138",
+     "title": "Che cosa dura di più?",
+     "instruction": "Guarda le tre figure. Che cosa dura di più o di meno? Cerchia.",
+     "core": "leggere-l-orologio-k138-3",
+     "pause": "Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi.",
+     "hard": "leggere-l-orologio-difficile-k138-12",
+     "easy": "leggere-l-orologio-facile-k138-7",
+     "script": {
+      "say": "«Certe cose finiscono in un attimo, altre durano a lungo. Ascoltate bene se vi chiedo quella che dura di più o quella che dura di meno.»",
+      "first": "Uno batte le mani una volta, un altro gira intorno al tappeto. Chi ha finito prima? Che cosa è durato di più? Poi la prima domanda.",
+      "stuck": "Il bambino fa finta di fare tutte e due le cose, e tu conti piano. Per quale hai contato di più?"
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:arrow-code-paths",
+     "type": "K-958",
+     "title": "Le frecce guidano l’ape",
+     "instruction": "Segui la strada. Quale freccia manca? Cerchiala.",
+     "core": "logica-visiva-k958-4",
+     "hard": "logica-visiva-difficile-k958-13",
+     "easy": "logica-visiva-facile-k958-8",
+     "script": {
+      "say": "«L’ape legge le frecce e si muove di una casella alla volta. Il vostro dito è l’ape.»",
+      "first": "In piedi: di’ «avanti, a destra, avanti» e fate un passo per ogni parola. Poi il dito sull’ape e la prima freccia, tutti insieme.",
+      "stuck": "Dopo ogni passo il bambino copre la freccia già usata. Se la destra e la sinistra si confondono, basta guardare da che parte va la punta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "title": "Unisci i puntini all'indietro da 10",
+     "instruction": "Parti dal 10 e unisci i puntini all'indietro fino all'1; il resto del disegno c'è già.",
+     "core": "unisci-i-puntini-k308-3",
+     "spare": true,
+     "together": "Domani, che giorno è? Dite insieme il giorno di oggi e quello di domani. Scegliete una cosa da lasciare pronta per domani e mettetela sul tavolo.",
+     "script": {
+      "say": "«Questa volta i numeri scendono, come per il lancio di un razzo. Si comincia dal dieci.»",
+      "first": "Contate all’indietro insieme, prima forte e poi piano. Il dito trova il dieci e il numero che viene dopo, scendendo.",
+      "stuck": "Dieci dita alzate, e a ogni numero se ne chiude uno: quelle che restano dicono dove andare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-32",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 32",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 32",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare una coppa gelato passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-21",
+     "spare": true,
+     "together": "Quale vi piace? Metti sul tappeto tre cose: una palla, un libro, un pennello. Ogni bambino mette il suo mattoncino davanti a quella che preferisce. Tre file: qual è la più lunga? Che cosa vi dice?",
+     "script": {
+      "say": "«Un disegno si può fare a pezzi: prima la forma grande, poi quello che manca. Il vostro non deve essere uguale al mio.»",
+      "first": "Guardate i passi in ordine e trovate insieme che cosa c’è di nuovo in ciascuno. Il primo lo fate nell’aria.",
+      "stuck": "Si guarda un passo soltanto e gli altri si coprono. Chi si stanca si ferma: anche un disegno a metà si può raccontare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:make-a-picture-graph",
+     "type": "K-823",
+     "title": "Che cosa abbiamo raccolto di più? Il primo grafico",
+     "instruction": "Conta e colora le caselle. Poi rispondi guardando il grafico.",
+     "core": "grafici-e-dati-k823-3",
+     "pause": "Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo.",
+     "hard": "grafici-e-dati-difficile-k823-12",
+     "easy": "grafici-e-dati-facile-k823-7",
+     "script": {
+      "say": "«Qualcuno ha raccolto tante cose durante una passeggiata. Che cosa hanno raccolto di più? Le colonne lo raccontano, se ogni casella vale una cosa sola.»",
+      "first": "Fate una colonna vera: tre libri in fila e accanto cinque mattoncini, che partono dalla stessa linea. Dove ce ne sono di più? Come si vede?",
+      "stuck": "Una cosa alla volta: un segno sopra, e la sua casella. Per confrontare, appoggia un foglio in cima a una colonna: quale lo supera? Quale resta sotto?"
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-467",
+     "title": "Conta e ripassa i numeri",
+     "instruction": "Conta le figure di ogni riga. Ripassa il numero che dice quante sono.",
+     "core": "numeri-tratteggiati-forme-k467-3",
+     "hard": "numeri-tratteggiati-difficile-panetteria-k467-3",
+     "easy": "numeri-tratteggiati-facile-ospedale-k467-4",
+     "script": {
+      "say": "«Prima si conta e poi si ripassa il numero, piano, come se la matita camminasse su un sentiero.»",
+      "first": "Scrivi un grande due nell’aria, con tutto il braccio, e fallo rifare. Da dove parte? Poi si contano le figure della prima riga.",
+      "stuck": "Il numero si segue due volte con il dito prima di prendere la matita. Un tratto storto si lascia dov’è."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "title": "Unisci i puntini da 1 a 10",
+     "instruction": "Parti dal punto arancione e unisci i puntini dall'1 al 10.",
+     "core": "unisci-i-puntini-k294-3",
+     "spare": true,
+     "together": "Un voto per il gioco più bello: ognuno porta un mattoncino vicino al gioco di oggi che rifarebbe. Quale fila è cresciuta di più? Raccontatelo all’insegnante che torna: lasciate le file per terra.",
+     "script": {
+      "say": "«Dal punto arancione parte una strada di numeri. Un puntino alla volta, e alla fine si vede che cosa era nascosto.»",
+      "first": "Dite i numeri insieme fino a dieci. Un dito sul punto di partenza: dov’è il due? E poi? I primi tre si uniscono in coro.",
+      "stuck": "Il bambino dice a voce alta il numero che cerca e lo trova prima con il dito. Solo dopo si muove la matita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-33",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 33",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 33",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "title": "Numeri ordinali: trova il posto",
+     "instruction": "Parti dalla bandierina. Conta fino al numero di ogni gettone e fai il segno che mostra.",
+     "core": "numeri-ordinali-panetteria-k320-57",
+     "spare": true,
+     "together": "Dieci e ancora: dieci bambini si mettono in fila. Ne arriva uno: undici. Ne arriva un altro: dodici. Tutti contano. Fin dove arriviamo? Poi la fila torna a sedersi e il numero scende.",
+     "script": {
+      "say": "«Tutti in fila dietro la bandierina: lì c’è il primo. Contate i posti e fate il segno che vedete sul gettone.»",
+      "first": "Quattro bambini in fila. Chi è il primo? E il terzo? Poi cercate la bandierina sul foglio: da lì si comincia sempre.",
+      "stuck": "Il dito parte dalla bandierina e a ogni figura la voce dice «primo, secondo, terzo». Quando arriva al posto giusto si ferma."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:which-holds-more",
+     "type": "K-885",
+     "title": "Dove ci sta più acqua?",
+     "instruction": "Dove ci sta più acqua? E dove meno? Ascolta e cerchia.",
+     "core": "misurazione-k885-3",
+     "pause": "Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete.",
+     "hard": "misurazione-difficile-k885-12",
+     "easy": "misurazione-facile-k885-7",
+     "script": {
+      "say": "«Immaginiamo di riempire tutto fino all’orlo. Ascoltate la domanda fino alla fine, e solo dopo cercate con gli occhi.»",
+      "first": "Mostra un vasetto dello yogurt e una bottiglia di plastica. Quanti vasetti per riempirla? Se puoi, prova con poca acqua sopra il lavandino.",
+      "stuck": "Chiedi: «Se verso questo in quello, trabocca o c’è ancora posto?» Il bambino lo fa vedere con le mani."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:explain-how-i-solved",
+     "type": "K-821",
+     "title": "Ti spiego come ho fatto",
+     "instruction": "Ascolta la storia. Metti i bottoni o disegna. Scrivi il numero.",
+     "core": "problemi-con-addizioni-e-sottrazioni-k821-3",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-k821-12",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-k821-7",
+     "script": {
+      "say": "«Vi leggo una storia due volte. La prima si ascolta e basta. Alla seconda contate come volete: con le dita, con i bottoni, con un disegno.»",
+      "first": "Racconta: «Sul davanzale due piccioni. Ne arriva un altro». Quanti? Tre bambini dicono come hanno fatto, ognuno a modo suo.",
+      "stuck": "La storia si recita: un pupazzo per ogni cosa che arriva o va via. Poi il bambino sceglie il disegno che somiglia al suo modo di contare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Conta con il trenino fino alla baita",
+     "instruction": "Aiuta il trenino ad arrivare alla baita. A ogni incrocio vai al numero successivo, da 1 a 20.",
+     "core": "percorsi-e-labirinti-k411",
+     "spare": true,
+     "together": "Fin dove sappiamo contare? Un numero a testa, tutto il cerchio. Se qualcuno preferisce tacere, il numero lo dicono tutti. Fermatevi con un grande applauso, dovunque siate arrivati.",
+     "script": {
+      "say": "«Il trenino segue i numeri: a ogni incrocio va dove c’è quello che viene dopo.»",
+      "first": "Contate insieme ad alta voce e cercate i primi tre numeri della strada. Il dito fa il treno.",
+      "stuck": "Dite il numero a cui siete arrivati e quello che segue. Il filo dei numeri appeso in sezione aiuta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmatk-settimana-34",
+   "slug": "supplenza-matematica-infanzia-5-anni-settimana-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Attività di supplenza, matematica, scuola dell’infanzia, 5 anni: settimana 34",
+   "metaTitle": "Supplenza, matematica, infanzia 5 anni, settimana 34",
+   "metaDescription": "Attività di supplenza, matematica, infanzia 5 anni, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "title": "Conta lo schieramento",
+     "instruction": "Conta tutte le immagini. Scrivi quante sono in tutto.",
+     "core": "schieramenti-moltiplicazione-giocattoli-k027",
+     "spare": true,
+     "together": "Pari e dispari al volo: mettiti davanti a un bambino. «Uno, due, tre!» Ognuno mostra qualche dito. Contate insieme tutte le dita e mettetele a due a due: ne avanza uno? Poi si gioca a coppie.",
+     "script": {
+      "say": "«Le figure stanno in fila, ordinate come le uova nella scatola. Contatele tutte senza saltarne una.»",
+      "first": "Metti sei mattoncini su due righe e contateli insieme: una riga, poi quella sotto. Dove si comincia? Dove si finisce?",
+      "stuck": "Una striscia di carta sotto la riga che si sta contando. Il numero si dice, e tu lo scrivi per chi lo vuole ricopiare."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:simple-calendar",
+     "type": "K-137",
+     "title": "Quante volte dormo prima della festa?",
+     "instruction": "Conta i salti da oggi al giorno della festa. Cerchia il numero.",
+     "core": "il-calendario-k137-3",
+     "pause": "Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio.",
+     "hard": "il-calendario-difficile-k137-12",
+     "easy": "il-calendario-facile-k137-7",
+     "script": {
+      "say": "«I giorni camminano in fila e lunedì è il primo. Cercate oggi e poi contate, un salto per ogni notte.»",
+      "first": "Dite insieme i sette giorni battendo sulle ginocchia. Che giorno è oggi? E domani? Mettete il dito su quello del foglio.",
+      "stuck": "Il dito parte da oggi e fa un salto: «una notte». Oggi non si conta. Leggi tu i nomi dei giorni, tutte le volte che serve."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:zero",
+     "type": "K-129",
+     "title": "Lo zero: non c’è niente",
+     "instruction": "Quanti ce ne sono nel piatto? Cerchia il numero.",
+     "core": "contare-immagini-k129-4",
+     "hard": "contare-immagini-difficile-k129-13",
+     "easy": "contare-immagini-facile-k129-8",
+     "script": {
+      "say": "«Contate quello che c’è. Qualche volta non c’è proprio niente, e anche per il niente esiste un numero.»",
+      "first": "Chiudi tre bottoni grandi in una scatola e toglili uno per volta. A ogni bottone chiedi quanti ne restano. E alla fine?",
+      "stuck": "Il bambino mette sul tavolo quello che vede sul foglio con dei mattoncini. Se il tavolo resta vuoto, il numero è lo zero."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "title": "Unisci i puntini",
+     "instruction": "Parti dal punto arancione. Unisci i puntini seguendo l'ordine dei numeri e scopri il disegno nascosto.",
+     "core": "unisci-i-puntini-k285",
+     "spare": true,
+     "together": "Due per volta: per uscire dal cerchio si va a due a due, ognuno con chi gli sta accanto. Resta uno solo? Allora vai tu con lui. Un inchino di coppia ed ecco finito.",
+     "script": {
+      "say": "«Un disegno si è nascosto tra i puntini. Seguite i numeri in ordine, dal punto arancione, finché ne avete voglia.»",
+      "first": "Leggete insieme i primi cinque numeri e uniteli con il dito. Che cosa potrebbe diventare?",
+      "stuck": "Dopo il dieci i numeri si leggono in due. Una pausa va bene: il disegno aspetta."
      }
     }
    ]

@@ -22,10 +22,10 @@
    "metaDescription": "Le Indicazioni nazionali 2025 per la scuola dell’infanzia, campo per campo: per quanti obiettivi trovi qui una proposta, con attività e schede per i 5 anni.",
    "counts": {
     "objectives": 71,
-    "taught": 22,
+    "taught": 32,
     "near": 0,
     "open": 0,
-    "lessons": 69,
+    "lessons": 135,
     "parts": 6,
     "partsTaught": 6
    },
@@ -40,7 +40,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -73,6 +73,17 @@
           {
            "n": 3,
            "title": "Mostro il mio lavoro: la festa dei grandi"
+          }
+         ]
+        },
+        {
+         "unit": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+         "unitTitle": "Giochi da tavolo e bottega",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il gioco dell’oca: avanti e indietro"
           }
          ]
         }
@@ -439,6 +450,32 @@
            "title": "Un grazie a chi ci ha aiutato"
           }
          ]
+        },
+        {
+         "unit": "numeri-da-0-a-10-scuola-infanzia",
+         "unitTitle": "I numeri intorno a me, da 0 a 10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Traccio i numeri da 0 a 4"
+          },
+          {
+           "n": 3,
+           "title": "Traccio i numeri da 5 a 9"
+          }
+         ]
+        },
+        {
+         "unit": "numeri-fino-a-20-scuola-infanzia",
+         "unitTitle": "Oltre il dieci: i numeri fino a 20",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Traccio i numeri da 11 a 20"
+          }
+         ]
         }
        ]
       },
@@ -449,7 +486,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 1
+        "taught": 8
        },
        "units": [
         {
@@ -466,6 +503,325 @@
            "title": "Quale è diverso? Trova l’intruso"
           }
          ]
+        },
+        {
+         "unit": "dove-sono-grandezze-scuola-infanzia",
+         "unitTitle": "Dove sono? Quanto sono grande?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sopra, sotto, accanto, in mezzo"
+          },
+          {
+           "n": 2,
+           "title": "Dentro e fuori, destra e sinistra"
+          },
+          {
+           "n": 3,
+           "title": "Il nostro percorso: lo faccio e lo racconto"
+          },
+          {
+           "n": 4,
+           "title": "Costruisco come nella figura"
+          },
+          {
+           "n": 5,
+           "title": "Grande e piccolo, alto e basso"
+          },
+          {
+           "n": 6,
+           "title": "Lungo e corto: trovo tutti i grandi"
+          },
+          {
+           "n": 7,
+           "title": "Dal più piccolo al più grande"
+          },
+          {
+           "n": 8,
+           "title": "Metto insieme e conto ogni tipo"
+          }
+         ]
+        },
+        {
+         "unit": "contare-da-0-a-10-scuola-infanzia",
+         "unitTitle": "Quanti sono? Conto da 0 a 10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Quanti siamo oggi?"
+          },
+          {
+           "n": 2,
+           "title": "Uno per ciascuno: basta per tutti?"
+          },
+          {
+           "n": 3,
+           "title": "Conto e trovo il numero"
+          },
+          {
+           "n": 4,
+           "title": "Salto, batto le mani e conto"
+          },
+          {
+           "n": 5,
+           "title": "Vedo al volo quanti sono"
+          },
+          {
+           "n": 6,
+           "title": "Prendo proprio il numero giusto"
+          },
+          {
+           "n": 7,
+           "title": "Li ho spostati: quanti sono adesso?"
+          },
+          {
+           "n": 8,
+           "title": "Lo zero: non c’è niente"
+          }
+         ]
+        },
+        {
+         "unit": "di-piu-di-meno-uguale-scuola-infanzia",
+         "unitTitle": "Di più, di meno, lo stesso numero",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Formo le coppie: c’è un compagno per tutti?"
+          },
+          {
+           "n": 2,
+           "title": "Dove sono di più? Dove sono di meno?"
+          },
+          {
+           "n": 3,
+           "title": "Uno in più, uno in meno"
+          },
+          {
+           "n": 4,
+           "title": "Prima e dopo: che cosa è cambiato?"
+          },
+          {
+           "n": 5,
+           "title": "Prima indovino, poi conto"
+          }
+         ]
+        },
+        {
+         "unit": "forme-e-costruzioni-scuola-infanzia",
+         "unitTitle": "Cerchi, quadrati e costruzioni",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Cerchio, quadrato, triangolo, rettangolo"
+          },
+          {
+           "n": 2,
+           "title": "A caccia di forme"
+          },
+          {
+           "n": 3,
+           "title": "Quanti lati ha la forma?"
+          },
+          {
+           "n": 4,
+           "title": "Tangram: con le forme costruisco"
+          },
+          {
+           "n": 5,
+           "title": "Il timbro dei solidi: che forma lascia?"
+          },
+          {
+           "n": 7,
+           "title": "Disegno le figure sui puntini"
+          }
+         ]
+        },
+        {
+         "unit": "ritmi-e-percorsi-scuola-infanzia",
+         "unitTitle": "Ritmi, sequenze e percorsi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Pigna, foglia, pigna: il ritmo del bosco"
+          }
+         ]
+        },
+        {
+         "unit": "numeri-da-0-a-10-scuola-infanzia",
+         "unitTitle": "I numeri intorno a me, da 0 a 10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Traccio i numeri da 0 a 4"
+          },
+          {
+           "n": 3,
+           "title": "Traccio i numeri da 5 a 9"
+          },
+          {
+           "n": 4,
+           "title": "Quale numero manca? La fila fino a 10"
+          },
+          {
+           "n": 7,
+           "title": "Primo, secondo, terzo in fila"
+          }
+         ]
+        },
+        {
+         "unit": "scomporre-i-numeri-scuola-infanzia",
+         "unitTitle": "Numeri nascosti: quanti sono sotto?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Dieci dita: quante sono piegate?"
+          }
+         ]
+        },
+        {
+         "unit": "aggiungere-togliere-dividere-scuola-infanzia",
+         "unitTitle": "Aggiungo, tolgo, divido",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Metto insieme due gruppi"
+          },
+          {
+           "n": 2,
+           "title": "Tolgo: quanti ne restano?"
+          },
+          {
+           "n": 3,
+           "title": "Piccole storie con i numeri"
+          },
+          {
+           "n": 4,
+           "title": "Uno a te, uno a me: parti uguali"
+          }
+         ]
+        },
+        {
+         "unit": "misurare-e-pesare-scuola-infanzia",
+         "unitTitle": "Misuro con mani, piedi e bilancia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Quanti piedi è lungo il tappeto?"
+          },
+          {
+           "n": 2,
+           "title": "Misuro bene: senza buchi, da un capo all’altro"
+          },
+          {
+           "n": 3,
+           "title": "Pesante o leggero?"
+          },
+          {
+           "n": 4,
+           "title": "La bilancia a due piatti"
+          },
+          {
+           "n": 5,
+           "title": "Dove ci sta più acqua?"
+          }
+         ]
+        },
+        {
+         "unit": "giorni-settimana-calendario-scuola-infanzia",
+         "unitTitle": "Il giorno, la settimana e le nostre raccolte",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mattina, pomeriggio, sera e notte"
+          },
+          {
+           "n": 2,
+           "title": "I sette giorni della settimana"
+          },
+          {
+           "n": 3,
+           "title": "Quante volte dormo prima della festa?"
+          },
+          {
+           "n": 4,
+           "title": "Che cosa dura di più?"
+          },
+          {
+           "n": 5,
+           "title": "Le stanghette: a cinque a cinque"
+          },
+          {
+           "n": 6,
+           "title": "Che cosa abbiamo raccolto di più?"
+          }
+         ]
+        },
+        {
+         "unit": "numeri-fino-a-20-scuola-infanzia",
+         "unitTitle": "Oltre il dieci: i numeri fino a 20",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Undici, dodici, tredici: conto fino a 20"
+          },
+          {
+           "n": 3,
+           "title": "Traccio i numeri da 11 a 20"
+          },
+          {
+           "n": 4,
+           "title": "Quale numero manca? La fila fino a 20"
+          }
+         ]
+        },
+        {
+         "unit": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+         "unitTitle": "Giochi da tavolo e bottega",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hanno tutti un compagno? Pari e dispari"
+          }
+         ]
+        },
+        {
+         "unit": "guarda-confronta-ragiona-scuola-infanzia",
+         "unitTitle": "Guardo, confronto, ragiono",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Uguale o diverso?"
+          },
+          {
+           "n": 2,
+           "title": "Trova le differenze"
+          },
+          {
+           "n": 3,
+           "title": "Di chi è l’ombra?"
+          },
+          {
+           "n": 4,
+           "title": "Che cosa manca? Il gioco del panno"
+          },
+          {
+           "n": 5,
+           "title": "Labirinti: trovo la strada"
+          }
+         ]
         }
        ]
       },
@@ -476,7 +832,7 @@
        "state": "taught",
        "counts": {
         "objectives": 20,
-        "taught": 4
+        "taught": 6
        },
        "units": [
         {
@@ -713,6 +1069,196 @@
           {
            "n": 3,
            "title": "Mostro il mio lavoro: la festa dei grandi"
+          }
+         ]
+        },
+        {
+         "unit": "dove-sono-grandezze-scuola-infanzia",
+         "unitTitle": "Dove sono? Quanto sono grande?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Grande e piccolo, alto e basso"
+          },
+          {
+           "n": 6,
+           "title": "Lungo e corto: trovo tutti i grandi"
+          },
+          {
+           "n": 7,
+           "title": "Dal più piccolo al più grande"
+          },
+          {
+           "n": 8,
+           "title": "Metto insieme e conto ogni tipo"
+          }
+         ]
+        },
+        {
+         "unit": "contare-da-0-a-10-scuola-infanzia",
+         "unitTitle": "Quanti sono? Conto da 0 a 10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Quanti siamo oggi?"
+          },
+          {
+           "n": 2,
+           "title": "Uno per ciascuno: basta per tutti?"
+          },
+          {
+           "n": 3,
+           "title": "Conto e trovo il numero"
+          },
+          {
+           "n": 6,
+           "title": "Prendo proprio il numero giusto"
+          }
+         ]
+        },
+        {
+         "unit": "di-piu-di-meno-uguale-scuola-infanzia",
+         "unitTitle": "Di più, di meno, lo stesso numero",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Formo le coppie: c’è un compagno per tutti?"
+          },
+          {
+           "n": 2,
+           "title": "Dove sono di più? Dove sono di meno?"
+          }
+         ]
+        },
+        {
+         "unit": "forme-e-costruzioni-scuola-infanzia",
+         "unitTitle": "Cerchi, quadrati e costruzioni",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Tangram: con le forme costruisco"
+          }
+         ]
+        },
+        {
+         "unit": "ritmi-e-percorsi-scuola-infanzia",
+         "unitTitle": "Ritmi, sequenze e percorsi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Che cosa viene dopo?"
+          },
+          {
+           "n": 2,
+           "title": "Completo la sequenza"
+          },
+          {
+           "n": 3,
+           "title": "Grande e piccolo, su e giù: altri ritmi"
+          },
+          {
+           "n": 5,
+           "title": "Righe, piastrelle, collane: i ritmi intorno a me"
+          },
+          {
+           "n": 6,
+           "title": "Le frecce guidano l’ape"
+          }
+         ]
+        },
+        {
+         "unit": "aggiungere-togliere-dividere-scuola-infanzia",
+         "unitTitle": "Aggiungo, tolgo, divido",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Piccole storie con i numeri"
+          },
+          {
+           "n": 6,
+           "title": "Ti spiego come ho fatto"
+          }
+         ]
+        },
+        {
+         "unit": "misurare-e-pesare-scuola-infanzia",
+         "unitTitle": "Misuro con mani, piedi e bilancia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Quanti piedi è lungo il tappeto?"
+          },
+          {
+           "n": 2,
+           "title": "Misuro bene: senza buchi, da un capo all’altro"
+          },
+          {
+           "n": 3,
+           "title": "Pesante o leggero?"
+          },
+          {
+           "n": 4,
+           "title": "La bilancia a due piatti"
+          },
+          {
+           "n": 5,
+           "title": "Dove ci sta più acqua?"
+          }
+         ]
+        },
+        {
+         "unit": "numeri-fino-a-20-scuola-infanzia",
+         "unitTitle": "Oltre il dieci: i numeri fino a 20",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Undici, dodici, tredici: conto fino a 20"
+          }
+         ]
+        },
+        {
+         "unit": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+         "unitTitle": "Giochi da tavolo e bottega",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il gioco dell’oca: avanti e indietro"
+          }
+         ]
+        },
+        {
+         "unit": "guarda-confronta-ragiona-scuola-infanzia",
+         "unitTitle": "Guardo, confronto, ragiono",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Uguale o diverso?"
+          },
+          {
+           "n": 4,
+           "title": "Che cosa manca? Il gioco del panno"
+          },
+          {
+           "n": 5,
+           "title": "Labirinti: trovo la strada"
+          },
+          {
+           "n": 6,
+           "title": "Copio il disegno sui quadretti"
+          },
+          {
+           "n": 7,
+           "title": "Che cosa ci va? Ogni fila ha la sua regola"
           }
          ]
         }

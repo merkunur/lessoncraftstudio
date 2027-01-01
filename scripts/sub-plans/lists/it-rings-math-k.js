@@ -1,0 +1,92 @@
+/**
+ * What the group does together without a sheet in the Italian substitute lessons (attività di supplenza), matematica, 5 anni (it-units-math-k, 2026-12-31): ten minutes in the circle to begin with, half a minute of movement between
+ * the two sheets, ten minutes to end together. One game for every week and none twice, and none of the games of i discorsi e le parole (it-rings-lit-k.js). A game uses only what the weeks before have taught: counting from week 7,
+ * written numbers from 19, taking away from 24, beyond ten from 33. Nobody is out, nobody is compared, whoever wants to watch may watch, nothing asks about home, family, faith or feelings, and nothing is needed that a substitute
+ * does not find in the sezione. (grade, subject, week or time of year, kind) → text or null; .pause(…) → the movement after the first sheet.
+ */
+'use strict';
+const morning = {
+  early: 'La sedia vuota: metti una sedia in mezzo al cerchio e un cuscino. «Metti il cuscino sotto la sedia. Adesso dietro. Adesso dove vuoi tu, e gli altri dicono dov’è.» Quattro o cinque bambini, poi il cuscino lo comanda la sezione.',
+  middle: 'Il passaparola dei battiti: batti le mani tre volte. Il bambino accanto ripete, poi quello dopo, e i battiti fanno il giro del cerchio. Arrivano ancora in tre? Riprova con due, poi con quattro.',
+  late: 'Il cesto misterioso: metti in un cesto sette mattoncini, contandoli ad alta voce con i bambini. Togline due senza nasconderli. Quanti sono rimasti nel cesto? Si guarda e si conta. Poi un bambino fa la stessa cosa.',
+  1: 'Dove si è messo? Un pupazzo cambia posto mentre i bambini si coprono gli occhi: su una mensola, dentro una scatola, dietro la porta. Chi lo vede non lo indica: dice dov’è. Poi lo nasconde un bambino.',
+  2: 'Giganti e formiche: camminate con passi da gigante fino al muro, tornate con passi da formica. Quali passi erano di più? Riprovate con passi da gatto. Chi non cammina muove due dita sul tavolo.',
+  3: 'Grande come…: mostra un libro. «Trovate una cosa più grande e mettetevi vicino. Adesso una più piccola.» Ognuno la tocca e torna in cerchio. Le cose si confrontano tra loro, i bambini no.',
+  4: 'Il trenino passa: un trenino di bambini va sotto il tavolo, attorno alla sedia, accanto alla finestra. Tu dici la strada mentre la fanno. Al secondo viaggio la dice il capotreno.',
+  5: 'La fila delle scatole: prendi tre scatole di grandezza diversa. I bambini le mettono in fila. Aggiungine una quarta: dove va? Spostatele finché tutti sono d’accordo. Alla fine provate se entrano una nell’altra.',
+  6: 'Tutti i rossi: sul tappeto metti dieci cose della sezione. «Raccogliamo tutte quelle rosse.» Poi: «Tutte quelle che rotolano.» La terza regola la pensa un bambino, senza dirla. Chi la scopre?',
+  7: 'Conta e siediti: tutti in piedi. Contate insieme fino a dieci, e al dieci ci si siede. Poi di nuovo, e questa volta il cinque lo dice solo il muro: si tace e si va avanti. Siete arrivati ancora insieme?',
+  8: 'Dita veloci: mostra tre dita per un attimo e nascondi la mano. Quante erano? Poi quattro, due, cinque. Una volta mostra il pugno chiuso: quante dita? Nessuna. Poi le dita le mostra un bambino.',
+  9: 'Balliamo in due: canta o fai suonare un ritmo e camminate. Quando ti fermi, ognuno tocca la mano di un compagno. Qualcuno resta solo? Allora gioca con te. Cantate ancora e cambiate compagno.',
+  10: 'Più o meno mattoncini: metti sei mattoncini vicini e quattro lontani tra loro. Dove sono di più? Prima si vota con il pollice, poi si mettono a due a due. La fila lunga aveva ragione?',
+  11: 'L’autobus: quattro bambini siedono sulle sedie dell’autobus. Alla fermata ne sale uno. Quanti sono? Alla fermata dopo ne scende uno. Si continua finché tutti quelli che vogliono hanno viaggiato.',
+  12: 'Il dito sulla forma: disegna lentamente nell’aria un triangolo. Tutti lo seguono con il dito. Che cos’era? Ora un cerchio: quando finisce? Poi disegna un bambino, grande quanto il braccio.',
+  13: 'Forme per terra: con un nastro fai un grande quadrato. Dentro ci stanno tutti? I bambini camminano sui lati e a ogni punta fanno un salto. Quanti salti? Poi cambiate il quadrato in un triangolo.',
+  14: 'Che cosa rotola? Prendi un barattolo, un libro, una palla e una scatola. Prima si indovina, poi si prova su un tavolo inclinato. Che cosa rotola in ogni direzione? Che cosa scivola soltanto?',
+  15: 'In piedi, seduto: il primo bambino si alza, il secondo resta seduto, il terzo si alza… Il cerchio diventa una siepe con un ritmo. E chi chiude il cerchio, che cosa fa? Poi provate: due in piedi, uno seduto.',
+  16: 'Il ritmo segreto: batti ginocchia, mani, mani, ginocchia, mani, mani. Chi ha capito si unisce. Quando ci sono tutti, cambia una cosa e aspetta che se ne accorgano. Il prossimo ritmo è di un bambino.',
+  17: 'Il robot in giardino: un bambino è il robot, un altro lo guida: «Due passi avanti. Gira verso la finestra. Un passo.» Per terra c’è un cuscino, che è uno stagno. Dopo tre comandi si cambia guida.',
+  18: 'La collana parlata: di’ «sole, luna, sole, luna» e lascia che il cerchio continui, una parola a testa. Quando il giro è finito provate con «sole, sole, luna». È più difficile? Rallentate.',
+  19: 'I numeri della stanza: ogni bambino cerca con gli occhi un numero, senza alzarsi. Lo dice, e gli altri lo trovano. Che cosa racconta quel numero: un’ora, una pagina, un giorno? Lasciatene uno come mistero.',
+  20: 'La fila si gira: cinque bambini stanno in fila davanti alla porta. «Il secondo saluta. Il quinto fa un inchino.» Poi la fila si volta dall’altra parte: chi è il secondo adesso?',
+  21: 'Il razzo: accucciati, contate all’indietro da dieci, sempre più in alto con il corpo, e allo zero… via! Al secondo volo si parte da cinque. Al terzo contate sottovoce, per non svegliare la luna.',
+  22: 'Quanti sotto il foulard? Conta cinque bottoni grandi con i bambini. Nascondine alcuni sotto un foulard e lascia gli altri sul tappeto. Quanti sono sotto? Si dice, poi si guarda. Tre giri, poi nasconde un bambino.',
+  23: 'Facciamo sette: tutti con due mani in alto. «Fatemi vedere sette dita. Chi le mostra in un altro modo?» Cercate tutti i modi del cerchio. Poi fate vedere quattro dita, con una mano o con tutte e due.',
+  24: 'Ospiti in casa: due sedie e un lenzuolo fanno una casa. Dentro ci sono tre bambini. Toc toc: ne arrivano altri due. Quanti sono? Uno torna in giardino. Raccontate ogni volta che cosa è successo.',
+  25: 'Lo stagno delle rane: sei bambini sono rane su un tappeto. «Due rane saltano nell’acqua.» Quante restano sul tappeto? Contate, poi la storia la inventa un bambino e le rane fanno quello che dice.',
+  26: 'Uno a testa: due pupazzi hanno fame e hai sei mattoncini, che sono panini. I bambini ti dicono come darli. Alla fine i pupazzi ne hanno altrettanti? E se i panini fossero sette? Ogni idea vale: ascoltatele tutte.',
+  27: 'Pesante come una pietra: tutti sollevano un sacco invisibile. È pieno di sassi! Poi pieno di piume. Mettete a confronto due cose vere della sezione: chi vuole le solleva, una per mano, e dice che cosa sente.',
+  28: 'Quanto è lungo il muro? Provate con le braccia aperte: bambini in fila, mano contro mano. Quanti ne servono? Prima indovinate. Restano ancora dei pezzi di muro? Si aggiunge un bambino alla volta.',
+  29: 'Acqua che non c’è: hai in mano una brocca immaginaria. Riempi il bicchiere del bambino accanto, piano, fino all’orlo. Il bicchiere passa con attenzione. Poi si beve e il giro ricomincia con un secchio.',
+  30: 'Quanto dura un minuto? Guardate l’orologio con la lancetta che corre, o conta tu sottovoce fino a sessanta. In un minuto si resta zitti. È lungo? Adesso un minuto di saltelli. È durato di più?',
+  31: 'Il treno dei giorni: sette bambini sono i sette giorni, in fila. Li chiamate insieme, lunedì per primo. «Chi viene dopo giovedì?» Fa un passo avanti. Poi la fila riparte da un altro giorno.',
+  32: 'Quale vi piace? Metti sul tappeto tre cose: una palla, un libro, un pennello. Ogni bambino mette il suo mattoncino davanti a quella che preferisce. Tre file: qual è la più lunga? Che cosa vi dice?',
+  33: 'Dieci e ancora: dieci bambini si mettono in fila. Ne arriva uno: undici. Ne arriva un altro: dodici. Tutti contano. Fin dove arriviamo? Poi la fila torna a sedersi e il numero scende.',
+  34: 'Pari e dispari al volo: mettiti davanti a un bambino. «Uno, due, tre!» Ognuno mostra qualche dito. Contate insieme tutte le dita e mettetele a due a due: ne avanza uno? Poi si gioca a coppie.',
+};
+const closing = {
+  early: 'Tutto a casa sua: «Rimettiamo a posto tre cose.» Ognuno le sceglie, le porta e dice dove abitano: sopra lo scaffale, nella scatola. Poi in cerchio, un respiro lungo e ci si saluta.',
+  middle: 'Il silenzio che cresce: contate insieme fino a dieci, ogni numero più piano di quello prima. Al dieci si muovono solo le labbra. Restate un momento ad ascoltare la stanza.',
+  late: 'Il numero di oggi: scegliete insieme il numero della giornata. Tanti salti, tanti battiti, tanti ciao con la mano. Poi ognuno saluta il suo vicino.',
+  1: 'La coperta dei saluti: tenete un telo tutti insieme per il bordo. In alto… in basso… fermi! Chi vuole passa sotto e saluta dall’altra parte.',
+  2: 'Piccolo piccolo, grande grande: fatevi piccoli come un seme, poi grandi come una casa. Tre volte, sempre più lenti. L’ultima volta restate semi e ascoltate il silenzio.',
+  3: 'Vicino e lontano: scegli un oggetto. «Andate lontano dalla porta. Venite vicino alla finestra. Vicini vicini al tappeto.» Quando siete tutti sul tappeto, sedetevi e raccontate un gioco di oggi.',
+  4: 'L’ultima cosa: quattro cose della sezione stanno in fila. Che cosa c’è all’inizio? E alla fine? Un bambino le mescola, un altro le rimette com’erano. Poi tornano al loro posto.',
+  5: 'Quanto è lungo un ciao? Dite un ciao cortissimo e poi uno che dura quanto un respiro. Provate con «buon pomeriggio». Chi vuole saluta con un gesto lungo.',
+  6: 'La regola della porta: per prepararsi si alza «chi ha le maniche lunghe», poi «chi ha una tasca». Continua finché sono tutti in piedi. L’ultima regola la dice un bambino.',
+  7: 'Dieci cose in ordine: contate insieme mentre rimettete a posto dieci cose. L’ultimo numero lo dite tutti, forte. Guardate la stanza: che cosa è cambiato?',
+  8: 'Zero rumori: battete cinque volte, poi quattro, tre, due, una. E adesso? Zero battiti. Restate fermi a sentire com’è lo zero.',
+  9: 'Ce n’è per tutti? Distribuisci un foglio a ogni bambino: bastano? Ognuno disegna una cosa sola di questa mattina, in grande, e la porta sul tappeto.',
+  10: 'Una in meno: cinque cose sul vassoio. Ogni volta che canti, un bambino ne porta via una. Quante ne restano? Quando il vassoio è vuoto, si applaude e si va.',
+  11: 'La pioggia: un dito sul palmo, poi due, poi tre, poi tutta la mano. Il temporale arriva e se ne va nello stesso modo, un dito alla volta, fino al silenzio.',
+  12: 'Un cerchio perfetto: datevi la mano e fate un cerchio largo, poi strettissimo. Diventa un uovo? Un fagiolo? Tornate rotondi e salutatevi al centro.',
+  13: 'La torre di tutti: ognuno mette un pezzo su un’unica costruzione e dice dove lo mette: sopra, accanto, davanti. Guardatela da lontano. Come si chiama?',
+  14: 'Statue con gli angoli: quando batti le mani, tutti fanno una statua piena di punte. Al secondo battito una statua tonda. Poi sciogliete le statue e sedetevi.',
+  15: 'Ninna nanna a due tempi: ditela piano, mano destra sul cuore, mano sinistra sul cuore. Destra, sinistra. Ancora più piano. Si dondola e si finisce.',
+  16: 'La fila colorata: per uscire dal cerchio, scegliete una regola che si ripete: uno saltella, uno cammina, uno saltella. Chi sarà il prossimo?',
+  17: 'Torna a casa, robot: guida un bambino al suo posto con le parole: «Tre passi avanti, gira, un passo.» Poi è lui che guida te. Fatelo in quattro o cinque.',
+  18: 'Indovina il passo: un bambino cammina con un ritmo suo, due passi e un salto. Gli altri guardano, poi lo seguono. Dopo tre bambini, tutti camminano piano fino al tappeto.',
+  19: 'Il conto dei saluti: contate quanti siete, un numero a testa, girando in cerchio. Qual è l’ultimo numero? Ditelo tutti insieme e fate altrettanti passi verso la porta, insieme.',
+  20: 'Primo, secondo, terzo: che cosa abbiamo fatto per primo oggi? E per secondo? E per terzo? Un dito per ogni cosa. La quarta è quella che faremo adesso.',
+  21: 'Tre, due, uno, via: fate sparire le cose dai tavoli prima che tu arrivi a zero, contando lentissimo da dieci. Zero! Tutti con le mani in alto.',
+  22: 'La mano che dorme: chiudete una mano, le dita dormono. Se ne sveglia una, poi un’altra… quante dormono ancora? Quando sono tutte sveglie, si saluta.',
+  23: 'Mano contro mano: ognuno guarda le sue mani e le appoggia su quelle di un compagno, palmo contro palmo. Quante dita si toccano? Contatele a due a due. Chi preferisce appoggia le mani sul tavolo.',
+  24: 'Che cosa è rimasto? Guardate i tavoli: tre matite, due pastelli. Riportatele a posto una alla volta e raccontate: «Erano tre, ne porto via una.» Fino a niente.',
+  25: 'Racconto con i numeri: comincia tu: «Un gatto incontra due cani…» Ogni bambino aggiunge un animale. Alla fine contate quanti sono in giardino e date a tutti la buonanotte.',
+  26: 'Metà e metà: metà cerchio canta la prima parte di una canzone che sapete, l’altra metà la seconda. Poi scambiatevi. L’ultima volta tutti interi.',
+  27: 'Leggeri fino alla fila: diventate palloncini. Pianissimo, senza peso, ognuno vola al suo posto e si posa. L’ultimo soffio di vento, e tutti sono a terra.',
+  28: 'Quanti piedi mancano? Dal tappeto alla porta: indovinate quanti passi. Poi fateli tutti insieme e contate. Avete indovinato vicino? Tornate indietro con passi più corti.',
+  29: 'Il bicchiere pieno: camminate intorno al tappeto come se portaste un bicchiere colmo. Nessuna goccia! Posatelo piano per terra e sedetevi accanto.',
+  30: 'Prima e adesso: che cosa era diverso stamattina? La luce, le giacche, i tavoli. Tre cose bastano. Guardate dalla finestra: dov’è il sole adesso?',
+  31: 'Domani, che giorno è? Dite insieme il giorno di oggi e quello di domani. Scegliete una cosa da lasciare pronta per domani e mettetela sul tavolo.',
+  32: 'Un voto per il gioco più bello: ognuno porta un mattoncino vicino al gioco di oggi che rifarebbe. Quale fila è cresciuta di più? Raccontatelo all’insegnante che torna: lasciate le file per terra.',
+  33: 'Fin dove sappiamo contare? Un numero a testa, tutto il cerchio. Se qualcuno preferisce tacere, il numero lo dicono tutti. Fermatevi con un grande applauso, dovunque siate arrivati.',
+  34: 'Due per volta: per uscire dal cerchio si va a due a due, ognuno con chi gli sta accanto. Resta uno solo? Allora vai tu con lui. Un inchino di coppia ed ecco finito.',
+};
+const pause = ['In piedi! Dieci saltelli leggeri, contati tutti insieme, e poi giù come una piuma.', 'Braccia in alto, di lato, in basso. Di nuovo, più veloci. L’ultima volta lentissimi.', 'Un piede solo! Contate piano finché ci riuscite, poi l’altro piede. Va bene anche tenersi al tavolo.', 'Fate finta di remare: avanti, indietro, avanti, indietro. La barca arriva a riva e vi sedete.', 'Marciate sul posto: due passi forti, due passi piano. Quattro volte, poi silenzio.', 'Fate un cerchio enorme con le braccia, poi uno piccolo con le mani, poi uno minuscolo con due dita.', 'Allungatevi per prendere una mela in alto, poi una in basso. Cinque mele per mano.', 'Girate su voi stessi una volta, piano. Fermi. Adesso dall’altra parte.', 'Diventate alti come una torre, larghi come un ponte, piccoli come un sasso. Poi seduti.', 'Scuotete una mano, due mani, una gamba, due gambe. Tutto insieme! E stop.'];
+const thirds = { early: 'In piedi! Sopra: mani sulla testa. Sotto: mani ai piedi. In mezzo: mani sulla pancia. Dillo sempre più in fretta, poi lento lento, e giù seduti.', middle: 'Fate le statue di ghiaccio, poi scioglietevi piano piano: prima le dita, poi le braccia, poi tutto il corpo fino alla sedia.', late: 'Cinque salti da rana, quattro da coniglio, tre da cavallo, due da gatto, uno lunghissimo da canguro. Poi si torna al tavolo.' };
+const POOL = () => require('./sub-pool.it-math-k.js');
+const mine = (g, s) => String(g) === 'K' && s === 'math', BANK = { morning, closing };
+module.exports = (g, s, when, kind) => (mine(g, s) && BANK[kind] && BANK[kind][when]) || null;
+module.exports.pause = (g, s, when, kind) => (mine(g, s) && POOL().FIRST[when] === kind ? thirds[when] || pause[Number(when) % pause.length] : null);
+module.exports.BANK = BANK;

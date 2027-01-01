@@ -1,0 +1,1091 @@
+{
+ "$comment": "What the observations of the 5-year-olds in numeri, forme e misure and in «Guardo, confronto, ragiono» take (it-units-math-k, 2026-12-31): 13 units and the three observations of the year. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^itk-mat-|^itk-rag-|^year-k-math",
+ "pickCards": {
+  "itk-mat-dove-sono|K-064": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*gatto\\s*è\\s*sotto\\s*la\\s*sedia\\?).*→\\s*sotto$",
+    "^(?=.*In\\s*quale\\s*figura\\s*la\\s*palla\\s*è\\s*sopra\\s*il\\s*tavolo\\?).*→\\s*sopra$",
+    "^(?=.*In\\s*quale\\s*figura\\s*l’orsetto\\s*è\\s*accanto\\s*al\\s*tavolo\\?).*→\\s*accanto$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*coniglio\\s*è\\s*sotto\\s*il\\s*tavolo\\?).*→\\s*sotto$",
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*cane\\s*è\\s*sopra\\s*la\\s*sedia\\?).*→\\s*sopra$",
+    "^(?=.*In\\s*quale\\s*figura\\s*la\\s*macchinina\\s*è\\s*accanto\\s*alla\\s*sedia\\?).*→\\s*accanto$"
+   ]
+  },
+  "itk-mat-dove-sono|K-032": {
+   "A": [
+    "^(?=.*Quale\\s*palla\\s*è\\s*la\\s*più\\s*grande\\?).*→\\s*il\\s*disegno\\s*grande$",
+    "^(?=.*Quale\\s*mela\\s*è\\s*la\\s*più\\s*piccola\\?).*→\\s*il\\s*disegno\\s*piccolo$",
+    "^(?=.*Quale\\s*pesce\\s*è\\s*il\\s*più\\s*grande\\?).*→\\s*il\\s*disegno\\s*grande$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*orsetto\\s*è\\s*il\\s*più\\s*grande\\?).*→\\s*il\\s*disegno\\s*grande$",
+    "^(?=.*Quale\\s*tamburo\\s*è\\s*il\\s*più\\s*piccolo\\?).*→\\s*il\\s*disegno\\s*piccolo$",
+    "^(?=.*Quale\\s*foglia\\s*è\\s*la\\s*più\\s*grande\\?).*→\\s*il\\s*disegno\\s*grande$"
+   ]
+  },
+  "itk-mat-quanti-sono|K-002": {
+   "A": [
+    "^(?=.*Quanti\\s*sono\\s*i\\s*pappagalli\\?).*→\\s*7\\s*puntini$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*mele\\?).*→\\s*5\\s*puntini$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*tulipani\\?).*→\\s*9\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*sono\\s*i\\s*pesci\\?).*→\\s*6\\s*puntini$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*macchinine\\?).*→\\s*5\\s*puntini$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*biscotti\\?).*→\\s*9\\s*puntini$"
+   ]
+  },
+  "itk-mat-quanti-sono|K-018": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*dado\\s*ci\\s*sono\\s*quattro\\s*puntini\\?).*→\\s*4\\s*puntini$",
+    "^(?=.*In\\s*quale\\s*dado\\s*ci\\s*sono\\s*sei\\s*puntini\\?).*→\\s*6\\s*puntini$",
+    "^(?=.*In\\s*quale\\s*cerchio\\s*ci\\s*sono\\s*tre\\s*puntini\\?).*→\\s*3\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*dado\\s*ci\\s*sono\\s*tre\\s*puntini\\?).*→\\s*3\\s*puntini$",
+    "^(?=.*In\\s*quale\\s*dado\\s*ci\\s*sono\\s*cinque\\s*puntini\\?).*→\\s*5\\s*puntini$",
+    "^(?=.*In\\s*quale\\s*cerchio\\s*ci\\s*sono\\s*quattro\\s*puntini\\?).*→\\s*4\\s*puntini$"
+   ]
+  },
+  "itk-mat-piu-meno|K-008": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*più\\s*tulipani\\?).*→\\s*7\\s*tulipani$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*meno\\s*mele\\?).*→\\s*4\\s*mele$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*più\\s*palle\\?).*→\\s*8\\s*palle$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*più\\s*conigli\\?).*→\\s*6\\s*conigli$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*meno\\s*biscotti\\?).*→\\s*5\\s*biscotti$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*più\\s*pesci\\?).*→\\s*8\\s*pesci$"
+   ]
+  },
+  "itk-mat-piu-meno|K-443": {
+   "A": [
+    "^(?=.*Ci\\s*sono\\s*cinque\\s*anatre\\.\\s*Ne\\s*arriva\\s*un’altra\\.\\s*Quante\\s*sono\\s*adesso\\?).*→\\s*6\\s*puntini$",
+    "^(?=.*Ci\\s*sono\\s*otto\\s*biscotti\\.\\s*Uno\\s*lo\\s*mangia\\s*il\\s*topo\\.\\s*Quanti\\s*sono\\s*adesso\\?).*→\\s*7\\s*puntini$",
+    "^(?=.*Ci\\s*sono\\s*sette\\s*palloncini\\.\\s*Ne\\s*arriva\\s*un\\s*altro\\.\\s*Quanti\\s*sono\\s*adesso\\?).*→\\s*8\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Ci\\s*sono\\s*quattro\\s*gatti\\.\\s*Ne\\s*arriva\\s*un\\s*altro\\.\\s*Quanti\\s*sono\\s*adesso\\?).*→\\s*5\\s*puntini$",
+    "^(?=.*Ci\\s*sono\\s*sette\\s*fragole\\.\\s*Una\\s*la\\s*mangia\\s*la\\s*lumaca\\.\\s*Quante\\s*sono\\s*adesso\\?).*→\\s*6\\s*puntini$",
+    "^(?=.*Ci\\s*sono\\s*nove\\s*pecore\\.\\s*Ne\\s*arriva\\s*un’altra\\.\\s*Quante\\s*sono\\s*adesso\\?).*→\\s*10\\s*puntini$"
+   ]
+  },
+  "itk-mat-forme|K-368": {
+   "A": [
+    "^(?=.*Quale\\s*di\\s*queste\\s*figure\\s*è\\s*il\\s*triangolo\\?).*→\\s*il\\s*triangolo$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*figure\\s*è\\s*il\\s*cerchio\\?).*→\\s*il\\s*cerchio$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*figure\\s*è\\s*il\\s*quadrato\\?).*→\\s*il\\s*quadrato$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*di\\s*queste\\s*figure\\s*è\\s*il\\s*rettangolo\\?).*→\\s*il\\s*rettangolo$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*figure\\s*è\\s*il\\s*cerchio\\?).*→\\s*il\\s*cerchio\\s*piccolo$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*figure\\s*è\\s*il\\s*triangolo\\?).*→\\s*il\\s*triangolo\\s*storto$"
+   ]
+  },
+  "itk-mat-forme|K-075": {
+   "A": [
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*questa\\s*figura\\?).*→\\s*3\\s*puntini$",
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*la\\s*casetta\\?).*→\\s*5\\s*puntini$",
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*la\\s*figura\\s*che\\s*sta\\s*su\\s*una\\s*punta\\?).*→\\s*4\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*la\\s*figura\\s*lunga\\?).*→\\s*4\\s*puntini$",
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*questa\\s*figura\\?).*→\\s*5\\s*puntini$",
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*questa\\s*figura\\?).*→\\s*4\\s*puntini$"
+   ]
+  },
+  "itk-mat-ritmi|K-046": {
+   "A": [
+    "^(?=.*Mela,\\s*pera,\\s*mela,\\s*pera,\\s*mela…\\s*Che\\s*cosa\\s*viene\\s*dopo\\?).*→\\s*la\\s*pera$",
+    "^(?=.*Che\\s*cosa\\s*viene\\s*dopo\\s*nella\\s*fila\\s*dei\\s*fiori\\?).*→\\s*il\\s*tulipano$",
+    "^(?=.*Chi\\s*viene\\s*dopo\\s*nella\\s*fila\\s*degli\\s*animali\\?).*→\\s*l’anatra$"
+   ],
+   "B": [
+    "^(?=.*Palla,\\s*dado,\\s*palla,\\s*dado,\\s*palla…\\s*Che\\s*cosa\\s*viene\\s*dopo\\?).*→\\s*il\\s*dado$",
+    "^(?=.*Che\\s*cosa\\s*viene\\s*dopo\\s*nella\\s*fila\\s*della\\s*frutta\\?).*→\\s*il\\s*limone$",
+    "^(?=.*Chi\\s*viene\\s*dopo\\s*nella\\s*fila\\s*degli\\s*animali\\?).*→\\s*la\\s*gallina$"
+   ]
+  },
+  "itk-mat-ritmi|K-048": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*manca\\s*nella\\s*fila\\s*dei\\s*vestiti\\?).*→\\s*il\\s*cappello$",
+    "^(?=.*Chi\\s*manca\\s*nella\\s*fila\\s*degli\\s*animali\\?).*→\\s*il\\s*maiale$",
+    "^(?=.*Che\\s*cosa\\s*manca\\s*nella\\s*fila\\s*degli\\s*ortaggi\\?).*→\\s*la\\s*cipolla$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*manca\\s*nella\\s*fila\\s*dei\\s*veicoli\\?).*→\\s*l’autobus$",
+    "^(?=.*Chi\\s*manca\\s*nella\\s*fila\\s*degli\\s*animali\\?).*→\\s*la\\s*volpe$",
+    "^(?=.*Che\\s*cosa\\s*manca\\s*nella\\s*fila\\s*della\\s*cucina\\?).*→\\s*il\\s*piatto$"
+   ]
+  },
+  "itk-mat-numeri|K-019": {
+   "A": [
+    "^(?=.*La\\s*fila\\s*comincia\\s*dal\\s*quattro\\.).*→\\s*6$",
+    "^(?=.*La\\s*fila\\s*comincia\\s*dall’uno\\.).*→\\s*3$",
+    "^(?=.*La\\s*fila\\s*comincia\\s*dal\\s*sei\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*La\\s*fila\\s*comincia\\s*dal\\s*tre\\.).*→\\s*5$",
+    "^(?=.*La\\s*fila\\s*comincia\\s*dallo\\s*zero\\.).*→\\s*2$",
+    "^(?=.*La\\s*fila\\s*comincia\\s*dal\\s*cinque\\.).*→\\s*8$"
+   ]
+  },
+  "itk-mat-numeri|K-030": {
+   "A": [
+    "^(?=.*Chi\\s*è\\s*il\\s*quarto\\?).*→\\s*la\\s*pecora$",
+    "^(?=.*Chi\\s*è\\s*il\\s*secondo\\?).*→\\s*il\\s*cavallo$",
+    "^(?=.*Chi\\s*è\\s*il\\s*quinto\\?).*→\\s*il\\s*cane$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*è\\s*il\\s*terzo\\?).*→\\s*il\\s*gufo$",
+    "^(?=.*Chi\\s*è\\s*il\\s*quinto\\?).*→\\s*la\\s*gallina$",
+    "^(?=.*Chi\\s*è\\s*il\\s*secondo\\?).*→\\s*il\\s*gufo$"
+   ]
+  },
+  "itk-mat-numeri-nascosti|K-454": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*cinque\\s*palline\\?).*→\\s*3\\s*e\\s*2$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*sette\\s*palline\\?).*→\\s*4\\s*e\\s*3$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*sei\\s*palline\\?).*→\\s*5\\s*e\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*sei\\s*palline\\?).*→\\s*4\\s*e\\s*2$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*otto\\s*palline\\?).*→\\s*5\\s*e\\s*3$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*cinque\\s*palline\\?).*→\\s*4\\s*e\\s*1$"
+   ]
+  },
+  "itk-mat-numeri-nascosti|K-457": {
+   "A": [
+    "^(?=.*Nove\\s*posti\\s*sono\\s*pieni\\.\\s*Quanti\\s*sono\\s*vuoti\\?).*→\\s*1$",
+    "^(?=.*Sette\\s*posti\\s*sono\\s*pieni\\.\\s*Quanti\\s*sono\\s*vuoti\\?).*→\\s*3$",
+    "^(?=.*Cinque\\s*posti\\s*sono\\s*pieni\\.\\s*Quanti\\s*sono\\s*vuoti\\?).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Otto\\s*posti\\s*sono\\s*pieni\\.\\s*Quanti\\s*sono\\s*vuoti\\?).*→\\s*2$",
+    "^(?=.*Sei\\s*posti\\s*sono\\s*pieni\\.\\s*Quanti\\s*sono\\s*vuoti\\?).*→\\s*4$",
+    "^(?=.*Quattro\\s*posti\\s*sono\\s*pieni\\.\\s*Quanti\\s*sono\\s*vuoti\\?).*→\\s*6$"
+   ]
+  },
+  "itk-mat-aggiungo-tolgo|K-028": {
+   "A": [
+    "^(?=.*Quante\\s*mele\\s*sono\\s*in\\s*tutto\\?).*→\\s*5$",
+    "^(?=.*Quanti\\s*libri\\s*sono\\s*in\\s*tutto\\?).*→\\s*8$",
+    "^(?=.*Quante\\s*carote\\s*sono\\s*in\\s*tutto\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*pere\\s*sono\\s*in\\s*tutto\\?).*→\\s*6$",
+    "^(?=.*Quanti\\s*tulipani\\s*sono\\s*in\\s*tutto\\?).*→\\s*7$",
+    "^(?=.*Quante\\s*palle\\s*sono\\s*in\\s*tutto\\?).*→\\s*5$"
+   ]
+  },
+  "itk-mat-aggiungo-tolgo|K-451": {
+   "A": [
+    "^(?=.*Sei\\s*pappagalli\\s*stanno\\s*sul\\s*ramo\\.\\s*Due\\s*volano\\s*via\\.\\s*Quanti\\s*ne\\s*restano\\?).*→\\s*4$",
+    "^(?=.*Otto\\s*biscotti\\s*sono\\s*nel\\s*piatto\\.\\s*Tre\\s*li\\s*mangiamo\\.\\s*Quanti\\s*ne\\s*restano\\?).*→\\s*5$",
+    "^(?=.*Nove\\s*palle\\s*sono\\s*in\\s*cortile\\.\\s*Due\\s*le\\s*portiamo\\s*dentro\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Cinque\\s*anatre\\s*nuotano\\s*nello\\s*stagno\\.\\s*Due\\s*escono\\s*dall’acqua\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*3$",
+    "^(?=.*Nove\\s*fragole\\s*sono\\s*nel\\s*cestino\\.\\s*Tre\\s*le\\s*mangiamo\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*6$",
+    "^(?=.*Dieci\\s*palloncini\\s*sono\\s*legati\\s*alla\\s*sedia\\.\\s*Due\\s*volano\\s*via\\.\\s*Quanti\\s*ne\\s*restano\\?).*→\\s*8$"
+   ]
+  },
+  "itk-mat-misuro|K-135": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*più,\\s*la\\s*mela\\s*o\\s*la\\s*tazza\\?).*→\\s*la\\s*tazza$",
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*meno,\\s*il\\s*libro\\s*o\\s*la\\s*palla\\?).*→\\s*la\\s*palla$",
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*più,\\s*la\\s*patata\\s*o\\s*la\\s*carota\\?).*→\\s*la\\s*patata$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*più,\\s*la\\s*scarpa\\s*o\\s*la\\s*pera\\?).*→\\s*la\\s*scarpa$",
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*meno,\\s*la\\s*padella\\s*o\\s*il\\s*berretto\\?).*→\\s*il\\s*berretto$",
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*più,\\s*la\\s*fragola\\s*o\\s*il\\s*limone\\?).*→\\s*il\\s*limone$"
+   ]
+  },
+  "itk-mat-misuro|K-885": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sta\\s*più\\s*acqua\\?).*→\\s*secchio,\\s*7\\s*tazze$",
+    "^(?=.*Dove\\s*ci\\s*sta\\s*meno\\s*acqua\\?).*→\\s*vaso,\\s*3\\s*tazze$",
+    "^(?=.*Dove\\s*ci\\s*sta\\s*più\\s*acqua\\?).*→\\s*brocca,\\s*6\\s*tazze$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sta\\s*più\\s*acqua\\?).*→\\s*ciotola,\\s*8\\s*tazze$",
+    "^(?=.*Dove\\s*ci\\s*sta\\s*meno\\s*acqua\\?).*→\\s*bicchiere,\\s*1\\s*tazza$",
+    "^(?=.*Dove\\s*ci\\s*sta\\s*più\\s*acqua\\?).*→\\s*bottiglia,\\s*4\\s*tazze$"
+   ]
+  },
+  "itk-mat-tempo-dati|K-886": {
+   "A": [
+    "^(?=.*Il\\s*sole\\s*è\\s*appena\\s*spuntato\\.\\s*Noemi\\s*si\\s*stiracchia\\s*e\\s*fa\\s*colazione\\.).*→\\s*mattina$",
+    "^(?=.*La\\s*luna\\s*è\\s*alta\\.\\s*Nella\\s*casa\\s*dormono\\s*tutti,\\s*anche\\s*il\\s*gatto\\.).*→\\s*notte$",
+    "^(?=.*Abbiamo\\s*già\\s*pranzato\\.\\s*Fuori\\s*c’è\\s*ancora\\s*tanto\\s*sole\\s*e\\s*facciamo\\s*merenda\\.).*→\\s*pomeriggio$"
+   ],
+   "B": [
+    "^(?=.*Le\\s*stelle\\s*brillano\\.\\s*Il\\s*gufo\\s*vola\\s*e\\s*i\\s*bambini\\s*sognano\\.).*→\\s*notte$",
+    "^(?=.*Il\\s*gallo\\s*canta\\.\\s*Samir\\s*si\\s*lava\\s*la\\s*faccia\\s*e\\s*si\\s*veste\\s*per\\s*andare\\s*a\\s*scuola\\.).*→\\s*mattina$",
+    "^(?=.*Dopo\\s*pranzo\\s*il\\s*sole\\s*scalda\\s*il\\s*cortile\\.\\s*Tra\\s*poco\\s*si\\s*torna\\s*a\\s*casa\\s*da\\s*scuola\\.).*→\\s*pomeriggio$"
+   ]
+  },
+  "itk-mat-tempo-dati|K-823": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*abbiamo\\s*raccolto\\s*di\\s*più\\?).*→\\s*la\\s*pigna$",
+    "^(?=.*Che\\s*cosa\\s*abbiamo\\s*contato\\s*di\\s*meno\\s*in\\s*cortile\\?).*→\\s*l’aquilone$",
+    "^(?=.*Quale\\s*frutto\\s*abbiamo\\s*mangiato\\s*di\\s*più\\?).*→\\s*la\\s*pera$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*abbiamo\\s*raccolto\\s*di\\s*più\\?).*→\\s*la\\s*rosa$",
+    "^(?=.*Quale\\s*strumento\\s*abbiamo\\s*suonato\\s*di\\s*meno\\?).*→\\s*la\\s*chitarra$",
+    "^(?=.*Quale\\s*animale\\s*abbiamo\\s*visto\\s*di\\s*più\\?).*→\\s*il\\s*gatto$"
+   ]
+  },
+  "itk-mat-oltre-dieci|K-640": {
+   "A": [
+    "^(?=.*Quanti\\s*sono\\s*i\\s*tulipani\\?).*→\\s*12$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*pesci\\?).*→\\s*14$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*mele\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*sono\\s*le\\s*macchinine\\?).*→\\s*11$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*gatti\\?).*→\\s*13$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*fragole\\?).*→\\s*15$"
+   ]
+  },
+  "itk-mat-oltre-dieci|K-627": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*quattordici\\s*palline\\?).*→\\s*14\\s*palline$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*undici\\s*palline\\?).*→\\s*11\\s*palline$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*diciassette\\s*palline\\?).*→\\s*17\\s*palline$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*tredici\\s*palline\\?).*→\\s*13\\s*palline$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*dodici\\s*palline\\?).*→\\s*12\\s*palline$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*sedici\\s*palline\\?).*→\\s*16\\s*palline$"
+   ]
+  },
+  "itk-mat-giochi-bottega|K-016": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*figura\\s*tutte\\s*le\\s*anatre\\s*hanno\\s*una\\s*compagna\\?).*→\\s*6\\s*anatre$",
+    "^(?=.*In\\s*quale\\s*figura\\s*una\\s*scarpa\\s*resta\\s*senza\\s*compagna\\?).*→\\s*5\\s*scarpe$",
+    "^(?=.*In\\s*quale\\s*figura\\s*tutti\\s*i\\s*gatti\\s*hanno\\s*un\\s*compagno\\?).*→\\s*8\\s*gatti$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*figura\\s*tutti\\s*i\\s*conigli\\s*hanno\\s*un\\s*compagno\\?).*→\\s*4\\s*conigli$",
+    "^(?=.*In\\s*quale\\s*figura\\s*un\\s*guanto\\s*resta\\s*senza\\s*compagno\\?).*→\\s*7\\s*guanti$",
+    "^(?=.*In\\s*quale\\s*figura\\s*tutte\\s*le\\s*mucche\\s*hanno\\s*una\\s*compagna\\?).*→\\s*8\\s*mucche$"
+   ]
+  },
+  "itk-mat-giochi-bottega|K-139": {
+   "A": [
+    "^(?=.*La\\s*palla\\s*costa\\s*tre\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*tre\\s*euro\\?).*→\\s*2\\s*€\\s*e\\s*1\\s*€$",
+    "^(?=.*Il\\s*libro\\s*costa\\s*sette\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*sette\\s*euro\\?).*→\\s*5\\s*€\\s*e\\s*2\\s*€$",
+    "^(?=.*Il\\s*trenino\\s*costa\\s*cinque\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*cinque\\s*euro\\?).*→\\s*2\\s*€\\s*e\\s*2\\s*€\\s*e\\s*1\\s*€$"
+   ],
+   "B": [
+    "^(?=.*La\\s*barca\\s*costa\\s*quattro\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*quattro\\s*euro\\?).*→\\s*2\\s*€\\s*e\\s*2\\s*€$",
+    "^(?=.*La\\s*bambola\\s*costa\\s*sei\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*sei\\s*euro\\?).*→\\s*5\\s*€\\s*e\\s*1\\s*€$",
+    "^(?=.*Il\\s*robot\\s*costa\\s*otto\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*otto\\s*euro\\?).*→\\s*5\\s*€\\s*e\\s*2\\s*€\\s*e\\s*1\\s*€$"
+   ]
+  },
+  "itk-rag-guarda-pensa|K-039": {
+   "A": [
+    "^(?=.*Quale\\s*pesce\\s*è\\s*diverso\\?).*→\\s*il\\s*pesce\\s*girato$",
+    "^(?=.*Quale\\s*casetta\\s*è\\s*diversa\\?).*→\\s*la\\s*casetta\\s*senza\\s*camino$",
+    "^(?=.*Quale\\s*cane\\s*è\\s*diverso\\?).*→\\s*il\\s*cane\\s*girato$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*macchinina\\s*è\\s*diversa\\?).*→\\s*la\\s*macchinina\\s*girata$",
+    "^(?=.*Quale\\s*fiore\\s*è\\s*diverso\\?).*→\\s*il\\s*fiore\\s*con\\s*una\\s*foglia\\s*sola$",
+    "^(?=.*Quale\\s*gallina\\s*è\\s*diversa\\?).*→\\s*la\\s*gallina\\s*girata$"
+   ]
+  },
+  "itk-rag-guarda-pensa|K-057": {
+   "A": [
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*il\\s*coniglio$",
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*la\\s*chitarra$",
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*la\\s*teiera$"
+   ],
+   "B": [
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*il\\s*cavallo$",
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*la\\s*tromba$",
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*l’orsetto$"
+   ]
+  },
+  "year-k-math-beginning|K-064": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*cane\\s*è\\s*dentro\\s*la\\s*scatola\\?).*→\\s*dentro$",
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*gatto\\s*è\\s*sopra\\s*il\\s*tavolo\\?).*→\\s*sopra$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*gatto\\s*è\\s*accanto\\s*alla\\s*scatola\\?).*→\\s*accanto$",
+    "^(?=.*In\\s*quale\\s*figura\\s*la\\s*palla\\s*è\\s*sotto\\s*la\\s*sedia\\?).*→\\s*sotto$"
+   ]
+  },
+  "year-k-math-beginning|K-032": {
+   "A": [
+    "^(?=.*Quale\\s*torre\\s*è\\s*la\\s*più\\s*alta\\?).*→\\s*torre\\s*di\\s*5$",
+    "^(?=.*Quale\\s*torre\\s*è\\s*la\\s*più\\s*bassa\\?).*→\\s*torre\\s*di\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*torre\\s*è\\s*la\\s*più\\s*alta\\?).*→\\s*torre\\s*di\\s*6$",
+    "^(?=.*Quale\\s*torre\\s*è\\s*la\\s*più\\s*bassa\\?).*→\\s*torre\\s*di\\s*1$"
+   ]
+  },
+  "year-k-math-beginning|K-002": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*tre\\s*mele\\?).*→\\s*3\\s*mele$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*cinque\\s*palle\\?).*→\\s*5\\s*palle$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*quattro\\s*pesci\\?).*→\\s*4\\s*pesci$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*cinque\\s*tulipani\\?).*→\\s*5\\s*tulipani$"
+   ]
+  },
+  "year-k-math-beginning|K-008": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*piatto\\s*ci\\s*sono\\s*più\\s*biscotti\\?).*→\\s*4\\s*biscotti$",
+    "^(?=.*In\\s*quale\\s*cestino\\s*ci\\s*sono\\s*meno\\s*mele\\?).*→\\s*1\\s*mela$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*scatola\\s*ci\\s*sono\\s*più\\s*palle\\?).*→\\s*4\\s*palle$",
+    "^(?=.*In\\s*quale\\s*piatto\\s*ci\\s*sono\\s*meno\\s*fragole\\?).*→\\s*2\\s*fragole$"
+   ]
+  },
+  "year-k-math-middle|K-002": {
+   "A": [
+    "^(?=.*Quanti\\s*sono\\s*i\\s*gufi\\?).*→\\s*8\\s*puntini$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*pere\\?).*→\\s*6\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*sono\\s*i\\s*gatti\\?).*→\\s*7\\s*puntini$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*mucche\\?).*→\\s*5\\s*puntini$"
+   ]
+  },
+  "year-k-math-middle|K-075": {
+   "A": [
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*la\\s*vela\\?).*→\\s*3\\s*puntini$",
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*la\\s*gonna\\?).*→\\s*4\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*la\\s*bandierina\\?).*→\\s*3\\s*puntini$",
+    "^(?=.*Quanti\\s*lati\\s*ha\\s*il\\s*tappeto\\?).*→\\s*4\\s*puntini$"
+   ]
+  },
+  "year-k-math-middle|K-018": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*quattro\\s*puntini\\?).*→\\s*4\\s*puntini$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*cinque\\s*puntini\\?).*→\\s*5\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*tre\\s*puntini\\?).*→\\s*3\\s*puntini$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*sei\\s*puntini\\?).*→\\s*6\\s*puntini$"
+   ]
+  },
+  "year-k-math-middle|K-443": {
+   "A": [
+    "^(?=.*Ci\\s*sono\\s*sette\\s*aquiloni\\.\\s*Ne\\s*arriva\\s*un\\s*altro\\.\\s*Quanti\\s*sono\\s*adesso\\?).*→\\s*8\\s*puntini$",
+    "^(?=.*Ci\\s*sono\\s*sei\\s*fragole\\.\\s*Una\\s*la\\s*mangiamo\\.\\s*Quante\\s*sono\\s*adesso\\?).*→\\s*5\\s*puntini$"
+   ],
+   "B": [
+    "^(?=.*Ci\\s*sono\\s*otto\\s*pecore\\.\\s*Ne\\s*arriva\\s*un’altra\\.\\s*Quante\\s*sono\\s*adesso\\?).*→\\s*9\\s*puntini$",
+    "^(?=.*Ci\\s*sono\\s*cinque\\s*libri\\.\\s*Uno\\s*lo\\s*prestiamo\\.\\s*Quanti\\s*sono\\s*adesso\\?).*→\\s*4\\s*puntini$"
+   ]
+  },
+  "year-k-math-middle|K-368": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*ha\\s*la\\s*forma\\s*di\\s*un\\s*cerchio\\?).*→\\s*il\\s*piatto$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*la\\s*forma\\s*di\\s*un\\s*rettangolo\\?).*→\\s*la\\s*porta$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*ha\\s*la\\s*forma\\s*di\\s*un\\s*cerchio\\?).*→\\s*l’orologio$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*la\\s*forma\\s*di\\s*un\\s*rettangolo\\?).*→\\s*il\\s*libro$"
+   ]
+  },
+  "year-k-math-middle|K-046": {
+   "A": [
+    "^(?=.*Chi\\s*viene\\s*dopo\\s*nella\\s*fila\\s*degli\\s*animali\\?).*→\\s*la\\s*pecora$",
+    "^(?=.*Che\\s*cosa\\s*viene\\s*dopo\\s*nella\\s*fila\\s*degli\\s*strumenti\\?).*→\\s*il\\s*tamburo$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*viene\\s*dopo\\s*nella\\s*fila\\s*dei\\s*vestiti\\?).*→\\s*il\\s*guanto$",
+    "^(?=.*Che\\s*cosa\\s*viene\\s*dopo\\s*nella\\s*fila\\s*dei\\s*giochi\\?).*→\\s*la\\s*bambola$"
+   ]
+  },
+  "year-k-math-end|K-454": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*sette\\s*palline\\?).*→\\s*5\\s*e\\s*2$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*nove\\s*palline\\?).*→\\s*6\\s*e\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*otto\\s*palline\\?).*→\\s*6\\s*e\\s*2$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*in\\s*tutto\\s*dieci\\s*palline\\?).*→\\s*6\\s*e\\s*4$"
+   ]
+  },
+  "year-k-math-end|K-451": {
+   "A": [
+    "^(?=.*Sette\\s*anatre\\s*nuotano\\s*nello\\s*stagno\\.\\s*Tre\\s*escono\\s*dall’acqua\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*4$",
+    "^(?=.*Otto\\s*pecore\\s*sono\\s*nel\\s*prato\\.\\s*Due\\s*tornano\\s*nella\\s*stalla\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Sei\\s*fragole\\s*sono\\s*nel\\s*piatto\\.\\s*Una\\s*la\\s*mangiamo\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*5$",
+    "^(?=.*Nove\\s*macchinine\\s*sono\\s*sullo\\s*scaffale\\.\\s*Due\\s*le\\s*prendiamo\\.\\s*Quante\\s*ne\\s*restano\\?).*→\\s*7$"
+   ]
+  },
+  "year-k-math-end|K-135": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*più,\\s*la\\s*macchinina\\s*o\\s*la\\s*banana\\?).*→\\s*la\\s*banana$",
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*meno,\\s*la\\s*teiera\\s*o\\s*il\\s*limone\\?).*→\\s*il\\s*limone$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*più,\\s*la\\s*carota\\s*o\\s*la\\s*cipolla\\?).*→\\s*la\\s*cipolla$",
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*meno,\\s*il\\s*guanto\\s*o\\s*il\\s*libro\\?).*→\\s*il\\s*guanto$"
+   ]
+  },
+  "year-k-math-end|K-823": {
+   "A": [
+    "^(?=.*Quale\\s*strumento\\s*abbiamo\\s*suonato\\s*di\\s*più\\?).*→\\s*il\\s*tamburo$",
+    "^(?=.*Quale\\s*animale\\s*abbiamo\\s*visto\\s*di\\s*meno\\?).*→\\s*il\\s*coniglio$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*ortaggio\\s*abbiamo\\s*raccolto\\s*di\\s*più\\?).*→\\s*la\\s*carota$",
+    "^(?=.*Quale\\s*frutto\\s*abbiamo\\s*mangiato\\s*di\\s*meno\\?).*→\\s*la\\s*banana$"
+   ]
+  },
+  "year-k-math-end|K-139": {
+   "A": [
+    "^(?=.*L’aquilone\\s*costa\\s*sei\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*sei\\s*euro\\?).*→\\s*2\\s*€\\s*e\\s*2\\s*€\\s*e\\s*2\\s*€$",
+    "^(?=.*La\\s*macchinina\\s*costa\\s*tre\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*tre\\s*euro\\?).*→\\s*1\\s*€\\s*e\\s*1\\s*€\\s*e\\s*1\\s*€$"
+   ],
+   "B": [
+    "^(?=.*L’orsetto\\s*costa\\s*sette\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*sette\\s*euro\\?).*→\\s*5\\s*€\\s*e\\s*1\\s*€\\s*e\\s*1\\s*€$",
+    "^(?=.*Il\\s*dado\\s*costa\\s*due\\s*euro\\.\\s*Dove\\s*ci\\s*sono\\s*proprio\\s*due\\s*euro\\?).*→\\s*1\\s*€\\s*e\\s*1\\s*€$"
+   ]
+  }
+ },
+ "units": {
+  "itk-mat-dove-sono": {
+   "instruction": {
+    "K-064": "Ascolta. Cerchia la figura giusta.",
+    "K-032": "Guarda bene. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-064": 3,
+    "K-032": 3
+   },
+   "seeds": {
+    "K-064": 3,
+    "K-032": 3
+   },
+   "kindOnly": {
+    "K-064": "fk",
+    "K-032": "fk"
+   },
+   "keyAttr": {
+    "K-064": "mk",
+    "K-032": "mk"
+   },
+   "shapesOk": [
+    "K-064",
+    "K-032"
+   ],
+   "dropType": {
+    "K-066": "The part of this lesson takes its cards from its other sheet.",
+    "K-035": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-mat-quanti-sono": {
+   "instruction": {
+    "K-002": "Conta. Cerchia i puntini giusti.",
+    "K-018": "Guarda in fretta, senza contare. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-002": 3,
+    "K-018": 3
+   },
+   "seeds": {
+    "K-002": 3,
+    "K-018": 3
+   },
+   "kindOnly": {
+    "K-002": "fk",
+    "K-018": "fk"
+   },
+   "keyAttr": {
+    "K-002": "mk",
+    "K-018": "mk"
+   },
+   "shapesOk": [
+    "K-002",
+    "K-018"
+   ],
+   "dropType": {
+    "K-007": "The part of this lesson takes its cards from its other sheet.",
+    "K-017": "The part of this lesson takes its cards from its other sheet."
+   },
+   "keyNote": {
+    "K-018": "Copri il riquadro con un cartoncino, scoprilo per il tempo di dire «mille e uno», ricopri, e poi chiedi."
+   }
+  },
+  "itk-mat-piu-meno": {
+   "instruction": {
+    "K-008": "Guarda i due disegni. Cerchia quello giusto.",
+    "K-443": "Ascolta la storia. Cerchia i puntini giusti."
+   },
+   "take": {
+    "K-008": 3,
+    "K-443": 3
+   },
+   "seeds": {
+    "K-008": 3,
+    "K-443": 3
+   },
+   "kindOnly": {
+    "K-008": "fk",
+    "K-443": "fk"
+   },
+   "keyAttr": {
+    "K-008": "mk",
+    "K-443": "mk"
+   },
+   "shapesOk": [
+    "K-008",
+    "K-443"
+   ],
+   "dropType": {
+    "K-009": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-mat-forme": {
+   "instruction": {
+    "K-368": "Ascolta. Cerchia la figura giusta.",
+    "K-075": "Passa il dito sul bordo e conta i lati. Cerchia i puntini giusti."
+   },
+   "take": {
+    "K-368": 3,
+    "K-075": 3
+   },
+   "seeds": {
+    "K-368": 3,
+    "K-075": 3
+   },
+   "kindOnly": {
+    "K-368": "fk",
+    "K-075": "fk"
+   },
+   "keyAttr": {
+    "K-368": "mk",
+    "K-075": "mk"
+   },
+   "shapesOk": [
+    "K-368",
+    "K-075"
+   ],
+   "dropType": {
+    "K-265": "The part of this lesson takes its cards from its other sheet.",
+    "K-076": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-mat-ritmi": {
+   "instruction": {
+    "K-046": "Leggi la riga ad alta voce. Che cosa viene dopo? Cerchia la figura giusta.",
+    "K-048": "Leggi la riga ad alta voce. Che cosa manca? Cerchia la figura giusta."
+   },
+   "take": {
+    "K-046": 3,
+    "K-048": 3
+   },
+   "seeds": {
+    "K-046": 3,
+    "K-048": 3
+   },
+   "kindOnly": {
+    "K-046": "fk",
+    "K-048": "fk"
+   },
+   "keyAttr": {
+    "K-046": "mk",
+    "K-048": "mk"
+   },
+   "shapesOk": [
+    "K-046",
+    "K-048"
+   ],
+   "dropType": {
+    "K-047": "The part of this lesson takes its cards from its other sheet.",
+    "K-049": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-mat-numeri": {
+   "instruction": {
+    "K-019": "Leggi la fila con l’insegnante. Quale numero manca? Cerchialo.",
+    "K-030": "La fila comincia dalla casetta. Chi è? Cerchia la figura giusta."
+   },
+   "take": {
+    "K-019": 3,
+    "K-030": 3
+   },
+   "seeds": {
+    "K-019": 3,
+    "K-030": 3
+   },
+   "kindOnly": {
+    "K-019": "fk",
+    "K-030": "fk"
+   },
+   "keyAttr": {
+    "K-019": "mk",
+    "K-030": "mk"
+   },
+   "shapesOk": [
+    "K-019",
+    "K-030"
+   ],
+   "dropType": {
+    "K-320": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-mat-numeri-nascosti": {
+   "instruction": {
+    "K-454": "Conta le palline scure e quelle chiare, tutte insieme. Cerchia la figura giusta.",
+    "K-457": "La scatola ha dieci posti. Cerchia il numero giusto."
+   },
+   "take": {
+    "K-454": 3,
+    "K-457": 3
+   },
+   "seeds": {
+    "K-454": 3,
+    "K-457": 3
+   },
+   "kindOnly": {
+    "K-454": "fk",
+    "K-457": "fk"
+   },
+   "keyAttr": {
+    "K-454": "mk",
+    "K-457": "mk"
+   },
+   "shapesOk": [
+    "K-454",
+    "K-457"
+   ],
+   "dropType": {
+    "K-636": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-mat-aggiungo-tolgo": {
+   "instruction": {
+    "K-028": "Metti insieme e conta. Cerchia il numero giusto.",
+    "K-451": "Ascolta la storia. Quanti ne restano? Cerchia il numero giusto."
+   },
+   "take": {
+    "K-028": 3,
+    "K-451": 3
+   },
+   "seeds": {
+    "K-028": 3,
+    "K-451": 3
+   },
+   "kindOnly": {
+    "K-028": "fk",
+    "K-451": "fk"
+   },
+   "keyAttr": {
+    "K-028": "mk",
+    "K-451": "mk"
+   },
+   "shapesOk": [
+    "K-028",
+    "K-451"
+   ],
+   "dropType": {}
+  },
+  "itk-mat-misuro": {
+   "instruction": {
+    "K-135": "Guarda la bilancia. Cerchia la figura giusta.",
+    "K-885": "Le tazze mostrano quanta acqua ci sta. Contale. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-135": 3,
+    "K-885": 3
+   },
+   "seeds": {
+    "K-135": 3,
+    "K-885": 3
+   },
+   "kindOnly": {
+    "K-135": "fk",
+    "K-885": "fk"
+   },
+   "keyAttr": {
+    "K-135": "mk",
+    "K-885": "mk"
+   },
+   "shapesOk": [
+    "K-135",
+    "K-885"
+   ],
+   "dropType": {}
+  },
+  "itk-mat-tempo-dati": {
+   "instruction": {
+    "K-886": "Ascolta. È mattina, è pomeriggio o è notte? Cerchia la figura giusta.",
+    "K-823": "Conta le file. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-886": 3,
+    "K-823": 3
+   },
+   "seeds": {
+    "K-886": 3,
+    "K-823": 3
+   },
+   "kindOnly": {
+    "K-886": "fk",
+    "K-823": "fk"
+   },
+   "keyAttr": {
+    "K-886": "mk",
+    "K-823": "mk"
+   },
+   "shapesOk": [
+    "K-886",
+    "K-823"
+   ],
+   "dropType": {}
+  },
+  "itk-mat-oltre-dieci": {
+   "instruction": {
+    "K-640": "Conta con calma. Cerchia il numero giusto.",
+    "K-627": "La scatola di sopra è piena: dieci palline. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-640": 3,
+    "K-627": 3
+   },
+   "seeds": {
+    "K-640": 3,
+    "K-627": 3
+   },
+   "kindOnly": {
+    "K-640": "fk",
+    "K-627": "fk"
+   },
+   "keyAttr": {
+    "K-640": "mk",
+    "K-627": "mk"
+   },
+   "shapesOk": [
+    "K-640",
+    "K-627"
+   ],
+   "dropType": {
+    "K-637": "The part of this lesson takes its cards from its other sheet."
+   },
+   "keyNote": {
+    "K-640": "Tieni in vista la fila dei numeri."
+   }
+  },
+  "itk-mat-giochi-bottega": {
+   "instruction": {
+    "K-016": "Metti insieme a due a due con gli occhi. Cerchia la figura giusta.",
+    "K-139": "Guarda il cartellino. Dove ci sono i soldi giusti? Cerchiali."
+   },
+   "take": {
+    "K-016": 3,
+    "K-139": 3
+   },
+   "seeds": {
+    "K-016": 3,
+    "K-139": 3
+   },
+   "kindOnly": {
+    "K-016": "fk",
+    "K-139": "fk"
+   },
+   "keyAttr": {
+    "K-016": "mk",
+    "K-139": "mk"
+   },
+   "shapesOk": [
+    "K-016",
+    "K-139"
+   ],
+   "dropType": {}
+  },
+  "itk-rag-guarda-pensa": {
+   "instruction": {
+    "K-039": "Tre sono uguali. Cerchia quello diverso.",
+    "K-057": "Guarda l’ombra. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-039": 3,
+    "K-057": 3
+   },
+   "seeds": {
+    "K-039": 3,
+    "K-057": 3
+   },
+   "kindOnly": {
+    "K-039": "fk",
+    "K-057": "fk"
+   },
+   "keyAttr": {
+    "K-039": "mk",
+    "K-057": "mk"
+   },
+   "shapesOk": [
+    "K-039",
+    "K-057"
+   ],
+   "dropType": {
+    "K-058": "The part of this lesson takes its cards from its other sheet.",
+    "K-069": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "year-k-math-beginning": {
+   "instruction": {
+    "K-064": "Ascolta. Cerchia la figura giusta.",
+    "K-032": "Guarda bene. Cerchia la figura giusta.",
+    "K-002": "Conta. Cerchia la figura giusta.",
+    "K-008": "Guarda i due disegni. Cerchia quello giusto."
+   },
+   "take": {
+    "K-064": 2,
+    "K-032": 2,
+    "K-002": 2,
+    "K-008": 2
+   },
+   "seeds": {
+    "K-064": 3,
+    "K-032": 3,
+    "K-002": 3,
+    "K-008": 3
+   },
+   "kindOnly": {
+    "K-064": "fk",
+    "K-032": "fk",
+    "K-002": "fk",
+    "K-008": "fk"
+   },
+   "keyAttr": {
+    "K-064": "mk",
+    "K-032": "mk",
+    "K-002": "mk",
+    "K-008": "mk"
+   },
+   "shapesOk": [
+    "K-064",
+    "K-032",
+    "K-002",
+    "K-008"
+   ]
+  },
+  "year-k-math-middle": {
+   "instruction": {
+    "K-002": "Conta. Cerchia i puntini giusti.",
+    "K-075": "Passa il dito sul bordo e conta i lati. Cerchia i puntini giusti.",
+    "K-018": "Guarda in fretta, senza contare. Cerchia la figura giusta.",
+    "K-443": "Ascolta la storia. Cerchia i puntini giusti.",
+    "K-368": "Ascolta. Cerchia la figura giusta.",
+    "K-046": "Leggi la riga ad alta voce. Che cosa viene dopo? Cerchia la figura giusta."
+   },
+   "take": {
+    "K-002": 2,
+    "K-075": 2,
+    "K-018": 2,
+    "K-443": 2,
+    "K-368": 2,
+    "K-046": 2
+   },
+   "seeds": {
+    "K-002": 3,
+    "K-075": 3,
+    "K-018": 3,
+    "K-443": 3,
+    "K-368": 3,
+    "K-046": 3
+   },
+   "kindOnly": {
+    "K-002": "fk",
+    "K-075": "fk",
+    "K-018": "fk",
+    "K-443": "fk",
+    "K-368": "fk",
+    "K-046": "fk"
+   },
+   "keyAttr": {
+    "K-002": "mk",
+    "K-075": "mk",
+    "K-018": "mk",
+    "K-443": "mk",
+    "K-368": "mk",
+    "K-046": "mk"
+   },
+   "shapesOk": [
+    "K-002",
+    "K-075",
+    "K-018",
+    "K-443",
+    "K-368",
+    "K-046"
+   ]
+  },
+  "year-k-math-end": {
+   "instruction": {
+    "K-454": "Conta le palline scure e quelle chiare, tutte insieme. Cerchia la figura giusta.",
+    "K-451": "Ascolta la storia. Quanti ne restano? Cerchia il numero giusto.",
+    "K-135": "Guarda la bilancia. Cerchia la figura giusta.",
+    "K-823": "Conta le file. Cerchia la figura giusta.",
+    "K-139": "Guarda il cartellino. Dove ci sono i soldi giusti? Cerchiali."
+   },
+   "take": {
+    "K-454": 2,
+    "K-451": 2,
+    "K-135": 2,
+    "K-823": 2,
+    "K-139": 2
+   },
+   "seeds": {
+    "K-454": 3,
+    "K-451": 3,
+    "K-135": 3,
+    "K-823": 3,
+    "K-139": 3
+   },
+   "kindOnly": {
+    "K-454": "fk",
+    "K-451": "fk",
+    "K-135": "fk",
+    "K-823": "fk",
+    "K-139": "fk"
+   },
+   "keyAttr": {
+    "K-454": "mk",
+    "K-451": "mk",
+    "K-135": "mk",
+    "K-823": "mk",
+    "K-139": "mk"
+   },
+   "shapesOk": [
+    "K-454",
+    "K-451",
+    "K-135",
+    "K-823",
+    "K-139"
+   ]
+  }
+ },
+ "drop": {
+  "itk-mat-dove-sono": {
+   "K:position-words#dentro-e-fuori-destra-e-sinistra": "[units-math-k] Inside and outside are heard when the child tells where things are; right and left are play at this age.",
+   "K:gym-course-on-paper": "[units-math-k] The course is walked and told; a card would only ask for the picture.",
+   "P:build-like-the-picture": "[units-math-k] Copying a building needs the blocks in the hand.",
+   "K:compare-size-extremes#lungo-e-corto-trovo-tutti-i": "[units-math-k] Large and small are asked in the second part; long and short are the same way of looking.",
+   "K:order-by-size": "[units-math-k] Putting things in a row by size is seen with the things on the carpet.",
+   "K:classify-count-kinds": "[units-math-k] Seen in the part the teacher watches at the end of this check."
+  },
+  "itk-mat-quanti-sono": {
+   "P:how-many-are-we": "[units-math-k] The roll call is counted together every morning.",
+   "K:one-to-one": "[units-math-k] One for each is watched in the observation of the next unit.",
+   "K:move-and-count": "[units-math-k] Jumps are counted with the whole body.",
+   "K:count-out-n": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:conservation": "[units-math-k] The insegnante hears it in the last part when she asks how many there are.",
+   "K:zero": "[units-math-k] Zero is met as the empty plate; it comes back with the written numbers in January."
+  },
+  "itk-mat-piu-meno": {
+   "K:compare-groups": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:find-the-change": "[units-math-k] What was before and what came after is told with the things on the table.",
+   "K:estimate": "[units-math-k] A guess is never wrong: it has no key."
+  },
+  "itk-mat-forme": {
+   "K:scene-search": "[units-math-k] The hunt for shapes in real things is asked in the observation of January.",
+   "K:compose-shapes": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:faces-of-solids": "[units-math-k] The print of a box is seen when it is made.",
+   "K:mirror-image": "[units-math-k] The mirror is held in the hand.",
+   "K:draw-shapes": "[units-math-k] The hand is watched while the child draws, not judged on a card."
+  },
+  "itk-mat-ritmi": {
+   "K:patterns#grande-e-piccolo-su-e-giu": "[units-math-k] The two parts with rows ask the same way of thinking.",
+   "P:nature-pattern-mat": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:patterns-around-us": "[units-math-k] What repeats itself on a shirt or a fence has many right answers.",
+   "K:arrow-code-paths": "[units-math-k] The way of the bee is walked with the finger or on the floor."
+  },
+  "itk-mat-numeri": {
+   "K:numbers-around-us": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:numeral-formation": "[units-math-k] Tracing figures is a first meeting and is not judged in the scuola dell’infanzia.",
+   "K:numeral-formation#traccio-i-numeri-da-5-a": "[units-math-k] Tracing figures is a first meeting and is not judged in the scuola dell’infanzia.",
+   "K:before-after-back": "[units-math-k] Which number comes next is seen in the part with the missing number.",
+   "K:before-after-back#conto-all-indietro-dieci-nove-otto": "[units-math-k] Counting back is heard when the rocket starts."
+  },
+  "itk-mat-numeri-nascosti": {
+   "K:number-bonds-k#quanti-sono-nascosti-nella-mano": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:number-bonds-k#le-casette-dei-numeri": "[units-math-k] The two rooms of the house and the two colours of the first part ask the same."
+  },
+  "itk-mat-aggiungo-tolgo": {
+   "1:word-problems#piccole-storie-con-i-numeri": "[units-math-k] The stories are told with things; the part on taking away tells such a story too.",
+   "2:share-and-group#uno-a-te-uno-a-me": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:whole-and-half": "[units-math-k] Halves are made at the table with something to share.",
+   "K:explain-how-i-solved": "[units-math-k] How the child did it is heard in the last part."
+  },
+  "itk-mat-misuro": {
+   "K:estimate-with-hands-and-feet": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:measure-fair": "[units-math-k] Without gaps from end to end: it is watched in the last part.",
+   "K:heavy-light": "[units-math-k] Weight is felt with the arms; the scales are asked in the first part."
+  },
+  "itk-mat-tempo-dati": {
+   "K:days-of-week": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:simple-calendar": "[units-math-k] Counting the sleeps is heard in the talk about the days.",
+   "K:how-long-does-it-take": "[units-math-k] What lasts longer is tried out with an hourglass.",
+   "K:tally-marks": "[units-math-k] Tallies are made during a game."
+  },
+  "itk-mat-oltre-dieci": {
+   "K:numeral-formation#traccio-i-numeri-da-11-a": "[units-math-k] Beyond ten everything is play: nothing is judged.",
+   "K:count-forward-missing#quale-numero-manca-la-fila-fino": "[units-math-k] Beyond ten everything is play: the words are heard in the last part.",
+   "K:count-on": "[units-math-k] Seen in the part the teacher watches at the end of this check."
+  },
+  "itk-mat-giochi-bottega": {
+   "K:moves-on-a-track": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:dice-tally-which-more-often": "[units-math-k] Reading the dice is watched while playing."
+  },
+  "itk-rag-guarda-pensa": {
+   "K:spot-the-difference": "[units-math-k] Looking closely is asked in the part with the odd one out.",
+   "K:what-is-missing": "[units-math-k] Seen in the part the teacher watches at the end of this check.",
+   "K:mazes": "[units-math-k] The way is found with the finger; there is no wrong try.",
+   "K:grid-copy": "[units-math-k] Copying on squares is seen in the drawing.",
+   "K:matrix-logic": "[units-math-k] The rule of a grid is talked over together."
+  }
+ },
+ "checks": {
+  "year-k-math-beginning": {
+   "instruction": {
+    "K-064": "Ascolta. Cerchia la figura giusta.",
+    "K-032": "Guarda bene. Cerchia la figura giusta.",
+    "K-002": "Conta. Cerchia la figura giusta.",
+    "K-008": "Guarda i due disegni. Cerchia quello giusto."
+   }
+  },
+  "year-k-math-middle": {
+   "instruction": {
+    "K-002": "Conta. Cerchia i puntini giusti.",
+    "K-075": "Passa il dito sul bordo e conta i lati. Cerchia i puntini giusti.",
+    "K-018": "Guarda in fretta, senza contare. Cerchia la figura giusta.",
+    "K-443": "Ascolta la storia. Cerchia i puntini giusti.",
+    "K-368": "Ascolta. Cerchia la figura giusta.",
+    "K-046": "Leggi la riga ad alta voce. Che cosa viene dopo? Cerchia la figura giusta."
+   }
+  },
+  "year-k-math-end": {
+   "instruction": {
+    "K-454": "Conta le palline scure e quelle chiare, tutte insieme. Cerchia la figura giusta.",
+    "K-451": "Ascolta la storia. Quanti ne restano? Cerchia il numero giusto.",
+    "K-135": "Guarda la bilancia. Cerchia la figura giusta.",
+    "K-823": "Conta le file. Cerchia la figura giusta.",
+    "K-139": "Guarda il cartellino. Dove ci sono i soldi giusti? Cerchiali."
+   }
+  }
+ }
+}

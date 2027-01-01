@@ -5127,6 +5127,12 @@
   "K-105": {
    "family": "find-the-differences"
   },
+  "K-106": {
+   "family": "geometry"
+  },
+  "K-108": {
+   "family": "symmetry"
+  },
   "K-110": {
    "family": "graphing-data"
   },
@@ -5166,8 +5172,20 @@
   "K-125": {
    "family": "word-building"
   },
+  "K-128": {
+   "family": "comparing-groups"
+  },
   "K-129": {
    "family": "counting-pictures"
+  },
+  "K-130": {
+   "family": "comparing-groups"
+  },
+  "K-131": {
+   "family": "comparing-sizes"
+  },
+  "K-134": {
+   "family": "measurement"
   },
   "K-135": {
    "family": "measurement"
@@ -5238,6 +5256,9 @@
   "K-162": {
    "family": "comparing-groups"
   },
+  "K-164": {
+   "family": "measurement"
+  },
   "K-166": {
    "family": "patterns"
   },
@@ -5250,8 +5271,14 @@
   "K-178": {
    "family": "story-sequencing"
   },
+  "K-180": {
+   "family": "measurement"
+  },
   "K-181": {
    "family": "tally-counting"
+  },
+  "K-182": {
+   "family": "patterns"
   },
   "K-183": {
    "family": "maps"
@@ -6141,6 +6168,9 @@
   "K-770": {
    "family": "all-about-me"
   },
+  "K-772": {
+   "family": "counting-pictures"
+  },
   "K-777": {
    "family": "sorting-categories"
   },
@@ -6152,6 +6182,9 @@
   },
   "K-780": {
    "family": "matching"
+  },
+  "K-781": {
+   "family": "comparing-groups"
   },
   "K-782": {
    "family": "sorting-categories"

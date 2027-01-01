@@ -1772,5 +1772,1149 @@
     }
    }
   ]
+ },
+ "itk-mat-dove-sono": {
+  "type": "K-013",
+  "level": 2,
+  "taskA": "sassi-pigne",
+  "taskB": "mattoncini-cucchiai",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Metti insieme le cose che stanno bene insieme e racconta dove sono.",
+  "childNote": "Qui metti in ordine e racconti.",
+  "teacherNote": "Otto cose mescolate sul tappeto e due vassoi vuoti. Osservazione A: sassi e pigne. Osservazione B: mattoncini e cucchiai. Sassi e mattoncini siano più grandi di un pugno chiuso di bambino. Lascialo ordinare come vuole: per tipo, per grandezza, per colore. Poi chiedi: «Dove sono le pigne?». Vale anche la parola in un’altra lingua, se la mano la accompagna.",
+  "ui": {
+   "observeLine": "Parte {part}: mettere insieme e raccontare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino mette in ordine",
+   "tpObsPart": "Mettere insieme e raccontare"
+  },
+  "points": [
+   {
+    "id": "gruppi",
+    "name": "Trova una regola",
+    "kind": "content",
+    "label": "Regola",
+    "notYet": {
+     "shows": "Sposta le cose per giocarci.",
+     "example": "La pigna fa il porcospino e il sasso è la sua casa."
+    },
+    "nearly": {
+     "shows": "Comincia con una regola e per strada la cambia.",
+     "example": "Prima tutte le pigne, poi le cose grandi."
+    },
+    "secure": {
+     "shows": "Tiene la stessa regola fino all’ultima cosa.",
+     "example": "Restano due sassi: li guarda e li mette con gli altri."
+    },
+    "next": {
+     "notYet": "Riordinate insieme un cesto alla volta, come nell’attività 8, «Metto insieme e conto ogni tipo».",
+     "nearly": "Quando si ferma, chiedigli: «Questi perché stanno insieme?»",
+     "secure": "Fagli inventare una regola segreta: tu la devi scoprire."
+    }
+   },
+   {
+    "id": "posti",
+    "name": "Dice dove stanno le cose",
+    "kind": "content",
+    "label": "Dove",
+    "notYet": {
+     "shows": "Indica con il dito.",
+     "example": "«Lì!»"
+    },
+    "nearly": {
+     "shows": "Usa una parola di posto quando gliene offri due.",
+     "example": "«Sopra o sotto?» «Sopra.»"
+    },
+    "secure": {
+     "shows": "Usa da solo due parole di posto.",
+     "example": "«I sassi sono nel vassoio, accanto alla finestra.»"
+    },
+    "next": {
+     "notYet": "Giocate con il proprio corpo: attività 1, «Sopra, sotto, accanto, in mezzo».",
+     "nearly": "Fatelo raccontare dopo il percorso in salone: attività 3, «Il nostro percorso: lo faccio e lo racconto».",
+     "secure": "Nasconde lui una cosa e guida gli altri con le parole."
+    }
+   },
+   {
+    "id": "quante",
+    "name": "Dice quante sono",
+    "kind": "conventions",
+    "label": "Quante",
+    "notYet": {
+     "shows": "Risponde con «tante».",
+     "example": "Apre le braccia."
+    },
+    "nearly": {
+     "shows": "Conta e a volte salta una cosa o la tocca due volte.",
+     "example": "«Uno, due, tre, tre, quattro.»"
+    },
+    "secure": {
+     "shows": "Tocca ogni cosa una volta e dice il numero.",
+     "example": "«Quattro pigne.»"
+    },
+    "next": {
+     "notYet": "Spostate ogni cosa mentre la contate: di qua quelle già dette, di là le altre.",
+     "nearly": "Fagli mettere le cose in fila prima di contare.",
+     "secure": "Chiedi quante cose ci sono nei due vassoi insieme."
+    }
+   }
+  ]
+ },
+ "itk-mat-quanti-sono": {
+  "type": "K-011",
+  "level": 2,
+  "taskA": "otto",
+  "taskB": "sette",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Prendi dal cesto proprio quello che ti chiedo.",
+  "childNote": "Qui prendi il numero giusto di cose.",
+  "teacherNote": "Un cesto con quindici cose e un vassoio vuoto. Osservazione A: otto mattoncini. Osservazione B: sette pigne. Di’ il numero una volta e non contare con lui. Quando ha finito, chiedi soltanto: «Quanti sono?». Chi conta in un’altra lingua ti insegna i suoi numeri.",
+  "ui": {
+   "observeLine": "Parte {part}: prendere il numero giusto. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre il bambino prende le cose dal cesto",
+   "tpObsPart": "Prendere il numero giusto"
+  },
+  "points": [
+   {
+    "id": "uno-a-uno",
+    "name": "Una cosa, un numero",
+    "kind": "content",
+    "label": "Uno a uno",
+    "notYet": {
+     "shows": "La voce e la mano vanno ognuna per conto suo.",
+     "example": "Dice già sei e ha preso tre mattoncini."
+    },
+    "nearly": {
+     "shows": "Vanno insieme se rallenta.",
+     "example": "Fino a cinque tutto bene, poi corre."
+    },
+    "secure": {
+     "shows": "Un numero per ogni cosa che posa.",
+     "example": "Posa, dice, posa, dice."
+    },
+    "next": {
+     "notYet": "Fate un gesto per ogni numero: attività 4, «Salto, batto le mani e conto».",
+     "nearly": "Prima un piatto a ognuno: attività 2, «Uno per ciascuno: basta per tutti?».",
+     "secure": "Conta le cose che non si possono spostare, come le finestre."
+    }
+   },
+   {
+    "id": "fermarsi",
+    "name": "Si ferma al numero",
+    "kind": "content",
+    "label": "Fermarsi",
+    "notYet": {
+     "shows": "Svuota il cesto.",
+     "example": "Il vassoio è pieno ed è molto contento."
+    },
+    "nearly": {
+     "shows": "Supera il numero e poi se ne accorge.",
+     "example": "«Erano otto!» E ne rimette due nel cesto."
+    },
+    "secure": {
+     "shows": "Si ferma quando arriva al numero chiesto.",
+     "example": "Posa l’ottavo mattoncino e allontana il cesto."
+    },
+    "next": {
+     "notYet": "Cominciate da tre e salite piano: attività 6, «Prendo proprio il numero giusto».",
+     "nearly": "Fagli ripetere il numero prima di cominciare.",
+     "secure": "Ora è lui che ordina e tu che prendi: sbaglia apposta."
+    }
+   },
+   {
+    "id": "quanti",
+    "name": "Sa quanti sono, dopo averli contati",
+    "kind": "conventions",
+    "label": "Quanti",
+    "notYet": {
+     "shows": "Alla domanda ricomincia a contare.",
+     "example": "«Quanti sono?» «Uno, due, tre…»"
+    },
+    "nearly": {
+     "shows": "Dice un numero, un po’ incerto, e controlla.",
+     "example": "«Otto?» E riconta."
+    },
+    "secure": {
+     "shows": "Risponde con l’ultimo numero che ha detto.",
+     "example": "«Otto.» E ti guarda come se fosse ovvio."
+    },
+    "next": {
+     "notYet": "Alla fine di ogni conta passa la mano intorno a tutto: «Otto, tutti insieme».",
+     "nearly": "Spostate le cose e chiedete di nuovo: attività 7, «Li ho spostati: quanti sono adesso?».",
+     "secure": "Aggiungine una sotto i suoi occhi: quante sono adesso?"
+    }
+   }
+  ]
+ },
+ "itk-mat-piu-meno": {
+  "type": "K-641",
+  "level": 2,
+  "taskA": "orsetti",
+  "taskB": "bambole",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Bastano per tutti? Scoprilo tu.",
+  "childNote": "Qui scopri se ce n’è per tutti.",
+  "teacherNote": "Sul tappeto gli ospiti, nel cesto le loro cose. Osservazione A: sei orsetti e cinque tazze. Osservazione B: sei bambole e cinque cucchiai. Tieni altre tazze e altri cucchiai in vista su una mensola bassa. Il bambino non sa che ne manca una. Non dire «conta»: lascia che trovi un suo modo. Alla fine chiedi: «Che cosa hai scoperto?».",
+  "ui": {
+   "observeLine": "Parte {part}: bastano per tutti?. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre il bambino confronta",
+   "tpObsPart": "Bastano per tutti?"
+  },
+  "points": [
+   {
+    "id": "modo",
+    "name": "Trova un modo per confrontare",
+    "kind": "content",
+    "label": "Modo",
+    "notYet": {
+     "shows": "Guarda e decide a occhio.",
+     "example": "«Sì, bastano!» E il cesto è ancora pieno."
+    },
+    "nearly": {
+     "shows": "Comincia a distribuire e poi lascia perdere.",
+     "example": "Tre orsetti hanno la tazza, il gioco diventa un altro."
+    },
+    "secure": {
+     "shows": "Va avanti fino all’ultimo: ne dà una a ciascuno o conta le due file.",
+     "example": "Una tazza davanti a ogni orsetto, senza saltarne nessuno."
+    },
+    "next": {
+     "notYet": "Apparecchiate davvero, una sedia alla volta: attività 1, «Formo le coppie: c’è un compagno per tutti?».",
+     "nearly": "Mettete le due file una di fronte all’altra.",
+     "secure": "Prova prima a dirlo senza toccare, poi controlla."
+    }
+   },
+   {
+    "id": "risposta",
+    "name": "Dice chi ne ha di più",
+    "kind": "content",
+    "label": "Di più",
+    "notYet": {
+     "shows": "Racconta che cosa fanno gli orsetti.",
+     "example": "«Questo ha sete.»"
+    },
+    "nearly": {
+     "shows": "Sa che qualcosa non torna.",
+     "example": "«Lui non ce l’ha.»"
+    },
+    "secure": {
+     "shows": "Usa «di più», «di meno» o dice quanti mancano.",
+     "example": "«Manca una tazza. Gli orsetti sono di più.»"
+    },
+    "next": {
+     "notYet": "Usate ogni giorno le parole di più e di meno: attività 2, «Dove sono di più? Dove sono di meno?».",
+     "nearly": "Completa la sua frase: «Quindi gli orsetti sono…»",
+     "secure": "Chiedi quante cose servono se arriva un altro ospite."
+    }
+   },
+   {
+    "id": "rimedio",
+    "name": "Trova un rimedio",
+    "kind": "conventions",
+    "label": "Rimedio",
+    "notYet": {
+     "shows": "Aspetta che ci pensi tu.",
+     "example": "Ti guarda e indica l’orsetto senza tazza."
+    },
+    "nearly": {
+     "shows": "Prova qualcosa, ma non basta ancora.",
+     "example": "Porta una manciata di tazze."
+    },
+    "secure": {
+     "shows": "Prende proprio quello che manca, o fa posto in un altro modo.",
+     "example": "«Ne prendo una.» Oppure: «Bevono in due dalla stessa»."
+    },
+    "next": {
+     "notYet": "Giocate a «uno in più, uno in meno»: attività 3, «Uno in più, uno in meno».",
+     "nearly": "Chiedigli prima di alzarsi: «Quante ne vai a prendere?»",
+     "secure": "Prepara lui un tavolo dove manca qualcosa, e tu lo devi scoprire."
+    }
+   }
+  ]
+ },
+ "itk-mat-forme": {
+  "type": "K-358",
+  "level": 2,
+  "taskA": "casa",
+  "taskB": "barca",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Costruisci con i pezzi e racconta come hai fatto.",
+  "childNote": "Qui costruisci con le forme.",
+  "teacherNote": "Un tangram di legno o di cartone grosso su un foglio bianco. Osservazione A: una casa. Osservazione B: una barca. Non mostrare un modello: ogni casa va bene. Se il bambino cerca un’idea, guardate fuori dalla finestra. Chiedi poi: «Quali pezzi hai usato?».",
+  "ui": {
+   "observeLine": "Parte {part}: costruire con le forme. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre il bambino costruisce",
+   "tpObsPart": "Costruire con le forme"
+  },
+  "points": [
+   {
+    "id": "gira",
+    "name": "Gira i pezzi",
+    "kind": "conventions",
+    "label": "Girare",
+    "notYet": {
+     "shows": "Posa i pezzi come li ha presi.",
+     "example": "Il triangolo sta di fianco e la casa è un paese intero."
+    },
+    "nearly": {
+     "shows": "Gira un pezzo quando non ci sta.",
+     "example": "Spinge, poi lo gira."
+    },
+    "secure": {
+     "shows": "Lo gira in aria, prima di posarlo.",
+     "example": "Guarda il posto vuoto, ruota il polso e il pezzo entra."
+    },
+    "next": {
+     "notYet": "Fate i puzzle grandi di legno, uno per due bambini.",
+     "nearly": "Riempite prima figure con pochi pezzi: attività 4, «Tangram: con le forme costruisco».",
+     "secure": "Costruisce la stessa figura con altri pezzi."
+    }
+   },
+   {
+    "id": "unisce",
+    "name": "Con due forme ne fa una",
+    "kind": "content",
+    "label": "Unire",
+    "notYet": {
+     "shows": "Usa un pezzo per volta, ognuno è una cosa.",
+     "example": "«Questo è il papà, questo è il gatto.»"
+    },
+    "nearly": {
+     "shows": "Ne accosta due per caso e se ne accorge.",
+     "example": "«Guarda, un quadrato!»"
+    },
+    "secure": {
+     "shows": "Cerca apposta due pezzi che ne formino un altro.",
+     "example": "Prende i due triangoli grandi per fare il muro."
+    },
+    "next": {
+     "notYet": "Piegate un tovagliolo e apritelo: quante forme? Poi attività 7, «Disegno le figure sui puntini».",
+     "nearly": "Chiedi: «Con quali pezzi potresti riempire questo buco?»",
+     "secure": "Cerca quante forme diverse nascono con due triangoli."
+    }
+   },
+   {
+    "id": "nomi",
+    "name": "Chiama le forme",
+    "kind": "content",
+    "label": "Nomi",
+    "notYet": {
+     "shows": "Dà alle forme il nome delle cose.",
+     "example": "«La fetta di pizza.»"
+    },
+    "nearly": {
+     "shows": "Ne chiama una o due.",
+     "example": "«Il quadrato e… quello con la punta.»"
+    },
+    "secure": {
+     "shows": "Chiama i pezzi e dice da che cosa li riconosce.",
+     "example": "«È un triangolo, ha tre punte.»"
+    },
+    "next": {
+     "notYet": "Cercate forme in giro per la scuola: attività 2, «A caccia di forme».",
+     "nearly": "Passate il dito sui lati e contateli: attività 3, «Quanti lati ha la forma?».",
+     "secure": "Descrive una forma dentro un sacchetto e gli altri la indovinano."
+    }
+   }
+  ]
+ },
+ "itk-mat-ritmi": {
+  "type": "K-154",
+  "level": 2,
+  "taskA": "pigne",
+  "taskB": "mattoncini",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Inventa una fila che si ripete e leggimela.",
+  "childNote": "Qui inventi una fila che si ripete.",
+  "teacherNote": "Un cesto con dodici cose di due tipi, sei per tipo, e una striscia di stoffa su cui metterle. Osservazione A: pigne e sassi. Osservazione B: mattoncini e cucchiai. Non cominciare tu la fila. Se si blocca, batti due volte le mani e una le ginocchia, e chiedi se si può fare anche con le cose. Alla fine leggetela insieme.",
+  "ui": {
+   "observeLine": "Parte {part}: inventare una fila che si ripete. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre il bambino compone la fila",
+   "tpObsPart": "Inventare una fila che si ripete"
+  },
+  "points": [
+   {
+    "id": "ripete",
+    "name": "Sceglie un pezzo e lo ripete",
+    "kind": "content",
+    "label": "Ripete",
+    "notYet": {
+     "shows": "Mette in fila le cose che gli piacciono.",
+     "example": "Tutte le pigne, poi tutti i sassi."
+    },
+    "nearly": {
+     "shows": "Comincia una regola e la perde.",
+     "example": "Pigna, sasso, pigna, sasso, pigna, pigna."
+    },
+    "secure": {
+     "shows": "Ripete lo stesso pezzo almeno tre volte.",
+     "example": "Due pigne e un sasso, due pigne e un sasso, e ancora."
+    },
+    "next": {
+     "notYet": "Cominciate con il corpo, mani e piedi, e poi attività 4, «Pigna, foglia, pigna: il ritmo del bosco».",
+     "nearly": "Leggete la fila ad alta voce dopo ogni cosa: attività 1, «Che cosa viene dopo?».",
+     "secure": "Inventa una fila con tre cose diverse."
+    }
+   },
+   {
+    "id": "legge",
+    "name": "Legge la fila",
+    "kind": "content",
+    "label": "Legge",
+    "notYet": {
+     "shows": "Racconta una storia sulle cose.",
+     "example": "«La pigna va a casa.»"
+    },
+    "nearly": {
+     "shows": "La legge con te.",
+     "example": "Tu dici «pigna» e lui dice «sasso»."
+    },
+    "secure": {
+     "shows": "La legge da solo con un ritmo.",
+     "example": "«Pigna-pigna-sasso, pigna-pigna-sasso.»"
+    },
+    "next": {
+     "notYet": "Mettete la voce alle file che trovate in giro: chiaro, scuro, chiaro, scuro.",
+     "nearly": "Cercate le righe sulle stoffe: attività 5, «Righe, piastrelle, collane: i ritmi intorno a me».",
+     "secure": "La trasforma in suoni: chi ascolta la ricostruisce."
+    }
+   },
+   {
+    "id": "continua",
+    "name": "Sa che cosa viene dopo",
+    "kind": "conventions",
+    "label": "Continua",
+    "notYet": {
+     "shows": "Aggiunge la cosa più vicina alla mano.",
+     "example": "Dopo il sasso arriva un altro sasso."
+    },
+    "nearly": {
+     "shows": "Prova, guarda indietro e cambia.",
+     "example": "Mette un sasso, lo toglie, prende la pigna."
+    },
+    "secure": {
+     "shows": "Dice che cosa viene dopo e spiega da che cosa lo sa.",
+     "example": "«Adesso la pigna, perché ne servono due.»"
+    },
+    "next": {
+     "notYet": "Coprite l’ultima cosa con una mano: che cosa c’è sotto?",
+     "nearly": "Lasciate un buco in mezzo: attività 2, «Completo la sequenza».",
+     "secure": "Nasconde un pezzo della fila e lo chiede a un compagno."
+    }
+   }
+  ]
+ },
+ "itk-mat-numeri": {
+  "type": "K-955",
+  "level": 2,
+  "taskA": "stanza",
+  "taskB": "scatola",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Cerca tre numeri e racconta che cosa dicono.",
+  "childNote": "Qui cerchi i numeri.",
+  "teacherNote": "Osservazione A: la caccia si fa nella vostra stanza, dove hai lasciato in vista un calendario, un orologio, un libro con le pagine numerate, una taglia su un’etichetta. Osservazione B: metti le cose in una scatola: un vecchio telefono, un biglietto dell’autobus, un metro, una targa di cartone. Un bambino alla volta, con calma. Non chiedergli di scrivere.",
+  "ui": {
+   "observeLine": "Parte {part}: a caccia di numeri. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa ascolti durante la caccia ai numeri",
+   "tpObsPart": "A caccia di numeri"
+  },
+  "points": [
+   {
+    "id": "trova",
+    "name": "Trova i numeri tra gli altri segni",
+    "kind": "content",
+    "label": "Trova",
+    "notYet": {
+     "shows": "Indica segni di ogni tipo.",
+     "example": "Porta il biglietto e mostra una lettera."
+    },
+    "nearly": {
+     "shows": "Trova i numeri quando gli chiedi di guardare meglio.",
+     "example": "«E qui?» «Ah, questo è un numero!»"
+    },
+    "secure": {
+     "shows": "Va dritto ai numeri.",
+     "example": "Trascura le lettere e mette il dito sul 5."
+    },
+    "next": {
+     "notYet": "Tenete una scatola con ritagli di giornale: di qua i numeri, di là le lettere.",
+     "nearly": "Fate la caccia lungo il corridoio: attività 1, «Dove sono i numeri?».",
+     "secure": "Appende un cartellino a ogni numero trovato a scuola."
+    }
+   },
+   {
+    "id": "legge",
+    "name": "Dice come si chiamano",
+    "kind": "content",
+    "label": "Nome",
+    "notYet": {
+     "shows": "Dice un numero che conosce, sempre quello.",
+     "example": "«Cinque!», a tutti."
+    },
+    "nearly": {
+     "shows": "Ne dice bene alcuni; per altri conta sulle dita.",
+     "example": "«Uno, due, tre… è il tre!»"
+    },
+    "secure": {
+     "shows": "Dice il nome dei numeri da 0 a 10 che trova.",
+     "example": "«Sette, quattro e questo è zero.»"
+    },
+    "next": {
+     "notYet": "Contate insieme lungo la fila dei numeri: attività 4, «Quale numero manca? La fila fino a 10».",
+     "nearly": "Tracciatene uno grande nella sabbia: attività 2, «Traccio i numeri da 0 a 4».",
+     "secure": "Legge anche numeri di due cifre che vede spesso."
+    }
+   },
+   {
+    "id": "serve",
+    "name": "Racconta a che cosa servono",
+    "kind": "conventions",
+    "label": "A che serve",
+    "notYet": {
+     "shows": "Racconta della cosa e non del numero.",
+     "example": "«Con il telefono si parla.»"
+    },
+    "nearly": {
+     "shows": "Dice qualcosa di vero quando chiedi.",
+     "example": "«Serve per… chiamare.»"
+    },
+    "secure": {
+     "shows": "Spiega da solo che cosa dice quel numero.",
+     "example": "«Così sai che giorno è.»"
+    },
+    "next": {
+     "notYet": "Quando usi un numero, di’ perché: «Guardo l’orologio per sapere se è ora di pranzo».",
+     "nearly": "Togliete per un giorno i numeri da un gioco: che cosa succede?",
+     "secure": "Inventa i numeri che servirebbero in cortile."
+    }
+   }
+  ]
+ },
+ "itk-mat-numeri-nascosti": {
+  "type": "K-635",
+  "level": 2,
+  "taskA": "sei",
+  "taskB": "sette",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Gioca a nascondere con me.",
+  "childNote": "Qui giochiamo a nascondere.",
+  "teacherNote": "Sei sassi (osservazione A) o sette (osservazione B), più grandi di una noce, e una scodella capovolta. Prima li contate insieme. Poi il bambino ne nasconde alcuni e tu indovini ad alta voce: «Ne vedo due, quindi sotto…». Dopo due giri nascondi tu e indovina lui. Alzate sempre la scodella per controllare.",
+  "ui": {
+   "observeLine": "Parte {part}: giocare a nascondere. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre giocate a nascondere",
+   "tpObsPart": "Giocare a nascondere"
+  },
+  "points": [
+   {
+    "id": "insieme",
+    "name": "Sa quanti sono in tutto",
+    "kind": "content",
+    "label": "In tutto",
+    "notYet": {
+     "shows": "Conta solo i sassi che vede.",
+     "example": "«Sono due!» Gli altri sono spariti davvero."
+    },
+    "nearly": {
+     "shows": "Ricorda il numero se glielo chiedi.",
+     "example": "«Quanti erano?» «Sei.»"
+    },
+    "secure": {
+     "shows": "Lo dice da solo prima di indovinare.",
+     "example": "«Sono sempre sei. Allora…»"
+    },
+    "next": {
+     "notYet": "Giocate con tre sassi e una mano sola, finché il gioco è suo.",
+     "nearly": "Costruite la stessa quantità in più modi: attività 1, «Tanti modi per fare lo stesso numero».",
+     "secure": "Aggiunge un sasso e ricomincia con un numero più grande."
+    }
+   },
+   {
+    "id": "nascosti",
+    "name": "Trova quanti sono nascosti",
+    "kind": "content",
+    "label": "Nascosti",
+    "notYet": {
+     "shows": "Dice un numero e alza subito la scodella.",
+     "example": "«Dieci!» E ride."
+    },
+    "nearly": {
+     "shows": "Conta sulle dita o si avvicina di uno.",
+     "example": "Tiene su due dita e conta le altre: «Tre… quattro»."
+    },
+    "secure": {
+     "shows": "Trova il numero e dice come ha fatto.",
+     "example": "«Qui due, sotto quattro, perché insieme fanno sei.»"
+    },
+    "next": {
+     "notYet": "Fatelo prima con le dita: attività 4, «Dieci dita: quante sono piegate?».",
+     "nearly": "Guardate le due stanze della casetta: attività 3, «Le casette dei numeri».",
+     "secure": "Gioca con due scodelle: i sassi sono in due posti."
+    }
+   },
+   {
+    "id": "conduce",
+    "name": "Conduce il gioco",
+    "kind": "conventions",
+    "label": "Conduce",
+    "notYet": {
+     "shows": "Nasconde e mostra subito.",
+     "example": "Alza la scodella: «Eccoli!»"
+    },
+    "nearly": {
+     "shows": "Nasconde e poi aspetta che tu gli dica che cosa fare.",
+     "example": "«E adesso?»"
+    },
+    "secure": {
+     "shows": "Nasconde, chiede e controlla la tua risposta.",
+     "example": "«Quanti sono? No, guarda!»"
+    },
+    "next": {
+     "notYet": "Lasciategli la scodella per un po’: si gioca anche a cucù.",
+     "nearly": "Dagli una frase per il gioco: «Quanti sono sotto?»",
+     "secure": "Insegna il gioco a un altro bambino."
+    }
+   }
+  ]
+ },
+ "itk-mat-aggiungo-tolgo": {
+  "type": "K-639",
+  "level": 2,
+  "taskA": "orsetti",
+  "taskB": "bambole",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Dividi in parti uguali.",
+  "childNote": "Qui dividi in parti uguali.",
+  "teacherNote": "Due pupazzi seduti uno di fronte all’altro. Osservazione A: otto pigne per due orsetti. Osservazione B: sei mattoncini per due bambole. Mettile tutte in un mucchio in mezzo. Non dire quante ne avrà ciascuno. Alla fine il pupazzo chiede: «Ne abbiamo lo stesso numero?».",
+  "ui": {
+   "observeLine": "Parte {part}: fare parti uguali. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre il bambino divide",
+   "tpObsPart": "Fare parti uguali"
+  },
+  "points": [
+   {
+    "id": "divide",
+    "name": "Distribuisce",
+    "kind": "content",
+    "label": "Distribuisce",
+    "notYet": {
+     "shows": "Dà senza guardare quanto.",
+     "example": "Una manciata a uno, il resto all’altro."
+    },
+    "nearly": {
+     "shows": "Alterna, ma perde il turno.",
+     "example": "Uno a te, uno a me, due a te."
+    },
+    "secure": {
+     "shows": "Alterna fino alla fine, o divide il mucchio e poi pareggia.",
+     "example": "Uno di qua, uno di là, finché il mucchio non c’è più."
+    },
+    "next": {
+     "notYet": "Alla merenda il compito di distribuire tocca a turno.",
+     "nearly": "Riprendete il gioco con la voce: attività 4, «Uno a te, uno a me: parti uguali».",
+     "secure": "Divide tra tre pupazzi."
+    }
+   },
+   {
+    "id": "controlla",
+    "name": "Controlla se sono uguali",
+    "kind": "content",
+    "label": "Controlla",
+    "notYet": {
+     "shows": "Dice che va bene e passa ad altro.",
+     "example": "«Ecco fatto!»"
+    },
+    "nearly": {
+     "shows": "Guarda i due mucchi e indica quello più grande.",
+     "example": "«Lui ne ha di più.»"
+    },
+    "secure": {
+     "shows": "Conta o mette le cose a due a due, e poi risponde.",
+     "example": "«Quattro e quattro. Sono pari.»"
+    },
+    "next": {
+     "notYet": "Mettete le due parti in fila, una di fronte all’altra.",
+     "nearly": "Chiedi: «Come puoi esserne sicuro?»",
+     "secure": "Che cosa succede se arriva un’altra pigna?"
+    }
+   },
+   {
+    "id": "racconta",
+    "name": "Racconta che cosa ha fatto",
+    "kind": "conventions",
+    "label": "Racconta",
+    "notYet": {
+     "shows": "Lo fa vedere di nuovo con le mani.",
+     "example": "Sposta una pigna e sorride."
+    },
+    "nearly": {
+     "shows": "Risponde con qualche parola.",
+     "example": "«Uno a lui e uno a lui.»"
+    },
+    "secure": {
+     "shows": "Racconta il suo modo dall’inizio alla fine.",
+     "example": "«Ho dato una per uno, sono finite e ne hanno quattro.»"
+    },
+    "next": {
+     "notYet": "Racconta tu ad alta voce quello che le sue mani fanno.",
+     "nearly": "Ascoltate come ha fatto un compagno: attività 6, «Ti spiego come ho fatto».",
+     "secure": "Inventa una storia da dividere: attività 3, «Piccole storie con i numeri»."
+    }
+   }
+  ]
+ },
+ "itk-mat-misuro": {
+  "type": "K-180",
+  "level": 2,
+  "taskA": "tappeto",
+  "taskB": "panca",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Indovina, poi misura.",
+  "childNote": "Qui misuri con i piedi o con le mani.",
+  "teacherNote": "Osservazione A: il tappeto, misurato con i piedi. Osservazione B: una panca, misurata con le mani. Scegli un lato lungo tra sei e dieci piedi. Prima chiedi: «Secondo te, quanti?». Segna il numero su un foglietto, senza commenti. Chi non cammina misura con le mani, oppure ti dirige: «Un altro piede!».",
+  "ui": {
+   "observeLine": "Parte {part}: misurare con il corpo. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre il bambino misura",
+   "tpObsPart": "Misurare con il corpo"
+  },
+  "points": [
+   {
+    "id": "stima",
+    "name": "Prova a indovinare",
+    "kind": "content",
+    "label": "Indovina",
+    "notYet": {
+     "shows": "Dice un numero preso per aria.",
+     "example": "«Cento!»"
+    },
+    "nearly": {
+     "shows": "Dice un numero possibile dopo aver visto i primi piedi.",
+     "example": "Ne fa due: «Ah, allora sette»."
+    },
+    "secure": {
+     "shows": "Guarda la lunghezza e dice un numero possibile.",
+     "example": "Passa gli occhi da un capo all’altro: «Otto»."
+    },
+    "next": {
+     "notYet": "Giocate a indovinare ogni giorno: quanti passi fino alla porta?",
+     "nearly": "Dopo due piedi fermati e chiedi: «Vuoi cambiare numero?»",
+     "secure": "Usa una misura già fatta per indovinare la prossima."
+    }
+   },
+   {
+    "id": "fila",
+    "name": "Mette un piede, o una mano, dopo l’altro",
+    "kind": "content",
+    "label": "Senza buchi",
+    "notYet": {
+     "shows": "Va da un capo all’altro senza badare alla fila.",
+     "example": "Passi lunghi, o mani posate qua e là, e si gira a guardarti."
+    },
+    "nearly": {
+     "shows": "Mette piedi o mani vicini e ogni tanto lascia un vuoto.",
+     "example": "Il tallone non tocca la punta, e non se ne accorge."
+    },
+    "secure": {
+     "shows": "Mette un piede, o una mano, dopo l’altro senza lasciare buchi.",
+     "example": "Torna indietro da solo quando ha lasciato un vuoto."
+    },
+    "next": {
+     "notYet": "Provate con i mattoncini, uno attaccato all’altro: attività 2, «Misuro bene: senza buchi, da un capo all’altro».",
+     "nearly": "Mettetevi in due: uno misura, uno controlla che non restino vuoti.",
+     "secure": "Misura la stessa cosa con un piede grande di cartone. Perché esce un altro numero?"
+    }
+   },
+   {
+    "id": "conta",
+    "name": "Dice quanto è lungo",
+    "kind": "conventions",
+    "label": "Quanto",
+    "notYet": {
+     "shows": "Conta più in fretta di come si muove.",
+     "example": "È a metà e ha già detto dieci."
+    },
+    "nearly": {
+     "shows": "Conta bene e, alla fine, ricomincia per rispondere.",
+     "example": "«Quanto è lungo?» «Uno, due…»"
+    },
+    "secure": {
+     "shows": "Dice il numero insieme alla misura.",
+     "example": "«È lungo otto piedi.»"
+    },
+    "next": {
+     "notYet": "Conta tu mentre misura: lui pensa solo a piedi e mani.",
+     "nearly": "Ripeti la sua risposta intera: «Otto piedi».",
+     "secure": "Fa un disegno che ricorda la misura e lo appende."
+    }
+   }
+  ]
+ },
+ "itk-mat-tempo-dati": {
+  "type": "K-321",
+  "level": 2,
+  "taskA": "oggi",
+  "taskB": "ieri",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Raccontami i giorni della settimana.",
+  "childNote": "Qui parliamo dei giorni.",
+  "teacherNote": "Mettetevi davanti alla fila dei giorni della sezione, con un’immagine per ogni giorno. Osservazione A: si parte da oggi. Osservazione B: si parte da ieri. Fatelo di mattina, dopo il cerchio. Chi conosce i giorni in un’altra lingua li dice anche così, e tu segui le figure con il dito.",
+  "ui": {
+   "observeLine": "Parte {part}: raccontare i giorni. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa ascolti mentre parlate dei giorni",
+   "tpObsPart": "Raccontare i giorni"
+  },
+  "points": [
+   {
+    "id": "oggi",
+    "name": "Trova oggi",
+    "kind": "content",
+    "label": "Oggi",
+    "notYet": {
+     "shows": "Dice il nome di un giorno che gli piace.",
+     "example": "«Domenica!», ed è martedì."
+    },
+    "nearly": {
+     "shows": "Trova il giorno con l’aiuto della fila e delle figure.",
+     "example": "Cerca la figura della palestra: «Martedì»."
+    },
+    "secure": {
+     "shows": "Dice che giorno è e da che cosa lo sa.",
+     "example": "«Martedì. Ieri era lunedì, siamo tornati a scuola.»"
+    },
+    "next": {
+     "notYet": "Spostate ogni mattina insieme la molletta del giorno.",
+     "nearly": "Date a ogni giorno una cosa che si fa solo quel giorno.",
+     "secure": "Guida lui il momento del calendario."
+    }
+   },
+   {
+    "id": "fila",
+    "name": "Dice i giorni in fila",
+    "kind": "content",
+    "label": "In fila",
+    "notYet": {
+     "shows": "Dice qualche nome sparso.",
+     "example": "«Lunedì, sabato, venerdì.»"
+    },
+    "nearly": {
+     "shows": "Va avanti se gli dai il primo.",
+     "example": "«Giovedì…» «venerdì, sabato!»"
+    },
+    "secure": {
+     "shows": "Ne dice almeno cinque in ordine.",
+     "example": "Si ferma alla domenica e ricomincia da capo."
+    },
+    "next": {
+     "notYet": "Cantate i giorni mentre vi mettete le scarpe: attività 2, «I sette giorni della settimana».",
+     "nearly": "Fermati a metà della fila e aspetta.",
+     "secure": "Parte da un giorno qualsiasi e fa il giro."
+    }
+   },
+   {
+    "id": "ieri-domani",
+    "name": "Usa ieri, oggi e domani",
+    "kind": "conventions",
+    "label": "Ieri e domani",
+    "notYet": {
+     "shows": "Usa «ieri» per tutto quello che è passato.",
+     "example": "«Ieri ero al mare.» Siamo in aprile."
+    },
+    "nearly": {
+     "shows": "Le usa bene quando gli dici che cosa si è fatto.",
+     "example": "«Abbiamo dipinto… ieri!»"
+    },
+    "secure": {
+     "shows": "Racconta una cosa di ieri e una di domani.",
+     "example": "«Ieri la torta di sabbia, domani andiamo in biblioteca.»"
+    },
+    "next": {
+     "notYet": "Contate le notti che mancano: attività 3, «Quante volte dormo prima della festa?».",
+     "nearly": "Mettete in fila una giornata sola: attività 1, «Mattina, pomeriggio, sera e notte».",
+     "secure": "Racconta la settimana con tre disegni."
+    }
+   }
+  ]
+ },
+ "itk-mat-oltre-dieci": {
+  "type": "K-444",
+  "level": 2,
+  "taskA": "scatola",
+  "taskB": "sacchetto",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Aggiungi e dimmi quante sono in tutto.",
+  "childNote": "Qui conti in avanti.",
+  "teacherNote": "Osservazione A: contate insieme otto palline mentre cadono nella scatola, poi chiudila. Accanto ce ne sono tre. Osservazione B: nove nel sacchetto e due fuori. Palline grandi, da non mettere in bocca. Va bene chi riapre e conta tutto: guarda come lo fa. Dopo il dieci è un gioco e nessuno deve arrivarci.",
+  "ui": {
+   "observeLine": "Parte {part}: contare in avanti. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa ascolti mentre il bambino aggiunge",
+   "tpObsPart": "Contare in avanti"
+  },
+  "points": [
+   {
+    "id": "avanti",
+    "name": "Riparte dal numero chiuso nella scatola",
+    "kind": "content",
+    "label": "Riparte",
+    "notYet": {
+     "shows": "Conta solo le palline fuori.",
+     "example": "«Tre!»"
+    },
+    "nearly": {
+     "shows": "Riapre e conta tutto da capo.",
+     "example": "«Uno, due, tre…», e arriva fino in fondo."
+    },
+    "secure": {
+     "shows": "Parte dal numero che ricorda.",
+     "example": "Batte sul coperchio: «Otto… nove, dieci, undici»."
+    },
+    "next": {
+     "notYet": "Aprite, contate, chiudete: così la scatola non fa sparire niente.",
+     "nearly": "Batti tu sul coperchio e di’ il numero, poi attività 5, «Conto in avanti partendo da 7».",
+     "secure": "Aggiunge le palline una alla volta con gli occhi chiusi, ascoltandole cadere."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Conosce le parole dopo il dieci",
+    "kind": "content",
+    "label": "Dopo il dieci",
+    "notYet": {
+     "shows": "Si ferma a dieci o ricomincia.",
+     "example": "«… nove, dieci, uno, due!»"
+    },
+    "nearly": {
+     "shows": "Va avanti con qualche salto o parola inventata.",
+     "example": "«Undici, dodici, diecitré.»"
+    },
+    "secure": {
+     "shows": "Le dice in fila almeno fino a quindici.",
+     "example": "«Undici, dodici, tredici, quattordici, quindici.»"
+    },
+    "next": {
+     "notYet": "Contate i passi e i gradini, un po’ più in là ogni giorno.",
+     "nearly": "Dieci e ancora un po’: attività 2, «Dieci e ancora un po’».",
+     "secure": "Conta all’indietro da quindici per far partire il razzo."
+    }
+   },
+   {
+    "id": "controllo",
+    "name": "Controlla il risultato",
+    "kind": "conventions",
+    "label": "Controlla",
+    "notYet": {
+     "shows": "Lascia il numero com’è uscito.",
+     "example": "Ha già in mano un altro gioco."
+    },
+    "nearly": {
+     "shows": "Ricontrolla se glielo proponi.",
+     "example": "«Vuoi aprire?» Apre e conta."
+    },
+    "secure": {
+     "shows": "Trova da solo un modo per controllare.",
+     "example": "Mette le palline in fila accanto alla fila dei numeri."
+    },
+    "next": {
+     "notYet": "Finite ogni gioco aprendo la scatola insieme.",
+     "nearly": "Leggete insieme la fila dei numeri con il dito: attività 4, «Quale numero manca? La fila fino a 20».",
+     "secure": "Confronta due modi: quale va più veloce?"
+    }
+   }
+  ]
+ },
+ "itk-mat-giochi-bottega": {
+  "type": "K-160",
+  "level": 2,
+  "taskA": "percorso-a",
+  "taskB": "percorso-b",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Gioca con me sul percorso.",
+  "childNote": "Qui giochiamo sul percorso.",
+  "teacherNote": "Disegna un percorso di dodici caselle su un cartone, con un dado che ha solo uno, due e tre puntini. Due caselle hanno una sorpresa: «fai un salto», «torna indietro di una». Osservazione A: sorprese sulle caselle 4 e 9. Osservazione B: sulle caselle 5 e 8. Giocate in tre, così il turno torna presto. Alla fine tutti arrivano.",
+  "ui": {
+   "observeLine": "Parte {part}: giocare sul percorso. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi mentre giocate",
+   "tpObsPart": "Giocare sul percorso"
+  },
+  "points": [
+   {
+    "id": "salti",
+    "name": "Fa i salti giusti",
+    "kind": "content",
+    "label": "Salti",
+    "notYet": {
+     "shows": "Porta la pedina dove gli piace.",
+     "example": "Vola fino alla casella con il disegno."
+    },
+    "nearly": {
+     "shows": "Conta anche la casella da cui parte.",
+     "example": "Con il tre arriva una casella prima."
+    },
+    "secure": {
+     "shows": "Un salto per ogni puntino, partendo dalla casella dopo.",
+     "example": "«Uno, due, tre.» La pedina tocca ogni casella."
+    },
+    "next": {
+     "notYet": "Fate il gioco con i piedi, sui cerchi in cortile.",
+     "nearly": "Dite «via» sulla casella di partenza e «uno» sulla prossima: attività 1, «Il gioco dell’oca: avanti e indietro».",
+     "secure": "Gioca con due dadi e somma i puntini."
+    }
+   },
+   {
+    "id": "dado",
+    "name": "Legge il dado",
+    "kind": "content",
+    "label": "Dado",
+    "notYet": {
+     "shows": "Guarda il dado e aspetta che lo dica qualcuno.",
+     "example": "«Quanto è?»"
+    },
+    "nearly": {
+     "shows": "Conta i puntini uno per uno.",
+     "example": "Il dito tocca: «Uno, due, tre»."
+    },
+    "secure": {
+     "shows": "Dice il numero appena il dado si ferma.",
+     "example": "«Tre!» La pedina è già in viaggio."
+    },
+    "next": {
+     "notYet": "Lanciate il dado e battete le mani, senza percorso.",
+     "nearly": "Segnate i lanci con le stanghette: attività 3, «Il dado e le stanghette: quale esce di più?».",
+     "secure": "Dice quale numero gli serve per arrivare alla sorpresa."
+    }
+   },
+   {
+    "id": "turno",
+    "name": "Gioca con gli altri",
+    "kind": "conventions",
+    "label": "Insieme",
+    "notYet": {
+     "shows": "Resta nel gioco finché tocca a lui.",
+     "example": "Poi va a vedere il gatto alla finestra."
+    },
+    "nearly": {
+     "shows": "Aspetta il turno con una parola tua.",
+     "example": "«Adesso Lina, poi tu.»"
+    },
+    "secure": {
+     "shows": "Aspetta, passa il dado, ricorda le regole.",
+     "example": "«Tocca a te! Lì devi saltare.»"
+    },
+    "next": {
+     "notYet": "Giocate in due: così il turno torna subito.",
+     "nearly": "Dagli un incarico tra un turno e l’altro: contare i salti ad alta voce.",
+     "secure": "Inventa una sorpresa nuova per il percorso."
+    }
+   }
+  ]
+ },
+ "itk-rag-guarda-pensa": {
+  "type": "K-768",
+  "level": 2,
+  "taskA": "quattro",
+  "taskB": "altre",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Guarda bene. Che cosa è sparito?",
+  "childNote": "Qui giochiamo con il panno.",
+  "teacherNote": "Quattro cose della sezione su un vassoio e un panno. Dite insieme i nomi e guardatele con calma. Copri il vassoio, togli una cosa di nascosto e scopri. Osservazione A e osservazione B hanno quattro cose diverse. Fate tre giri, poi sia lui a togliere. Si può rispondere anche indicando la figura della cosa sparita.",
+  "ui": {
+   "observeLine": "Parte {part}: il gioco del panno. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi durante il gioco del panno",
+   "tpObsPart": "Il gioco del panno"
+  },
+  "points": [
+   {
+    "id": "guarda",
+    "name": "Guarda prima che il panno scenda",
+    "kind": "conventions",
+    "label": "Guarda",
+    "notYet": {
+     "shows": "Gli occhi vanno al panno e alle mani.",
+     "example": "Vuole tenere il panno, il vassoio può aspettare."
+    },
+    "nearly": {
+     "shows": "Guarda le cose quando le nomini.",
+     "example": "Segue il tuo dito: palla, chiave, cucchiaio, libro."
+    },
+    "secure": {
+     "shows": "Le ripassa da solo.",
+     "example": "Le sussurra una per una, poi dice: «Pronto»."
+    },
+    "next": {
+     "notYet": "Cominciate con due cose sole.",
+     "nearly": "Guardate due disegni a pezzetti: prima in alto, poi in basso, come nell’attività 2, «Trova le differenze».",
+     "secure": "Insegna a un compagno il suo modo di ricordare."
+    }
+   },
+   {
+    "id": "ricorda",
+    "name": "Trova che cosa è sparito",
+    "kind": "content",
+    "label": "Ricorda",
+    "notYet": {
+     "shows": "Dice una cosa che è ancora lì.",
+     "example": "«La palla!» La palla è davanti a lui."
+    },
+    "nearly": {
+     "shows": "Ci arriva con un indizio.",
+     "example": "«Serve per mangiare…» «Il cucchiaio!»"
+    },
+    "secure": {
+     "shows": "Lo dice dopo uno sguardo al vassoio.",
+     "example": "«Manca il cucchiaio.»"
+    },
+    "next": {
+     "notYet": "Rimettete la cosa al suo posto e guardate la differenza.",
+     "nearly": "Rifate il gioco con le figure: attività 4, «Che cosa manca? Il gioco del panno».",
+     "secure": "Gioca con sei cose, oppure scopre quale ha cambiato posto."
+    }
+   },
+   {
+    "id": "spiega",
+    "name": "Dice come lo ha capito",
+    "kind": "content",
+    "label": "Come",
+    "notYet": {
+     "shows": "Sorride e chiede un altro giro.",
+     "example": "«Ancora!»"
+    },
+    "nearly": {
+     "shows": "Dice dov’era.",
+     "example": "«Era lì, vicino al libro.»"
+    },
+    "secure": {
+     "shows": "Racconta come ha pensato.",
+     "example": "«La palla c’è, il libro c’è… allora è la chiave.»"
+    },
+    "next": {
+     "notYet": "Di’ ad alta voce come pensi quando tocca a te.",
+     "nearly": "Cercate la regola di una griglia di figure: attività 7, «Che cosa ci va? Ogni fila ha la sua regola».",
+     "secure": "Dà gli indizi agli altri senza dire il nome."
+    }
+   }
+  ]
  }
 }

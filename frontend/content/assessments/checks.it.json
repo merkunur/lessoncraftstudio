@@ -2072,6 +2072,2073 @@
    }
   },
   {
+   "unit": "itk-mat-dove-sono",
+   "slug": "dove-sono-grandezze-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sopra, sotto, accanto, in mezzo",
+     "type": "K-064",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Grande e piccolo, alto e basso",
+     "type": "K-032",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e661d7fb985854dc",
+       "183c880abd3554c2",
+       "9bc5f2931dd9cff4"
+      ],
+      [
+       "c65b7b02e88157c6",
+       "7467078dffdc96ad",
+       "b0a95e5085ba4b77"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b3db08c51fd0160e",
+       "10bb686defe8c18d",
+       "ad0b1fe1f2bda7cd"
+      ],
+      [
+       "74980a2d0d6d33d1",
+       "8f01d65bfa88473b",
+       "d6de8528caa7537f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-013",
+    "level": 2,
+    "taskA": "sassi-pigne",
+    "taskB": "mattoncini-cucchiai",
+    "points": [
+     {
+      "id": "gruppi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "posti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "quante",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: mettere insieme e raccontare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-quanti-sono",
+   "slug": "contare-da-0-a-10-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Conto e trovo il numero",
+     "type": "K-002",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Vedo al volo quanti sono",
+     "type": "K-018",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8a7f3aa7bd27b2fa",
+       "0fb30d5ac91fa271",
+       "3c99b6be89daaf35"
+      ],
+      [
+       "c0f0713782963a57",
+       "7a0fca201e9a411c",
+       "dad8609afe0ac4de"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "20955b35678bb7ad",
+       "3a3cac33e0388de4",
+       "4af87e4bb1fbc005"
+      ],
+      [
+       "effce9bb03865fc2",
+       "0de116dae44f19d3",
+       "ba2caa59dbf6f9c8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-011",
+    "level": 2,
+    "taskA": "otto",
+    "taskB": "sette",
+    "points": [
+     {
+      "id": "uno-a-uno",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fermarsi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "quanti",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: prendere il numero giusto. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-piu-meno",
+   "slug": "di-piu-di-meno-uguale-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Dove sono di più? Dove sono di meno?",
+     "type": "K-008",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Uno in più, uno in meno",
+     "type": "K-443",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "8838505d50438b26",
+       "1d10ca9861b6b437",
+       "eb2dfc34fc1ccf65"
+      ],
+      [
+       "8f30594351c96c4b",
+       "d21c627c7e751c97",
+       "5aeb92b9d7e5fa60"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e089818c2dee5aae",
+       "f05ae3bc877fe50e",
+       "7c85094b9e3bfaf6"
+      ],
+      [
+       "396788e2912b9322",
+       "68c427cd0bfaf627",
+       "afaf5a92b3cc6c62"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-641",
+    "level": 2,
+    "taskA": "orsetti",
+    "taskB": "bambole",
+    "points": [
+     {
+      "id": "modo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "risposta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "rimedio",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: bastano per tutti?. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-forme",
+   "slug": "forme-e-costruzioni-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Cerchio, quadrato, triangolo, rettangolo",
+     "type": "K-368",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Quanti lati ha la forma?",
+     "type": "K-075",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "09c27297e97711fc",
+       "d54cf491c94a86ee",
+       "6facfc353abaef67"
+      ],
+      [
+       "1642569f6a0d3f32",
+       "9299551db66177b8",
+       "ecb7fe7ba595c8db"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e3863732d24e3889",
+       "5fd60f4ea5e3c92d",
+       "b75b6ca2a89de53b"
+      ],
+      [
+       "34bb64c0bc06b8bb",
+       "ebd369d1a2e0a3a2",
+       "4f9c63ac5a438440"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-358",
+    "level": 2,
+    "taskA": "casa",
+    "taskB": "barca",
+    "points": [
+     {
+      "id": "gira",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "unisce",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "nomi",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: costruire con le forme. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-ritmi",
+   "slug": "ritmi-e-percorsi-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Che cosa viene dopo?",
+     "type": "K-046",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Completo la sequenza",
+     "type": "K-048",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "36823a1669fe3127",
+       "c6fe817d94f78c35",
+       "83d6316b9b560492"
+      ],
+      [
+       "03f55fb478c87947",
+       "4221cbffff36a934",
+       "e23e0d094c7b940f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "cb981d92767fe1d9",
+       "9c5cb47a5bf2a54d",
+       "4da4fca08b39077e"
+      ],
+      [
+       "887a4804e43cb6e4",
+       "98df000a10720c0a",
+       "eb97b905ab35102f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-154",
+    "level": 2,
+    "taskA": "pigne",
+    "taskB": "mattoncini",
+    "points": [
+     {
+      "id": "ripete",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "continua",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: inventare una fila che si ripete. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-numeri",
+   "slug": "numeri-da-0-a-10-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Quale numero manca? La fila fino a 10",
+     "type": "K-019",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "Primo, secondo, terzo in fila",
+     "type": "K-030",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f899900327ea2fb0",
+       "94e19c7dd66fb463",
+       "55e7c5c54503f51d"
+      ],
+      [
+       "dbb86ca66609c864",
+       "d9dd766a8f730202",
+       "cf26655574e82be1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       9,
+       6,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fb241200ded2ae04",
+       "a621148b6f5023ad",
+       "21c8f2e5f3a7372c"
+      ],
+      [
+       "b9d950f69276ddd2",
+       "e079b985daf0b644",
+       "5dbb60ca764848d2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       6,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-955",
+    "level": 2,
+    "taskA": "stanza",
+    "taskB": "scatola",
+    "points": [
+     {
+      "id": "trova",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "serve",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: a caccia di numeri. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-numeri-nascosti",
+   "slug": "scomporre-i-numeri-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tanti modi per fare lo stesso numero",
+     "type": "K-454",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Dieci dita: quante sono piegate?",
+     "type": "K-457",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "576100db5dd35327",
+       "31096c62b7b9792e",
+       "ad1ade61a882dda2"
+      ],
+      [
+       "149a1e2feda6f947",
+       "7957e2497851cd77",
+       "01d2ceca22dcc4bc"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       9,
+       7,
+       10
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "af40870fdc18704c",
+       "3573dbcdfc1cb4e6",
+       "fcfb7a75e29b902c"
+      ],
+      [
+       "8b5ceb9270c4b432",
+       "4da0a457e6ccc5d1",
+       "82c7a2fe24e64d71"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       8,
+       6,
+       10
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-635",
+    "level": 2,
+    "taskA": "sei",
+    "taskB": "sette",
+    "points": [
+     {
+      "id": "insieme",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "nascosti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "conduce",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: giocare a nascondere. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-aggiungo-tolgo",
+   "slug": "aggiungere-togliere-dividere-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Metto insieme due gruppi",
+     "type": "K-028",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tolgo: quanti ne restano?",
+     "type": "K-451",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c51e1cbbceec8836",
+       "b329cc0b507ec0a5",
+       "52d7dbeac55181e0"
+      ],
+      [
+       "56cdcf4de0069483",
+       "5f8b8dc9f22a4086",
+       "201ac0c3dbb0186d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       5,
+       8,
+       4
+      ],
+      [
+       6,
+       8,
+       9
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c4b9dffa1ce0d4cd",
+       "ef5bf886974f7817",
+       "059f5f59c721f764"
+      ],
+      [
+       "f6aff9258d855c39",
+       "4bcd48bd50bd5bfd",
+       "480a344cca297cc8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       7,
+       5
+      ],
+      [
+       5,
+       9,
+       10
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-639",
+    "level": 2,
+    "taskA": "orsetti",
+    "taskB": "bambole",
+    "points": [
+     {
+      "id": "divide",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "controlla",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "racconta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: fare parti uguali. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-misuro",
+   "slug": "misurare-e-pesare-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "La bilancia a due piatti",
+     "type": "K-135",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Dove ci sta più acqua?",
+     "type": "K-885",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0f7d7d949bde7831",
+       "4dd1ed616df17ec0",
+       "3c98bc0507f97bd2"
+      ],
+      [
+       "829f425cfadedcfe",
+       "37f30e5817b26377",
+       "3c849f55184de2ba"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eb2b1d50cf00b049",
+       "8e4a08cee58cf8f8",
+       "29bc9a655d07c18c"
+      ],
+      [
+       "dab75031f6934e25",
+       "f55988f993f919b2",
+       "1e364a57852b6a75"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-180",
+    "level": 2,
+    "taskA": "tappeto",
+    "taskB": "panca",
+    "points": [
+     {
+      "id": "stima",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fila",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "conta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: misurare con il corpo. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-tempo-dati",
+   "slug": "giorni-settimana-calendario-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mattina, pomeriggio, sera e notte",
+     "type": "K-886",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Che cosa abbiamo raccolto di più?",
+     "type": "K-823",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b60ba2ec05fc5e4d",
+       "900eeafaa938eb5d",
+       "94afd8ec58e25fec"
+      ],
+      [
+       "71a8a754be5629e5",
+       "5d999a718541a1af",
+       "6c85341abfa56af4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "97c4f939dedcc55f",
+       "be682c417be81337",
+       "009d58f7cc5de3f6"
+      ],
+      [
+       "5b413928cba5db4b",
+       "c05dc022287bb271",
+       "eb04d12f1dc04b3a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-321",
+    "level": 2,
+    "taskA": "oggi",
+    "taskB": "ieri",
+    "points": [
+     {
+      "id": "oggi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fila",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ieri-domani",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare i giorni. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-oltre-dieci",
+   "slug": "numeri-fino-a-20-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Undici, dodici, tredici: conto fino a 20",
+     "type": "K-640",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dieci e ancora un po’",
+     "type": "K-627",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "53f2088d0d175516",
+       "57580a84a0715bd7",
+       "9216c61e1984f62f"
+      ],
+      [
+       "0393fe5f3468976d",
+       "363d284b657475e9",
+       "007dbbf5be0b6f7d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       13,
+       15,
+       16
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "54d27094fccf6ac6",
+       "f1bf2575b6136eef",
+       "f9497d5ad46dd2ab"
+      ],
+      [
+       "cb1b64f2f74a431b",
+       "6729cde4673ea876",
+       "219d3490a7396895"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       14,
+       16
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-444",
+    "level": 2,
+    "taskA": "scatola",
+    "taskB": "sacchetto",
+    "points": [
+     {
+      "id": "avanti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "controllo",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: contare in avanti. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-mat-giochi-bottega",
+   "slug": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hanno tutti un compagno? Pari e dispari",
+     "type": "K-016",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "La bottega: pago con gli euro",
+     "type": "K-139",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "3acd66077ddb8c34",
+       "8bdfb0ce6707c652",
+       "94614dd3729b298b"
+      ],
+      [
+       "72c3ae2d7e7637b7",
+       "dbf53e48a0440ab2",
+       "dd5767cff4b11203"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e91b0820b561f0c7",
+       "301fbbb9c885ff7e",
+       "1f77bb62fd428728"
+      ],
+      [
+       "dc371e019894ab9c",
+       "b95fd28496271bd6",
+       "fab4456617cabc90"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-160",
+    "level": 2,
+    "taskA": "percorso-a",
+    "taskB": "percorso-b",
+    "points": [
+     {
+      "id": "salti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dado",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "turno",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: giocare sul percorso. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-rag-guarda-pensa",
+   "slug": "guarda-confronta-ragiona-scuola-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Uguale o diverso?",
+     "type": "K-039",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Di chi è l’ombra?",
+     "type": "K-057",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "e499858e313d0db8",
+       "a721d1cf1b9af4d6",
+       "50963540f8b7f69e"
+      ],
+      [
+       "ab6dabdb9cc72148",
+       "326547c3950150ad",
+       "08402b5e1dc5995f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "10996daa183151ed",
+       "59be65f5c0ef3fe7",
+       "413c8087134d2f7d"
+      ],
+      [
+       "f10285b742c651f4",
+       "73c7b662f8b134c2",
+       "60140f2790ffa953"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-768",
+    "level": 2,
+    "taskA": "quattro",
+    "taskB": "altre",
+    "points": [
+     {
+      "id": "guarda",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "ricorda",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "spiega",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: il gioco del panno. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
    "unit": "it1-mat-amici-del-10",
    "slug": "amici-del-10-classe-prima",
    "status": "live",

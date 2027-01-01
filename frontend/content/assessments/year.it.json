@@ -3,6 +3,1260 @@
  "locale": "it",
  "checks": [
   {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "osservazioni-matematica-infanzia-5-anni",
+   "plan": "plan-k-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "itk-mat-numeri-nascosti",
+     "unitSlug": "scomporre-i-numeri-scuola-infanzia",
+     "lesson": 1,
+     "key": "K:number-bonds-k",
+     "title": "Tanti modi per fare lo stesso numero",
+     "type": "K-454",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "itk-mat-aggiungo-tolgo",
+     "unitSlug": "aggiungere-togliere-dividere-scuola-infanzia",
+     "lesson": 2,
+     "key": "K:take-away",
+     "title": "Tolgo: quanti ne restano?",
+     "type": "K-451",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "itk-mat-misuro",
+     "unitSlug": "misurare-e-pesare-scuola-infanzia",
+     "lesson": 4,
+     "key": "K:weigh-with-a-balance",
+     "title": "La bilancia a due piatti",
+     "type": "K-135",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "itk-mat-tempo-dati",
+     "unitSlug": "giorni-settimana-calendario-scuola-infanzia",
+     "lesson": 6,
+     "key": "K:make-a-picture-graph",
+     "title": "Che cosa abbiamo raccolto di più?",
+     "type": "K-823",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "itk-mat-giochi-bottega",
+     "unitSlug": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+     "lesson": 4,
+     "key": "K:pay-with-whole-euros",
+     "title": "La bottega: pago con gli euro",
+     "type": "K-139",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "290e6a6f1bd891f5",
+       "d69179fea9c075dd"
+      ],
+      [
+       "bf86148d1c8536f2",
+       "bee40ada1b32a1e4"
+      ],
+      [
+       "a20fa5f1ac4e2270",
+       "ede63fb69855dca7"
+      ],
+      [
+       "468dcc6423278b2e",
+       "0dd23dd095e9bbc2"
+      ],
+      [
+       "0f3b9b8051e07c66",
+       "045f8406b610e5da"
+      ]
+     ],
+     "tasks": [
+      [
+       "54fc4c4f09f0583c",
+       "ccf57da107da12e8"
+      ],
+      [
+       "e1678d384dbdfe9a",
+       "6e92627ec3825878"
+      ],
+      [
+       "f4403009f9f73203",
+       "bdac19004bfaffe2"
+      ],
+      [
+       "3e2f19657d7a4bfc",
+       "41ec99b2b05d1d96"
+      ],
+      [
+       "0e89d6f73438a209",
+       "8e77ba6495e730cf"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:a5a34626009ccb68"
+       ],
+       [
+        "tk:d17b11ddffe2bf99"
+       ]
+      ],
+      [
+       [
+        "tk:fd2e9f5b6c416a57"
+       ],
+       [
+        "tk:acd8c934eadbd8b6"
+       ]
+      ],
+      [
+       [
+        "wa:db7ce54111870a3c",
+        "tk:2016c4fc7e9e6d97",
+        "pa:86bf8b6d257c4eab",
+        "pf:a3fa9937ce0b5b78"
+       ],
+       [
+        "wa:aa4d1c964f9da718",
+        "tk:b9c676f4a27f73f3",
+        "pa:14ed89c024741e89",
+        "pf:a9d713e3baeafabd"
+       ]
+      ],
+      [
+       [
+        "wa:8b620d6d16a5b675",
+        "tk:0d1030549f75ef44",
+        "pa:09c2047a738fb195",
+        "pf:915228ff8014be10"
+       ],
+       [
+        "wa:ec40d0af3c2b6cd7",
+        "tk:7f91272b8fc66306",
+        "pa:01a15630bbf0f366",
+        "pf:ba49808c2597dc2b"
+       ]
+      ],
+      [
+       [
+        "tk:7c32c4a579d7299d",
+        "sa:6e016b67c0021c22"
+       ],
+       [
+        "tk:13c7c739e174c722",
+        "sa:27adc737fc94fbd9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ab3e8df4393eb263",
+       "4f8f33d8b781f12f"
+      ],
+      [
+       "3dd05c5683d45f46",
+       "5f0c2807969d5d2b"
+      ],
+      [
+       "0de8c8b32bd306f1",
+       "d2d1e61fad6ee916"
+      ],
+      [
+       "bb557a7bb3b2df16",
+       "7ff69363c51c8850"
+      ],
+      [
+       "624914e7cdf66a97",
+       "88c34615cd153c73"
+      ]
+     ],
+     "tasks": [
+      [
+       "7df86bfa91b606a6",
+       "0f7e4472c1e564cb"
+      ],
+      [
+       "af192cd46b2264ec",
+       "3444771b849ba181"
+      ],
+      [
+       "cfc0b26944f1eac6",
+       "49fcca24cdbe3fe4"
+      ],
+      [
+       "8cb48872eb699f49",
+       "4fa57a42487cfca9"
+      ],
+      [
+       "3fc05593cbc922d1",
+       "52a1889cf6b19e8e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:56946ab87e6da2b9"
+       ],
+       [
+        "tk:427eab1cf85186a8"
+       ]
+      ],
+      [
+       [
+        "tk:01c3796259c53ac4"
+       ],
+       [
+        "tk:2443b16ac957a582"
+       ]
+      ],
+      [
+       [
+        "wa:a8b31f0ab70fcbf6",
+        "tk:6771b20e0784e0d5",
+        "pa:f3ff080b8d387f64",
+        "pf:b9ac6fce44703e93"
+       ],
+       [
+        "wa:49e1a0a6902791d7",
+        "tk:66ce12bd165dc471",
+        "pa:47b3dd4f0bbf9dc9",
+        "pf:fabc15e0836df5e0"
+       ]
+      ],
+      [
+       [
+        "wa:4f61312ef456862f",
+        "tk:672ebd6dae0b7913",
+        "pa:f7b563b7e0068b9c",
+        "pf:269bef9c3327367a"
+       ],
+       [
+        "wa:993032a3650c07fa",
+        "tk:99129b2fcc0fb87b",
+        "pa:1d04f1b74b3b0fe5",
+        "pf:e825837ddb75a103"
+       ]
+      ],
+      [
+       [
+        "tk:c860ee2074e6a7b3",
+        "sa:2f6faff65e7edbe6"
+       ],
+       [
+        "tk:bdefaab011a496ac",
+        "sa:7f4ec1b8cd2a0cb2"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "osservazioni-matematica-infanzia-5-anni",
+   "plan": "plan-k-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "itk-mat-quanti-sono",
+     "unitSlug": "contare-da-0-a-10-scuola-infanzia",
+     "lesson": 3,
+     "key": "K:count-how-many",
+     "title": "Conto e trovo il numero",
+     "type": "K-002",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "itk-mat-quanti-sono",
+     "unitSlug": "contare-da-0-a-10-scuola-infanzia",
+     "lesson": 5,
+     "key": "K:subitize",
+     "title": "Vedo al volo quanti sono",
+     "type": "K-018",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "itk-mat-piu-meno",
+     "unitSlug": "di-piu-di-meno-uguale-scuola-infanzia",
+     "lesson": 3,
+     "key": "K:one-more-one-less",
+     "title": "Uno in più, uno in meno",
+     "type": "K-443",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "itk-mat-forme",
+     "unitSlug": "forme-e-costruzioni-scuola-infanzia",
+     "lesson": 1,
+     "key": "K:shape-naming",
+     "title": "Cerchio, quadrato, triangolo, rettangolo",
+     "type": "K-368",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "itk-mat-forme",
+     "unitSlug": "forme-e-costruzioni-scuola-infanzia",
+     "lesson": 3,
+     "key": "K:count-sides",
+     "title": "Quanti lati ha la forma?",
+     "type": "K-075",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "itk-mat-ritmi",
+     "unitSlug": "ritmi-e-percorsi-scuola-infanzia",
+     "lesson": 1,
+     "key": "K:patterns",
+     "title": "Che cosa viene dopo?",
+     "type": "K-046",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c4634c19bb2678ef",
+       "3be3828c7940939b"
+      ],
+      [
+       "8db6853b37ed0947",
+       "a26779f9348527c3"
+      ],
+      [
+       "8a0e2807de93d654",
+       "676eb6b7b5fda83b"
+      ],
+      [
+       "a2978b66b33b787f",
+       "afce22c54999472c"
+      ],
+      [
+       "865d7005df07f9de",
+       "67bce7ecadea4ab0"
+      ],
+      [
+       "447260b6872676c5",
+       "b70960859564668d"
+      ]
+     ],
+     "tasks": [
+      [
+       "66c81ec91a07077c",
+       "d66650bef199da5f"
+      ],
+      [
+       "2fe2ae1c2a098f10",
+       "75ec4643cb49d8d5"
+      ],
+      [
+       "274f67b0c657a404",
+       "81ada66d25af7189"
+      ],
+      [
+       "10d2102e7e9f63de",
+       "4b3fb3ef037f461a"
+      ],
+      [
+       "d91ea73161c02d7e",
+       "29985a77e3af35b5"
+      ],
+      [
+       "b6c00fe4db7de8d9",
+       "736565a8383ba386"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:d7bc36b60f0b884e",
+        "tk:9432fcd305647827",
+        "pa:374789e1d9a09041",
+        "pf:8691064243fb1b1f"
+       ],
+       [
+        "wa:50511a5175a2bc70",
+        "tk:12eedf80ff0083e5",
+        "pa:f580a2a233d50618",
+        "pf:0baafbeb21882aaa"
+       ]
+      ],
+      [
+       [
+        "wa:4f785737c0acbd14",
+        "tk:f8c98d4338ab4e03"
+       ],
+       [
+        "wa:975a6f70865e9dfd",
+        "tk:84a2e41f6f1bbbd1"
+       ]
+      ],
+      [
+       [
+        "wa:96d9abe2f33de73e",
+        "tk:d5c9852935c44c46",
+        "pa:40637ec0c1c03245",
+        "pf:68a1f5b663177830"
+       ],
+       [
+        "wa:63b3853c2b6139c7",
+        "tk:85d7faf97f478c12",
+        "pa:6a0033f2a6dbbe5a",
+        "pf:6b528bc1a865e267"
+       ]
+      ],
+      [
+       [
+        "wa:3c4dae8d18b34447",
+        "tk:1d2f09bdd94cf96c",
+        "pa:6edfd3b18324cccd",
+        "pf:e9e226df4ac0ae90"
+       ],
+       [
+        "wa:871298a6545367f7",
+        "tk:8ce78cf854fd1906",
+        "pa:c68e71f5bb08cb02",
+        "pf:ce0cc62a4339bb3f"
+       ]
+      ],
+      [
+       [
+        "wa:bee3c892a7d49ac3",
+        "tk:9943e70825ac5a4b"
+       ],
+       [
+        "wa:c77bf99ad5ce9a3c",
+        "tk:16f4dd8559901358"
+       ]
+      ],
+      [
+       [
+        "wa:633d20d3ff75a10b",
+        "tk:8efd1e9b45dc7484",
+        "pa:b4e0df35c08e69a4",
+        "pf:9a2d1b761c722e7b"
+       ],
+       [
+        "wa:0f524928f9edd308",
+        "tk:7ffda8b38426b463",
+        "pa:60c5607f8952a08b",
+        "pf:49603c27bf4ae5f4"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ef6f8be75e2add15",
+       "488677ba7ea6c050"
+      ],
+      [
+       "00621e60b6ed6029",
+       "ed1f1c8818da98f3"
+      ],
+      [
+       "aedadb3612ea66bf",
+       "44383e37711cffff"
+      ],
+      [
+       "61ea313884c25a2b",
+       "f85d56f524902043"
+      ],
+      [
+       "5883884e93764c81",
+       "548b5f3c76190d11"
+      ],
+      [
+       "3da08bcc51149ba1",
+       "ddc586f472bad5e3"
+      ]
+     ],
+     "tasks": [
+      [
+       "b066dedd6525db90",
+       "572e24a3d4b7f8f9"
+      ],
+      [
+       "2d54631b8455b9ff",
+       "5cb882c21408f5ae"
+      ],
+      [
+       "1e5dea474b7eea02",
+       "f61c36066ac073df"
+      ],
+      [
+       "a41a31f1dd4b7328",
+       "bc5455f0a1cab770"
+      ],
+      [
+       "98033e9bf6053ddc",
+       "943d7cf56a1f1965"
+      ],
+      [
+       "de312369584dc772",
+       "b883231967b294f2"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:2db47725bb315e64",
+        "tk:e59c4002f743f9f8",
+        "pa:d434ab3685f7c006",
+        "pf:ab42bece6076e5f1"
+       ],
+       [
+        "wa:16c161d4b920edd3",
+        "tk:4e9fc346d000eb17",
+        "pa:65dec94114672f99",
+        "pf:50ae7bd767abcd58"
+       ]
+      ],
+      [
+       [
+        "wa:d3134d92b1502961",
+        "tk:4d3515c0f61d3774"
+       ],
+       [
+        "wa:43f9b21d385e14c5",
+        "tk:d28f19ed68662ebb"
+       ]
+      ],
+      [
+       [
+        "wa:40168caa5581ae8b",
+        "tk:190c69cbc63c0189",
+        "pa:db994a69e6fc3835",
+        "pf:1489834a7ba407de"
+       ],
+       [
+        "wa:fa856c5e74d828e5",
+        "tk:0f00ce0cd8410636",
+        "pa:eb52ae4994c98d71",
+        "pf:364d0303ef5ad58c"
+       ]
+      ],
+      [
+       [
+        "wa:811b1108a322ce13",
+        "tk:3b822566dcfd260c",
+        "pa:bd6ce24a11ad2ae5",
+        "pf:23697da174ec8cf6"
+       ],
+       [
+        "wa:71a361747fa5c98a",
+        "tk:4a6bfa81f0ff4342",
+        "pa:a31e152fe7077c88",
+        "pf:ecec6fc2afc2bf95"
+       ]
+      ],
+      [
+       [
+        "wa:fe70208c400eceed",
+        "tk:97b45b924aee5514"
+       ],
+       [
+        "wa:f24f82c758169e75",
+        "tk:d285f40206505320"
+       ]
+      ],
+      [
+       [
+        "wa:ac24424398492a73",
+        "tk:718df5c024f6cae6",
+        "pa:fa551f5ff7ee8af9",
+        "pf:dbd2bcf7c2f8fcbf"
+       ],
+       [
+        "wa:56d9abdfe4e74bd6",
+        "tk:29422726c2ef8495",
+        "pa:abb26148f94ea1a0",
+        "pf:969d8da47595eb76"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "osservazioni-matematica-infanzia-5-anni",
+   "plan": "plan-k-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "itk-mat-dove-sono",
+     "unitSlug": "dove-sono-grandezze-scuola-infanzia",
+     "lesson": 1,
+     "key": "K:position-words",
+     "title": "Sopra, sotto, accanto, in mezzo",
+     "type": "K-064",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "itk-mat-dove-sono",
+     "unitSlug": "dove-sono-grandezze-scuola-infanzia",
+     "lesson": 5,
+     "key": "K:compare-size-extremes",
+     "title": "Grande e piccolo, alto e basso",
+     "type": "K-032",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "itk-mat-quanti-sono",
+     "unitSlug": "contare-da-0-a-10-scuola-infanzia",
+     "lesson": 3,
+     "key": "K:count-how-many",
+     "title": "Conto e trovo il numero",
+     "type": "K-002",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "itk-mat-piu-meno",
+     "unitSlug": "di-piu-di-meno-uguale-scuola-infanzia",
+     "lesson": 2,
+     "key": "K:compare-groups#dove-sono-di-piu-dove-sono",
+     "title": "Dove sono di più? Dove sono di meno?",
+     "type": "K-008",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "275c01ee37113f01",
+       "7db42e87ff47e985"
+      ],
+      [
+       "22bf4c1ff62c4891",
+       "c1634738fcc35c47"
+      ],
+      [
+       "731687695d6f6817",
+       "68e3eeb57879d073"
+      ],
+      [
+       "7a23d64da136ce12",
+       "9742304e0e1a221a"
+      ]
+     ],
+     "tasks": [
+      [
+       "695acc01e23ef079",
+       "6d4da05b6e2e03ba"
+      ],
+      [
+       "2190174385b3c32d",
+       "4505727f5011b600"
+      ],
+      [
+       "c95020400c6b826c",
+       "9046b3d98d885ccd"
+      ],
+      [
+       "73325e62b5f8a011",
+       "95e01ce4fae1a913"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:68b4e83a50530005",
+        "tk:11a6b09d59537293",
+        "pa:2929bd0317654754"
+       ],
+       [
+        "wa:e45f753e7d21465c",
+        "tk:6dadf577e1256c3a",
+        "pa:508a4dab90b57d41"
+       ]
+      ],
+      [
+       [
+        "wa:22bec5acb675e14d",
+        "tk:53e89b2629f35b0a"
+       ],
+       [
+        "wa:4cb0321ca977bbc3",
+        "tk:e57e52b0c297be59"
+       ]
+      ],
+      [
+       [
+        "wa:6452ca658405f40f",
+        "tk:f1c5ae34670d4752",
+        "pa:234f4d9c9b4d69eb",
+        "pf:a283ab3324bb066e"
+       ],
+       [
+        "wa:ae9931b4d3bb3a7a",
+        "tk:ffa3ed9aea943379",
+        "pa:a73ed208fe91f6e0",
+        "pf:0d61ca32170d7c8c"
+       ]
+      ],
+      [
+       [
+        "wa:36b5921ae26dcfcd",
+        "tk:5f12b2d6ebc43c49",
+        "pa:46d8fcfbe35bd982",
+        "pf:a08ba561f9b04444"
+       ],
+       [
+        "wa:1abe296cf9afb28b",
+        "tk:24fbf1acac0f94a8",
+        "pa:8f881d8046903228",
+        "pf:0850ba6997f96292"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "05538c2438adef91",
+       "9ff8bbc53772f9b1"
+      ],
+      [
+       "e984f70e00ca308e",
+       "6e19719ca505b1f8"
+      ],
+      [
+       "a18c2e8b05b28991",
+       "698eb93cd56ca0d9"
+      ],
+      [
+       "b570fdbb4726d080",
+       "05319e3a888cabac"
+      ]
+     ],
+     "tasks": [
+      [
+       "d27235f100262c85",
+       "3cb725a6953c14fb"
+      ],
+      [
+       "37b6a137ee7cb015",
+       "43294a9c0355756a"
+      ],
+      [
+       "b5bc45f964e094fe",
+       "94ce09672f2e8014"
+      ],
+      [
+       "ec15437f398daa55",
+       "47edfa29c68fd67a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:538fcf85ce6f91c4",
+        "tk:8b6b7a7cc27ddc81",
+        "pa:c6cf120077f20d4b"
+       ],
+       [
+        "wa:7f5f2e0d8c190d52",
+        "tk:2d08a3d4e0f0f986",
+        "pa:69c43f17a1a48b0c"
+       ]
+      ],
+      [
+       [
+        "wa:7d1862ae28b70468",
+        "tk:df6539280cde5d66"
+       ],
+       [
+        "wa:97cec563d9889fee",
+        "tk:1412ce7f7e65db71"
+       ]
+      ],
+      [
+       [
+        "wa:49fc171bba3b8630",
+        "tk:7864db8c9d237f49",
+        "pa:53f58da4aecbde78",
+        "pf:4ed27926029d1633"
+       ],
+       [
+        "wa:1a271711572d294b",
+        "tk:b86e3fa27da3562c",
+        "pa:b38fc40a5c7664e5",
+        "pf:81a78113f0314758"
+       ]
+      ],
+      [
+       [
+        "wa:343375a68f6ec4ca",
+        "tk:02b35fba0772c872",
+        "pa:16a3e281dadee779",
+        "pf:9dce136b06be2e46"
+       ],
+       [
+        "wa:0be2426446a245bb",
+        "tk:12dfb25dbbd6cdab",
+        "pa:96b111f6527e5372",
+        "pf:8d7cd586134254ab"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-k-literacy-end",
    "grade": "K",
    "subject": "literacy",

@@ -643,7 +643,7 @@ The five maths weeks go to the unit writer U1 of maths (YEAR-ADAPT.it.math.md). 
 - **Carnival masks**: the paper masks have no small elastic and the eyes stay free; a child who does not want to put on a mask holds it.
 - **Mushrooms, berries, flowers**: no plant and no mushroom is called good to eat. The only sentence is «Lo guardo e chiamo un grande».
 - **Food**: grapes, cherry tomatoes, olives and similar round food are quartered lengthwise, food in the shape of a cylinder is cut into strips, whole nuts are not given (ATS Insubria after the guidelines of the Ministry of Health, 2017). Every lesson with food says that allergies are asked first.
-- **Water**: an adult within an arm’s length even at a bowl; the armbands do not replace the adult. Sun: 11 to 17 in the shade, the same hours as in the world plan.
+- **Water**: an adult within an arm’s length even at a bowl; the armbands do not replace the adult. Sun: 11 to 18 in the shade (Ministero della Salute), the same hours as in the world plan.
 - **The calendar**: the weeks stand in the order of a year that begins in September. Carnevale (9 February 2027, in the area of the Ambrosian rite until 13 February) and Pasqua (28 March 2027) move: the page never prints a year or a date.
 
 ## Weeks of the Danish, Norwegian, Finnish and German year: kept, dropped, added

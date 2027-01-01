@@ -5,7 +5,10 @@
 //   node scripts/audit-hero-h1-fit.js        (exit 1 when any language x width fails; 'hyph' tests hyphens:auto)
 const puppeteer = require('puppeteer');
 const HYPH = process.argv.includes('hyph');
-const LOCS = ['en', 'de', 'es', 'fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
+// --locales=es,pt measures only these; --try='es:New heading' (repeatable) puts that heading into the live page before measuring
+const ONLY = (process.argv.find((a) => a.startsWith('--locales=')) || '').slice(10).split(',').filter(Boolean);
+const TRY = process.argv.filter((a) => a.startsWith('--try=')).map((a) => [a.slice(6, 8), a.slice(9)]);
+const LOCS = ['en', 'de', 'es', 'fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'].filter((l) => !ONLY.length || ONLY.includes(l));
 const WIDTHS = [320, 360, 412, 768, 1024, 1366];
 (async () => {
   const b = await puppeteer.launch({ headless: 'new', args: ['--host-resolver-rules=MAP www.lessoncraftstudio.com 127.0.0.1:8443', '--ignore-certificate-errors'] });
@@ -16,6 +19,7 @@ const WIDTHS = [320, 360, 412, 768, 1024, 1366];
       await p.setViewport({ width: w, height: 800 });
       await p.goto(`https://www.lessoncraftstudio.com/${loc}`, { waitUntil: 'networkidle2', timeout: 60000 });
       if (HYPH) await p.addStyleTag({ content: '.hv10-h1{hyphens:auto;-webkit-hyphens:auto}' });
+      for (const [l, t] of TRY) if (l === loc) await p.evaluate((x) => { document.querySelector('.hv10-h1').textContent = x; }, t);
       await p.evaluate(() => document.fonts.ready);
       const r = await p.evaluate(() => {
         const h = document.querySelector('.hv10-h1');

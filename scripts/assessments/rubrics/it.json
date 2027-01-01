@@ -6371,5 +6371,1152 @@
     }
    }
   ]
+ },
+ "it2-ita-ripartiamo": {
+  "type": "G2-728",
+  "level": 2,
+  "taskA": "racconto-gioco",
+  "taskB": "racconto-scoperta",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Racconta a voce, in ordine.",
+  "childNote": "Pensa a come comincia, poi parti.",
+  "teacherNote": "Due o tre alunni al giorno, in un angolo tranquillo dell’aula, mentre gli altri leggono i libretti. Verifica A: un gioco fatto all’aperto. Verifica B: una cosa vista all’aperto. Va bene anche il cortile della scuola. Non serve che sia successo d’estate, e non chiedere con chi era. Se si ferma, aspetta; poi una sola domanda: «E dopo?» Chi parla poco in italiano può mostrare con le mani quello che non sa ancora dire.",
+  "ui": {
+   "observeLine": "Parte {part}: raccontare a voce. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno racconta",
+   "tpObsPart": "Raccontare a voce",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno racconta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "ordine",
+    "name": "Racconta in ordine",
+    "kind": "content",
+    "label": "Ordine",
+    "notYet": {
+     "shows": "Dice pezzi sparsi, e chi ascolta si perde.",
+     "example": "«Poi ha vinto lui. C’era la palla.»"
+    },
+    "nearly": {
+     "shows": "L’ordine c’è, con un salto o un ritorno indietro.",
+     "example": "«Siamo corsi… ah no, prima ci siamo nascosti.»"
+    },
+    "secure": {
+     "shows": "Si capisce che cosa è successo prima, poi e alla fine.",
+     "example": "«Prima abbiamo contato, poi siamo scappati, alla fine mi hanno trovato.»"
+    },
+    "next": {
+     "notYet": "Tre sassi sul tavolo, uno per momento: lezione 1, «Racconto un giorno d’estate».",
+     "nearly": "Ripete soltanto l’inizio, da capo, senza correggersi.",
+     "secure": "Aggiunge un particolare che si sentiva o si toccava."
+    }
+   },
+   {
+    "id": "chiaro",
+    "name": "Dice chi, dove, che cosa",
+    "kind": "conventions",
+    "label": "Chiarezza",
+    "notYet": {
+     "shows": "Chi non c’era non può capire.",
+     "example": "«Lui è andato lì.»"
+    },
+    "nearly": {
+     "shows": "Lo dice quando glielo chiedi.",
+     "example": "«Lì dove?» «Nel prato dietro la scuola.»"
+    },
+    "secure": {
+     "shows": "Lo dice da solo, all’inizio.",
+     "example": "«Ero nel prato e ho visto una talpa.»"
+    },
+    "next": {
+     "notYet": "Prima di cominciare risponde a una domanda: dove eravate?",
+     "nearly": "Un compagno gli fa una domanda, e lui ricomincia con quella notizia.",
+     "secure": "Racconta la stessa cosa a chi non conosce il posto."
+    }
+   }
+  ]
+ },
+ "it2-ita-leggere-meglio": {
+  "type": "G2-763",
+  "level": 2,
+  "taskA": "brano-nuovo",
+  "taskB": "brano-mai-letto",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Leggi ad alta voce.",
+  "childNote": "Prima leggi con gli occhi, poi con la voce.",
+  "teacherNote": "Un alunno alla volta. Scegli due brani di sei o sette righe da un libro che la classe non conosce, uno per la verifica A e uno per la B, dello stesso livello, e mettili via prima di cominciare l’unità. Lasciagli un minuto per guardare la pagina. Ascolta senza orologio: qui non si contano le parole. Se si blocca conta fino a cinque, poi leggi tu la parola e lascialo andare avanti.",
+  "ui": {
+   "observeLine": "Parte {part}: leggere ad alta voce. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno legge",
+   "tpObsPart": "Leggere ad alta voce",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno legge, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno legge, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "gruppi",
+    "name": "Legge a gruppi di parole",
+    "kind": "content",
+    "label": "Gruppi",
+    "notYet": {
+     "shows": "Legge una parola alla volta, ferma dopo ognuna.",
+     "example": "«La. Volpe. Scende.»"
+    },
+    "nearly": {
+     "shows": "Unisce due o tre parole, e spezza dove finisce la riga.",
+     "example": "«La volpe scende / al / fiume.»"
+    },
+    "secure": {
+     "shows": "Le pause stanno dove sta il senso.",
+     "example": "«La volpe scende al fiume / e beve.»"
+    },
+    "next": {
+     "notYet": "Archi a matita sotto le parole che stanno insieme: lezione 1, «Leggo a gruppi di parole, anche a capo».",
+     "nearly": "Rilegge solo la frase spezzata, una volta.",
+     "secure": "Segna da solo le pause in un brano nuovo."
+    }
+   },
+   {
+    "id": "segni",
+    "name": "La voce segue i segni",
+    "kind": "conventions",
+    "label": "Segni",
+    "notYet": {
+     "shows": "Passa sopra i punti senza fermarsi.",
+     "example": "«…e beve il gatto la guarda»"
+    },
+    "nearly": {
+     "shows": "Si ferma al punto, ma la domanda non si sente.",
+     "example": "«Chi è là.»"
+    },
+    "secure": {
+     "shows": "Si sente dove c’è un punto e dove c’è una domanda.",
+     "example": "«Chi è là?»"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 2, «La voce segue i segni: . , ? !».",
+     "nearly": "Legge soltanto le battute con il punto interrogativo.",
+     "secure": "Legge il dialogo con due voci diverse."
+    }
+   },
+   {
+    "id": "senso",
+    "name": "Sa che cosa ha letto",
+    "kind": "content",
+    "label": "Senso",
+    "notYet": {
+     "shows": "Non sa dire di che cosa parlava.",
+     "example": "«Di… non lo so.»"
+    },
+    "nearly": {
+     "shows": "Ricorda l’ultima riga.",
+     "example": "«Beve l’acqua.»"
+    },
+    "secure": {
+     "shows": "Dice in una frase che cosa succede.",
+     "example": "«Una volpe ha sete e incontra un gatto.»"
+    },
+    "next": {
+     "notYet": "Legge due righe e si ferma: chi c’è?",
+     "nearly": "Dopo ogni pezzo una frase sola, a libro chiuso.",
+     "secure": "Immagina la riga che viene dopo."
+    }
+   }
+  ]
+ },
+ "it2-ita-c-g": {
+  "type": "G2-180",
+  "level": 2,
+  "taskA": "dettato-bosco",
+  "taskB": "dettato-spiaggia",
+  "lines": 4,
+  "grade": "2",
+  "instruction": "Ascolta le due frasi e scrivile.",
+  "teacherNote": "Detta ogni frase intera, poi a pezzi, poi ancora intera. Verifica A: «Gli scoiattoli cercano le ghiande. La volpe scende in giardino e sogna.» Verifica B: «I granchi girano fra gli scogli. La bambina lascia cento conchiglie nel bagno.» Non allungare i suoni difficili per aiutare. Alla fine lascia due minuti per rileggere con la penna verde: gli errori che l’alunno trova da solo non contano.",
+  "points": [
+   {
+    "id": "suono",
+    "name": "Scrive C, G, SC, GN, GLI come si sentono",
+    "kind": "conventions",
+    "label": "Suono",
+    "notYet": {
+     "shows": "Il suono scritto non è quello sentito.",
+     "example": "giande, sonia, granci"
+    },
+    "nearly": {
+     "shows": "Uno o due scambi, sempre fra le stesse lettere.",
+     "example": "ghiande, ma «scolli» per scogli"
+    },
+    "secure": {
+     "shows": "Tutti i suoni sono scritti in modo che si leggano giusti.",
+     "example": "ghiande, scogli, sogna"
+    },
+    "next": {
+     "notYet": "La tabella dei due suoni, con una figura per casella: lezione 2, «G o GH? Una tabella per due suoni».",
+     "nearly": "Solo la coppia che scambia, tre parole al giorno: lezione 5, «Due suoni quasi uguali: GLI e LI, GN e NI».",
+     "secure": "Inventa una frase con tre suoni difficili e la detta."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Scrive tutte le parole, staccate",
+    "kind": "content",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Mancano parole, o sono attaccate.",
+     "example": "«lavolpescende ingiardino»"
+    },
+    "nearly": {
+     "shows": "Ne manca una, o due sono unite.",
+     "example": "«lavolpe scende in giardino»"
+    },
+    "secure": {
+     "shows": "Ci sono tutte, con gli spazi.",
+     "example": "«La volpe scende in giardino e sogna.»"
+    },
+    "next": {
+     "notYet": "Conta con le dita le parole prima di scrivere.",
+     "nearly": "Ridice la frase sottovoce mentre rilegge.",
+     "secure": "Detta lui la frase a te."
+    }
+   },
+   {
+    "id": "segni",
+    "name": "Maiuscola all’inizio, punto alla fine",
+    "kind": "conventions",
+    "label": "Segni",
+    "notYet": {
+     "shows": "Non ci sono.",
+     "example": "«gli scoiattoli cercano le ghiande la volpe»"
+    },
+    "nearly": {
+     "shows": "Una frase sì e l’altra no.",
+     "example": "«Gli scoiattoli cercano le ghiande. la volpe…»"
+    },
+    "secure": {
+     "shows": "Ci sono in tutte e due le frasi.",
+     "example": "«Gli… ghiande. La… sogna.»"
+    },
+    "next": {
+     "notYet": "La penna verde cerca soltanto i punti.",
+     "nearly": "Una rilettura in più, partendo dal fondo.",
+     "secure": "Aggiunge una terza frase di testa sua."
+    }
+   }
+  ]
+ },
+ "it2-ita-mp-qu-doppie": {
+  "type": "G2-053",
+  "level": 2,
+  "taskA": "dettato-campeggio",
+  "taskB": "dettato-fattoria",
+  "lines": 4,
+  "grade": "2",
+  "instruction": "Ascolta le due frasi e scrivile.",
+  "teacherNote": "È il dettato preparato: due giorni prima date alla classe le parole difficili, non le frasi. Parole della A: campeggio, acqua, zuppa, quattro, ombrelli. Parole della B: gambe, mucca, acquazzone, quaderno, campo. Verifica A: «Al campeggio bolle l’acqua per la zuppa. Quattro ombrelli aperti fanno da tetto.» Verifica B: «La mucca resta nel campo durante l’acquazzone. Il quaderno di Quinto è sotto le sue gambe.» Chi non c’era nei giorni di preparazione fa il dettato più tardi.",
+  "points": [
+   {
+    "id": "doppie",
+    "name": "Scrive le consonanti doppie, e solo quelle",
+    "kind": "conventions",
+    "label": "Doppie",
+    "notYet": {
+     "shows": "Mancano quasi tutte, o sono dappertutto.",
+     "example": "«zupa», «retta» per resta"
+    },
+    "nearly": {
+     "shows": "Le sente nelle parole studiate, nelle altre no.",
+     "example": "«zuppa», ma «teto»"
+    },
+    "secure": {
+     "shows": "Ci sono dove servono.",
+     "example": "zuppa, tetto, mucca"
+    },
+    "next": {
+     "notYet": "L’attesa con le mani, che si stringono e si riaprono: lezione 1, «Le doppie: scrivi la parola intera».",
+     "nearly": "Cinque parole al giorno, metà con la doppia e metà senza.",
+     "secure": "Trova coppie che cambiano significato: pala, palla."
+    }
+   },
+   {
+    "id": "mp",
+    "name": "M davanti a P e B",
+    "kind": "conventions",
+    "label": "MP e MB",
+    "notYet": {
+     "shows": "Scrive N dappertutto.",
+     "example": "«canpo», «onbrelli»"
+    },
+    "nearly": {
+     "shows": "Giusto nelle parole studiate, con un’altra si confonde.",
+     "example": "«campo», ma «ganbe»"
+    },
+    "secure": {
+     "shows": "Sempre giusto.",
+     "example": "campeggio, ombrelli, gambe"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 2, «M prima di P e B: lampo, bimbo».",
+     "nearly": "Cerca MP e MB in mezza pagina di libro.",
+     "secure": "Scrive una filastrocca piena di MB."
+    }
+   },
+   {
+    "id": "qu",
+    "name": "QU, CU e CQU",
+    "kind": "content",
+    "label": "L’acqua",
+    "notYet": {
+     "shows": "Mette QU o CU a caso.",
+     "example": "«cuattro», «aqua»"
+    },
+    "nearly": {
+     "shows": "QU sì, la famiglia dell’acqua non ancora.",
+     "example": "«quattro», «aqua»"
+    },
+    "secure": {
+     "shows": "Giusti tutti e due.",
+     "example": "quattro, acqua"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 3, «QU, CU o CQU? Quercia, cuoco, acqua».",
+     "nearly": "La famiglia dell’acqua sul muro, una parola nuova a settimana.",
+     "secure": "Spiega a un compagno perché «cuoco» è di un’altra famiglia."
+    }
+   }
+  ]
+ },
+ "it2-ita-parlare": {
+  "type": "G2-731",
+  "level": 2,
+  "taskA": "ascolto-letto",
+  "taskB": "ascolto-raccontato",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Ascolta un compagno, poi di’ la tua.",
+  "childNote": "Dici una cosa che hai sentito, poi che cosa ne pensi.",
+  "teacherNote": "A gruppetti di quattro. Verifica A: uno legge tre righe di un libro. Verifica B: uno racconta qualcosa che sa fare. Poi ciascuno degli altri dice una frase. Cambia chi comincia a ogni giro. Chi ha bisogno di tempo parla per ultimo. Non valutare chi legge o racconta: oggi guardi chi ascolta.",
+  "ui": {
+   "observeLine": "Parte {part}: ascoltare e commentare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno ascolta e commenta",
+   "tpObsPart": "Ascoltare e commentare",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno ascolta e commenta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno ascolta e commenta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "ripresa",
+    "name": "Riprende una cosa che ha sentito",
+    "kind": "content",
+    "label": "Ripresa",
+    "notYet": {
+     "shows": "Parla di tutt’altro.",
+     "example": "«Io ho un criceto.»"
+    },
+    "nearly": {
+     "shows": "Riprende l’argomento, non quello che è stato detto.",
+     "example": "«I libri sono belli.»"
+    },
+    "secure": {
+     "shows": "Ripete una cosa precisa.",
+     "example": "«Hai detto che il nodo si fa due volte.»"
+    },
+    "next": {
+     "notYet": "Alza il dito quando sente una cosa da ridire: lezione 4, «Ascolto con uno scopo: che cosa devo scoprire?».",
+     "nearly": "Comincia con «Hai detto che…».",
+     "secure": "Collega le parole di due compagni."
+    }
+   },
+   {
+    "id": "idea",
+    "name": "Dice che cosa ne pensa, e perché",
+    "kind": "content",
+    "label": "Parere",
+    "notYet": {
+     "shows": "«Bello», e basta.",
+     "example": "«Bello.»"
+    },
+    "nearly": {
+     "shows": "Il perché arriva con una domanda.",
+     "example": "«Mi è piaciuto.» «Che cosa?» «La voce.»"
+    },
+    "secure": {
+     "shows": "Dice il perché senza aiuto.",
+     "example": "«Mi è piaciuta la fine, perché non me l’aspettavo.»"
+    },
+    "next": {
+     "notYet": "Due cartoncini: mi è piaciuto, mi chiedo.",
+     "nearly": "Torna alla lezione 2, «Parliamo in gruppo: continuo e chiedo di più».",
+     "secure": "Aggiunge una domanda vera a chi ha parlato."
+    }
+   },
+   {
+    "id": "modo",
+    "name": "Parla con gentilezza",
+    "kind": "conventions",
+    "label": "Modo",
+    "notYet": {
+     "shows": "Interrompe, o prende in giro.",
+     "example": "«Non si capiva niente!»"
+    },
+    "nearly": {
+     "shows": "Aspetta il turno, e guarda te invece del compagno.",
+     "example": "«Maria ha letto piano.»"
+    },
+    "secure": {
+     "shows": "Aspetta e parla al compagno.",
+     "example": "«Maria, la prossima volta leggi un po’ più forte.»"
+    },
+    "next": {
+     "notYet": "Un oggetto che gira: parla chi lo ha in mano.",
+     "nearly": "Si volta verso chi ha letto prima di aprire bocca.",
+     "secure": "Invita a parlare chi è rimasto zitto."
+    }
+   }
+  ]
+ },
+ "it2-ita-h-apostrofo": {
+  "type": "G2-204",
+  "level": 2,
+  "taskA": "dettato-prato",
+  "taskB": "dettato-tetto",
+  "lines": 4,
+  "grade": "2",
+  "instruction": "Ascolta le due frasi e scrivile.",
+  "teacherNote": "Detta la frase intera, poi a pezzi, poi ancora intera, con la tua voce di sempre: non staccare «un» da quello che segue e non far sentire l’H. Verifica A: «Ugo ha un’idea: torniamo a casa a piedi. Vicino al fosso c’è un asino.» Verifica B: «Ada ha un’amica: viene a scuola a piedi. Vicino al camino c’è un uccello.» I due punti dilli pure. Poi due minuti per la prova di «avere», con la penna verde: le correzioni fatte dall’alunno valgono come giuste. Il dettato si fa un altro giorno e su un foglio a parte, non sulle righe della scheda: lì vicino si leggono già «c’è», «ha» e «un’».",
+  "points": [
+   {
+    "id": "acca",
+    "name": "Mette l’H dove c’è avere, e soltanto lì",
+    "kind": "conventions",
+    "label": "L’H",
+    "notYet": {
+     "shows": "Non c’è, o è dappertutto.",
+     "example": "«Ugo a… ha piedi»"
+    },
+    "nearly": {
+     "shows": "Una delle due volte.",
+     "example": "«Ugo ha un’idea… ha casa»"
+    },
+    "secure": {
+     "shows": "«Ha» e «a» al posto giusto.",
+     "example": "«Ugo ha un’idea: torniamo a casa a piedi.»"
+    },
+    "next": {
+     "notYet": "La prova di avere, ad alta voce: lezione 1, «Hai o ai? Hanno o anno?».",
+     "nearly": "Segna in verde ogni «a» della frase e fa la prova.",
+     "secure": "Scrive una frase con «ha» e «a» insieme."
+    }
+   },
+   {
+    "id": "apostrofo",
+    "name": "Un’ e un",
+    "kind": "conventions",
+    "label": "Apostrofo",
+    "notYet": {
+     "shows": "Attacca tutto, o non mette nessun segno.",
+     "example": "«unidea», «un amica»"
+    },
+    "nearly": {
+     "shows": "L’apostrofo c’è sempre, anche quando non serve.",
+     "example": "«un’asino», «un’uccello»"
+    },
+    "secure": {
+     "shows": "C’è con le parole femminili e non con le altre.",
+     "example": "«un’idea», «un asino»"
+    },
+    "next": {
+     "notYet": "Chi è caduto? Torna alla lezione 4, «Un amico, un’amica: quando metto l’apostrofo».",
+     "nearly": "Prova con «una»: suona bene o no?",
+     "secure": "Cerca tre esempi in una pagina di libro."
+    }
+   },
+   {
+    "id": "ce",
+    "name": "C’è",
+    "kind": "content",
+    "label": "C’è",
+    "notYet": {
+     "shows": "Una parola sola.",
+     "example": "«ce un asino»"
+    },
+    "nearly": {
+     "shows": "C’è un segno, l’altro manca.",
+     "example": "«c’e un asino», «cè un asino»"
+    },
+    "secure": {
+     "shows": "Apostrofo e accento.",
+     "example": "«c’è un asino»"
+    },
+    "next": {
+     "notYet": "Una cosa o tante, adesso o prima: lezione 2, «C’è, ci sono, c’era, c’erano».",
+     "nearly": "La scrive tre volte, dicendo «ci è».",
+     "secure": "Trasforma la frase: c’erano…"
+    }
+   }
+  ]
+ },
+ "it2-ita-racconti": {
+  "type": "G2-665",
+  "level": 2,
+  "taskA": "diario-consiglio",
+  "taskB": "diario-personaggio",
+  "lines": 4,
+  "grade": "2",
+  "instruction": "Scrivi che cosa pensi e perché.",
+  "teacherNote": "Ognuno tiene davanti il libro di cui scrive, chiuso. Va bene qualsiasi libro, anche uno che avete letto insieme o uno con poche parole. Verifica A: un libro da consigliare. Verifica B: un personaggio che piace. Il parere non si giudica: conta se c’è un perché. Chi fa fatica a scrivere ti dice la frase, poi la scrive.",
+  "points": [
+   {
+    "id": "parere",
+    "name": "Dice il suo parere",
+    "kind": "content",
+    "label": "Parere",
+    "notYet": {
+     "shows": "Racconta la storia e il parere non c’è.",
+     "example": "«C’è un cane che scappa.»"
+    },
+    "nearly": {
+     "shows": "C’è, ma non si sa di che libro o personaggio parla.",
+     "example": "«È bellissimo.»"
+    },
+    "secure": {
+     "shows": "Si capisce di che cosa parla e che cosa ne pensa.",
+     "example": "«Leggi “Il cane giallo”: fa ridere.»"
+    },
+    "next": {
+     "notYet": "Sceglie fra tre faccine e poi scrive la frase.",
+     "nearly": "Aggiunge il titolo davanti.",
+     "secure": "Dice anche a chi non piacerebbe."
+    }
+   },
+   {
+    "id": "perche",
+    "name": "Spiega il perché",
+    "kind": "content",
+    "label": "Perché",
+    "notYet": {
+     "shows": "Manca.",
+     "example": "«Mi piace il lupo.»"
+    },
+    "nearly": {
+     "shows": "C’è, ma andrebbe bene per tutti i libri.",
+     "example": "«Mi piace perché è bello.»"
+    },
+    "secure": {
+     "shows": "Viene dal libro.",
+     "example": "«Mi piace perché ha paura delle galline.»"
+    },
+    "next": {
+     "notYet": "Apre alla pagina preferita e te la mostra.",
+     "nearly": "Torna alla lezione 7, «Il mio diario di lettura» e cerca una cosa che succede solo lì.",
+     "secure": "Trova un secondo perché."
+    }
+   },
+   {
+    "id": "frase",
+    "name": "Le frasi si leggono bene",
+    "kind": "conventions",
+    "label": "Frasi",
+    "notYet": {
+     "shows": "Le parole non stanno insieme.",
+     "example": "«il lupo perche che paura»"
+    },
+    "nearly": {
+     "shows": "Si capisce, rileggendo.",
+     "example": "«mi piace il lupo perche a paura»"
+    },
+    "secure": {
+     "shows": "Si legge alla prima.",
+     "example": "«Mi piace il lupo perché ha paura delle galline.»"
+    },
+    "next": {
+     "notYet": "La dice, la conta sulle dita, la scrive.",
+     "nearly": "Rilegge con la penna verde: cerca l’accento e l’H.",
+     "secure": "Unisce le due frasi con «anche se»."
+    }
+   }
+  ]
+ },
+ "it2-ita-frase": {
+  "type": "G2-356",
+  "level": 2,
+  "taskA": "domande-astronauta",
+  "taskB": "domande-pompiere",
+  "lines": 5,
+  "grade": "2",
+  "instruction": "Scrivi tre domande diverse.",
+  "teacherNote": "Prima di scrivere, due minuti a occhi chiusi: che cosa vorreste proprio sapere? Verifica A: domande per un’astronauta. Verifica B: domande per un pompiere. Le domande buffe valgono. Alla fine ne leggete qualcuna ad alta voce: dalla voce si sente se è davvero una domanda. La risposta non serve.",
+  "points": [
+   {
+    "id": "domanda",
+    "name": "Sono domande",
+    "kind": "content",
+    "label": "Domande",
+    "notYet": {
+     "shows": "Sono frasi che raccontano.",
+     "example": "«L’astronauta vola.»"
+    },
+    "nearly": {
+     "shows": "Una lo è, le altre si capiscono a fatica.",
+     "example": "«Tu quando mangi la luna?»"
+    },
+    "secure": {
+     "shows": "Tutte e tre aspettano una risposta.",
+     "example": "«Come dormi nello spazio?»"
+    },
+    "next": {
+     "notYet": "Uno risponde e l’altro trova la domanda: lezione 3, «Scrivi la domanda: chi, quando, perché».",
+     "nearly": "La dice prima a voce, a un compagno.",
+     "secure": "Scrive la domanda che nascerà dalla risposta."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Cominciano in modi diversi",
+    "kind": "content",
+    "label": "Inizi",
+    "notYet": {
+     "shows": "Tutte uguali.",
+     "example": "«Ti piace…? Ti piace…? Ti piace…?»"
+    },
+    "nearly": {
+     "shows": "Due modi.",
+     "example": "«Dove…? Dove…? Chi…?»"
+    },
+    "secure": {
+     "shows": "Tre modi.",
+     "example": "«Dove…? Quando…? Perché…?»"
+    },
+    "next": {
+     "notYet": "Pesca un cartellino: chi, dove, quando, perché, come.",
+     "nearly": "Cambia soltanto la prima parola di una domanda.",
+     "secure": "Prova con «quanto» e «quale»."
+    }
+   },
+   {
+    "id": "segni",
+    "name": "Maiuscola e punto interrogativo",
+    "kind": "conventions",
+    "label": "Segni",
+    "notYet": {
+     "shows": "Non ci sono.",
+     "example": "«come dormi»"
+    },
+    "nearly": {
+     "shows": "C’è il punto, e non è quello giusto.",
+     "example": "«Come dormi.»"
+    },
+    "secure": {
+     "shows": "Ci sono in tutte.",
+     "example": "«Come dormi?»"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 2, «Punto, punto interrogativo o esclamativo?».",
+     "nearly": "Ripassa in verde tutti i segni finali.",
+     "secure": "Aggiunge una frase con il punto esclamativo."
+    }
+   }
+  ]
+ },
+ "it2-ita-corsivo": {
+  "type": "G2-919",
+  "level": 2,
+  "taskA": "copia-vento",
+  "taskB": "copia-neve",
+  "lines": 4,
+  "grade": "2",
+  "instruction": "Leggi le frasi e copiale in corsivo, con ordine.",
+  "teacherNote": "Serve un quarto d’ora tranquillo e un banco sgombro. Prima si legge, poi si copia un pezzo alla volta, guardando il modello il meno possibile. Chi usa ancora lo stampato perché il corsivo lo stanca copia soltanto la prima frase. Guarda la mano, non solo il foglio: chi stringe troppo la penna va aiutato prima che si stanchi.",
+  "points": [
+   {
+    "id": "esatto",
+    "name": "Copia senza errori",
+    "kind": "content",
+    "label": "Esattezza",
+    "notYet": {
+     "shows": "Mancano parole, o ne compaiono altre.",
+     "example": "«Il vento busa porta»"
+    },
+    "nearly": {
+     "shows": "Ci sono tutte, con una lettera o una virgola in meno.",
+     "example": "«Nessuno apre e lui se ne va.»"
+    },
+    "secure": {
+     "shows": "Uguale al modello.",
+     "example": "«Nessuno apre, e lui se ne va.»"
+    },
+    "next": {
+     "notYet": "Due parole alla volta, coprendo il resto: lezione 4, «Copio un testo: leggo, ricordo, copro, scrivo».",
+     "nearly": "Alla fine confronta parola per parola, con il dito.",
+     "secure": "Copia un pezzo più lungo a ogni occhiata."
+    }
+   },
+   {
+    "id": "legami",
+    "name": "Le lettere sono legate e si riconoscono",
+    "kind": "conventions",
+    "label": "Legami",
+    "notYet": {
+     "shows": "Le lettere sono staccate, o non si capisce quali sono.",
+     "example": "a e o sembrano uguali"
+    },
+    "nearly": {
+     "shows": "Legate, ma una o due si chiudono male.",
+     "example": "la b e la v senza il ponticello"
+    },
+    "secure": {
+     "shows": "Legate e chiare.",
+     "example": "bussa, torna, guarda"
+    },
+    "next": {
+     "notYet": "Le lettere che si confondono, in grande: lezione 1, «Ripasso le lettere corsive e i legamenti».",
+     "nearly": "Tre volte lo stesso legamento, poi la parola.",
+     "secure": "Sceglie la sua riga più bella e dice perché."
+    }
+   },
+   {
+    "id": "ordine",
+    "name": "Il foglio è ordinato",
+    "kind": "conventions",
+    "label": "Ordine",
+    "notYet": {
+     "shows": "Le parole salgono, scendono e si toccano.",
+     "example": "spazi che non si vedono"
+    },
+    "nearly": {
+     "shows": "All’inizio sì, in fondo no.",
+     "example": "l’ultima riga è più grande delle altre"
+    },
+    "secure": {
+     "shows": "Le lettere stanno sulla riga e gli spazi sono uguali.",
+     "example": "si legge a un metro di distanza"
+    },
+    "next": {
+     "notYet": "Un mignolo fra una parola e l’altra.",
+     "nearly": "Si ferma a metà e si sgranchisce la mano.",
+     "secure": "Scrive un biglietto da appendere: lezione 5, «In bella copia: un testo ordinato»."
+    }
+   }
+  ]
+ },
+ "it2-ita-aggettivi": {
+  "type": "G2-734",
+  "level": 2,
+  "taskA": "descrivi-pirata",
+  "taskB": "descrivi-mago",
+  "lines": 6,
+  "grade": "2",
+  "instruction": "Scrivi una descrizione: chi legge deve poterlo disegnare.",
+  "teacherNote": "Verifica A: un pirata. Verifica B: un mago. Sono personaggi inventati, e nessuno descrive un compagno. Leggi la consegna e chiedi: «Da dove si può cominciare? Dalla testa, o dalla prima cosa che si vede.» Poi silenzio. Per capire se una descrizione funziona, un altro alunno prova a disegnarla il giorno dopo.",
+  "points": [
+   {
+    "id": "aspetto",
+    "name": "Dice com’è e come si veste",
+    "kind": "content",
+    "label": "Aspetto",
+    "notYet": {
+     "shows": "Dice che cosa fa, non com’è.",
+     "example": "«Il pirata va sulla nave.»"
+    },
+    "nearly": {
+     "shows": "Due o tre particolari.",
+     "example": "«Ha la barba e il cappello.»"
+    },
+    "secure": {
+     "shows": "I particolari bastano per disegnarlo.",
+     "example": "«Ha la barba rossa e un cappello grande con una piuma storta.»"
+    },
+    "next": {
+     "notYet": "Lo disegna lui per primo, poi mette i nomi alle parti: lezione 7, «Descrivo una persona: aspetto e carattere».",
+     "nearly": "Aggiunge un colore e una forma.",
+     "secure": "Toglie un particolare che non serve."
+    }
+   },
+   {
+    "id": "carattere",
+    "name": "Dice che carattere ha",
+    "kind": "content",
+    "label": "Carattere",
+    "notYet": {
+     "shows": "Manca.",
+     "example": "«Ha gli stivali.»"
+    },
+    "nearly": {
+     "shows": "C’è una parola.",
+     "example": "«È cattivo.»"
+    },
+    "secure": {
+     "shows": "Si capisce da quello che fa.",
+     "example": "«È goloso: nasconde i biscotti nel baule.»"
+    },
+    "next": {
+     "notYet": "Sceglie fra timido, goloso, prepotente.",
+     "nearly": "Dopo la parola aggiunge un esempio.",
+     "secure": "Inventa un difetto simpatico."
+    }
+   },
+   {
+    "id": "accordo",
+    "name": "Gli aggettivi vanno d’accordo con i nomi",
+    "kind": "conventions",
+    "label": "Accordo",
+    "notYet": {
+     "shows": "Spesso no.",
+     "example": "«la barba lungo», «gli occhi piccola»"
+    },
+    "nearly": {
+     "shows": "Con il singolare sì, con il plurale a volte no.",
+     "example": "«la barba lunga», «gli stivali nera»"
+    },
+    "secure": {
+     "shows": "Sempre, o quasi.",
+     "example": "«gli stivali neri»"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 3, «L’aggettivo va d’accordo con il nome».",
+     "nearly": "Rilegge due parole alla volta: nome e aggettivo.",
+     "secure": "Prova aggettivi che finiscono in -e."
+    }
+   }
+  ]
+ },
+ "it2-ita-fiabe": {
+  "type": "G2-007",
+  "level": 2,
+  "taskA": "fiaba-drago",
+  "taskB": "fiaba-gigante",
+  "lines": 8,
+  "grade": "2",
+  "instruction": "Pensa a chi aiuta l’eroe e a come finisce, poi scrivi.",
+  "teacherNote": "L’inizio è già dato. Chi vuole fa prima quattro disegnini: chi, che cosa manca, chi aiuta, come finisce. Due momenti da venti minuti sono meglio di uno solo. Non si guarda se la fiaba è originale: ne hanno ascoltate tante, e riusare un lupo o una bacchetta è quello che hanno sempre fatto le fiabe. Chi è stanco detta l’ultima parte.",
+  "points": [
+   {
+    "id": "fiaba",
+    "name": "È una fiaba",
+    "kind": "content",
+    "label": "Fiaba",
+    "notYet": {
+     "shows": "Ci sono un inizio e poi più niente.",
+     "example": "«C’era una volta un drago. Non aveva il fuoco.»"
+    },
+    "nearly": {
+     "shows": "C’è il problema, e si risolve da solo.",
+     "example": "«Un giorno il fuoco è tornato.»"
+    },
+    "secure": {
+     "shows": "C’è il problema, qualcuno o qualcosa aiuta, e c’è la fine.",
+     "example": "«Una lucciola gli prestò la sua luce, e da allora…»"
+    },
+    "next": {
+     "notYet": "Le carte della fiaba in fila sul banco: lezione 1, «Come riconosco una fiaba?».",
+     "nearly": "Una domanda: chi potrebbe aiutarlo? Torna alla lezione 5, «Scrivo la mia fiaba».",
+     "secure": "Aggiunge una prova da superare."
+    }
+   },
+   {
+    "id": "filo",
+    "name": "Si segue il filo",
+    "kind": "content",
+    "label": "Filo",
+    "notYet": {
+     "shows": "Compaiono personaggi che poi spariscono.",
+     "example": "«Poi la principessa. Poi il mare.»"
+    },
+    "nearly": {
+     "shows": "Si segue, con un salto.",
+     "example": "il drago è a casa e una riga dopo è in cima alla torre"
+    },
+    "secure": {
+     "shows": "Una cosa porta all’altra.",
+     "example": "«Aveva freddo, perciò bussò alla grotta.»"
+    },
+    "next": {
+     "notYet": "Racconta la fiaba prima di scriverla.",
+     "nearly": "Nel punto del salto aggiunge una frase, con una freccia.",
+     "secure": "Usa «perciò» e «intanto»."
+    }
+   },
+   {
+    "id": "scrittura",
+    "name": "Chi non lo conosce riesce a leggerla",
+    "kind": "conventions",
+    "label": "Scrittura",
+    "notYet": {
+     "shows": "Solo chi ha scritto sa leggerla.",
+     "example": "«cera na volt»"
+    },
+    "nearly": {
+     "shows": "Si legge, con qualche parola da rifare.",
+     "example": "«C’era una volta un drago che non aveva piu fuoco»"
+    },
+    "secure": {
+     "shows": "Si legge senza fermarsi, con pochi errori.",
+     "example": "«C’era una volta un drago che non aveva più fuoco.»"
+    },
+    "next": {
+     "notYet": "Una frase per riga, con una riga vuota in mezzo.",
+     "nearly": "Cerca soltanto gli accenti e i punti.",
+     "secure": "Mette fra virgolette una frase detta."
+    }
+   }
+  ]
+ },
+ "it2-ita-animali": {
+  "type": "G2-730",
+  "level": 2,
+  "taskA": "presenta-gufo",
+  "taskB": "presenta-rana",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Presenta un animale guardando soltanto le parole chiave.",
+  "childNote": "Un’occhiata alla parola, poi guardi chi ascolta.",
+  "teacherNote": "Un minuto a testa, in gruppi di cinque. Leggi prima due volte il testo, poi ognuno scrive le quattro parole che vuole. Verifica A, il gufo: «Il gufo vive nei boschi. Ha occhi grandi e vola senza far rumore. Di notte caccia topi. Gira la testa quasi tutta all’indietro.» Verifica B, la rana: «La rana vive vicino agli stagni. Ha la pelle liscia e zampe lunghe. Mangia mosche e vermi. Respira anche attraverso la pelle.» Chi si emoziona presenta a te e a un amico.",
+  "ui": {
+   "observeLine": "Parte {part}: presentare un animale. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno presenta",
+   "tpObsPart": "Presentare un animale",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno presenta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "In questa parte l’alunno presenta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "notizie",
+    "name": "Dà le notizie giuste",
+    "kind": "content",
+    "label": "Notizie",
+    "notYet": {
+     "shows": "Una sola, o inventata.",
+     "example": "«È bello e mangia la pizza.»"
+    },
+    "nearly": {
+     "shows": "Due o tre.",
+     "example": "«Vive nel bosco. Mangia i topi.»"
+    },
+    "secure": {
+     "shows": "Quattro, e sono vere.",
+     "example": "«Vive nei boschi, ha occhi grandi, caccia di notte…»"
+    },
+    "next": {
+     "notYet": "Quattro domande, quattro cartoncini: lezione 6, «Presento il mio animale con le parole chiave».",
+     "nearly": "Gli manca un cartoncino: qual è?",
+     "secure": "Aggiunge una notizia trovata in un libro."
+    }
+   },
+   {
+    "id": "ordine",
+    "name": "C’è un inizio e una fine",
+    "kind": "content",
+    "label": "Inizio e fine",
+    "notYet": {
+     "shows": "Comincia a metà e smette all’improvviso.",
+     "example": "«…e poi vola.»"
+    },
+    "nearly": {
+     "shows": "C’è uno dei due.",
+     "example": "«Vi presento il gufo.»"
+    },
+    "secure": {
+     "shows": "Saluta, presenta e chiude.",
+     "example": "«Vi presento il gufo. … Questo era il mio animale.»"
+    },
+    "next": {
+     "notYet": "Impara la prima frase e l’ultima.",
+     "nearly": "Un compagno gli fa segno quando è ora di chiudere.",
+     "secure": "Comincia con una domanda che incuriosisce."
+    }
+   },
+   {
+    "id": "voce",
+    "name": "Parla a chi ascolta",
+    "kind": "conventions",
+    "label": "Voce",
+    "notYet": {
+     "shows": "Legge, o non si sente.",
+     "example": "gli occhi restano sul cartoncino"
+    },
+    "nearly": {
+     "shows": "Si sente, e guarda il pavimento.",
+     "example": "alza gli occhi alla fine"
+    },
+    "secure": {
+     "shows": "Si sente in fondo al gruppo, e guarda gli altri.",
+     "example": "un’occhiata alla parola, poi gli occhi salgono"
+    },
+    "next": {
+     "notYet": "Prova una frase sola, a un passo da te.",
+     "nearly": "Chi ascolta fa un passo indietro: si sente ancora?",
+     "secure": "Lascia una pausa prima della notizia più bella."
+    }
+   }
+  ]
+ },
+ "it2-ita-istruzioni": {
+  "type": "G2-673",
+  "level": 2,
+  "taskA": "lettera-classe",
+  "taskB": "lettera-biblioteca",
+  "lines": 9,
+  "grade": "2",
+  "instruction": "Scrivi una lettera con tutte le sue parti.",
+  "teacherNote": "Scrivi alla lavagna soltanto la data di oggi. Verifica A: a una classe di un’altra città. Verifica B: a chi lavora in biblioteca. Le cinque parti non si ripetono prima di cominciare: è proprio quello che vuoi vedere. Chi ha finito la rilegge facendo finta di riceverla. Se potete, qualche lettera spedite davvero.",
+  "points": [
+   {
+    "id": "parti",
+    "name": "Ci sono tutte le parti",
+    "kind": "conventions",
+    "label": "Parti",
+    "notYet": {
+     "shows": "C’è solo il testo.",
+     "example": "mancano il saluto e la firma"
+    },
+    "nearly": {
+     "shows": "Ne manca una o due.",
+     "example": "non si sa chi ha scritto"
+    },
+    "secure": {
+     "shows": "Luogo e data, saluto, testo, saluto finale, firma.",
+     "example": "«Lucca, 12 maggio. Cari amici, … A presto! Irma»"
+    },
+    "next": {
+     "notYet": "Una lettera tagliata in cinque da rimettere insieme: lezione 5, «Scrivo una lettera: le cinque parti».",
+     "nearly": "Passa il dito dalla testa ai piedi della lettera: che cosa manca?",
+     "secure": "Aggiunge un P.S."
+    }
+   },
+   {
+    "id": "lettore",
+    "name": "Parla a chi riceve",
+    "kind": "content",
+    "label": "Lettore",
+    "notYet": {
+     "shows": "Non si capisce a chi scrive.",
+     "example": "«Oggi c’è il sole.»"
+    },
+    "nearly": {
+     "shows": "Racconta soltanto di sé.",
+     "example": "«Noi siamo ventuno. Noi abbiamo un orto.»"
+    },
+    "secure": {
+     "shows": "Racconta e chiede qualcosa.",
+     "example": "«Abbiamo un orto. E voi che cosa coltivate?»"
+    },
+    "next": {
+     "notYet": "Chiude gli occhi e immagina chi apre la busta.",
+     "nearly": "Aggiunge una domanda, una sola.",
+     "secure": "Cerca un tono diverso per un adulto: tu o Lei?"
+    }
+   },
+   {
+    "id": "chiaro",
+    "name": "Si legge bene",
+    "kind": "conventions",
+    "label": "Chiarezza",
+    "notYet": {
+     "shows": "Le frasi si mescolano.",
+     "example": "«abbiamo orto noi e poi scuola»"
+    },
+    "nearly": {
+     "shows": "Si capisce, rileggendo.",
+     "example": "«Abbiamo un orto ci sono le zucchine»"
+    },
+    "secure": {
+     "shows": "Si legge alla prima.",
+     "example": "«Abbiamo un orto. Ci sono le zucchine.»"
+    },
+    "next": {
+     "notYet": "Dice una frase, la scrive, mette il punto.",
+     "nearly": "Rilegge soltanto per i punti.",
+     "secure": "Va a capo quando cambia argomento."
+    }
+   }
+  ]
+ },
+ "it2-ita-storie": {
+  "type": "G2-879",
+  "level": 2,
+  "taskA": "racconto-chiave",
+  "taskB": "racconto-ombrello",
+  "lines": 10,
+  "grade": "2",
+  "instruction": "Scrivi il tuo racconto: inizio, svolgimento, fine.",
+  "teacherNote": "È la prova di scrittura più lunga dell’anno, e si fa in due giorni. Primo giorno, la mappa sul quaderno e la prima parte; secondo giorno, il resto e una rilettura. Verifica A: una chiave che non apre niente. Verifica B: un ombrello che non si chiude. Accetta la mappa fatta di disegni. Conserva il testo: accanto a quello scritto per la verifica sulle fiabe mostra quanta strada è stata fatta.",
+  "points": [
+   {
+    "id": "parti",
+    "name": "Ci sono inizio, svolgimento e fine",
+    "kind": "content",
+    "label": "Parti",
+    "notYet": {
+     "shows": "C’è l’inizio, e la storia resta lì.",
+     "example": "«Ho trovato una chiave. Era d’oro.»"
+    },
+    "nearly": {
+     "shows": "Succede qualcosa e finisce in una riga.",
+     "example": "«Poi ha aperto una porta. Fine.»"
+    },
+    "secure": {
+     "shows": "C’è un guaio, qualcuno prova, e si arriva alla fine.",
+     "example": "«Provò tutte le porte. L’ultima era disegnata sul muro.»"
+    },
+    "next": {
+     "notYet": "Quattro caselle, una parola per ciascuna: lezione 2, «La mappa: personaggio, luogo, problema, soluzione».",
+     "nearly": "Nel punto del guaio aggiunge due frasi.",
+     "secure": "Cambia la fine e sceglie quella che sorprende di più."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Usa le parole del tempo",
+    "kind": "content",
+    "label": "Tempo",
+    "notYet": {
+     "shows": "Non ci sono, o sono tutte uguali.",
+     "example": "«Poi… poi… poi…»"
+    },
+    "nearly": {
+     "shows": "Due diverse.",
+     "example": "«Un giorno… poi… poi…»"
+    },
+    "secure": {
+     "shows": "Cambiano, e aiutano a seguire.",
+     "example": "«Una sera… all’improvviso… alla fine…»"
+    },
+    "next": {
+     "notYet": "Torna alla lezione 3, «Scrivo il racconto con la mia mappa».",
+     "nearly": "Torna alla lezione 4, «Leggo a un amico e miglioro il testo».",
+     "secure": "Comincia una frase con «Nel frattempo»."
+    }
+   },
+   {
+    "id": "segni",
+    "name": "Maiuscole, punti, parole scritte bene",
+    "kind": "conventions",
+    "label": "Segni",
+    "notYet": {
+     "shows": "Non si capisce dove finisce una frase.",
+     "example": "«aveva una ciave provo la porta»"
+    },
+    "nearly": {
+     "shows": "I punti ci sono, con errori nelle parole che avete studiato.",
+     "example": "«Aveva una chiave. Provo la porta. Non cera niente.»"
+    },
+    "secure": {
+     "shows": "Pochi errori, e su parole difficili.",
+     "example": "«Aveva una chiave. Provò la porta: non c’era niente.»"
+    },
+    "next": {
+     "notYet": "Una regola alla volta, la stessa per una settimana.",
+     "nearly": "La penna verde cerca accenti e apostrofi.",
+     "secure": "Aggiunge una battuta fra virgolette."
+    }
+   }
+  ]
  }
 }

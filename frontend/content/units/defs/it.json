@@ -13303,6 +13303,1647 @@
     }
    ],
    "weeks": 2
+  },
+  {
+   "id": "it2-ita-ripartiamo",
+   "slug": "ripasso-sillabe-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Ripartiamo: sillabe e parole lunghe",
+   "metaTitle": "Ripasso classe seconda italiano: sillabe e parole",
+   "metaDescription": "Ripasso di italiano in classe seconda: {L} lezioni in {W} settimane per dividere in sillabe, andare a capo, leggere parole lunghe e raccontare l’estate.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:syllable-rules",
+     "types": [
+      "G2-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#sillabe-in-disordine-parole-di-due",
+     "types": [
+      "G1-327",
+      "G1-328"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:hyphenate-at-line-end",
+     "types": [
+      "G3-445"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:word-monsters",
+     "types": [
+      "G2-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#i-miei-libretti-tappa-17",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-628": "Libretti della tappa 17"
+     },
+     "prefer": [
+      "libretti-k628-lippopotamo",
+      "libretti-k628-lelicottero",
+      "libretti-k628-ilfotografo",
+      "libretti-k628-lemeraviglie",
+      "libretti-k628-lascensore",
+      "libretti-k628-unavventura"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-leggere-meglio",
+   "slug": "leggere-ad-alta-voce-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Leggo meglio, leggo con la voce giusta",
+   "metaTitle": "Lettura ad alta voce in classe seconda: attività e schede",
+   "metaDescription": "Lettura ad alta voce in classe seconda: {L} lezioni in {W} settimane per leggere a gruppi di parole, in coppia, tre volte, con le pause e la voce giusta.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-653"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:read-with-punctuation",
+     "types": [
+      "G1-055"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-c-g",
+   "slug": "c-g-gn-gli-sc-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Ripasso di ortografia: un suono, più lettere",
+   "metaTitle": "Ortografia classe seconda: schede CHI GHE GN GLI SC",
+   "metaDescription": "Ortografia in classe seconda: {L} lezioni in {W} settimane per ripassare ci e chi, gi e ghi, gn e gli, sc e sch, i plurali in -chi e -ghi e un dettato di frasi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "exitType": "G2-326",
+     "prefer": [
+      "regole-di-ortografia-g2315-6-cch",
+      "regole-di-ortografia-facile-g2315-10-cch",
+      "regole-di-ortografia-facile-g2315-11-cch",
+      "regole-di-ortografia-difficile-g2315-15-cch",
+      "regole-di-ortografia-difficile-g2315-16-cch",
+      "regole-di-ortografia-g2326",
+      "regole-di-ortografia-g2326-2",
+      "regole-di-ortografia-g2326-3-cch",
+      "regole-di-ortografia-facile-g2326-7",
+      "regole-di-ortografia-facile-g2326-8",
+      "regole-di-ortografia-difficile-g2326-12",
+      "regole-di-ortografia-difficile-g2326-13"
+     ],
+     "titles": {
+      "G2-315": "Regole di ortografia: ce, ci, che, chi",
+      "G2-326": "Classifica le parole: c o ch"
+     }
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#g-o-gh-il-detective-dell",
+     "types": [
+      "G2-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "regole-di-ortografia-g2326-5-ggh",
+      "regole-di-ortografia-g2326-6-ggh",
+      "regole-di-ortografia-difficile-g2326-15-ggh"
+     ],
+     "noEasy": [
+      "G2-326"
+     ],
+     "titles": {
+      "G2-326": "Classifica le parole: g o gh"
+     }
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#gn-o-gli-scegli-le-lettere",
+     "types": [
+      "G2-324"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "regole-di-ortografia-g2324-6-gngli",
+      "regole-di-ortografia-difficile-g2324-10-gngli"
+     ],
+     "noEasy": [
+      "G2-324"
+     ],
+     "avoid": [
+      "regole-di-ortografia-g2324",
+      "regole-di-ortografia-g2324-2",
+      "regole-di-ortografia-g2324-3",
+      "regole-di-ortografia-g2324-4-cch",
+      "regole-di-ortografia-g2324-5-cch"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#sc-o-sch-scivolo-e-maschera",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g2315-scsch",
+      "regole-di-ortografia-g2315-2-scsch",
+      "regole-di-ortografia-g2315-3-scsch",
+      "regole-di-ortografia-g2315-4-scsch",
+      "regole-di-ortografia-g2315-5-scsch",
+      "regole-di-ortografia-facile-g2315-6-scsch",
+      "regole-di-ortografia-facile-g2315-7-scsch",
+      "regole-di-ortografia-facile-g2315-8-scsch",
+      "regole-di-ortografia-facile-g2315-9-scsch",
+      "regole-di-ortografia-facile-g2315-10-scsch",
+      "regole-di-ortografia-difficile-g2315-11-scsch",
+      "regole-di-ortografia-difficile-g2315-12-scsch",
+      "regole-di-ortografia-difficile-g2315-13-scsch",
+      "regole-di-ortografia-difficile-g2315-14-scsch",
+      "regole-di-ortografia-difficile-g2315-15-scsch",
+      "regole-di-ortografia-g2326-scsch",
+      "regole-di-ortografia-g2326-2-scsch",
+      "regole-di-ortografia-g2326-3-scsch",
+      "regole-di-ortografia-g2326-4-scsch",
+      "regole-di-ortografia-g2326-5-scsch",
+      "regole-di-ortografia-facile-g2326-6-scsch",
+      "regole-di-ortografia-facile-g2326-7-scsch",
+      "regole-di-ortografia-facile-g2326-8-scsch",
+      "regole-di-ortografia-facile-g2326-9-scsch",
+      "regole-di-ortografia-facile-g2326-10-scsch",
+      "regole-di-ortografia-difficile-g2326-11-scsch",
+      "regole-di-ortografia-difficile-g2326-12-scsch",
+      "regole-di-ortografia-difficile-g2326-13-scsch",
+      "regole-di-ortografia-difficile-g2326-14-scsch",
+      "regole-di-ortografia-difficile-g2326-15-scsch"
+     ],
+     "titles": {
+      "G2-315": "Parole con SC e SCH: schede classe seconda",
+      "G2-326": "Suono dolce e suono duro di SC: tabella"
+     }
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "types": [
+      "G2-051"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g2051-glilignni",
+      "regole-di-ortografia-g2051-2-glilignni",
+      "regole-di-ortografia-g2051-3-glilignni",
+      "regole-di-ortografia-g2051-4-glilignni",
+      "regole-di-ortografia-g2051-5-glilignni",
+      "regole-di-ortografia-facile-g2051-6-glilignni",
+      "regole-di-ortografia-facile-g2051-7-glilignni",
+      "regole-di-ortografia-facile-g2051-8-glilignni",
+      "regole-di-ortografia-facile-g2051-9-glilignni",
+      "regole-di-ortografia-facile-g2051-10-glilignni",
+      "regole-di-ortografia-difficile-g2051-11-glilignni",
+      "regole-di-ortografia-difficile-g2051-12-glilignni",
+      "regole-di-ortografia-difficile-g2051-13-glilignni",
+      "regole-di-ortografia-difficile-g2051-14-glilignni",
+      "regole-di-ortografia-difficile-g2051-15-glilignni"
+     ],
+     "titles": {
+      "G2-051": "GLI o LI, GN o NI: schede classe seconda"
+     }
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#il-plurale-con-l-h-lago",
+     "types": [
+      "G2-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "regole-di-ortografia-g2328",
+      "regole-di-ortografia-g2328-2",
+      "regole-di-ortografia-g2328-3-chighi",
+      "regole-di-ortografia-facile-g2328-4",
+      "regole-di-ortografia-facile-g2328-5",
+      "regole-di-ortografia-difficile-g2328-9"
+     ],
+     "titles": {
+      "G2-328": "Il plurale dei nomi: -chi, -ghi, -che, -ghe"
+     }
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-mp-qu-doppie",
+   "slug": "doppie-mp-mb-cqu-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Doppie, MP e MB, QU e CQU",
+   "metaTitle": "Doppie, MP MB, CQU: ortografia classe seconda",
+   "metaDescription": "Doppie, mp, mb e cqu in classe seconda: {L} lezioni in {W} settimane con regole, giochi, parole da allenare durante la settimana e un dettato preparato.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#le-doppie-scrivi-la-parola-intera",
+     "types": [
+      "G2-315",
+      "G2-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g2315",
+      "regole-di-ortografia-g2315-2",
+      "regole-di-ortografia-g2315-3-doppie",
+      "regole-di-ortografia-facile-g2315-7",
+      "regole-di-ortografia-facile-g2315-8",
+      "regole-di-ortografia-difficile-g2315-12",
+      "regole-di-ortografia-difficile-g2315-13",
+      "regole-di-ortografia-g2327",
+      "regole-di-ortografia-g2327-2",
+      "regole-di-ortografia-facile-g2327-7",
+      "regole-di-ortografia-difficile-g2327-9",
+      "regole-di-ortografia-difficile-g2327-10"
+     ],
+     "titles": {
+      "G2-315": "Regole di ortografia: le doppie"
+     }
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#m-prima-di-p-e-b",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g2315-mpmb",
+      "regole-di-ortografia-g2315-2-mpmb",
+      "regole-di-ortografia-g2315-3-mpmb",
+      "regole-di-ortografia-g2315-4-mpmb",
+      "regole-di-ortografia-g2315-5-mpmb",
+      "regole-di-ortografia-facile-g2315-6-mpmb",
+      "regole-di-ortografia-facile-g2315-7-mpmb",
+      "regole-di-ortografia-facile-g2315-8-mpmb",
+      "regole-di-ortografia-facile-g2315-9-mpmb",
+      "regole-di-ortografia-facile-g2315-10-mpmb",
+      "regole-di-ortografia-difficile-g2315-11-mpmb",
+      "regole-di-ortografia-difficile-g2315-12-mpmb",
+      "regole-di-ortografia-difficile-g2315-13-mpmb",
+      "regole-di-ortografia-difficile-g2315-14-mpmb",
+      "regole-di-ortografia-difficile-g2315-15-mpmb",
+      "regole-di-ortografia-g2326-mpmb",
+      "regole-di-ortografia-g2326-2-mpmb",
+      "regole-di-ortografia-g2326-3-mpmb",
+      "regole-di-ortografia-g2326-4-mpmb",
+      "regole-di-ortografia-g2326-5-mpmb",
+      "regole-di-ortografia-facile-g2326-6-mpmb",
+      "regole-di-ortografia-facile-g2326-7-mpmb",
+      "regole-di-ortografia-facile-g2326-8-mpmb",
+      "regole-di-ortografia-facile-g2326-9-mpmb",
+      "regole-di-ortografia-facile-g2326-10-mpmb",
+      "regole-di-ortografia-difficile-g2326-11-mpmb",
+      "regole-di-ortografia-difficile-g2326-12-mpmb",
+      "regole-di-ortografia-difficile-g2326-13-mpmb",
+      "regole-di-ortografia-difficile-g2326-14-mpmb",
+      "regole-di-ortografia-difficile-g2326-15-mpmb"
+     ],
+     "titles": {
+      "G2-315": "MP e MB: schede classe seconda",
+      "G2-326": "Parole con MP, MB, NT, ND in tabella"
+     }
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "2:one-sound-several-spellings#qu-cu-o-cqu-quercia-cuoco",
+     "types": [
+      "G2-051"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g2051-qucucqu",
+      "regole-di-ortografia-g2051-2-qucucqu",
+      "regole-di-ortografia-g2051-3-qucucqu",
+      "regole-di-ortografia-g2051-4-qucucqu",
+      "regole-di-ortografia-g2051-5-qucucqu",
+      "regole-di-ortografia-facile-g2051-6-qucucqu",
+      "regole-di-ortografia-facile-g2051-7-qucucqu",
+      "regole-di-ortografia-facile-g2051-8-qucucqu",
+      "regole-di-ortografia-facile-g2051-9-qucucqu",
+      "regole-di-ortografia-facile-g2051-10-qucucqu",
+      "regole-di-ortografia-difficile-g2051-11-qucucqu",
+      "regole-di-ortografia-difficile-g2051-12-qucucqu",
+      "regole-di-ortografia-difficile-g2051-13-qucucqu",
+      "regole-di-ortografia-difficile-g2051-14-qucucqu",
+      "regole-di-ortografia-difficile-g2051-15-qucucqu"
+     ],
+     "titles": {
+      "G2-051": "QU, CU, CQU: schede classe seconda"
+     }
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:dictation",
+     "types": [
+      "G2-053"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-h-apostrofo",
+   "slug": "h-apostrofo-accento-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "H, apostrofo e accento",
+   "metaTitle": "Ha o a, l’apostrofo, c’è: ortografia classe seconda",
+   "metaDescription": "Hai o ai, hanno o anno, un’amica o un amico, c’è o ci sono: 4 lezioni di ortografia in {W} settimane per la classe seconda, con frasi chiare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:homophones",
+     "id": "3:homophones#hai-o-ai-hanno-o-anno",
+     "types": [
+      "G3-062"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g3062-haiaihannoanno",
+      "regole-di-ortografia-g3062-2-haiaihannoanno",
+      "regole-di-ortografia-g3062-3-haiaihannoanno",
+      "regole-di-ortografia-g3062-4-haiaihannoanno",
+      "regole-di-ortografia-g3062-5-haiaihannoanno",
+      "regole-di-ortografia-facile-g3062-6-haiaihannoanno",
+      "regole-di-ortografia-facile-g3062-7-haiaihannoanno",
+      "regole-di-ortografia-facile-g3062-8-haiaihannoanno",
+      "regole-di-ortografia-facile-g3062-9-haiaihannoanno",
+      "regole-di-ortografia-facile-g3062-10-haiaihannoanno",
+      "regole-di-ortografia-difficile-g3062-11-haiaihannoanno",
+      "regole-di-ortografia-difficile-g3062-12-haiaihannoanno",
+      "regole-di-ortografia-difficile-g3062-13-haiaihannoanno",
+      "regole-di-ortografia-difficile-g3062-14-haiaihannoanno",
+      "regole-di-ortografia-difficile-g3062-15-haiaihannoanno"
+     ]
+    },
+    {
+     "point": "3:homophones",
+     "id": "3:homophones#c-e-ci-sono-c-era",
+     "types": [
+      "G3-062"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g3062-cecera",
+      "regole-di-ortografia-g3062-2-cecera",
+      "regole-di-ortografia-g3062-3-cecera",
+      "regole-di-ortografia-g3062-4-cecera",
+      "regole-di-ortografia-g3062-5-cecera",
+      "regole-di-ortografia-facile-g3062-6-cecera",
+      "regole-di-ortografia-facile-g3062-7-cecera",
+      "regole-di-ortografia-facile-g3062-8-cecera",
+      "regole-di-ortografia-facile-g3062-9-cecera",
+      "regole-di-ortografia-facile-g3062-10-cecera",
+      "regole-di-ortografia-difficile-g3062-11-cecera",
+      "regole-di-ortografia-difficile-g3062-12-cecera",
+      "regole-di-ortografia-difficile-g3062-13-cecera",
+      "regole-di-ortografia-difficile-g3062-14-cecera",
+      "regole-di-ortografia-difficile-g3062-15-cecera"
+     ],
+     "titles": {
+      "G3-062": "C’è, ci sono, c’era, c’erano: schede"
+     }
+    },
+    {
+     "point": "3:homophones",
+     "id": "3:homophones#una-parola-piccola-con-o-senza",
+     "types": [
+      "G3-062"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "regole-di-ortografia-g3062-monosillabi",
+      "regole-di-ortografia-g3062-2-monosillabi",
+      "regole-di-ortografia-g3062-3-monosillabi",
+      "regole-di-ortografia-g3062-4-monosillabi",
+      "regole-di-ortografia-g3062-5-monosillabi",
+      "regole-di-ortografia-facile-g3062-6-monosillabi",
+      "regole-di-ortografia-facile-g3062-7-monosillabi",
+      "regole-di-ortografia-facile-g3062-8-monosillabi",
+      "regole-di-ortografia-facile-g3062-9-monosillabi",
+      "regole-di-ortografia-facile-g3062-10-monosillabi",
+      "regole-di-ortografia-difficile-g3062-11-monosillabi",
+      "regole-di-ortografia-difficile-g3062-12-monosillabi",
+      "regole-di-ortografia-difficile-g3062-13-monosillabi",
+      "regole-di-ortografia-difficile-g3062-14-monosillabi",
+      "regole-di-ortografia-difficile-g3062-15-monosillabi"
+     ],
+     "titles": {
+      "G3-062": "Monosillabi con e senza accento: classe seconda"
+     }
+    },
+    {
+     "point": "2:elision-apostrophe",
+     "types": [
+      "G2-204"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-parlare",
+   "slug": "ascoltare-parlare-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Ascoltare, chiedere, discutere",
+   "metaTitle": "Ascolto e parlato in classe seconda: attività e schede",
+   "metaDescription": "Ascolto e parlato in classe seconda: {L} lezioni in {W} settimane per discutere in gruppo, chiedere con gentilezza, ascoltare e dare istruzioni chiare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:discussion-roles",
+     "types": [
+      "G2-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-racconti",
+   "slug": "leggere-racconti-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Leggo racconti: capisco e collego",
+   "metaTitle": "Comprensione del testo narrativo classe seconda",
+   "metaDescription": "Comprensione del testo narrativo in classe seconda: {L} lezioni in {W} settimane con prove di lettura, previsioni, parole nuove e un diario di lettura.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-269",
+      "G2-270"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#leggi-e-rispondi-neve-mercato-montagna",
+     "types": [
+      "G2-271",
+      "G2-272",
+      "G2-273"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-frase",
+   "slug": "frase-punteggiatura-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "La frase e la punteggiatura",
+   "metaTitle": "Punteggiatura e frase in classe seconda: schede",
+   "metaDescription": "Frase e punteggiatura in classe seconda: {L} lezioni in {W} settimane su maiuscola, punto, virgola, domanda ed esclamazione, frase negativa e frase lunga.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:commas-dates-lists",
+     "types": [
+      "G1-783"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:negative-sentences",
+     "types": [
+      "G1-063"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-nomi",
+   "slug": "nomi-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "I nomi: comuni e propri, singolare e plurale",
+   "metaTitle": "Nomi comuni e propri in classe seconda: lezioni e schede",
+   "metaDescription": "I nomi in classe seconda: {L} lezioni in {W} settimane su nomi comuni e propri, maschile e femminile, singolare e plurale, articoli e gruppo del nome.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:singular-plural",
+     "id": "K:singular-plural#un-gatto-due-gatti-il-plurale",
+     "types": [
+      "K-314"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "types": [
+      "G2-057"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:collective-nouns",
+     "types": [
+      "G2-760"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-corsivo",
+   "slug": "corsivo-maiuscolo-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Il corsivo: maiuscole e scrittura ordinata",
+   "metaTitle": "Corsivo maiuscolo in classe seconda: lezioni e schede",
+   "metaDescription": "Il corsivo in classe seconda: 5 lezioni in {W} settimane per le maiuscole, le parole da unire e leggere, la copia senza errori e un testo in bella copia.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-377",
+      "G2-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#maiuscole-in-corsivo-e-parole-con",
+     "types": [
+      "G2-384",
+      "G2-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-482"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G2-482": "Lettura in corsivo: schede per classe seconda"
+     }
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-verbi",
+   "slug": "verbi-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "I verbi: persone, presente, ieri e domani",
+   "metaTitle": "Verbi in classe seconda: essere, avere, presente",
+   "metaDescription": "I verbi in classe seconda: {L} lezioni in {W} settimane per trovare il verbo, coniugare il presente, usare essere e avere, dire ieri, oggi e domani.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#il-presente-io-tu-lui-noi",
+     "types": [
+      "G2-317",
+      "G2-335"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#essere-e-avere-al-presente",
+     "types": [
+      "G2-336"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#coniugo-i-verbi-in-are-ere",
+     "types": [
+      "G2-485"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-485": "Le tre coniugazioni dei verbi: classe seconda"
+     }
+    },
+    {
+     "point": "2:verb-tenses",
+     "types": [
+      "G2-059"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "presente-dei-verbi-g2059-passatoprossimo",
+      "presente-dei-verbi-g2059-2-passatoprossimo",
+      "presente-dei-verbi-g2059-3-passatoprossimo",
+      "presente-dei-verbi-g2059-4-passatoprossimo",
+      "presente-dei-verbi-g2059-5-passatoprossimo",
+      "presente-dei-verbi-facile-g2059-6-passatoprossimo",
+      "presente-dei-verbi-facile-g2059-7-passatoprossimo",
+      "presente-dei-verbi-facile-g2059-8-passatoprossimo",
+      "presente-dei-verbi-facile-g2059-9-passatoprossimo",
+      "presente-dei-verbi-facile-g2059-10-passatoprossimo",
+      "presente-dei-verbi-difficile-g2059-11-passatoprossimo",
+      "presente-dei-verbi-difficile-g2059-12-passatoprossimo",
+      "presente-dei-verbi-difficile-g2059-13-passatoprossimo",
+      "presente-dei-verbi-difficile-g2059-14-passatoprossimo",
+      "presente-dei-verbi-difficile-g2059-15-passatoprossimo"
+     ]
+    },
+    {
+     "point": "2:change-the-tense",
+     "types": [
+      "G2-060"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-aggettivi",
+   "slug": "aggettivi-descrizioni-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Gli aggettivi: descrivere bene",
+   "metaTitle": "Aggettivi e testo descrittivo, classe seconda: schede",
+   "metaDescription": "Aggettivi e testo descrittivo in classe seconda: {L} lezioni in {W} settimane per dire com’è una cosa, un animale, una persona, con i cinque sensi e parole esatte.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "types": [
+      "G2-983"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-275",
+      "G2-285"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#l-aggettivo-va-d-accordo-con",
+     "types": [
+      "G2-486"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G2-486": "Aggettivi al singolare e al plurale: schede"
+     }
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-299",
+      "G2-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "produzione-scritta-animali-g2299",
+      "produzione-scritta-aula-g2299-3",
+      "produzione-scritta-facile-cose-che-volano-g2299-3",
+      "produzione-scritta-difficile-insetti-e-scarafaggi-g2299-3",
+      "produzione-scritta-accessori-g2300-3",
+      "produzione-scritta-facile-primavera-g2300-3",
+      "produzione-scritta-difficile-mobili-g2300-5"
+     ]
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-412"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:describe-a-character",
+     "id": "2:describe-a-character#descrivo-una-persona-aspetto-e-carattere",
+     "types": [
+      "G2-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-fiabe",
+   "slug": "fiabe-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "C’era una volta: le fiabe",
+   "metaTitle": "Fiabe in classe seconda: schede, analisi e scrittura",
+   "metaDescription": "Le fiabe in classe seconda: {L} lezioni in {W} settimane su eroe, aiutante e oggetto magico, due versioni di Cappuccetto Rosso e una fiaba da scrivere.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:write-short-fairy-tale",
+     "types": [
+      "G2-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-poesie",
+   "slug": "poesie-scioglilingua-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Poesie, rime e scioglilingua",
+   "metaTitle": "Poesie e scioglilingua in classe seconda: schede",
+   "metaDescription": "Poesie e scioglilingua in classe seconda: {L} lezioni su versi, strofe e rime, il ritmo da battere con le mani e una poesia di marzo da imparare a memoria.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "1:recite-poem#imparo-la-poesia-di-marzo-a",
+     "types": [
+      "G2-675"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tongue-twisters",
+     "types": [
+      "G2-008"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it2-ita-parole",
+   "slug": "lessico-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Parole che cambiano: alterati, prefissi, famiglie",
+   "metaTitle": "Lessico classe seconda: sinonimi, alterati, prefissi",
+   "metaDescription": "Il lessico in classe seconda: {L} lezioni in {W} settimane con sinonimi, famiglie di parole, nomi alterati, prefissi, parole composte e doppi significati.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-359"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-316",
+      "G2-330"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#grande-piccolo-o-falso-il-bottone",
+     "types": [
+      "G2-333",
+      "G2-332"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#le-parole-composte-capogiro-segnalibro",
+     "types": [
+      "G2-487"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G2-487": "Parole composte: schede per classe seconda"
+     }
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320",
+      "G2-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-ita-animali",
+   "slug": "testo-informativo-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Animali d’Italia: leggo e scrivo per informare",
+   "metaTitle": "Testo informativo classe seconda: animali e schede",
+   "metaDescription": "Il testo informativo in classe seconda: {L} lezioni in {W} settimane sugli animali, dalla carta d’identità all’indice, al paragrafo e alla presentazione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-660"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:text-features",
+     "id": "2:text-features#indice-e-sommario-trovo-la-pagina",
+     "types": [
+      "G2-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-istruzioni",
+   "slug": "istruzioni-lettera-invito-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Scrivo per qualcuno: istruzioni, inviti, lettere",
+   "metaTitle": "Istruzioni, invito e lettera in classe seconda: schede",
+   "metaDescription": "Testi per uno scopo in classe seconda: {L} lezioni in {W} settimane per seguire e scrivere istruzioni, un messaggio, un invito, una lettera e un cartellone.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:short-message",
+     "types": [
+      "G2-009"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-storie",
+   "slug": "scrivere-racconti-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Scrivo un racconto: dall’idea al libretto",
+   "metaTitle": "Scrivere un racconto in classe seconda: lezioni e schede",
+   "metaDescription": "Scrivere un racconto in classe seconda: {L} lezioni in {W} settimane, dalla mappa della storia alle tre parti, alla revisione e alla pubblicazione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:publish-and-share",
+     "types": [
+      "G2-879"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-ita-dizionario",
+   "slug": "ordine-alfabetico-dizionario-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Dall’alfabeto al dizionario",
+   "metaTitle": "Ordine alfabetico e dizionario in classe seconda",
+   "metaDescription": "Ordine alfabetico, dizionario e tastiera in classe seconda: {L} lezioni con schede per cercare parole, trovare notizie e scrivere al computer.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:alphabetical-order",
+     "id": "1:alphabetical-order#ordine-alfabetico-anche-con-la-stessa",
+     "types": [
+      "G1-264"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-665"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:research-questions-and-sources",
+     "types": [
+      "G2-925"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:typing-fluency",
+     "types": [
+      "G2-010"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it2-ita-lingue",
+   "slug": "lingue-dialetti-film-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lingue intorno a me, storie sullo schermo",
+   "metaTitle": "Lingue e dialetti in classe seconda: attività e schede",
+   "metaDescription": "Lingue, dialetti e film in classe seconda: {L} lezioni per scoprire le parole di casa, parlare e scrivere in modo diverso e raccontare un film.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:languages-around-us",
+     "types": [
+      "G2-011"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:dialects-ikke",
+     "types": [
+      "G2-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:talk-about-a-film",
+     "types": [
+      "G2-013"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-practice-plan",
+     "types": [
+      "G2-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
   }
  ],
  "plans": [
@@ -13569,6 +15210,37 @@
     "it2-mat-tempo",
     "it2-mat-euro",
     "it2-mat-percorsi"
+   ]
+  },
+  {
+   "id": "plan-2-literacy",
+   "slug": "programmazione-annuale-italiano-classe-seconda",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Italiano in classe seconda: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di italiano, classe seconda",
+   "metaDescription": "Programmazione annuale di italiano per la classe seconda: {units} unità di apprendimento settimana per settimana, dall’ortografia ai racconti, con verifiche.",
+   "units": [
+    "it2-ita-ripartiamo",
+    "it2-ita-leggere-meglio",
+    "it2-ita-c-g",
+    "it2-ita-mp-qu-doppie",
+    "it2-ita-h-apostrofo",
+    "it2-ita-parlare",
+    "it2-ita-racconti",
+    "it2-ita-frase",
+    "it2-ita-nomi",
+    "it2-ita-corsivo",
+    "it2-ita-verbi",
+    "it2-ita-aggettivi",
+    "it2-ita-fiabe",
+    "it2-ita-poesie",
+    "it2-ita-parole",
+    "it2-ita-animali",
+    "it2-ita-istruzioni",
+    "it2-ita-storie",
+    "it2-ita-dizionario",
+    "it2-ita-lingue"
    ]
   }
  ],

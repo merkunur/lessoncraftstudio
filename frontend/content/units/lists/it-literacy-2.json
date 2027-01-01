@@ -74,7 +74,7 @@
    "title": "Leggo meglio, leggo con la voce giusta",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Leggere ad alta voce in classe seconda: schede UDA",
+   "metaTitle": "Lettura ad alta voce in classe seconda: attività e schede",
    "metaDescription": "Lettura ad alta voce in classe seconda: {L} lezioni in {W} settimane per leggere a gruppi di parole, in coppia, tre volte, con le pause e la voce giusta.",
    "weeks": 2,
    "books": "livello F: La gazza · Il teatrino · Lo scoiattolo distratto · Le stelle cadenti · Il fruttivendolo · Il vestito da re",
@@ -124,7 +124,7 @@
   {
    "id": "it2-ita-c-g",
    "slug": "c-g-gn-gli-sc-classe-seconda",
-   "title": "C, G, GN, GLI, SC: ripasso di ortografia",
+   "title": "Ripasso di ortografia: un suono, più lettere",
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Ortografia classe seconda: schede CHI GHE GN GLI SC",
@@ -299,7 +299,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Ha o a, l’apostrofo, c’è: ortografia classe seconda",
-   "metaDescription": "Hai o ai, hanno o anno, un’amica o un amico, c’è o ci sono: {L} lezioni di ortografia in una settimana per la classe seconda, con frasi chiare.",
+   "metaDescription": "Hai o ai, hanno o anno, un’amica o un amico, c’è o ci sono: 4 lezioni di ortografia in {W} settimane per la classe seconda, con frasi chiare.",
    "weeks": 1,
    "books": "livello F: La foca curiosa · Il cielo di carta · Il pastore e la neve",
    "points": [
@@ -341,9 +341,11 @@
     },
     {
      "point": "2:elision-apostrophe",
-     "needs": "it-literacy-2",
      "title": "Un amico, un’amica: quando metto l’apostrofo",
-     "line": "ITA.3.16 ITA.3.23"
+     "line": "ITA.3.16 ITA.3.23",
+     "types": [
+      "G2-204"
+     ]
     }
    ]
   },
@@ -353,7 +355,7 @@
    "title": "Ascoltare, chiedere, discutere",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Ascolto e parlato in classe seconda: UDA e schede",
+   "metaTitle": "Ascolto e parlato in classe seconda: attività e schede",
    "metaDescription": "Ascolto e parlato in classe seconda: {L} lezioni in {W} settimane per discutere in gruppo, chiedere con gentilezza, ascoltare e dare istruzioni chiare.",
    "weeks": 2,
    "books": "si legge ad alta voce dal livello F: L’orto della scuola · Il cantiere · La macchina del tempo",
@@ -556,10 +558,10 @@
   {
    "id": "it2-ita-nomi",
    "slug": "nomi-classe-seconda",
-   "title": "I nomi: comuni, propri, uno e tanti",
+   "title": "I nomi: comuni e propri, singolare e plurale",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Nomi comuni e propri in classe seconda: schede UDA",
+   "metaTitle": "Nomi comuni e propri in classe seconda: lezioni e schede",
    "metaDescription": "I nomi in classe seconda: {L} lezioni in {W} settimane su nomi comuni e propri, maschile e femminile, singolare e plurale, articoli e gruppo del nome.",
    "weeks": 2,
    "books": "livello G: La casa sull’albero · La notte al rifugio · Il fiore in ritardo · Il gesso",
@@ -573,24 +575,21 @@
      "line": "ITA.3.23 ITA.T5"
     },
     {
+     "point": "K:singular-plural",
+     "id": "un-gatto-due-gatti-il-plurale",
+     "types": [
+      "K-314"
+     ],
+     "title": "Un gatto, due gatti: il plurale dei nomi",
+     "line": "ITA.3.23"
+    },
+    {
      "point": "2:plural-nouns",
      "types": [
       "G2-349"
      ],
      "title": "Completa le frasi al plurale",
      "line": "ITA.T5 ITA.3.23"
-    },
-    {
-     "point": "2:spelling-rules",
-     "id": "un-gatto-due-gatti-il-plurale",
-     "types": [
-      "G2-328"
-     ],
-     "units": {
-      "G2-328": "base"
-     },
-     "title": "Un gatto, due gatti: il plurale dei nomi",
-     "line": "ITA.3.23"
     },
     {
      "point": "2:articles-definite-indefinite",
@@ -627,8 +626,8 @@
    "title": "Il corsivo: maiuscole e scrittura ordinata",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Corsivo maiuscolo in classe seconda: schede e UDA",
-   "metaDescription": "Il corsivo in classe seconda: {L} lezioni in una settimana per le maiuscole, le parole da unire e leggere, la copia senza errori e un testo in bella copia.",
+   "metaTitle": "Corsivo maiuscolo in classe seconda: lezioni e schede",
+   "metaDescription": "Il corsivo in classe seconda: 5 lezioni in {W} settimane per le maiuscole, le parole da unire e leggere, la copia senza errori e un testo in bella copia.",
    "weeks": 1,
    "books": "livello G: Le api di Gino · La bottiglia · Il bidello arriva prima",
    "points": [
@@ -754,10 +753,10 @@
   {
    "id": "it2-ita-aggettivi",
    "slug": "aggettivi-descrizioni-classe-seconda",
-   "title": "Aggettivi e descrizioni: com’è?",
+   "title": "Gli aggettivi: descrivere bene",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Aggettivi e testo descrittivo in classe seconda UDA",
+   "metaTitle": "Aggettivi e testo descrittivo, classe seconda: schede",
    "metaDescription": "Aggettivi e testo descrittivo in classe seconda: {L} lezioni in {W} settimane per dire com’è una cosa, un animale, una persona, con i cinque sensi e parole esatte.",
    "weeks": 2,
    "books": "livello G: Il treno di notte · Le rondini · Il torneo di scacchi · La tromba di Ettore",
@@ -885,7 +884,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Poesie e scioglilingua in classe seconda: schede",
-   "metaDescription": "Poesie e scioglilingua in classe seconda: {L} lezioni in una settimana su versi, strofe e rime, il ritmo da battere e una poesia di marzo da imparare.",
+   "metaDescription": "Poesie e scioglilingua in classe seconda: {L} lezioni su versi, strofe e rime, il ritmo da battere con le mani e una poesia di marzo da imparare a memoria.",
    "weeks": 1,
    "books": "livello G: Il corso di pasta · Le rane attraversano",
    "points": [
@@ -1080,7 +1079,7 @@
    "title": "Scrivo per qualcuno: istruzioni, inviti, lettere",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Istruzioni, invito e lettera in classe seconda: UDA",
+   "metaTitle": "Istruzioni, invito e lettera in classe seconda: schede",
    "metaDescription": "Testi per uno scopo in classe seconda: {L} lezioni in {W} settimane per seguire e scrivere istruzioni, un messaggio, un invito, una lettera e un cartellone.",
    "weeks": 2,
    "books": "livello H: Il vulcano · Come nasce un libro; livello D si presta per leggere ai più piccoli",
@@ -1138,10 +1137,10 @@
   {
    "id": "it2-ita-storie",
    "slug": "scrivere-racconti-classe-seconda",
-   "title": "Scrivo racconti: inizio, sorpresa, fine",
+   "title": "Scrivo un racconto: dall’idea al libretto",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Scrivere un racconto in classe seconda: schede UDA",
+   "metaTitle": "Scrivere un racconto in classe seconda: lezioni e schede",
    "metaDescription": "Scrivere un racconto in classe seconda: {L} lezioni in {W} settimane, dalla mappa della storia alle tre parti, alla revisione e alla pubblicazione.",
    "weeks": 2,
    "books": "livello H: Il mistero della chiave · Il gioco dell’oca · Chi lavora di notte",
@@ -1195,7 +1194,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Ordine alfabetico e dizionario in classe seconda",
-   "metaDescription": "Ordine alfabetico, dizionario e tastiera in classe seconda: {L} lezioni in una settimana per cercare parole, trovare notizie e scrivere al computer.",
+   "metaDescription": "Ordine alfabetico, dizionario e tastiera in classe seconda: {L} lezioni con schede per cercare parole, trovare notizie e scrivere al computer.",
    "weeks": 1,
    "books": "livello H: I cinque sensi · Le Olimpiadi",
    "points": [
@@ -1241,8 +1240,8 @@
    "title": "Lingue intorno a me, storie sullo schermo",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Lingue e dialetti in classe seconda: attività UDA",
-   "metaDescription": "Lingue, dialetti e film in classe seconda: {L} lezioni in una settimana per scoprire le parole di casa, parlare e scrivere in modo diverso e raccontare un film.",
+   "metaTitle": "Lingue e dialetti in classe seconda: attività e schede",
+   "metaDescription": "Lingue, dialetti e film in classe seconda: {L} lezioni per scoprire le parole di casa, parlare e scrivere in modo diverso e raccontare un film.",
    "weeks": 1,
    "books": "livello H: Le stagioni del melo · Il nido della cicogna · Senza schermi",
    "points": [

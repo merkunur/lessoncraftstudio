@@ -666,6 +666,9 @@
   "G1-312": {
    "family": "sound-boxes"
   },
+  "G1-313": {
+   "family": "sound-boxes"
+  },
   "G1-314": {
    "family": "sound-boxes"
   },
@@ -1080,6 +1083,9 @@
    "family": "secret-code"
   },
   "G1-540": {
+   "family": "secret-code"
+  },
+  "G1-542": {
    "family": "secret-code"
   },
   "G1-552": {

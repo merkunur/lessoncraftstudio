@@ -2659,6 +2659,465 @@
      "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
     }
    ]
+  },
+  {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-seconda",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 4,
+     "title": "La risposta è nel testo o tra le righe?",
+     "type": "G2-714",
+     "rank": null,
+     "placed": "Reading between the lines."
+    },
+    {
+     "unit": "it2-ita-verbi",
+     "lesson": "2:verb-forms#coniugo-i-verbi-in-are-ere",
+     "n": 4,
+     "title": "Coniugo i verbi in -are, -ere, -ire",
+     "type": "G2-485",
+     "rank": null,
+     "placed": "The persons of the present in -are, -ere, -ire."
+    },
+    {
+     "unit": "it2-ita-verbi",
+     "lesson": "2:change-the-tense",
+     "n": 6,
+     "title": "Ieri, oggi, domani: cambio il tempo",
+     "type": "G2-060",
+     "rank": null,
+     "ruled": "Before, now and after in the verb.",
+     "level": 2
+    },
+    {
+     "unit": "it2-ita-aggettivi",
+     "lesson": "2:word-classes",
+     "n": 2,
+     "title": "Nome, verbo o aggettivo?",
+     "type": "G2-275",
+     "rank": null,
+     "placed": "Noun, verb and adjective told apart."
+    },
+    {
+     "unit": "it2-ita-parole",
+     "lesson": "2:synonyms",
+     "n": 1,
+     "title": "I sinonimi: parole che dicono quasi lo stesso",
+     "type": "G2-358",
+     "rank": null,
+     "placed": "A word for a word: what makes a text richer."
+    },
+    {
+     "unit": "it2-ita-animali",
+     "lesson": "2:text-features",
+     "n": 3,
+     "title": "Titoli, figure e didascalie mi aiutano",
+     "type": "G2-660",
+     "rank": null,
+     "placed": "A title says what a text is about."
+    },
+    {
+     "unit": "it2-ita-dizionario",
+     "lesson": "1:alphabetical-order#ordine-alfabetico-anche-con-la-stessa",
+     "n": 1,
+     "title": "Ordine alfabetico: anche con la stessa iniziale",
+     "type": "G1-264",
+     "rank": null,
+     "placed": "The order of the alphabet, second letter too: the key to the dictionary of class 3."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:syllable-rules",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-leggere-meglio",
+     "lesson": "1:read-with-punctuation",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-c-g",
+     "lesson": "2:spelling-rules",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:spelling-rules#le-doppie-scrivi-la-parola-intera",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-parlare",
+     "lesson": "2:discussion-roles",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-types",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-nomi",
+     "lesson": "2:articles-definite-indefinite",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-corsivo",
+     "lesson": "2:read-cursive",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-fiabe",
+     "lesson": "2:fairy-tale-features",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-poesie",
+     "lesson": "2:poem-parts",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-istruzioni",
+     "lesson": "2:write-an-instruction",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-storie",
+     "lesson": "2:story-beginning-ending",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-lingue",
+     "lesson": "2:languages-around-us",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-seconda",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "it2-ita-c-g",
+     "lesson": "2:spelling-rules",
+     "n": 1,
+     "title": "C o CH? Scrivi e metti in ordine",
+     "type": "G2-315",
+     "rank": null,
+     "placed": "C, G, SC, GN, GLI and M before P and B in one part: the spelling of the autumn."
+    },
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:one-sound-several-spellings#qu-cu-o-cqu-quercia-cuoco",
+     "n": 3,
+     "title": "QU, CU o CQU? Quercia, cuoco, acqua",
+     "type": "G2-051",
+     "rank": null,
+     "placed": "QU, CU, CQU: words one has to know, in a riddle."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "n": 1,
+     "title": "Hai o ai? Hanno o anno?",
+     "type": "G3-062",
+     "rank": null,
+     "placed": "The H of avere, c’è and ci sono: on them most mistakes of the class fall."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "2:elision-apostrophe",
+     "n": 4,
+     "title": "Un amico, un’amica: quando metto l’apostrofo",
+     "type": "G2-204",
+     "rank": null,
+     "ruled": "Un or un’: the apostrophe is new this year.",
+     "level": 2
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:read-and-answer",
+     "n": 2,
+     "title": "Leggi e rispondi: il riccio, l’orto",
+     "type": "G2-269",
+     "rank": null,
+     "placed": "Reading a story alone and finding the answer in it."
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Maiuscola, punto: dove finisce la frase?",
+     "type": "G2-307",
+     "rank": null,
+     "placed": "Where a sentence ends: what the child needs in its own texts from now on."
+    },
+    {
+     "unit": "it2-ita-nomi",
+     "lesson": "2:capitals-special-names",
+     "n": 1,
+     "title": "Nomi comuni e propri: Fido, Napoli, gatto",
+     "type": "G2-726",
+     "rank": null,
+     "placed": "Capitals of names."
+    }
+   ],
+   "taughtBy": {
+    "half": 124.5,
+    "of": 249,
+    "units": [
+     {
+      "unit": "it2-ita-ripartiamo",
+      "lastDay": 13
+     },
+     {
+      "unit": "it2-ita-leggere-meglio",
+      "lastDay": 26
+     },
+     {
+      "unit": "it2-ita-c-g",
+      "lastDay": 39
+     },
+     {
+      "unit": "it2-ita-mp-qu-doppie",
+      "lastDay": 52
+     },
+     {
+      "unit": "it2-ita-h-apostrofo",
+      "lastDay": 63
+     },
+     {
+      "unit": "it2-ita-parlare",
+      "lastDay": 75
+     },
+     {
+      "unit": "it2-ita-racconti",
+      "lastDay": 92
+     },
+     {
+      "unit": "it2-ita-frase",
+      "lastDay": 105
+     },
+     {
+      "unit": "it2-ita-nomi",
+      "lastDay": 117
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it2-ita-leggere-meglio",
+     "lesson": "1:read-with-punctuation",
+     "reason": "Reading aloud is heard, not printed: the check of the unit has its own part."
+    },
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:syllable-rules",
+     "reason": "Syllables are a tool for going to a new line; asked in the check of the unit."
+    },
+    {
+     "unit": "it2-ita-parlare",
+     "lesson": "2:discussion-roles",
+     "reason": "Speaking and listening are watched in the group, not printed."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-italiano-classe-seconda",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+     "n": 1,
+     "title": "GN: gnomo, ragno, cigno",
+     "type": "G1-051",
+     "rank": null,
+     "ruled": "The special spellings, which the summer loosens first.",
+     "level": 2
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lesson": "1:dictation#dettato-parole-con-qu-cu-cqu",
+     "n": 4,
+     "title": "Dettato: parole con QU, CU, CQU",
+     "type": "G1-053",
+     "rank": null,
+     "ruled": "Writing what one hears.",
+     "level": 2
+    },
+    {
+     "unit": "it1-ita-nomi",
+     "lesson": "1:agreement-chain",
+     "n": 5,
+     "title": "La catena: un gatto nero, due gatti neri",
+     "type": "G1-057",
+     "rank": null,
+     "ruled": "Article, noun and quality go together.",
+     "level": 2
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lesson": "3:homophones",
+     "n": 3,
+     "title": "Ho o o? Ha o a? Hanno o anno?",
+     "type": "G3-062",
+     "rank": null,
+     "ruled": "The H of avere.",
+     "level": 2
+    },
+    {
+     "unit": "it1-ita-leggere-storie",
+     "lesson": "1:story-key-details",
+     "n": 2,
+     "title": "Leggo dieci righe e trovo la risposta",
+     "type": "G1-739",
+     "rank": null,
+     "ruled": "Reading a story alone and finding the answer in it.",
+     "level": 2
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-corsivo",
+     "lesson": "K:cursive-letters",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lesson": "1:letter-sound-intro#qu-quadro-aquila-cinque",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-doppie",
+     "lesson": "1:first-double-consonants",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-gruppi",
+     "lesson": "1:blends-start",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-frasi",
+     "lesson": "1:question-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-nomi",
+     "lesson": "K:articles",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lesson": "3:homophones",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-leggere-storie",
+     "lesson": "1:story-key-details",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-informazioni",
+     "lesson": "1:story-or-fact-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-parole",
+     "lesson": "1:opposites",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-alfabeto",
+     "lesson": "1:letter-sound-intro#j-k-w-x-y-le",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-scrivo",
+     "lesson": "1:revise-and-edit-checklist",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-ita-fine-anno",
+     "lesson": "1:borrow-a-library-book",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:word-families-syllable-reading",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:letter-sound-intro#r-e-v-rana-vaso",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:similar-sounds",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-storie-inverno",
+     "lesson": "K:story-questions",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "K:letter-case",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -3990,6 +4449,279 @@
       "2:shopping-money#pago-con-le-banconote-e-controllo"
      ],
      "reason": "Change; it asks the subtraction in the head as well."
+    }
+   ]
+  },
+  "year-2-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "it1-ita-vocali",
+     "lesson": "K:beginning-sounds",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-parlare",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:word-families-syllable-reading",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-rime",
+     "lesson": "1:rhyming",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:letter-sound-intro#r-e-v-rana-vaso",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:similar-sounds",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-storie-inverno",
+     "lesson": "K:story-questions",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "K:letter-case",
+     "reason": "Asked in class 1; the letters come back in every word of this check."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+     "level": 2,
+     "reason": "The special spellings, which the summer loosens first."
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lesson": "1:dictation#dettato-parole-con-qu-cu-cqu",
+     "level": 2,
+     "reason": "Writing what one hears."
+    },
+    {
+     "unit": "it1-ita-nomi",
+     "lesson": "1:agreement-chain",
+     "level": 2,
+     "reason": "Article, noun and quality go together."
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lesson": "3:homophones",
+     "level": 2,
+     "reason": "The H of avere."
+    },
+    {
+     "unit": "it1-ita-leggere-storie",
+     "lesson": "1:story-key-details",
+     "level": 2,
+     "reason": "Reading a story alone and finding the answer in it."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "place": [
+    {
+     "unit": "it2-ita-c-g",
+     "lessons": [
+      "2:spelling-rules"
+     ],
+     "reason": "C, G, SC, GN, GLI and M before P and B in one part: the spelling of the autumn."
+    },
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lessons": [
+      "2:one-sound-several-spellings#qu-cu-o-cqu-quercia-cuoco"
+     ],
+     "reason": "QU, CU, CQU: words one has to know, in a riddle."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lessons": [
+      "3:homophones#hai-o-ai-hanno-o-anno"
+     ],
+     "reason": "The H of avere, c’è and ci sono: on them most mistakes of the class fall."
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lessons": [
+      "2:read-and-answer"
+     ],
+     "reason": "Reading a story alone and finding the answer in it."
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lessons": [
+      "2:sentence-boundaries"
+     ],
+     "reason": "Where a sentence ends: what the child needs in its own texts from now on."
+    },
+    {
+     "unit": "it2-ita-nomi",
+     "lessons": [
+      "2:capitals-special-names"
+     ],
+     "reason": "Capitals of names."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "2:elision-apostrophe",
+     "level": 2,
+     "reason": "Un or un’: the apostrophe is new this year."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "it2-ita-leggere-meglio",
+     "lesson": "1:read-with-punctuation",
+     "reason": "Reading aloud is heard, not printed: the check of the unit has its own part."
+    },
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:syllable-rules",
+     "reason": "Syllables are a tool for going to a new line; asked in the check of the unit."
+    },
+    {
+     "unit": "it2-ita-parlare",
+     "lesson": "2:discussion-roles",
+     "reason": "Speaking and listening are watched in the group, not printed."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "place": [
+    {
+     "unit": "it2-ita-racconti",
+     "lessons": [
+      "2:questions-on-and-between-lines"
+     ],
+     "reason": "Reading between the lines."
+    },
+    {
+     "unit": "it2-ita-verbi",
+     "lessons": [
+      "2:verb-forms#coniugo-i-verbi-in-are-ere"
+     ],
+     "reason": "The persons of the present in -are, -ere, -ire."
+    },
+    {
+     "unit": "it2-ita-aggettivi",
+     "lessons": [
+      "2:word-classes"
+     ],
+     "reason": "Noun, verb and adjective told apart."
+    },
+    {
+     "unit": "it2-ita-parole",
+     "lessons": [
+      "2:synonyms"
+     ],
+     "reason": "A word for a word: what makes a text richer."
+    },
+    {
+     "unit": "it2-ita-animali",
+     "lessons": [
+      "2:text-features"
+     ],
+     "reason": "A title says what a text is about."
+    },
+    {
+     "unit": "it2-ita-dizionario",
+     "lessons": [
+      "1:alphabetical-order#ordine-alfabetico-anche-con-la-stessa"
+     ],
+     "reason": "The order of the alphabet, second letter too: the key to the dictionary of class 3."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-ita-verbi",
+     "lesson": "2:change-the-tense",
+     "level": 2,
+     "reason": "Before, now and after in the verb."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:syllable-rules",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-leggere-meglio",
+     "lesson": "1:read-with-punctuation",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-c-g",
+     "lesson": "2:spelling-rules",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-mp-qu-doppie",
+     "lesson": "2:spelling-rules#le-doppie-scrivi-la-parola-intera",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-parlare",
+     "lesson": "2:discussion-roles",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-types",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-nomi",
+     "lesson": "2:articles-definite-indefinite",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-corsivo",
+     "lesson": "2:read-cursive",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-fiabe",
+     "lesson": "2:fairy-tale-features",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-poesie",
+     "lesson": "2:poem-parts",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-istruzioni",
+     "lesson": "2:write-an-instruction",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-storie",
+     "lesson": "2:story-beginning-ending",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
+    },
+    {
+     "unit": "it2-ita-lingue",
+     "lesson": "2:languages-around-us",
+     "reason": "Asked in the check of the unit, and the first half of the year in the prova intermedia."
     }
    ]
   }

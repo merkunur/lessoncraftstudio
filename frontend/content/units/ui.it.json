@@ -81,7 +81,7 @@
  "hubPlanNote": "Tutti possono leggere ogni lezione. Senza un piano a pagamento c’è un limite al numero di schede da stampare. L’unità intera in PDF, la guida per l’insegnante e la programmazione da stampare fanno parte del piano a pagamento {plan}.",
  "planEyebrow": "Programmazione annuale",
  "planLead": "{units} unità nell’ordine in cui si insegnano: {lessons} lezioni, in tutto circa {weeks} settimane.",
- "planHonest": "Le settimane sono settimane di scuola, vacanze escluse. Uscite, feste e progetti prendono tempo, perciò le unità non occupano tutto l’anno. Spostale come serve alla tua programmazione.",
+ "planHonest": "Le settimane sono settimane di scuola, vacanze escluse. Uscite, feste e progetti prendono tempo, perciò le unità non occupano tutto l’anno. Spostale come serve alla tua programmazione. I giorni sono ore di lezione: in certi giorni se ne fanno due.",
  "planTableTitle": "Le unità settimana per settimana",
  "planColWeeks": "Settimane di scuola",
  "planColUnit": "Unità",

@@ -22692,6 +22692,4008 @@
      ]
     }
    }
+  },
+  {
+   "unit": "it2-ita-ripartiamo",
+   "slug": "ripasso-sillabe-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Le regole per dividere in sillabe",
+     "type": "G2-003",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Sillabe in disordine, parole di due o tre",
+     "type": "G1-327",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La parola non ci sta: vado a capo",
+     "type": "G3-445",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Parole mostro: le leggo a pezzi",
+     "type": "G2-004",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7cce09d12aa49fce",
+       "db1c9b629fcaedd7",
+       "c88286083637dac4"
+      ],
+      [
+       "b407159e21850054",
+       "a7a01853530f9176"
+      ],
+      [
+       "143c5fa47853efba",
+       "50ad9263aebc9f40"
+      ],
+      [
+       "ccd18de65ebf2a76",
+       "4a3c8905ee7918fa"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "413633ed46ba8dfd",
+       "4e3d00d53e138cd5",
+       "9f0b1a861f653f51"
+      ],
+      [
+       "2450395fba164b35",
+       "b258701be5bca447"
+      ],
+      [
+       "305988cd97cb671d",
+       "38b386f3a3b3444c"
+      ],
+      [
+       "608bfc8bc0d9cd5f",
+       "e655fb3e108fe62e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-728",
+    "level": 2,
+    "taskA": "racconto-gioco",
+    "taskB": "racconto-scoperta",
+    "points": [
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "chiaro",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare a voce. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-leggere-meglio",
+   "slug": "leggere-ad-alta-voce-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Leggo a gruppi di parole, anche a capo",
+     "type": "G2-653",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La voce segue i segni: . , ? !",
+     "type": "G1-055",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Leggo in coppia: uno legge, uno ascolta",
+     "type": "G2-654",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Preparo una lettura espressiva",
+     "type": "G2-930",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7a477fa874fa1821",
+       "4f9d6a4664d4306a"
+      ],
+      [
+       "6cf785fddb48aa52",
+       "34173367d94bdda7",
+       "6823e6b2f838a5fb"
+      ],
+      [
+       "5ad1bc70c15e3afe",
+       "5e50dc89306384e9"
+      ],
+      [
+       "7bd505f4dbe2bff5",
+       "d50f90bb024002fd"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7a5708b37311da3a",
+       "2025c68e5dc8e6f7"
+      ],
+      [
+       "81667864fbc77f95",
+       "bc6eacb6c9fdce81",
+       "fa914ff756fde33d"
+      ],
+      [
+       "25674224c1d85996",
+       "aa150b949108e604"
+      ],
+      [
+       "545a4e32737a0d87",
+       "30d68ac299a77668"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-763",
+    "level": 2,
+    "taskA": "brano-nuovo",
+    "taskB": "brano-mai-letto",
+    "points": [
+     {
+      "id": "gruppi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "senso",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere ad alta voce. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-c-g",
+   "slug": "c-g-gn-gli-sc-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "C o CH? Scrivi e metti in ordine",
+     "type": "G2-315",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Due suoni quasi uguali: GLI e LI, GN e NI",
+     "type": "G2-051",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Il plurale con l’H: lago, laghi",
+     "type": "G2-328",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f42bb56efc4edc26",
+       "d04f752b32ff48ea",
+       "909a7bd8f6f411d7",
+       "e4ac94aef1bdd2af"
+      ],
+      [
+       "2b07350d27d68412",
+       "37e03ab3df700902"
+      ],
+      [
+       "09f246c63274defe",
+       "87112389cb4b3d82"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "916ca228b4eac5af",
+       "0eaa1f511fab9222",
+       "3040725027804c3b",
+       "66e5f69175e9a733"
+      ],
+      [
+       "04fef3af2e4193b8",
+       "1996f3f2a2ac75a0"
+      ],
+      [
+       "696930f84de815a9",
+       "c524ee0d1a2a32b7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-180",
+    "level": 2,
+    "taskA": "dettato-bosco",
+    "taskB": "dettato-spiaggia",
+    "points": [
+     {
+      "id": "suono",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-mp-qu-doppie",
+   "slug": "doppie-mp-mb-cqu-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le doppie: scrivi la parola intera",
+     "type": "G2-315",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "QU, CU o CQU? Quercia, cuoco, acqua",
+     "type": "G2-051",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "257a4e1670360412",
+       "b4e883f6b1451cc2",
+       "177e1eaa0614620d",
+       "55d06a223b5eb4c7"
+      ],
+      [
+       "463316efd0fcfe0e",
+       "549d06602d25725f",
+       "3013558c801350ab"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6610eae0e1805eb8",
+       "073dbcd5110c73ea",
+       "d32ce666ef966db5",
+       "4643d154a2ff13a9"
+      ],
+      [
+       "e7696cc1fecbb916",
+       "2cefbf6254199158",
+       "cd53d6a76d98ede0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-053",
+    "level": 2,
+    "taskA": "dettato-campeggio",
+    "taskB": "dettato-fattoria",
+    "points": [
+     {
+      "id": "doppie",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "mp",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "qu",
+      "kind": "content",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-h-apostrofo",
+   "slug": "h-apostrofo-accento-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hai o ai? Hanno o anno?",
+     "type": "G3-062",
+     "tasks": 6
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Un amico, un’amica: quando metto l’apostrofo",
+     "type": "G2-204",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "28eb8348443e216b",
+       "4498957e776b4c5d",
+       "0113eedf13cd460e",
+       "5f13a18c64c8d7fc",
+       "255e3e7228594aa0",
+       "2493f9e52c5db466"
+      ],
+      [
+       "53c815888ec81651",
+       "876c3f24f9a3ab7a",
+       "41272f8e4a386edb",
+       "5a1c01924c31ca86"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ec5476633c3b960a",
+       "ee4affe1d12002d5",
+       "b802e6d163f7927c",
+       "6bc8f4d2059ef4ed",
+       "c3793263f6768404",
+       "4d72b0014660a2bb"
+      ],
+      [
+       "bb945f6f05aa4540",
+       "48b3174d63854cbd",
+       "c95264e0eb92f95b",
+       "e2b6050d656e470b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-204",
+    "level": 2,
+    "taskA": "dettato-prato",
+    "taskB": "dettato-tetto",
+    "points": [
+     {
+      "id": "acca",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "apostrofo",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "ce",
+      "kind": "content",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-parlare",
+   "slug": "ascoltare-parlare-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I ruoli nel gruppo: chi fa che cosa?",
+     "type": "G2-657",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Parliamo in gruppo: continuo e chiedo di più",
+     "type": "G2-727",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Chiedo con gentilezza: tu o Lei?",
+     "type": "G2-659",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "f7ec7a2b36e0c932",
+       "eeb8f7137bb5672a",
+       "0aef57466898dc37"
+      ],
+      [
+       "85411ec6e8607bf6",
+       "d8c90b1664a0fc17",
+       "78f66ad0803311da"
+      ],
+      [
+       "ac0c87e8920a6308",
+       "6fe2114e97ec6e50"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d7fc83bb72b6407a",
+       "c77a1ce157ac9afd",
+       "cce5327bae9957cf"
+      ],
+      [
+       "4b77536868b758f1",
+       "9fb25b931f7bdbf9",
+       "97b1b26868a35f01"
+      ],
+      [
+       "a2eea57953ff49cf",
+       "d4637f1124d05b09"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-731",
+    "level": 2,
+    "taskA": "ascolto-letto",
+    "taskB": "ascolto-raccontato",
+    "points": [
+     {
+      "id": "ripresa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "idea",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "modo",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: ascoltare e commentare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-racconti",
+   "slug": "leggere-racconti-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Indovino, leggo, controllo",
+     "type": "G2-711",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Leggi e rispondi: il riccio, l’orto",
+     "type": "G2-269",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Il detective delle parole difficili",
+     "type": "G2-712",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "La risposta è nel testo o tra le righe?",
+     "type": "G2-714",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "fb95da8a82d5bc9f",
+       "54612bde84361e8a"
+      ],
+      [
+       "0f54037a88c607f7",
+       "8aee5ee278d82af9"
+      ],
+      [
+       "58a1b29bd2bb3795",
+       "58e6835c5c05686c"
+      ],
+      [
+       "ad6d7c97855aa521",
+       "14ac0c9fa470d0f1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "981b217e8578b1cb",
+       "3908175b72976d42"
+      ],
+      [
+       "c281cb580bf8a782",
+       "88b17519b242dbe5"
+      ],
+      [
+       "8ffb3bb24105f5d1",
+       "a11d63571a44b75e"
+      ],
+      [
+       "54b334090b6996f6",
+       "92102625475792ec"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-665",
+    "level": 2,
+    "taskA": "diario-consiglio",
+    "taskB": "diario-personaggio",
+    "points": [
+     {
+      "id": "parere",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "perche",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "frase",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-frase",
+   "slug": "frase-punteggiatura-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Maiuscola, punto: dove finisce la frase?",
+     "type": "G2-307",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Punto, punto interrogativo o esclamativo?",
+     "type": "G2-725",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La virgola negli elenchi",
+     "type": "G1-783",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Allungo la frase: dove, quando, come",
+     "type": "G2-892",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9842751b372b0afb",
+       "81e9e33149dce2a1"
+      ],
+      [
+       "8cb12e1286fc22dd",
+       "57bd32714e243c62",
+       "5d66474f2a288ef1"
+      ],
+      [
+       "739b43a4393c11ef",
+       "600b3c74815cf9d6"
+      ],
+      [
+       "a19b4492dbbc81e8",
+       "4f308dcd8c7f4bdb",
+       "f1d748870be356a5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "6fb8a1bfd554b9c1",
+       "8ff456928f603174"
+      ],
+      [
+       "4e83f1c791b32de4",
+       "af02f048e38dd96f",
+       "fa7dafb30f52fc30"
+      ],
+      [
+       "9488f64d843987c6",
+       "3ab0adc33c2ada5d"
+      ],
+      [
+       "f3dc5e4dbdc95901",
+       "8375cf0ab850d689",
+       "bfa49c40ddae6cfe"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-356",
+    "level": 2,
+    "taskA": "domande-astronauta",
+    "taskB": "domande-pompiere",
+    "points": [
+     {
+      "id": "domanda",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-nomi",
+   "slug": "nomi-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nomi comuni e propri: Fido, Napoli, gatto",
+     "type": "G2-726",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Il, lo, un, una: l’articolo giusto",
+     "type": "G2-639",
+     "tasks": 4
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Il gruppo del nome: si cambia insieme",
+     "type": "G2-057",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Un gregge, uno stormo: nomi per un gruppo",
+     "type": "G2-760",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7484f15dacf6e690",
+       "637dce26bf727f36"
+      ],
+      [
+       "876086e635312da7",
+       "f349f7059333a5b7",
+       "a329712eddab5fbc",
+       "48cfb656696272e6"
+      ],
+      [
+       "5b73ba5fb1d5a95c",
+       "1e5b629a98338354"
+      ],
+      [
+       "0ae77e1a0b4185d2",
+       "a9e83056efaf99a1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4e73dee6ed43c7cb",
+       "b82aeec359c3ae3a"
+      ],
+      [
+       "4576e2f4e278d2fb",
+       "e0239baa853fe83a",
+       "80425add3fab6703",
+       "fba15722e713ec55"
+      ],
+      [
+       "8d5ba944c38f6acb",
+       "09cd4d7cdfd293d9"
+      ],
+      [
+       "fa6de94e7c0763b1",
+       "88593abb75172030"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-corsivo",
+   "slug": "corsivo-maiuscolo-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Leggo il corsivo",
+     "type": "G2-482",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Copio un testo: leggo, ricordo, copro, scrivo",
+     "type": "G2-642",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4b5abb4edeb5ddff",
+       "2d0bbebb068930c4",
+       "fa8cd034c0bfa3dc"
+      ],
+      [
+       "92572af79cb39ada",
+       "97cfceb32c1a3c6a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f372ebd98a0ab2aa",
+       "b94bebb55fd194e5",
+       "5e634453180bf89f"
+      ],
+      [
+       "f60241b2b76c559b",
+       "d3a16341e0eaf72f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-919",
+    "level": 2,
+    "taskA": "copia-vento",
+    "taskB": "copia-neve",
+    "points": [
+     {
+      "id": "esatto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legami",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "ordine",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-verbi",
+   "slug": "verbi-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Essere e avere al presente",
+     "type": "G2-336",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Coniugo i verbi in -are, -ere, -ire",
+     "type": "G2-485",
+     "tasks": 4
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Ieri: ho mangiato, sono andato",
+     "type": "G2-059",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Ieri, oggi, domani: cambio il tempo",
+     "type": "G2-060",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "08c0325b9aa5fbe3",
+       "cbc5a3dd992abf8c"
+      ],
+      [
+       "8bea8b0480e1f770",
+       "151cf424cdf9be2f",
+       "c3d2238aa02dbd8c",
+       "0bb927a529b90348"
+      ],
+      [
+       "269d89fe6774aacb",
+       "2d43ff8d3ebf0a4c"
+      ],
+      [
+       "ab403eba07c588d0",
+       "d46d87fa31a842e5",
+       "4737a97127839cce"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8ce35266c458fb46",
+       "6f15aae9885329b7"
+      ],
+      [
+       "12c673819faaa9a8",
+       "275e4ec99c2de601",
+       "1eee248d435e1fa3",
+       "af677b0adb95aedb"
+      ],
+      [
+       "77f41e269199d67d",
+       "b0b12ffeb29f05e2"
+      ],
+      [
+       "9cdb7ba622e60380",
+       "69ec0d2351cf8c48",
+       "10927310ca92e226"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-aggettivi",
+   "slug": "aggettivi-descrizioni-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Nome, verbo o aggettivo?",
+     "type": "G2-275",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "L’aggettivo va d’accordo con il nome",
+     "type": "G2-486",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Più alto, meno alto, alto come",
+     "type": "G2-718",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Descrivo un oggetto con i cinque sensi",
+     "type": "G2-412",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "378819f0b6a1b93a",
+       "da749c9db4a1e44b",
+       "0b206b551a406b43",
+       "a797cb96db0255f7"
+      ],
+      [
+       "2a4fefa137f2fa92",
+       "4c4a8cca9d7eef5b",
+       "29b2fb55e71e84f7"
+      ],
+      [
+       "5f4aacd5efd5adf0",
+       "a1f0bec7b2d49736"
+      ],
+      [
+       "dd3847b3ab400360",
+       "b0886319c7e4a2b4",
+       "044f2f4c8389d7e9"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "9f73ae504fa53920",
+       "c996405565141fca",
+       "9592b5ad0ec8d6a5",
+       "0034d4ababc0ef66"
+      ],
+      [
+       "7261debae3f9682a",
+       "441704493719f9c3",
+       "ff35afc6a2615524"
+      ],
+      [
+       "30eae8071ac2e7d9",
+       "287cc2555eec992c"
+      ],
+      [
+       "b0a9534aeaeb71c5",
+       "0a13d91149a11afe",
+       "f743156629339b98"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-734",
+    "level": 2,
+    "taskA": "descrivi-pirata",
+    "taskB": "descrivi-mago",
+    "points": [
+     {
+      "id": "aspetto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "carattere",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "accordo",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-fiabe",
+   "slug": "fiabe-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Come riconosco una fiaba?",
+     "type": "G2-666",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Racconto con le immagini in sequenza",
+     "type": "G2-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Recito un personaggio: voce e gesti",
+     "type": "G2-982",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c172ce17383f5882",
+       "c5fbf0953f7c0dcc",
+       "7169b87d19edc4bf"
+      ],
+      [
+       "ff5639195b2d8863",
+       "d626b9c2a317c822"
+      ],
+      [
+       "4e8f8bd6f4201e7d",
+       "a245b480c6b211b2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "82f8e7324ba172c9",
+       "182c6da8c69dacab",
+       "469985cf00d336e5"
+      ],
+      [
+       "f5921f25cda80675",
+       "08f55de37b0ff914"
+      ],
+      [
+       "3eaaa58a3bc2e3c2",
+       "88015efa8e90daab"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-007",
+    "level": 2,
+    "taskA": "fiaba-drago",
+    "taskB": "fiaba-gigante",
+    "points": [
+     {
+      "id": "fiaba",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "filo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "scrittura",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-poesie",
+   "slug": "poesie-scioglilingua-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Versi, strofe e rime: com’è fatta una poesia?",
+     "type": "G2-674",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La pioggia suona: ritmo, rime e ripetizioni",
+     "type": "G2-768",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Scioglilingua: prova a dirlo in fretta",
+     "type": "G2-008",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d3c68ad5126d5cbb",
+       "2c6fc0ba85bbe84a",
+       "eb81f50644c3b4ef"
+      ],
+      [
+       "4d2861667f1a0fee",
+       "91a98a154b59098b"
+      ],
+      [
+       "b87ab60dd7aaa681",
+       "002d5e4fe683cf6e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "44978c3970689671",
+       "783219f9289ac5cc",
+       "10d2ca8aae094d25"
+      ],
+      [
+       "c15194553e5c96c0",
+       "b8391a151e363a19"
+      ],
+      [
+       "edc1cb360545783e",
+       "660ef70fc84099e3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-parole",
+   "slug": "lessico-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I sinonimi: parole che dicono quasi lo stesso",
+     "type": "G2-358",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Una parola, due significati",
+     "type": "G2-724",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Grande, piccolo o falso? Il bottone e la botte",
+     "type": "G2-332",
+     "tasks": 4
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "I prefissi: felice e infelice, fare e rifare",
+     "type": "G2-320",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "acbf7b47ec9a2740",
+       "95bafe04ec573cf3",
+       "3fe2108197b6ddfd"
+      ],
+      [
+       "e6dc7f6a279a369f",
+       "d66ff16f0296a70c"
+      ],
+      [
+       "25a0a84d73691a5b",
+       "c88590035b005691",
+       "7556ca15dca74c7f",
+       "b30ac52a5033701d"
+      ],
+      [
+       "0b320b5d06b25592",
+       "8e910912853fa5de"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "28bafa5b88641e9c",
+       "f8fb83273e55cc5b",
+       "f9526fe278b7e58d"
+      ],
+      [
+       "b1455c820d1cea2b",
+       "86ee806ae0d845bc"
+      ],
+      [
+       "f3f1f1f7559afd36",
+       "bc3e9425e4e9f173",
+       "c66ba802af6157e9",
+       "49e61cc0ec32daa5"
+      ],
+      [
+       "957688c4de77a1cd",
+       "b971ad51c0c82839"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-animali",
+   "slug": "testo-informativo-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Titoli, figure e didascalie mi aiutano",
+     "type": "G2-660",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Indice e sommario: trovo la pagina giusta",
+     "type": "G2-738",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Scrivo un testo informativo a paragrafi",
+     "type": "G2-739",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a33a1af253170e8f",
+       "7bfb3df16411f5a1"
+      ],
+      [
+       "7a86628d860139d7",
+       "228756ecdef9e286"
+      ],
+      [
+       "fe0ee10aced7a95c",
+       "7d348a0f2073658b",
+       "b579f57a0c9783fe"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       24,
+       26
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "297032228a863f0c",
+       "c3fab8b9616a1f54"
+      ],
+      [
+       "6a268b8cdd45a18d",
+       "3c175236e0a7c37d"
+      ],
+      [
+       "353a6260300b6190",
+       "419762d129cb3b5e",
+       "24cae0116e4f6322"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       22,
+       25
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-730",
+    "level": 2,
+    "taskA": "presenta-gufo",
+    "taskB": "presenta-rana",
+    "points": [
+     {
+      "id": "notizie",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voce",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: presentare un animale. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-istruzioni",
+   "slug": "istruzioni-lettera-invito-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Leggo le istruzioni e le seguo",
+     "type": "G2-740",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Scrivo una ricetta: ingredienti e preparazione",
+     "type": "G2-741",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Un messaggio chiaro: chi, dove, quando",
+     "type": "G2-009",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "7bbb2709fe1d6ac6",
+       "9c350f44bb6e7167"
+      ],
+      [
+       "7e369bfd25503eea",
+       "150b422972e6327f",
+       "6c06c67a8646137f"
+      ],
+      [
+       "7c70e8e7270cdbd1",
+       "30fbe2050094ee78",
+       "e73efdaa27eb0759"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "bd55006b1d97e01c",
+       "831e728943ee3358"
+      ],
+      [
+       "e8543c6ac5e84960",
+       "e2e9649bc9e503c4",
+       "c30022b19ede8990"
+      ],
+      [
+       "fea7e0cc09359ffe",
+       "e6392d7f7849382a",
+       "a679040d44bb869c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-673",
+    "level": 2,
+    "taskA": "lettera-classe",
+    "taskB": "lettera-biblioteca",
+    "points": [
+     {
+      "id": "parti",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "lettore",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "chiaro",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-storie",
+   "slug": "scrivere-racconti-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le tre parti di un racconto",
+     "type": "G2-733",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La mappa: personaggio, luogo, problema, soluzione",
+     "type": "G2-735",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Scrivo il racconto con la mia mappa",
+     "type": "G2-736",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Leggo a un amico e miglioro il testo",
+     "type": "G2-737",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "958e34538957f646",
+       "f49f0faf88f186bd",
+       "f4ea1a5fd588ae3b"
+      ],
+      [
+       "292036fa1f029d83",
+       "2be82339d3f4bca4",
+       "112725ecdc000adb"
+      ],
+      [
+       "a8f0cd4c83fbb978",
+       "a3df0d0ded50780c"
+      ],
+      [
+       "4b4cda42b5b288e4",
+       "b417b33a3479aad6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "7b6bd2677e392988",
+       "c57ef6a97d75184d",
+       "445ff5f78bb935cb"
+      ],
+      [
+       "3ed02f9fe7698815",
+       "131bcfd63d7566e8",
+       "68506a8d84675f8a"
+      ],
+      [
+       "52e4358170dbbdec",
+       "eefaf67182fe59b5"
+      ],
+      [
+       "da360f6676c3760e",
+       "f62a9bf85f06f74e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-879",
+    "level": 2,
+    "taskA": "racconto-chiave",
+    "taskB": "racconto-ombrello",
+    "points": [
+     {
+      "id": "parti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "segni",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it2-ita-dizionario",
+   "slug": "ordine-alfabetico-dizionario-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ordine alfabetico: anche con la stessa iniziale",
+     "type": "G1-264",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Cerco una parola nel dizionario",
+     "type": "G3-665",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dove trovo la notizia? Quattro fonti",
+     "type": "G2-925",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Scrivo al computer: maiuscole, accenti, punti",
+     "type": "G2-010",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0ab5c4c22b562883",
+       "e171a8daea60d19f",
+       "6e950c7e4a23365b"
+      ],
+      [
+       "d7d27e5209f9bacd",
+       "5c67a42862e692f0",
+       "7078f75cbb37fd0d"
+      ],
+      [
+       "f38ce136fe8c3b32",
+       "81c49ff645e6c60a"
+      ],
+      [
+       "6c1e940d2cc5723b",
+       "f15948f94facff37"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "31ae5c444172cea7",
+       "37e5343aebfc0bdf",
+       "eadc855a2359240a"
+      ],
+      [
+       "a4355f1e95c9a455",
+       "b08cb70330572a2e",
+       "ced43240b3d14add"
+      ],
+      [
+       "48438a2dc25341a5",
+       "4f24ec8673df7fac"
+      ],
+      [
+       "4555633af62a4260",
+       "c65f9b2e3e5b85eb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it2-ita-lingue",
+   "slug": "lingue-dialetti-film-classe-seconda",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le lingue intorno a me",
+     "type": "G2-011",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Come parlo, come scrivo",
+     "type": "G2-729",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Un film: prima e dopo la visione",
+     "type": "G2-013",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "19b9ee31c3ad2dbc",
+       "6cdf519df80e2d46",
+       "80adde5b5da51c49"
+      ],
+      [
+       "2c6a109311ef9c65",
+       "ee3532d3151f025c",
+       "5c45138ad4436f0c"
+      ],
+      [
+       "f0195f5cce142d92",
+       "3099e09d59e15611",
+       "6c892eb29d13e9d0"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "0b2e2c9b5d783b2b",
+       "004b716423a9a52d",
+       "8b2e4c4f1bf41a81"
+      ],
+      [
+       "c925566dac596430",
+       "dd5d5d36771ba07d",
+       "e1fde053ea7aea5d"
+      ],
+      [
+       "8874a86033f24cb7",
+       "a904614a601541cc",
+       "8dbc65dafaa845ed"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

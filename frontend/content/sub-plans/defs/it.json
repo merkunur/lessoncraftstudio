@@ -8323,6 +8323,1660 @@
    ]
   },
   {
+   "id": "itita2-early",
+   "slug": "supplenza-italiano-classe-seconda-autunno",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: autunno",
+   "metaTitle": "Supplenza di italiano, classe seconda, autunno",
+   "metaDescription": "Supplenza di italiano, classe seconda, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Il nome e una parola: ognuno dice il proprio nome e una parola che comincia allo stesso modo: «Irene, imbuto». Comincia tu. Chi ha un’iniziale difficile si fa aiutare da tutti, o sceglie una parola che gli piace e basta."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-326",
+     "pause": "In piedi: raccogliete foglie immaginarie, una alta, una bassa, una dietro di voi. Poi lasciatele cadere tutte e sedetevi."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-338"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Tre parole per la maestra o il maestro di domani: la classe sceglie tre parole che raccontano questa lezione. Scrivile alla lavagna e leggetele con tre voci: una seria, una lenta, una contenta."
+    }
+   ]
+  },
+  {
+   "id": "itita2-middle",
+   "slug": "supplenza-italiano-classe-seconda-inverno",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: inverno",
+   "metaTitle": "Supplenza di italiano, classe seconda, inverno",
+   "metaDescription": "Supplenza di italiano, classe seconda, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Una parola sola: la classe racconta una storia, ma ognuno aggiunge una sola parola. Tu dai la prima, «Ieri», e quando la frase è finita dici «punto». Arrivate a tre frasi e ridite tutto insieme."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-302",
+     "pause": "Strofinate le mani finché sono calde, appoggiatele sugli occhi chiusi e respirate tre volte. Poi si riparte."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-350"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "spare": true,
+     "together": "Una pagina in regalo: scegli un libro della classe e leggi due pagine senza spiegare niente. Alla fine chiedi soltanto: quale parola vi è rimasta in mente? Raccoglietene sei."
+    }
+   ]
+  },
+  {
+   "id": "itita2-late",
+   "slug": "supplenza-italiano-classe-seconda-primavera",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: primavera",
+   "metaTitle": "Supplenza di italiano, classe seconda, primavera",
+   "metaDescription": "Supplenza di italiano, classe seconda, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "La parola proibita: descrivi una cosa dell’aula senza dire come si chiama e senza indicarla. Chi la indovina ne descrive un’altra al suo gruppo. Dopo tre giri chiedi quale indizio ha aiutato di più."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "pause": "Siete un prato: il vento arriva da destra, da sinistra, da tutte le parti. Poi si ferma, e il prato si siede."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Che cosa insegneresti? Ognuno pensa a una cosa di questa lezione e la spiega al vicino in due frasi. Poi due coppie la spiegano a tutti, e la classe dice che cosa si capiva meglio."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-1",
+   "slug": "supplenza-italiano-classe-seconda-settimana-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 1",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 1",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Come si dice buongiorno a un libro? Apri il libro di lettura a caso e leggi una riga. La classe risponde al libro con una frase gentile. Cinque righe, cinque risposte, e la più buffa si tiene per salutarsi."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-338",
+     "pause": "Dita a riposo: fatele correre sul banco come gocce, prima poche, poi un temporale, poi più niente."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta il pesce fino al corallo senza pericoli",
+     "spare": true,
+     "together": "La riga preferita: ognuno apre il quaderno o un libro e sceglie una riga che gli piace. Chi vuole la legge, gli altri ascoltano senza commentare. Una lettura dopo l’altra, come una poesia."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-2",
+   "slug": "supplenza-italiano-classe-seconda-settimana-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 2",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 2",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Parole a fisarmonica: di’ una parola stringendola, «sole», poi allargandola, «sooo-leee». Le mani si aprono e si chiudono come una fisarmonica. Poi la parola la sceglie chi vuole e decide anche la velocità."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-368",
+     "pause": "Camminate sul posto e fermatevi al mio battito di mani. Tre partenze, tre frenate, e seduti."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-303"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Alla fattoria",
+     "spare": true,
+     "together": "Il silenzio che parla: di’ una frase muovendo solo le labbra: «Aprite il quaderno». Chi l’ha capita la fa. Poi una frase muta la dice un alunno, e la classe la esegue."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-3",
+   "slug": "supplenza-italiano-classe-seconda-settimana-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 3",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 3",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Il testimone: un alunno fa due gesti davanti alla classe, per esempio apre un astuccio e guarda in alto. Gli altri, a occhi aperti, poi a occhi chiusi, raccontano che cosa ha fatto. Mancava qualcosa?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-309",
+     "pause": "Scrivete un punto interrogativo con il naso, grandissimo. Poi con il gomito. Poi con il mento, piccolissimo."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401$",
+     "title": "Disegna un cane partendo da forme semplici",
+     "spare": true,
+     "together": "Torna indietro: la classe racconta la lezione a partire dall’ultima cosa fatta. «Prima di questo?» Arrivate fino all’inizio di questa lezione. Che cosa avevate dimenticato?"
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-4",
+   "slug": "supplenza-italiano-classe-seconda-settimana-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 4",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 4",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "L’albero dei pezzi: scrivi «pa» al centro della lavagna. Chi trova una parola che comincia così la viene a scrivere su un ramo: pane, patata, palestra… Quando i rami sono otto, leggetela tutta, dal tronco alle punte."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-sequencing",
+     "type": "G1-402",
+     "pause": "Spalle su fino alle orecchie, e giù. Ancora due volte. Poi scrollate via le parole dalle mani."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-325"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "La parola in maschera: scrivi una parola alla lavagna e cancella due lettere. La classe la legge lo stesso. Quante se ne possono togliere prima che diventi un mistero?"
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-5",
+   "slug": "supplenza-italiano-classe-seconda-settimana-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 5",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 5",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "Che cosa so fare adesso: ognuno finisce la frase «L’anno scorso non sapevo ancora…» con una cosa di scuola. Comincia tu con una tua. Chi non vuole dirla la disegna in un angolo del quaderno."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-302",
+     "pause": "Saltate a piedi uniti senza fare rumore, come su un cuscino. Cinque salti e un inchino."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Di chi è ogni filo?",
+     "spare": true,
+     "together": "Domanda in viaggio: fai una domanda semplice: «Qual è il posto più silenzioso della scuola?» Chi risponde ne fa un’altra al compagno accanto. Dopo otto domande fermatevi e scegliete la più curiosa."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-6",
+   "slug": "supplenza-italiano-classe-seconda-settimana-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 6",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 6",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "La notizia sbagliata: di’ una notizia dell’aula con un errore dentro, per esempio «Oggi la lavagna è a pois». La classe la corregge con una frase intera. Poi le notizie sbagliate le preparano le coppie."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-367",
+     "pause": "Palmi contro palmi: spingete, contate fino a cinque, lasciate. Sentite le braccia leggere? Un’altra volta."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-313"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Le parole con il cappello: di’ una parola e chiedi dove va l’accento quando si legge: «perché», «caffè», «tavolo». La mano batte forte in quel punto. Per ultime, tre parole scelte dalla classe."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-7",
+   "slug": "supplenza-italiano-classe-seconda-settimana-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 7",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 7",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Duri e dolci: di’ «forchetta», «cubo», «cena», «gufo», «gelo». Suono duro: nocche sul banco. Suono dolce: dita leggere. Poi scrivi alla lavagna le due ultime parole: quale lettera faceva la differenza?"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:articles",
+     "type": "G1-292",
+     "pause": "Seguite con gli occhi il mio dito, senza muovere la testa: una esse lunga, un cerchio, una linea che va via."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-339"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-9$",
+     "title": "Completa il disegno di un rinoceronte",
+     "spare": true,
+     "together": "Scatola di parole dolci: la classe cerca parole con CE, CI, GE, GI: gelato, cinema, cerotto, girotondo. Ogni parola si dice come se fosse una caramella. Quando arrivate a dodici, la scatola è piena."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-8",
+   "slug": "supplenza-italiano-classe-seconda-settimana-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 8",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 8",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Il ponte delle parole: scrivi «castagna» a sinistra e «letto» a destra. Ogni parola nuova deve avere qualcosa a che fare con quella prima, anche per scherzo. In quanti passi si arriva dall’altra parte?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:question-words",
+     "type": "G1-373",
+     "pause": "Seduti, alzatevi in dieci tempi, come al rallentatore. Poi tornate giù in un tempo solo, senza un tonfo."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-343"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "La pagina che si legge in cinque: cinque alunni leggono una frase a testa della stessa pagina, senza lasciare vuoti in mezzo. Sembra una voce sola? Ci riprovano, e poi altri cinque."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-9",
+   "slug": "supplenza-italiano-classe-seconda-settimana-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 9",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 9",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Un colpo o due: di’ «tufo» e «tuffo», «sono» e «sonno», «capello» e «cappello». La classe appoggia la mano sul banco solo quando la voce si ferma. Poi qualcuno fa una frase che le contiene tutte e due."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "pause": "Remate: lago calmo, fiume veloce, mare mosso. Siete arrivati: tirate su i remi e respirate."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-340"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il granchio a raccogliere tutte le conchiglie",
+     "spare": true,
+     "together": "Mezza parola: scrivi alla lavagna «om…», «am…», «im…» e chiedi come possono continuare: ombra, ambulanza, impasto. Che cosa notate nella lettera che viene subito dopo?"
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-10",
+   "slug": "supplenza-italiano-classe-seconda-settimana-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 10",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 10",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-542",
+     "spare": true,
+     "together": "La rete dell’H: scrivi in alto HO, HAI, HA, HANNO. Leggi frasi come «Hanno finito», «Vado a scuola», «Hai freddo». Quando serve l’H, tutti la disegnano nell’aria. Le ultime tre frasi le inventa la classe."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:word-classes",
+     "type": "G1-293",
+     "pause": "Su un piede, come una gru. Contate fino a sette. Cambiate piede. Chi traballa si appoggia al banco."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Il grazie preciso: «Grazie perché mi hai prestato la riga.» Ognuno pensa a una cosa piccola successa oggi a scuola e ringrazia con una frase intera. Chi preferisce la scrive su un foglietto."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-11",
+   "slug": "supplenza-italiano-classe-seconda-settimana-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 11",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 11",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Trova le 10 differenze: In giardino",
+     "spare": true,
+     "together": "Di’ una cosa di più: qualcuno comincia, «Mi piace la pioggia», e chi parla dopo ripete e aggiunge un motivo o una domanda. Dopo sei voci si cambia argomento. Chi ascolta soltanto fa un cenno con la testa."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312",
+     "pause": "In piedi accanto al banco: crescete come una C, chiudetevi come una O, allungatevi come una I. Poi giù, piano."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la farfalla fino alla rosa senza pericoli",
+     "spare": true,
+     "together": "D’accordo, in parte, no: di’ un’idea leggera: «La merenda va mangiata in piedi.» Chi è d’accordo alza una mano, chi no la appoggia. Ascoltate un perché per parte. Qualcuno ha cambiato idea?"
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-12",
+   "slug": "supplenza-italiano-classe-seconda-settimana-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 12",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 12",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Il libro al buio: nascondi un libro dietro il registro e leggi soltanto la prima riga. Di che cosa parlerà? Raccogli quattro ipotesi, leggi ancora mezza pagina e vedete quale si è avvicinata di più."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-350",
+     "pause": "Dita a riposo: fatele correre sul banco come gocce, prima poche, poi un temporale, poi più niente."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Il segnalibro: leggi una pagina e fermati a metà di una frase. Come potrebbe finire? Tre finali dalla classe, poi quello vero. Infila un foglietto nel libro per chi vorrà andare avanti."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-13",
+   "slug": "supplenza-italiano-classe-seconda-settimana-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 13",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 13",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "La finestra di carta: fai un buco in un foglio e appoggialo su una figura grande di un libro. Si vede pochissimo. Che cosa sarà? Sposta la finestra tre volte e poi scopri tutto."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:opposites",
+     "type": "G1-307",
+     "pause": "Camminate sul posto e fermatevi al mio battito di mani. Tre partenze, tre frenate, e seduti."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-341"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-9$",
+     "title": "Disegno guidato: ripassa e poi disegna un pellicano",
+     "spare": true,
+     "together": "Nella testa ho visto: leggi lentamente quattro righe con tanti particolari. I bambini tengono gli occhi dove vogliono. Poi ognuno dice un colore o una cosa che ha visto, anche se nel libro non c’era."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-14",
+   "slug": "supplenza-italiano-classe-seconda-settimana-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 14",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 14",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Lettera per l’inverno: la classe detta tre frasi a un pupazzo di neve. Tu scrivi senza segni e senza maiuscole, e poi chiedi che cosa manca. Lasciatela alla lavagna per chi torna."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:joining-words",
+     "type": "G1-594",
+     "pause": "Scrivete un punto interrogativo con il naso, grandissimo. Poi con il gomito. Poi con il mento, piccolissimo."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-402"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "La storia con la neve sopra: racconta in quattro frasi una storia e al posto di una parola di’ sempre «neve». «Ho messo la neve nell’astuccio.» La classe rimette a posto le parole vere."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-15",
+   "slug": "supplenza-italiano-classe-seconda-settimana-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 15",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 15",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Cambia la fine: di’ «Il gatto salta sul muro» e chiedi un’altra fine, poi un’altra ancora. Dopo cinque cambiate invece l’inizio. Quale frase vi fa venire voglia di continuare?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:question-words",
+     "type": "G1-353",
+     "pause": "Spalle su fino alle orecchie, e giù. Ancora due volte. Poi scrollate via le parole dalle mani."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Di chi è ogni filo?",
+     "spare": true,
+     "together": "L’ultima parola fa la prima: di’ «Ho visto un treno». Chi continua comincia dalla fine: «Un treno passava sul ponte». E poi il ponte… Arrivate a sei frasi e fermatevi dove vi piace."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-16",
+   "slug": "supplenza-italiano-classe-seconda-settimana-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 16",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 16",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Una statua al vento: tre alunni si fermano in posa. La classe non dice chi sono, dice soltanto che cosa si sente lì intorno: vento, campanelli, passi. Poi la statua si muove per cinque secondi."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-283",
+     "pause": "Saltate a piedi uniti senza fare rumore, come su un cuscino. Cinque salti e un inchino."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Il dettato dei gesti: fai tre gesti e la classe li traduce in una frase: bussi, apri, saluti. Poi un gruppetto prepara la sua frase senza parole e gli altri la scrivono."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-17",
+   "slug": "supplenza-italiano-classe-seconda-settimana-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 17",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 17",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Tre voci per una frase: scrivi alla lavagna «Sta arrivando la neve» tre volte e fai mettere tre segni diversi. Poi dividi la classe in tre e fatela sentire: una voce racconta, una domanda, una si meraviglia."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311",
+     "pause": "Palmi contro palmi: spingete, contate fino a cinque, lasciate. Sentite le braccia leggere? Un’altra volta."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la macchinina fino al garage senza pericoli",
+     "spare": true,
+     "together": "Domanda o meraviglia: leggi un dialogo da un libro senza cambiare voce. È noioso? Rileggilo con la classe, che ti indica quando salire, quando fermarti, quando spalancare gli occhi."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-18",
+   "slug": "supplenza-italiano-classe-seconda-settimana-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 18",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 18",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "L’elenco impossibile: «Nello zaino di un gigante ci sono…» Ognuno aggiunge una cosa e dice «virgola». L’ultimo dice «e», la sua cosa e «punto». Ripetetelo tutti insieme, con le virgole respirate."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:opposites",
+     "type": "G1-335",
+     "pause": "Seguite con gli occhi il mio dito, senza muovere la testa: una esse lunga, un cerchio, una linea che va via."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "La frase elastica: scrivi «Il cane corre». A ogni giro la classe la allunga un po’: dove? quando? come? Quando non sta più su una riga, leggetela in un fiato. Poi tornate alla frase corta."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-19",
+   "slug": "supplenza-italiano-classe-seconda-settimana-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 19",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 19",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Uno o tanti: di’ «parco» e la classe risponde «parchi», di’ «amico» e risponde «amici». Poi «barca», «lago», «medico». Quali vi hanno fatto inciampare? Scrivi alla lavagna soltanto quelle."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-344",
+     "pause": "Seduti, alzatevi in dieci tempi, come al rallentatore. Poi tornate giù in un tempo solo, senza un tonfo."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-10$",
+     "title": "Disegna un pesce partendo da forme semplici",
+     "spare": true,
+     "together": "Gruppi con un nome solo: se dico «stormo», quanti uccelli ci sono? E in un gregge? E in una squadra? La classe cerca altre parole così, che da sole valgono per tanti."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-20",
+   "slug": "supplenza-italiano-classe-seconda-settimana-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 20",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 20",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Corsivo nell’aria: scrivi alla lavagna in corsivo una parola di quattro lettere, piano, di spalle alla classe. Tutti la seguono con il dito. La leggono quando la tua mano si stacca, non prima."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-cursive",
+     "type": "G2-387",
+     "pause": "Remate: lago calmo, fiume veloce, mare mosso. Siete arrivati: tirate su i remi e respirate."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "La firma: ognuno scrive il proprio nome in corsivo su un foglietto, come se firmasse un quadro. Poi i foglietti si guardano sul banco, girando tra le file in silenzio. Nessuna firma è uguale a un’altra."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-21",
+   "slug": "supplenza-italiano-classe-seconda-settimana-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 21",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 21",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Nomi con la maiuscola: di’ «fiume», e la classe trova un fiume vero: Po, Tevere, Arno. Poi «città», «monte», «lago». Chi trova il nome si alza un momento, per fare la maiuscola."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "pause": "Su un piede, come una gru. Contate fino a sette. Cambiate piede. Chi traballa si appoggia al banco."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-281"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-10$",
+     "title": "Completa il disegno di un cavalluccio marino",
+     "spare": true,
+     "together": "Chi lo fa? Di’ un verbo solo: «abbaiamo», «nuotano», «brilla». Chi potrebbe essere? La classe trova il personaggio: i cani, i pesci, la stella. Ogni tanto più risposte vanno bene: ditele tutte."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-22",
+   "slug": "supplenza-italiano-classe-seconda-settimana-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 22",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 22",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Il verbo allo specchio: di’ «io corro» e fai il gesto. La classe risponde «noi corriamo» e lo fa. Poi «tu ridi», «voi…». Dopo cinque verbi il gesto e la frase li propone un alunno."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "pause": "In piedi accanto al banco: crescete come una C, chiudetevi come una O, allungatevi come una I. Poi giù, piano."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Ieri, oggi, domani: di’ «oggi leggo» e fai un passo indietro: «ieri…» La classe finisce. Poi un passo avanti: «domani…» Cambiate verbo quattro volte, e i passi li fa un alunno."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-23",
+   "slug": "supplenza-italiano-classe-seconda-settimana-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 23",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 23",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "La cosa con tre vestiti: prendi un oggetto dal banco e cerca tre parole che dicano com’è: una per gli occhi, una per le mani, una per il rumore che fa. Poi ogni coppia prova con una cosa sua."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:word-classes",
+     "type": "G2-286",
+     "pause": "Dita a riposo: fatele correre sul banco come gocce, prima poche, poi un temporale, poi più niente."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il lemure a raccogliere tutte le banane",
+     "spare": true,
+     "together": "Il colore del tempo: se oggi fosse un colore, quale? Ognuno sceglie e aggiunge una parola: azzurro calmo, grigio chiacchierone. Tu ne scrivi alcune e le leggete come i colori di una scatola di tempere."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-24",
+   "slug": "supplenza-italiano-classe-seconda-settimana-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 24",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 24",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Più di, meno di: scegli due cose dell’aula, la porta e il righello. La classe le confronta in tutti i modi: più alta, meno leggero, lungo come. Quante frasi vere trovate prima di ripetervi?"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:pronouns",
+     "type": "G2-353",
+     "pause": "Camminate sul posto e fermatevi al mio battito di mani. Tre partenze, tre frenate, e seduti."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Saltare dentro una fiaba: leggi o racconta l’inizio di una fiaba che tutti conoscono e fermati prima del guaio. Che consiglio dareste al personaggio? Poi raccontate insieme come è andata davvero."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-25",
+   "slug": "supplenza-italiano-classe-seconda-settimana-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 25",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 25",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-542",
+     "spare": true,
+     "together": "L’oggetto fatato: la gomma che hai in mano fa una magia, ma una sola. Quale? Raccogli tre idee. Poi la classe decide a chi servirebbe in una fiaba e in che guaio si troverebbe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-341",
+     "pause": "Scrivete un punto interrogativo con il naso, grandissimo. Poi con il gomito. Poi con il mento, piccolissimo."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-344"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-10$",
+     "title": "Disegno guidato: ripassa e poi disegna un tirannosauro",
+     "spare": true,
+     "together": "La marcia dei versi: leggi due volte quattro versi di una poesia del libro. La terza volta la classe dice con te l’ultima parola di ogni verso. La quarta volta tu ti fermi, e loro continuano."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-26",
+   "slug": "supplenza-italiano-classe-seconda-settimana-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 26",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 26",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Batti il verso: di’ «Piove piano sul portone, / piove e canta una canzone». La classe lo ripete battendo il ritmo sulle ginocchia, poi solo con le dita, poi soltanto con la voce."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350",
+     "pause": "Spalle su fino alle orecchie, e giù. Ancora due volte. Poi scrollate via le parole dalle mani."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:pronouns",
+     "type": "G2-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Parole da tenere in tasca: ognuno sceglie una parola sentita oggi che non vuole perdere. La scrive piccola su un pezzetto di carta e la ripone nell’astuccio. Chi vuole la mostra al vicino."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-27",
+   "slug": "supplenza-italiano-classe-seconda-settimana-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 27",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 27",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "La parola a due facce: di’ «La rete è piena di pesci» e «La palla è finita in rete». Stessa parola, due cose. Chi ne conosce un’altra? Provate con pianta e scala. Ogni volta due frasi."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-254",
+     "pause": "Saltate a piedi uniti senza fare rumore, come su un cuscino. Cinque salti e un inchino."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-287"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-11$",
+     "title": "Disegna un fungo partendo da forme semplici",
+     "spare": true,
+     "together": "Togli e metti: scrivi «utile» e poi «inutile»; «fare» e poi «rifare». Che cosa è arrivato davanti? La classe prova con altre parole: legare, cucire, vedere. Alcune nascono davvero, altre fanno ridere."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-28",
+   "slug": "supplenza-italiano-classe-seconda-settimana-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 28",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 28",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "spare": true,
+     "together": "Casa di una parola: scrivi «fiore» e disegna un tetto. Chi abita in quella casa? Fioraio, fioriera, fiorire… Chi bussa con una parola che c’entra poco deve convincere la classe."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "pause": "Palmi contro palmi: spingete, contate fino a cinque, lasciate. Sentite le braccia leggere? Un’altra volta."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "L’intervista al disegno: scegli un cartellone appeso e fagli due domande. La classe risponde al suo posto: «Da quando sei qui? Chi guardi di più?» Poi le domande le fa un gruppetto."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-29",
+   "slug": "supplenza-italiano-classe-seconda-settimana-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 29",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 29",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Vero, vero, inventato: di’ tre frasi su un animale che conosci bene, una è inventata. La classe ne parla a coppie e poi vota. Da che cosa si capiva? Chi vuole ne prepara altre tre."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:root-words",
+     "type": "G2-359",
+     "pause": "Seguite con gli occhi il mio dito, senza muovere la testa: una esse lunga, un cerchio, una linea che va via."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-11$",
+     "title": "Completa il disegno di un granchio",
+     "spare": true,
+     "together": "Un titolo in tre parole: racconta un fatto buffo capitato in un’aula qualunque, una finestra che canta con il vento. Che titolo avrebbe sul giornale? Solo tre parole. Votate il più svelto."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-30",
+   "slug": "supplenza-italiano-classe-seconda-settimana-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 30",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 30",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Un animale a pezzi: di’ «ha il becco». Quanti animali possono essere? «Non vola.» Adesso? «Vive al freddo.» A ogni indizio la classe dice chi resta e chi se ne va."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "pause": "Seduti, alzatevi in dieci tempi, come al rallentatore. Poi tornate giù in un tempo solo, senza un tonfo."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "La scheda volante: la classe sceglie un animale e tu disegni cinque righe: dove vive, che cosa mangia, com’è, che cosa sa fare, una curiosità. Riempitele con quello che sapete. Dove resta vuoto, scrivete una domanda."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-31",
+   "slug": "supplenza-italiano-classe-seconda-settimana-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 31",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 31",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Fai come dico: dai tre istruzioni per piegare un foglio, e sbaglia apposta l’ordine. Dove si blocca la classe? Rimettete insieme le istruzioni nell’ordine giusto e provatele di nuovo."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282",
+     "pause": "Remate: lago calmo, fiume veloce, mare mosso. Siete arrivati: tirate su i remi e respirate."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-11$",
+     "title": "Disegno guidato: ripassa e poi disegna un fungo",
+     "spare": true,
+     "together": "Il robot ubbidiente: tu sei un robot e fai solo quello che la classe ti dice, alla lettera: «Disegna una casa» non basta. Da dove comincio? Quanto lunga? Arrivate a un quadrato con il tetto."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-32",
+   "slug": "supplenza-italiano-classe-seconda-settimana-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 32",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 32",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "La ricetta assurda: «Per fare una giornata di sole prendete…» La classe detta tre ingredienti e tre passi, ognuno con un verbo: mescolate, aggiungete, aspettate. Tu scrivi in un angolo della lavagna."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:alphabetical-order",
+     "type": "G1-262",
+     "pause": "Su un piede, come una gru. Contate fino a sette. Cambiate piede. Chi traballa si appoggia al banco."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Prima, poi, infine: un alunno mima come si fa una cosa di tutti i giorni a scuola, per esempio temperare una matita. La classe la racconta in tre frasi, e ogni frase comincia in un modo diverso."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-33",
+   "slug": "supplenza-italiano-classe-seconda-settimana-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 33",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 33",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Il guaio: un personaggio semplice, un riccio in bicicletta. Che guaio gli capita? E chi lo aiuta? E come finisce? Tre domande, una risposta ciascuna, e la storia è già in piedi. Rifatela con un altro personaggio."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-cursive",
+     "type": "G2-387",
+     "pause": "In piedi accanto al banco: crescete come una C, chiudetevi come una O, allungatevi come una I. Poi giù, piano."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-8$",
+     "title": "Disegna un procione partendo da forme semplici",
+     "spare": true,
+     "together": "Consiglio a un libro: pensate a una storia letta insieme quest’anno. Che cosa cambiereste? Un personaggio in più, un finale diverso, un titolo. Tre consigli, ognuno con il suo perché."
+    }
+   ]
+  },
+  {
+   "id": "itita2-settimana-34",
+   "slug": "supplenza-italiano-classe-seconda-settimana-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Supplenza di italiano, classe seconda: settimana 34",
+   "metaTitle": "Supplenza di italiano, classe seconda, settimana 34",
+   "metaDescription": "Supplenza di italiano, classe seconda, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Parole in viaggio: quali parole che usiamo vengono da altre lingue? Pizza è partita dall’Italia, computer è arrivato. La classe ne cerca altre: sport, yogurt, judo… Alla lavagna due frecce: arrivate e partite."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-254",
+     "pause": "Dita a riposo: fatele correre sul banco come gocce, prima poche, poi un temporale, poi più niente."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Ciao in tasca: in quante lingue sapete dire ciao o grazie? Ognuno che vuole ne insegna una alla classe, che la ripete due volte. L’ultima la usate tutti insieme per salutarvi."
+    }
+   ]
+  },
+  {
    "id": "itscik-early",
    "slug": "supplenza-conoscenza-del-mondo-infanzia-5-anni-autunno",
    "status": "live",

@@ -958,6 +958,11 @@
      "say": "«Il trenino segue i numeri: a ogni incrocio va dove c’è quello che viene dopo.»",
      "first": "Contate insieme ad alta voce e cercate i primi tre numeri della strada. Il dito fa il treno.",
      "stuck": "Dite il numero a cui siete arrivati e quello che segue. Il filo dei numeri appeso in sezione aiuta."
+    },
+    "K-408": {
+     "say": "«I piccoli si sono allontanati. Ogni strada porta da qualcuno: trovate quella giusta.»",
+     "first": "Prima il dito, poi la matita. Partite insieme dal primo piccolo e fermatevi al primo incrocio: da che parte? Chi arriva a un muro torna indietro, ed è normale.",
+     "stuck": "Il bambino copre con la mano la parte del labirinto che non gli serve ancora."
     }
    },
    "byPack": {
@@ -1030,6 +1035,41 @@
      "say": "«Nel prato qualcuno ha fame, e la cosa buona sta dall’altra parte. Trovategli la strada e coloratela tutta.»",
      "first": "Prima il viaggio si fa con il dito, senza pastelli. Poi ognuno sceglie il colore della strada.",
      "stuck": "Puntini di matita lungo la strada giusta, poi si colora da un puntino all’altro."
+    },
+    "itscik-settimana-3": {
+     "say": "«C’è una strada che porta fino in fondo, e ce ne sono altre che si fermano. Il dito va avanti per primo, la matita aspetta.»",
+     "first": "Dite chi deve arrivare e dove. Poi tutti appoggiano il dito alla partenza e vanno avanti fino al primo bivio: qui ci si ferma e si guarda.",
+     "stuck": "Quando la strada finisce, si torna indietro fino all’ultimo bivio, non fino all’inizio. Il bambino ci mette un puntino, così lo ritrova."
+    },
+    "itscik-settimana-21": {
+     "say": "«C’è una strada che porta fino in fondo, e ce ne sono altre che si fermano. Il dito va avanti per primo, la matita aspetta.»",
+     "first": "Dite chi deve arrivare e dove. Poi tutti appoggiano il dito alla partenza e vanno avanti fino al primo bivio: qui ci si ferma e si guarda.",
+     "stuck": "Quando la strada finisce, si torna indietro fino all’ultimo bivio, non fino all’inizio. Il bambino ci mette un puntino, così lo ritrova."
+    },
+    "itstok-settimana-9": {
+     "say": "«C’è una strada che porta fino in fondo, e ce ne sono altre che si fermano. Il dito va avanti per primo, la matita aspetta.»",
+     "first": "Dite chi deve arrivare e dove. Poi tutti appoggiano il dito alla partenza e vanno avanti fino al primo bivio: qui ci si ferma e si guarda.",
+     "stuck": "Quando la strada finisce, si torna indietro fino all’ultimo bivio, non fino all’inizio. Il bambino ci mette un puntino, così lo ritrova."
+    },
+    "itstok-settimana-33": {
+     "say": "«C’è una strada che porta fino in fondo, e ce ne sono altre che si fermano. Il dito va avanti per primo, la matita aspetta.»",
+     "first": "Dite chi deve arrivare e dove. Poi tutti appoggiano il dito alla partenza e vanno avanti fino al primo bivio: qui ci si ferma e si guarda.",
+     "stuck": "Quando la strada finisce, si torna indietro fino all’ultimo bivio, non fino all’inizio. Il bambino ci mette un puntino, così lo ritrova."
+    },
+    "itscik-settimana-8": {
+     "say": "«Trovate la strada, fatela larga con il colore, e alla fine colorate anche il disegno.»",
+     "first": "Dite insieme chi parte e dove vuole arrivare. Il viaggio si fa prima con il dito; solo quando il dito è arrivato si prende il pastello.",
+     "stuck": "Il bambino fa piccoli puntini lungo la strada che ha trovato e poi li unisce colorando. Il disegno intorno può restare per un altro momento."
+    },
+    "itstok-settimana-3": {
+     "say": "«Trovate la strada, fatela larga con il colore, e alla fine colorate anche il disegno.»",
+     "first": "Dite insieme chi parte e dove vuole arrivare. Il viaggio si fa prima con il dito; solo quando il dito è arrivato si prende il pastello.",
+     "stuck": "Il bambino fa piccoli puntini lungo la strada che ha trovato e poi li unisce colorando. Il disegno intorno può restare per un altro momento."
+    },
+    "itstok-settimana-18": {
+     "say": "«Trovate la strada, fatela larga con il colore, e alla fine colorate anche il disegno.»",
+     "first": "Dite insieme chi parte e dove vuole arrivare. Il viaggio si fa prima con il dito; solo quando il dito è arrivato si prende il pastello.",
+     "stuck": "Il bambino fa piccoli puntini lungo la strada che ha trovato e poi li unisce colorando. Il disegno intorno può restare per un altro momento."
     }
    }
   },
@@ -1065,7 +1105,7 @@
     "K-914": {
      "say": "«Vi dico due parole. Qualche volta sono gemelle, qualche volta cambia solo il primo suono. Se serve, chiedetemi di ripeterle.»",
      "first": "Provate con i pollici: «bocca – bocca», «bocca – rocca». Ripeti la seconda coppia lentamente. Dove è cambiata la parola?",
-     "stuck": "Mettiti davanti al bambino, così vede la tua bocca. Lui ripete le due parole, poi decide."
+     "stuck": "Ripeti la coppia più piano, con un foglio davanti alla bocca. Il bambino ridice le due parole, poi decide."
     }
    }
   },
@@ -1213,7 +1253,7 @@
    "byType": {
     "K-941": {
      "say": "«Vi racconto una fiaba con tre fratellini e un lupo che soffia forte. Poi le figure vanno messe in ordine come nella storia.»",
-     "first": "Racconta la fiaba guardando le figure, con le voci. Tutti soffiano con il lupo. Poi cercate insieme da quale figura si comincia.",
+     "first": "Racconta la fiaba con le voci, con i fogli ancora girati. Tutti soffiano con il lupo. Poi girate il foglio: quale figura viene per prima?",
      "stuck": "Il bambino racconta con il dito sulla figura: «Prima… e poi…». Al posto dei numeri vanno bene i puntini."
     }
    }
@@ -1376,6 +1416,41 @@
      "say": "«Qui dentro si nascondono tante forme. Cercatele con il dito, poi ripassatele e alla fine colorate soltanto i cerchi.»",
      "first": "Quale forma riconoscete per prima? Ditene il nome e ripassate il suo bordo nell’aria.",
      "stuck": "Il bambino finisce tutte le forme di un tipo e poi passa a un altro. Per trovare un cerchio chiede: «Ha delle punte?»"
+    },
+    "K-418": {
+     "say": "«Questo disegno è fatto solo di trattini. Passateci sopra e diventa vero.»",
+     "first": "Camminate in fila su una strada che non si vede: dritta, poi con una curva. Poi il dito ripassa la linea più lunga del foglio, senza fretta.",
+     "stuck": "Girate il foglio finché la linea è comoda per la mano. Ci si può fermare e ripartire dallo stesso punto."
+    },
+    "K-419": {
+     "say": "«C’è un disegno grande, tutto da girare intorno. Partite dal pallino e andate piano piano, come una carezza.»",
+     "first": "Nell’aria, con tutto il braccio, disegnate una curva lunga quanto voi. Poi più piccola, con il dito sul tavolo. Poi si comincia dal pallino.",
+     "stuck": "Il bambino ripassa un pezzo, alza la matita, respira, e riparte da dove si è fermato."
+    },
+    "K-420": {
+     "say": "«Nella cornice c’è il disegno finito. Guardatelo bene, poi ripassate quello uguale lì accanto.»",
+     "first": "Guardate la cornice per dieci secondi e poi copritela con la mano. Che cosa vi ricordate? Scoprite e controllate. Poi la matita parte.",
+     "stuck": "Indicate insieme una parte nella cornice e la stessa parte accanto. Si ripassa soltanto quella, poi la prossima."
+    },
+    "K-421": {
+     "say": "«Oggi le matite vanno in giostra: dal pallino, tutto intorno, e si torna al pallino.»",
+     "first": "Girate un braccio come una ruota, poi il polso, poi un dito. Da che parte gira la freccia del primo disegno? Tutti la seguono nell’aria.",
+     "stuck": "Mano nella mano si fa un giro insieme, se il bambino è d’accordo. Il secondo giro lo fa da solo."
+    },
+    "K-422": {
+     "say": "«Le frecce dicono da che parte andare: giù, di lato, in obliquo. Una colonna alla volta.»",
+     "first": "Tutto il corpo fa la linea: dritti come pali, sdraiati, appoggiati di lato. Poi il dito prova la prima colonna.",
+     "stuck": "Piegate il foglio in modo che si veda una sola colonna."
+    },
+    "K-426": {
+     "say": "«Ogni disegno ha un pallino e una freccia. Cominciate lì e scendete le scale, un gradino alla volta.»",
+     "first": "Scendete una scala restando sul posto e contate i gradini. Poi cercate il pallino del disegno più in alto: da che parte va la freccia?",
+     "stuck": "Pallino, freccia, via: il bambino lo dice a voce bassa ogni volta prima di partire."
+    },
+    "K-432": {
+     "say": "«In ogni fila c’è la stessa figura tre volte, e ogni volta cambia misura. Si comincia dalla più grande.»",
+     "first": "Aprite le braccia più che potete, poi a metà, poi le mani vicine vicine. Con quale partiamo? Il dito la cerca nella prima fila.",
+     "stuck": "Se la più piccola è difficile, il bambino la ripassa prima con il dito e poi con un pastello grosso."
     }
    }
   },
@@ -1698,6 +1773,18 @@
      "first": "Mostra un vasetto dello yogurt e una bottiglia di plastica. Quanti vasetti per riempirla? Se puoi, prova con poca acqua sopra il lavandino.",
      "stuck": "Chiedi: «Se verso questo in quello, trabocca o c’è ancora posto?» Il bambino lo fa vedere con le mani."
     }
+   },
+   "byPack": {
+    "itscik-settimana-27": {
+     "say": "«Ascoltate bene la domanda: certe volte cerchiamo dove ci sta più acqua, certe volte dove ce ne sta meno.»",
+     "first": "Fai finta di versare: con le mani mostra una cosa piccola che si riempie subito e una grande che non si riempie mai. I bambini dicono basta quando è piena. Poi leggi la prima domanda.",
+     "stuck": "Chiedi: «Con quale faresti più viaggi al rubinetto per riempirla?» La risposta si mostra con il dito, poi con la matita."
+    },
+    "itstok-settimana-31": {
+     "say": "«Ascoltate bene la domanda: certe volte cerchiamo dove ci sta più acqua, certe volte dove ce ne sta meno.»",
+     "first": "Fai finta di versare: con le mani mostra una cosa piccola che si riempie subito e una grande che non si riempie mai. I bambini dicono basta quando è piena. Poi leggi la prima domanda.",
+     "stuck": "Chiedi: «Con quale faresti più viaggi al rubinetto per riempirla?» La risposta si mostra con il dito, poi con la matita."
+    }
    }
   },
   "K:my-day": {
@@ -1769,6 +1856,804 @@
      "say": "«Nel riquadro c’è una figura. Le sue gemelle si sono nascoste in mezzo alle altre: quante ne trovate?»",
      "first": "Mostra un pastello rosso. Dove sono gli altri rossi nella stanza? Poi si guarda bene la figura del riquadro e si cerca la prima gemella.",
      "stuck": "Si cerca una riga per volta, da un lato all’altro, con il dito che non salta."
+    }
+   }
+  },
+  "K:animal-groups-homes": {
+   "byType": {
+    "K-204": {
+     "say": "«Certi animali vivono con noi, altri se la cavano da soli. Per ognuno tirate una linea fino al gruppo giusto.»",
+     "first": "Sussurra il nome di un animale a un bambino, che lo fa senza voce. Gli altri lo riconoscono e dicono chi gli dà da mangiare: una persona o nessuno? Poi leggi i nomi dei due gruppi, e ogni figura riceve il suo prima che parta la matita.",
+     "stuck": "Chiedi: «Lo incontreresti in cucina o tra gli alberi?» La matita parte soltanto dopo la risposta."
+    },
+    "K-209": {
+     "say": "«Questi animali si sono mescolati. Alcuni abitano dove c’è un contadino, gli altri no. Riportateli dalla loro parte.»",
+     "first": "Fai due verbi con il corpo: mungere e nascondersi. Quale animale vi fa venire in mente il primo? E il secondo? Poi leggi i due gruppi e dite insieme i nomi delle figure, una per una.",
+     "stuck": "Copri tutte le figure tranne una. «Qualcuno la sera gli chiude la porta?» Se la risposta è sì, il bambino sa dove tirare la linea."
+    }
+   }
+  },
+  "K:natural-made": {
+   "byType": {
+    "K-214": {
+     "say": "«Questa cosa è nata da sola, o l’hanno fatta le persone? Guardate, pensateci e tirate una linea.»",
+     "first": "Mostra dalla finestra una nuvola o un filo d’erba, poi metti in mezzo una cosa della sezione. Chi le ha fatte? Lasciali discutere: anche il legno del tavolo una volta era altro. Poi leggi le due parole del foglio e spiegale: nata da sola, fatta dalle persone.",
+     "stuck": "La domanda che aiuta: «C’è una fabbrica che le fa, o crescono, cadono, si trovano per terra?»"
+    }
+   }
+  },
+  "K:fruit-vegetable": {
+   "byType": {
+    "K-202": {
+     "say": "«Il fruttivendolo ha mescolato tutto. Che cosa è frutta e che cosa è verdura? Accompagnate ogni cosa al suo gruppo.»",
+     "first": "Giocate un minuto al mercato: «Vorrei un chilo di…» Ogni bambino compra una cosa e dice se la si mangia di solito a fine pranzo o con il sale. Poi leggi i nomi dei due gruppi e nominate le figure.",
+     "stuck": "Molte volte aiuta pensare al pranzo: dolce alla fine, oppure nell’insalata o nella minestra? Se resta un dubbio, chiedetelo a un compagno."
+    }
+   }
+  },
+  "K:harvest-festival": {
+   "byType": {
+    "K-964": {
+     "say": "«Prima di arrivare in cucina, stava attaccata da qualche parte. Dove? Pensate al posto in cui qualcuno l’ha presa.»",
+     "first": "Ditelo con il corpo: accucciati per quello che si scava, in ginocchio per quello che si coglie basso, in punta di piedi per quello che sta in alto. Poi nominate le figure e leggi una riga alla volta.",
+     "stuck": "Chiedi: «Serve una pala o una scala?» Il bambino lo fa vedere con le braccia prima di usare la matita."
+    }
+   }
+  },
+  "K:our-tree-through-the-year": {
+   "byType": {
+    "K-962": {
+     "say": "«Un albero non è mai lo stesso. Guardate i rami, le foglie e come sono vestiti i bambini: che cosa raccontano?»",
+     "first": "Alza le braccia e fai l’albero: tutto pieno, senza niente, con qualcosa che cade, con le gemme che si aprono. Tocca a loro: uno fa un albero, gli altri dicono com’è. Poi guardate il foglio e leggi la consegna.",
+     "stuck": "Guardate prima i vestiti: fa caldo o fa freddo? Poi cercate l’albero che va d’accordo con quei vestiti."
+    }
+   }
+  },
+  "K:animals-prepare-for-winter": {
+   "byType": {
+    "K-963": {
+     "say": "«Quando fa freddo ogni animale si arrangia a modo suo. Ascoltate bene le frasi: dicono già che cosa cercare.»",
+     "first": "E noi, quando fa freddo, che cosa facciamo? I bambini rispondono con un gesto e gli altri indovinano. Poi nominate gli animali del foglio e leggi le frasi piano, due volte ciascuna.",
+     "stuck": "Rileggi la frase e fermati su un solo particolare, per esempio dove vive. Poi si va a guardare una figura alla volta."
+    }
+   }
+  },
+  "K:autumn-finds-sort": {
+   "byType": {
+    "K-745": {
+     "say": "«Ecco che cosa è caduto dai rami in autunno. Guardate la forma: piatta e sottile, oppure tonda e dura?»",
+     "first": "Disegna con il dito nell’aria una foglia con il suo gambo, poi un guscio. Quale dei due vola e quale rotola? Poi guardate le figure e leggi tu da quale albero viene ciascuna.",
+     "stuck": "Chiedi: «Potrebbe nascerne una pianta?» Oppure: «Ci vedi le righe, come sul dorso della mano?»"
+    }
+   }
+  },
+  "K:seasons": {
+   "byType": {
+    "K-322": {
+     "say": "«Ogni disegno appartiene a un momento dell’anno. Partite dal puntino e portatelo nella sua stagione.»",
+     "first": "Dite insieme i nomi delle quattro stagioni, ognuno con il suo gesto: un brivido, un’annusata, un ventaglio, un passo sulle foglie secche. Poi leggi i nomi sulle quattro scatole e guardate la prima figura: quale gesto le sta bene?",
+     "stuck": "Chiedi: «Là fuori, con questa cosa, come saresti vestito?» La giacca o la maglietta indicano la strada."
+    },
+    "K-207": {
+     "say": "«Qualcuno ha svuotato due armadi nello stesso mucchio. Dove va ogni vestito: con il caldo o con il freddo?»",
+     "first": "Tremate, poi sventolatevi. «Che cosa vi mettete?» I bambini si vestono per finta, prima per un tempo e poi per l’altro. Poi leggi le due parole del foglio e dite i nomi delle figure.",
+     "stuck": "La domanda giusta è: «Copre tanto o copre poco?» Poi il bambino tira la linea."
+    }
+   }
+  },
+  "K:animal-babies": {
+   "byType": {
+    "K-205": {
+     "say": "«I piccoli hanno perso il loro grande. Qualcuno gli somiglia, qualcuno quasi per niente. Riportateli a casa con una linea.»",
+     "first": "Dite il nome di un animale grande e chiedi come si chiama il suo piccolo. Ci sono nomi buffi: se nessuno li sa, dilli tu. Poi il dito prova la prima strada, e soltanto dopo la matita.",
+     "stuck": "Guardate le orecchie, il becco, la coda: quale particolare hanno tutti e due?"
+    }
+   }
+  },
+  "K:garden-minibeasts": {
+   "byType": {
+    "K-973": {
+     "say": "«Nel giardino vive gente minuscola. Guardate bene sotto la pancia: con che cosa si muove?»",
+     "first": "Camminate come chi ha due gambe, poi in due come chi ne ha quattro, poi in tre. E chi non ne ha? Si striscia per un momento. Poi si guarda il primo animale e si contano le zampe con la punta della matita.",
+     "stuck": "Una zampa, un puntino: così non si conta due volte la stessa. Se non c’è niente da contare, anche questa è una risposta."
+    }
+   }
+  },
+  "P:caterpillar-to-butterfly": {
+   "byType": {
+    "K-996": {
+     "say": "«Qualcuno, in questo foglio, cambia così tanto che alla fine non si riconosce più. Ascoltate e cercatelo.»",
+     "first": "Provate quattro posizioni in disordine: leggeri con le ali, rotondi e fermi, chiusi in un sacco, lunghi e affamati. Poi guardate le figure: da quale si comincia? Leggi la consegna.",
+     "stuck": "Copri tutte le figure meno una. «Che cosa sta facendo: mangia, aspetta, vola?» Poi scoprine un’altra."
+    }
+   }
+  },
+  "K:kita-garden": {
+   "byType": {
+    "K-972": {
+     "say": "«Nell’orto ogni lavoro ha il suo momento. Guardate e decidete voi, come chi ci lavora tutti i giorni.»",
+     "first": "Mimate un lavoro dell’orto senza dire quale. I bambini lo indovinano e lo fanno con te. Poi dite che cosa si fa in ogni figura e leggi la consegna.",
+     "stuck": "«Questo lo puoi fare se il vaso è ancora vuoto?» Il bambino mima il lavoro e cerca quello che viene subito dopo."
+    }
+   }
+  },
+  "K:people-and-animal-bodies": {
+   "byType": {
+    "K-215": {
+     "say": "«Un uccellino e un bambino hanno cose diverse che fanno lo stesso lavoro. Guardate bene a chi appartengono.»",
+     "first": "Un bambino fa il passero che si sveglia, un altro fa il bambino che si sveglia. Che cosa fanno tutti e due? Poi nominate le figure e leggi la prima riga.",
+     "stuck": "Il bambino tocca su di sé la parte che nella figura fa lo stesso lavoro. Se su di sé non c’è, è un indizio anche quello."
+    }
+   }
+  },
+  "K:body-in-motion": {
+   "byType": {
+    "K-003": {
+     "say": "«Questo burattino si muove come noi. Mettetevi come lui, poi si lavora sul foglio.»",
+     "first": "Di’ tre posizioni e tutti le fanno: sul tappeto, in piedi, con le mani dove vuoi tu. Poi scambiate: un bambino si mette in posa e gli altri lo copiano. Adesso guardate il burattino del foglio.",
+     "stuck": "Davanti al foglio il bambino prova la posizione. Le forbici hanno la punta tonda e lavorano un tavolo alla volta; i pezzi si appoggiano, si guardano e solo dopo si incollano."
+    }
+   }
+  },
+  "K:five-senses": {
+   "byType": {
+    "K-355": {
+     "say": "«Come facciamo a sapere com’è il mondo? Con il corpo. Guardate ogni figura: quale parte vi serve per accorgervene?»",
+     "first": "Batti le mani, apri un libro, passa una mano sul tappeto. Ogni volta: «Con che cosa ve ne siete accorti?» Poi nominate le figure e cercate la prima strada con il dito.",
+     "stuck": "Chiedi di chiudere gli occhi, oppure di tapparsi le orecchie: te ne accorgeresti lo stesso?"
+    }
+   }
+  },
+  "K:what-my-body-does": {
+   "byType": {
+    "K-096": {
+     "say": "«Il cuore lavora sempre, ma non sempre allo stesso modo. Guardate che cosa fanno i bambini delle figure e pensate al vostro.»",
+     "first": "Una mano sul petto, da seduti. Poi venti saltelli e di nuovo la mano. Che cosa è cambiato? Chi non vuole saltare batte i piedi. Poi leggi una riga del foglio alla volta.",
+     "stuck": "Fai fare al bambino, per pochi secondi, quello che si vede nella figura. Poi chiedigli che cosa sente sotto la mano."
+    }
+   }
+  },
+  "K:joints-where-i-bend": {
+   "byType": {
+    "K-001": {
+     "say": "«Il nostro corpo si piega soltanto in certi punti. Trovateli prima su di voi e poi nel foglio.»",
+     "first": "Camminate come chi ha le gambe di legno, poi normalmente. Che cosa si piega? Toccate quel punto e ditene il nome. Fate lo stesso con le braccia e con le mani. Poi leggi un colore alla volta dalla pagina «Per l’insegnante».",
+     "stuck": "Il bambino si mette come nella figura e cerca con un dito dove c’è la piega. Poi guarda di nuovo il foglio."
+    }
+   }
+  },
+  "K:tooth-brushing": {
+   "byType": {
+    "K-968": {
+     "say": "«I denti si puliscono anche quando non li guarda nessuno. Ma da che cosa si comincia? E poi?»",
+     "first": "Ognuno prende uno spazzolino che non c’è e si lava i denti per il tempo di una canzone corta. Fate insieme anche quelli dove non si arriva facilmente. Poi guardate il foglio e leggi la consegna.",
+     "stuck": "Il bambino lo mima un’altra volta, lentamente, e racconta che cosa sta facendo. Poi cerca la figura che gli somiglia."
+    }
+   }
+  },
+  "K:hygiene-habits": {
+   "byType": {
+    "K-380": {
+     "say": "«Ogni bambino sta per fare qualcosa per il suo corpo. Di che cosa ha bisogno? Unite con una linea.»",
+     "first": "Mima, senza parlare, tre cose che si fanno quando ci si veste: infilare i calzini, abbottonare la giacca, allacciare una scarpa. I bambini le indovinano. Poi guardate che cosa fa il primo bambino del foglio.",
+     "stuck": "Chiedi di fare il gesto della figura: che cosa dovrebbe esserci nella mano? Poi il dito va a cercarlo."
+    }
+   }
+  },
+  "P:dressing-order": {
+   "byType": {
+    "K-991": {
+     "say": "«Se ci si veste nell’ordine sbagliato si ride, ma non si esce. Che cosa si mette per primo?»",
+     "first": "Vesti un pupazzo per finta nell’ordine sbagliato e fatti correggere. Poi i bambini mimano come si vestono, un capo alla volta, e dicono che cosa stanno facendo. Leggi la consegna.",
+     "stuck": "Chiedi: «Questo può stare sotto quest’altro?» Le figure ritagliate si mettono in fila sul tavolo, e la colla arriva soltanto alla fine."
+    }
+   }
+  },
+  "K:weather-ready": {
+   "byType": {
+    "K-690": {
+     "say": "«Prima di uscire si guarda fuori. Che tempo fa nella figura? E allora, che cosa ci serve?»",
+     "first": "Andate alla finestra, o guardate verso la finestra, e descrivete il tempo di oggi in tre parole. Che cosa avete addosso per questo motivo? Poi guardate il tempo sul foglio e leggi la domanda.",
+     "stuck": "Metti il bambino dentro la figura: «Sei lì fuori. Che cosa ti dà fastidio: il bagnato, il freddo, il caldo?»"
+    }
+   }
+  },
+  "K:weather-temperature": {
+   "byType": {
+    "K-211": {
+     "say": "«Immaginate di toccare queste cose piano, con un dito solo. Scottano, scaldano o sono fredde?»",
+     "first": "Di’ una cosa per volta e tutti rispondono con il corpo: un brivido per il freddo, un soffio sulle dita per il caldo. Poi leggi le due parole del foglio e date un nome a ogni figura.",
+     "stuck": "Racconta una situazione: «Ce l’hai in mano. Vuoi i guanti oppure vuoi soffiarci sopra?»"
+    }
+   }
+  },
+  "K:move-in-all-weathers": {
+   "byType": {
+    "K-101": {
+     "say": "«Con ogni tempo si può fare qualcosa con il corpo. Guardate che tempo fa e guardate che cosa fanno i bambini.»",
+     "first": "Annuncia il tempo come alla radio. A ogni annuncio i bambini inventano un movimento adatto e lo fanno sul posto. Poi guardate il primo segno del foglio e leggi che tempo fa.",
+     "stuck": "Nascondi le figure dei bambini e lascia soltanto il tempo: «Qui fuori che cosa faresti?» Poi si scopre e si cerca."
+    }
+   }
+  },
+  "K:water-liquid-or-solid": {
+   "byType": {
+    "K-041": {
+     "say": "«Se incliniamo un vassoio, certe cose scappano via e altre restano come sono. Immaginatelo bene.»",
+     "first": "Tieni in mano un libro piatto e mettici sopra una gomma: inclinalo appena. Che cosa fa? E se sopra ci fosse la minestra? I bambini lo mostrano con le mani. Dite il nome delle quattro figure, poi leggi la consegna.",
+     "stuck": "«Ti serve un bicchiere per tenerlo, o bastano le dita?» Di solito la risposta basta."
+    }
+   }
+  },
+  "K:slippery-or-rough": {
+   "byType": {
+    "K-099": {
+     "say": "«Le dita sanno cose che gli occhi non sanno. Com’è, se ci passi sopra la mano?»",
+     "first": "Prima si tocca davvero: il tavolo, il tappeto, la suola di una scarpa. Una mano va piano avanti e indietro. Che parola usereste? Poi leggi una domanda del foglio alla volta.",
+     "stuck": "Cercate nella stanza una cosa che al tatto somigli a quella della figura e fategliela toccare."
+    }
+   }
+  },
+  "K:see-through-or-not": {
+   "byType": {
+    "K-054": {
+     "say": "«Metto una cosa davanti agli occhi: vedo ancora che cosa c’è dietro, oppure no? Guardate bene ogni figura.»",
+     "first": "Nascondi la tua mano dietro un cuscino, poi dietro una busta trasparente. «Quante dita vedete?» Provate con altre due cose della sezione. Poi leggi la prima domanda.",
+     "stuck": "Se nella stanza c’è una cosa simile a quella della figura, il bambino ci guarda attraverso. Se non c’è, la immagina davanti al proprio naso."
+    }
+   }
+  },
+  "P:be-seen": {
+   "byType": {
+    "K-997": {
+     "say": "«Quando è buio, chi guida deve poterci vedere. Certe cose si accendono appena arriva la luce, altre no.»",
+     "first": "Fate un po’ di penombra. Che cosa si vede ancora nella stanza e che cosa è sparito? Cercate una cosa chiara e una scura e mettetele vicine. Poi dite i nomi delle figure e leggi la domanda.",
+     "stuck": "Strizzate gli occhi fino a vedere quasi niente: quale delle figure resta? Quella è una buona traccia."
+    }
+   }
+  },
+  "K:flashlight-shadows": {
+   "byType": {
+    "K-967": {
+     "say": "«La torcia si avvicina e si allontana, e l’ombra cambia. Guardate dove sta la torcia: com’è l’ombra sul muro?»",
+     "first": "Accendi una torcia o la luce del telefono e tienila ferma, rivolta al muro. Metti la mano davanti, prima vicino alla luce, poi lontano. Che cosa fa l’ombra? I bambini lo dicono, poi leggi una riga del foglio alla volta.",
+     "stuck": "Rifate la prova della figura con la mano e la torcia: vicina o lontana? Poi il bambino guarda il muro e sceglie."
+    }
+   }
+  },
+  "K:sun-warms": {
+   "byType": {
+    "K-703": {
+     "say": "«La stessa cosa può scaldarsi o restare fresca: dipende da dove sta. Guardate dov’è il sole e dov’è l’ombra.»",
+     "first": "Chiedete alla vostra pelle: com’è stare in giardino a mezzogiorno? E sotto un tetto? I bambini lo mostrano con il corpo. Poi leggi una riga alla volta, e nella figura si cerca prima di tutto il sole.",
+     "stuck": "Il bambino indica dove arriva la luce e dove non arriva. Poi immagina di appoggiarci la mano."
+    }
+   }
+  },
+  "K:sky-objects": {
+   "byType": {
+    "K-097": {
+     "say": "«In alto c’è sempre qualcosa. Certe cose ci stanno da sempre, altre le abbiamo mandate su noi. Alzate il naso e poi guardate il foglio.»",
+     "first": "Di’ il nome di una cosa che sta in alto: chi la conosce la disegna nell’aria. Qualcuno l’ha costruita, o c’era già? Poi leggi la consegna della scheda.",
+     "stuck": "«Prima delle persone c’era già, o qualcuno l’ha costruita?»"
+    }
+   }
+  },
+  "K:day-night": {
+   "byType": {
+    "K-208": {
+     "say": "«Certe cose appartengono alla notte, altre al giorno. Ascoltate che cosa vi fanno venire in mente.»",
+     "first": "Batti una volta le mani: è giorno, tutti si muovono. Due volte: è notte, tutti giù. Ogni volta un bambino dice chi è sveglio adesso. Poi leggi «giorno» e «notte» sul foglio e date i nomi alle figure.",
+     "stuck": "Chiedi: «Con questa cosa vicino, apriresti le tende o le chiuderesti?»"
+    }
+   }
+  },
+  "K:what-things-are-for": {
+   "byType": {
+    "K-748": {
+     "say": "«Ogni lavoro vuole la cosa giusta. Guardate che cosa bisogna fare e scegliete.»",
+     "first": "Prova a fare un lavoro con la cosa sbagliata: disegnare con un cucchiaio, spazzare con un libro. Lascia che i bambini ti fermino. Che cosa ti serviva? Poi dite i nomi delle figure e leggi la prima riga.",
+     "stuck": "Il bambino fa il gesto con le mani vuote. Guardate le dita: che cosa tengono?"
+    }
+   }
+  },
+  "K:push-pull": {
+   "byType": {
+    "K-694": {
+     "say": "«Le cose non si muovono da sole: qualcuno le manda via da sé oppure se le porta vicino. Guardate bene le mani.»",
+     "first": "Muovete una sedia in due modi: una volta standole dietro e una volta standole davanti. Come si chiamano i due gesti? Fateli tutti nell’aria. Poi leggi la prima riga e guardate le mani del bambino.",
+     "stuck": "Chiedi: «Il bambino è davanti o è dietro? Dove va la cosa?» Il bambino rifà il gesto accanto al tavolo."
+    }
+   }
+  },
+  "P:fire-brigade-kit": {
+   "byType": {
+    "K-994": {
+     "say": "«I pompieri stanno per partire. Che cosa devono avere con sé? E che cosa possono lasciare a casa?»",
+     "first": "Preparatevi a partire tutti insieme: la giacca pesante, gli stivali, e via sul posto. «Che cosa dobbiamo fare quando arriviamo?» Raccogli due idee, poi dite i nomi delle figure e leggi la domanda.",
+     "stuck": "Per ogni figura: «Con questa che cosa farebbero?» Se il bambino non trova nessun uso, la figura resta a casa."
+    }
+   }
+  },
+  "P:baking-steps": {
+   "byType": {
+    "K-987": {
+     "say": "«Con la farina si fanno tante cose buone, ma ci vuole pazienza. Guardate le figure: a che punto siamo?»",
+     "first": "Immaginate di avere le mani nella farina: è fredda, è morbida, si attacca? Un bambino fa un gesto di cucina e gli altri lo indovinano. Poi guardate le figure, raccontate che cosa si vede in ognuna e leggi la consegna.",
+     "stuck": "Mettete un dito su due figure e chiedi: «Questo si può fare se quest’altro non è ancora fatto?» Le figure ritagliate cambiano posto sul tavolo finché la fila convince."
+    }
+   }
+  },
+  "K:from-the-farm-not-the-factory": {
+   "byType": {
+    "K-797": {
+     "say": "«L’uva ha fatto un viaggio. Guardate le figure e raccontatelo.»",
+     "first": "Ognuno stacca un acino che non c’è e lo assaggia: è dolce, è aspro, schizza? Poi ogni bambino dice che cosa vede in una figura, senza dire ancora se viene prima o dopo.",
+     "stuck": "Guardate due figure soltanto e chiedi dov’è l’uva in ciascuna. Le figure ritagliate si spostano sul tavolo prima di incollarle."
+    }
+   }
+  },
+  "P:my-coat-hook": {
+   "byType": {
+    "K-149": {
+     "say": "«Ogni cosa ha il suo gancio. Cercate la figura uguale e accompagnatela.»",
+     "first": "Mostra una scarpa e chiedi di trovare la compagna. Come avete fatto a riconoscerla? Poi leggi la consegna: si guarda il primo cartellino e si cerca il suo gancio con il dito.",
+     "stuck": "Il dito resta sul cartellino e gli occhi passano da un gancio all’altro: «Uguale? No. Uguale?»"
+    }
+   }
+  },
+  "K:kita-group-rules": {
+   "byType": {
+    "K-960": {
+     "say": "«Nella vostra sezione ci sono delle regole che conoscete bene. Io sono qui da poco: fatemele vedere.»",
+     "first": "Un bambino mostra una regola senza parlare, gli altri la dicono. Fatene tre. A che cosa serve? Poi dite insieme che cosa vuol dire ogni cartello, e leggi la prima frase del foglio.",
+     "stuck": "«Che cosa succede in questa figura? Quale cartello lo ricorderebbe?»"
+    }
+   }
+  },
+  "K:places-on-the-school-map": {
+   "byType": {
+    "K-981": {
+     "say": "«In una scuola ogni stanza serve a qualcosa. Ascoltate che cosa voglio fare e ditemi dove devo andare.»",
+     "first": "Fai tre gesti: appendere la giacca, versare l’acqua nel bicchiere, salutare chi entra. Per ognuno i bambini indicano da che parte si va nella loro scuola. Dopo leggi il foglio, una riga alla volta.",
+     "stuck": "Torna alla vostra scuola: «Qui da voi, dove si fa?» Poi cercate la stanza che le somiglia."
+    }
+   }
+  },
+  "K:school-helpers": {
+   "byType": {
+    "K-961": {
+     "say": "«Una scuola funziona perché ci lavorano tante persone. Guardate chi c’è e ascoltate che cosa fa.»",
+     "first": "Di’ che cosa si sente o si vede al mattino: un cancello che si apre, un pavimento pulito, un profumo di sugo. «Chi è stato?» I bambini dicono i nomi che conoscono. Poi leggi chi c’è sul foglio, una riga alla volta.",
+     "stuck": "Guardate che cosa tiene in mano e come è vestita la persona della figura. Poi rileggi la riga."
+    }
+   }
+  },
+  "K:put-materials-back": {
+   "byType": {
+    "K-871": {
+     "say": "«Chi riordina fa un regalo al prossimo che gioca. Guardate il cartello di ogni scatola.»",
+     "first": "Metti tre giochi della sezione sul tappeto. Ognuno torna a casa sua: chi lo sa indica, chi lo porta cammina. Come si capisce qual è la casa? Sul foglio leggi i quattro cartelli, poi una riga alla volta.",
+     "stuck": "Il dito passa dalla cosa ai cartelli, uno per uno: «Qui dentro ce ne sono altre così?» Il colore non conta."
+    }
+   }
+  },
+  "K:making-a-new-friend": {
+   "byType": {
+    "K-807": {
+     "say": "«Un bambino vorrebbe giocare con gli altri. Guardate che cosa succede, un passo dopo l’altro.»",
+     "first": "Con due pupazzi che giocano e uno che resta a parte chiedi: «Come starà, quello là? E gli altri due se ne sono accorti?» I bambini parlano con la voce del pupazzo. Leggi la storia della pagina «Per l’insegnante», poi date i fogli.",
+     "stuck": "«Che cosa è già successo in questa figura? E che cosa deve ancora succedere?» Il bambino rifà la scena con i pupazzi, poi scrive il numero."
+    }
+   }
+  },
+  "K:things-for-everyone": {
+   "byType": {
+    "K-103": {
+     "say": "«Ascoltate ogni frase fino in fondo. È giusta per tutti, o lascia fuori qualcuno?»",
+     "first": "Ogni bambino mostra con i gesti un gioco che ha fatto questa settimana, e chi vuole lo fa con lui. Non si commenta la scelta di nessuno. Poi leggi una frase del foglio alla volta.",
+     "stuck": "Rileggi la frase piano e guardate la figura: «Vale davvero per tutti?» Chi non è d’accordo dice perché, e lo si ascolta."
+    }
+   }
+  },
+  "K:shared-meal": {
+   "byType": {
+    "K-969": {
+     "say": "«A tavola nessuno resta senza. Guardate quanti sono i bambini e guardate che cosa c’è.»",
+     "first": "Chiama quattro bambini e dai un foglio a ognuno, uno alla volta. Ne avanza uno? Ne manca uno? Poi rifatelo con tre fogli. Adesso leggi la prima domanda del foglio e guardate la tavola.",
+     "stuck": "Un dito su un bambino e un dito su una cosa: si va avanti a coppie finché qualcuno, o qualcosa, resta solo."
+    }
+   }
+  },
+  "K:everyone-learns-their-way": {
+   "byType": {
+    "K-852": {
+     "say": "«Ognuno fa le cose a modo suo, e certe volte c’è una cosa che aiuta. Guardate bene questi bambini.»",
+     "first": "Chiedi di arrivare al muro, ognuno come vuole. Quanti modi avete trovato? Erano tutti buoni: il muro lo avete toccato. Poi guardate il foglio e leggi una domanda alla volta.",
+     "stuck": "Guardate soltanto il bambino della riga: che cosa porta addosso, o che cosa ha vicino? Poi il dito cerca la stessa cosa a destra."
+    }
+   }
+  },
+  "K:my-left-my-right": {
+   "byType": {
+    "K-089": {
+     "say": "«Ascoltate bene le parole che dicono dove: il foglio è tutto qui.»",
+     "first": "Due bambini in piedi e tu li sposti con le parole: uno accanto all’altro, uno più in là, uno tra due. Gli altri controllano. Poi leggi la prima domanda e guardate la figura per intero.",
+     "stuck": "Rifate la figura con tre pupazzi sul tavolo e rileggi la domanda guardando i pupazzi."
+    }
+   }
+  },
+  "K:treasure-map-for-a-friend": {
+   "byType": {
+    "K-183": {
+     "say": "«Qualcuno ha nascosto un tesoro in giardino, e noi abbiamo soltanto le parole per trovarlo.»",
+     "first": "Nascondi un fazzoletto nella stanza mentre tutti guardano il soffitto. Di’ dov’è, con una frase sola. Chi lo trova lo nasconde di nuovo e dice la frase. Poi guardate il giardino del foglio e leggi la strada dalla pagina «Per l’insegnante», una tappa alla volta.",
+     "stuck": "Ripeti soltanto la parola che dice dove, e mostrala con le mani: sopra, accanto, dietro. Chi disegna la strada la fa prima con il dito."
+    }
+   }
+  },
+  "K:birds-eye-view": {
+   "byType": {
+    "K-377": {
+     "say": "«Le stesse cose, guardate dall’alto, sembrano altre. Siete uccelli: che cosa vedete là sotto?»",
+     "first": "Metti una tazza per terra. I bambini la guardano da seduti e poi in piedi, con la testa proprio sopra. Che cosa è sparito? Che cosa si vede adesso? Si continua sul foglio.",
+     "stuck": "Chiedi com’è il bordo della cosa, guardata da sopra: tondo, lungo, quadrato? Poi cercate quella forma."
+    }
+   }
+  },
+  "K:transport-flying": {
+   "byType": {
+    "K-206": {
+     "say": "«Chi può stare in aria e chi no? Guardate le figure una per una e decidete.»",
+     "first": "Di’ una parola alla volta: se quella cosa può volare si alzano le braccia, altrimenti si tocca terra. Qualche volta prova a ingannarli. Poi leggi i due gruppi del foglio e date i nomi alle figure.",
+     "stuck": "Chiedi: «Che cosa la tiene su: le ali, un motore, il vento?» Se non c’è niente, resta a terra."
+    },
+    "K-210": {
+     "say": "«Per viaggiare ci sono tante strade: una ha l’asfalto, una le onde, una le nuvole. Dove va ciascun mezzo?»",
+     "first": "Un bambino sceglie un mezzo e lo fa con il corpo e con il rumore. Gli altri dicono dove sta viaggiando. Dopo tre viaggi leggi le tre parole del foglio e date i nomi alle figure.",
+     "stuck": "Guardate sotto: ci sono ruote, c’è uno scafo, ci sono ali? Quando ha deciso, il bambino tira la linea."
+    }
+   }
+  },
+  "K:repair-not-throw-away": {
+   "byType": {
+    "K-976": {
+     "say": "«Una cosa rotta non è per forza da buttare. Guardate che cosa le è successo: che cosa ci vuole?»",
+     "first": "Fai cadere una torre di costruzioni: si è rotta per sempre? Chiedi come si rimette insieme e fatelo. Poi leggi la prima riga e guardate che cosa si è rotto.",
+     "stuck": "Chiedi che cosa manca alla cosa della figura, oppure che cosa si è aperto. Poi il bambino fa il gesto di chi la aggiusta: che cosa tiene in mano?"
+    }
+   }
+  },
+  "K:moving-house": {
+   "byType": {
+    "K-305": {
+     "say": "«C’è chi cambia casa e prepara uno scatolone. Ascoltate la storia e guardate le figure.»",
+     "first": "Leggi la storia della pagina per l’insegnante, piano, una volta sola. Poi guardate una cosa grande e una piccola della stanza: entrerebbero in uno scatolone? Nessuno deve raccontare di casa sua.",
+     "stuck": "Con le braccia fai vedere quanto è grande uno scatolone. «Ci sta? E qualcuno riuscirebbe a portarla fuori in braccio?»"
+    }
+   }
+  },
+  "K:food-from-around-the-world": {
+   "byType": {
+    "K-779": {
+     "say": "«A tavola ci si aiuta con cose diverse, e va bene così. Guardate che cosa c’è da mangiare.»",
+     "first": "Mangiate per finta una cosa che scotta, poi una che si sbriciola, poi una che macchia. Come si muovono le mani? Poi leggi il foglio, una domanda per volta.",
+     "stuck": "Il bambino mima il boccone: che cosa resterebbe nel piatto se usasse quella figura? In questa scheda ogni cosa a destra serve una volta sola."
+    }
+   }
+  },
+  "K:community-helpers": {
+   "byType": {
+    "K-213": {
+     "say": "«Ogni persona, qui, ha lasciato in giro il suo attrezzo. Riportateglielo con una linea.»",
+     "first": "Mima un lavoro con il suo attrezzo in mano, ma l’attrezzo non c’è. Gli altri dicono che cosa manca. Poi cambiate: il lavoro lo sceglie un bambino o una bambina, e ogni lavoro va bene per tutti.",
+     "stuck": "Chiedi: «Che cosa fa questa persona tutto il giorno? E con che cosa?»"
+    }
+   }
+  },
+  "K:visit-nearby": {
+   "byType": {
+    "K-173": {
+     "say": "«Oggi si esce restando seduti. Ascoltate che cosa si fa là e ditemi dove siamo.»",
+     "first": "Racconta un posto soltanto con i rumori: voci, acqua, pagine che si girano. I bambini dicono dove potrebbe essere. Poi leggi i nomi dei tre posti e, una alla volta, le righe del foglio.",
+     "stuck": "Chiedi: «Là dentro si parla piano o forte? Si compra, si legge, si gioca?»"
+    }
+   }
+  },
+  "K:what-is-this-place-like": {
+   "byType": {
+    "K-982": {
+     "say": "«Il nostro Paese non è uguale dappertutto. Guardate il terreno, le case, l’acqua: dove siamo?»",
+     "first": "Disegna nell’aria con il braccio una linea piatta, poi una che sale a punta, poi una che ondeggia. Che posto vi fa pensare ognuna? Poi leggi i nomi dei quattro paesaggi e una riga del foglio alla volta.",
+     "stuck": "Scegliete un particolare solo della figura e chiedi: «Dove l’ho già visto?»"
+    }
+   }
+  },
+  "K:our-place-long-ago": {
+   "byType": {
+    "K-105": {
+     "say": "«Queste cose lavoravano tanto tempo fa. Che cosa facevano? E oggi, chi fa quel lavoro al posto loro?»",
+     "first": "Mima chi si scalda le mani davanti al camino. I bambini indovinano: e oggi, da dove arriva il caldo? Distribuisci il foglio e leggi una riga alla volta.",
+     "stuck": "Fate insieme il lavoro con le mani, come una volta. Poi il dito passa sulle figure di oggi: «Questa fa lo stesso?»"
+    }
+   }
+  },
+  "K:long-ago-today": {
+   "byType": {
+    "K-716": {
+     "say": "«I bisnonni facevano le stesse cose che facciamo noi, ma con altri oggetti. Guardate a che cosa servivano.»",
+     "first": "Mima una cosa che si fa da sempre: spazzare il pavimento, cucire un bottone, macinare il caffè. I bambini ti dicono come si fa oggi. E quando non c’era la corrente? Poi ognuno prende il suo foglio, e tu leggi la prima riga.",
+     "stuck": "Prima si dice a che cosa serve la cosa della figura. Poi si cerca l’altra che fa lo stesso lavoro."
+    }
+   }
+  },
+  "K:yesterday-today-tomorrow": {
+   "byType": {
+    "K-072": {
+     "say": "«Una cosa è già successa, una succede adesso, una deve ancora venire. Ascoltate bene le parole.»",
+     "first": "Batti le mani dietro la schiena: era prima. Davanti: è adesso. In alto e in avanti: sarà domani. Di’ tre frasi sulla giornata a scuola e i bambini rispondono con il gesto. Poi leggi il foglio.",
+     "stuck": "Rileggi la frase e fermati sul verbo: «È andato… andrà…» Il gesto delle mani aiuta a decidere."
+    }
+   }
+  },
+  "K:very-long-ago": {
+   "byType": {
+    "K-095": {
+     "say": "«Certe cose sono successe così tanto tempo fa che nessuno dei nostri nonni le ha viste. Guardate chi c’è nel foglio.»",
+     "first": "Un passo indietro: siamo di nuovo piccolissimi. Tre passi: i nonni sono bambini. Ancora tanti passi, fino al muro: non c’è più nessuno che conosciamo. Poi guardate le figure, una per una, e leggi la consegna.",
+     "stuck": "Chiedi: «Con questa persona potresti parlare, oggi?» oppure: «Chi ce lo ha raccontato?»"
+    }
+   }
+  },
+  "K:by-accident-or-on-purpose": {
+   "byType": {
+    "K-301": {
+     "say": "«A volte un guaio succede da solo, a volte qualcuno lo voleva. Guardate le mani e i piedi, non soltanto il guaio.»",
+     "first": "Con il gomito fai cadere un foglio dal tavolo. «L’ho fatto apposta?» Poi fallo cadere guardandolo bene. Che cosa è diverso? E in tutti e due i casi, che cosa si fa dopo? Guardate le due facce del foglio, poi leggi una riga alla volta.",
+     "stuck": "Chiedi: «Dove stava guardando? Che cosa voleva fare?» Nel foglio si parla di altri bambini, mai di quelli della sezione."
+    }
+   }
+  },
+  "K:keep-trying": {
+   "byType": {
+    "K-870": {
+     "say": "«Nessuno riesce subito. Guardate a che punto è questo bambino.»",
+     "first": "Prova a far stare in piedi un libro sul suo bordo e sbaglia due volte. «Uffa, non ci riesco… ancora.» Chiedi un consiglio e riprova. Poi leggi la consegna e guardate le figure, una fila alla volta.",
+     "stuck": "Guardate la faccia e le mani del bambino della figura: sta cominciando, ha un guaio o ce l’ha fatta?"
+    }
+   }
+  },
+  "K:helping-others": {
+   "byType": {
+    "K-786": {
+     "say": "«Prima di aiutare si guarda di che cosa ha bisogno l’altro. Ascoltate che cosa è successo.»",
+     "first": "Cerca di piegare senza aiuto una coperta grande o di spostare un tavolo. «Chi mi dà una mano?» Chiedi anche: «Come la vuoi, la mano?» Poi leggi la prima riga e guardate la figura.",
+     "stuck": "Il bambino dice prima qual è il guaio. Poi: «Che cosa vorresti tu, al suo posto?»"
+    }
+   }
+  },
+  "K:wants-needs": {
+   "byType": {
+    "K-212": {
+     "say": "«Di certe cose non si può fare a meno, di altre si può, anche se sono belle. Dove va ognuna?»",
+     "first": "Racconta che si parte con uno zaino piccolo. Mostra con le mani una cosa per volta: questa la portiamo per forza? I bambini decidono con il pollice. Sul foglio leggi le due parole, poi date i nomi alle figure.",
+     "stuck": "Chiedi: «Se per tre giorni non ci fosse, come staresti?» Volere una cosa bella va benissimo: il foglio non la toglie a nessuno."
+    }
+   }
+  },
+  "K:pretend-bakery": {
+   "byType": {
+    "K-817": {
+     "say": "«Senza soldi, ma con qualcosa da offrire: qui si fa uno scambio, e c’è una regola uguale per tutti.»",
+     "first": "Tu hai una matita e un bambino ha un foglio. Vi guardate, vi chiedete se va bene, scambiate. Che cosa hai adesso tu? Rifatelo con altre due coppie. Poi leggi la prima riga del foglio: lì c’è la regola.",
+     "stuck": "Cose vere sul tavolo: il bambino fa lo scambio con te, una volta, poi un’altra, e mette da parte quello che ha ricevuto."
+    }
+   }
+  },
+  "K:road-safety": {
+   "byType": {
+    "K-369": {
+     "say": "«Siamo sul marciapiede, per mano a un adulto. Guardate quale luce è accesa: che cosa facciamo?»",
+     "first": "Alza un cubo o un foglio colorato per volta. Sul posto, i bambini fanno quello che dice la luce. All’ultimo giro il semaforo lo fa un bambino. Poi guardate il primo semaforo del foglio e leggi le parole della sua riga.",
+     "stuck": "Chiedi dove si trova la luce accesa: in alto, in mezzo o in basso? Poi il bambino fa vedere con il corpo che cosa fa."
+    }
+   }
+  },
+  "K:safety-gear": {
+   "byType": {
+    "K-803": {
+     "say": "«Prima di partire ci si prepara. Guardate come si viaggia e cercate quello che protegge.»",
+     "first": "Ci si prepara per finta: qualcosa in testa, qualcosa sulle spalle, e a ogni chiusura i bambini fanno «clic» con la voce. Perché non si parte prima del clic? Adesso leggi una riga alla volta.",
+     "stuck": "Chiedi: «Quale parte del corpo bisogna proteggere qui?» Poi si guarda quale figura la copre o la tiene ferma."
+    }
+   }
+  },
+  "K:build-instruments": {
+   "byType": {
+    "K-784": {
+     "say": "«In alto c’è una chitarra che qualcuno ha costruito da sé. Guardatela bene: di che cosa è fatta?»",
+     "first": "Suonate un’orchestra invisibile: qualcuno batte, qualcuno soffia, qualcuno tocca le corde. Poi guardate la chitarra del foglio e dite il nome di ogni figura qui sotto. Leggi la consegna.",
+     "stuck": "Il dito va su una parte della chitarra: «Con che cosa l’hanno fatta?» Poi il bambino cerca quella cosa tra le figure."
+    }
+   }
+  },
+  "K:sound-story": {
+   "byType": {
+    "K-084": {
+     "say": "«Una storia si può suonare. Ascoltate bene: c’è chi fa un rumore grosso e chi un rumore appena appena.»",
+     "first": "Con le dita sul tavolo fate un suono piccolissimo, poi con le mani aperte uno più grosso. Adesso leggi due volte la storia della pagina «Per l’insegnante»: la seconda volta i bambini la suonano. Poi date il foglio e rileggila un pezzo per volta.",
+     "stuck": "Il bambino fa il rumore della figura con la voce o con le mani, e sente da solo quanto è forte."
+    }
+   }
+  },
+  "K:songs-from-around-the-world": {
+   "byType": {
+    "K-791": {
+     "say": "«Ci si può salutare in tante lingue e anche senza parole. Ascoltate e guardate chi saluta.»",
+     "first": "Salutatevi in tre modi: con la mano, con la testa, con una parola che la sezione conosce già. Chi vuole ne insegna un’altra, e tutti la ripetono. Poi leggi la consegna del foglio, con calma.",
+     "stuck": "Dite di nuovo i saluti, uno alla volta, piano: un saluto, un palloncino."
+    }
+   }
+  },
+  "P:flower-wreath-pattern": {
+   "byType": {
+    "K-147": {
+     "say": "«Questa corona è fatta di cose che si ripetono. Girateci intorno con il dito e dite i nomi: che cosa manca?»",
+     "first": "Fate una corona di bambini con due gesti che si alternano: mani in alto, mani sulle ginocchia. E chi viene dopo? Poi il dito gira intorno alla corona del foglio.",
+     "stuck": "Dite i nomi ad alta voce, sempre più in fretta: quando c’è il buco, spesso la bocca sa già che cosa viene."
+    }
+   }
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "byType": {
+    "K-770": {
+     "say": "«Un cerchio può diventare tutto quello che volete. Girate il foglio e guardatelo bene prima di cominciare.»",
+     "first": "Disegna un cerchio nell’aria. «Io ci vedo un bottone. E voi?» Ogni bambino dice un’idea e nessuna è sbagliata. Poi si disegna.",
+     "stuck": "Chiedi: «Che cosa potrebbe spuntare fuori? E che cosa c’è dentro?» Una linea basta per cominciare."
+    }
+   }
+  },
+  "P:song-in-pictures": {
+   "byType": {
+    "K-155": {
+     "say": "«Questa filastrocca la conoscete con i piedi. Cantiamola e poi guardiamo che cosa succede nelle figure.»",
+     "first": "Leggi la filastrocca dalla pagina «Per l’insegnante»: la conoscono quasi tutti. Poi in piedi, in cerchio: si canta e si fa tutto, fino alla fine. Chi vuole guarda. Infine seduti, e le parole si ridicono piano mentre il dito cerca le figure.",
+     "stuck": "Ricantate soltanto una riga e fermatevi: dove siamo adesso? Le figure ritagliate si provano sul tavolo prima della colla."
+    }
+   }
+  },
+  "P:boot-pairs": {
+   "byType": {
+    "K-989": {
+     "say": "«Stivali e muffole si sono mescolati all’ingresso. Ognuno ha un compagno: cercatelo.»",
+     "first": "Tre bambini mettono una scarpa in mezzo, mescolate e ritrovate le coppie. Che cosa avete guardato? Poi leggi la prima riga: il dito cerca il compagno.",
+     "stuck": "Il bambino dice a voce alta il colore e poi il disegno. Tutti e due devono essere uguali."
+    }
+   }
+  },
+  "P:bird-table-count": {
+   "byType": {
+    "K-150": {
+     "say": "«Gli uccellini sono venuti a mangiare. Guardate le mangiatoie e ascoltate bene la domanda.»",
+     "first": "Alza una mano con un dito e l’altra con tre: dove ce ne sono di più? E di meno? I bambini rispondono indicando. Poi leggi la consegna del foglio, perché non chiede sempre la stessa cosa.",
+     "stuck": "Un cerchio colorato, o un puntino, per ogni uccellino. Poi si guarda quale fila è più lunga."
+    }
+   }
+  },
+  "P:carnival-mask-mirror": {
+   "byType": {
+    "K-992": {
+     "say": "«Questa maschera ha due metà che si guardano. Quello che c’è di qua deve esserci anche di là.»",
+     "first": "Mettetevi una mano su una guancia e l’altra sull’altra: siete uguali da tutte e due le parti? Poi il dito tocca una forma della maschera e salta dall’altra parte, alla stessa altezza.",
+     "stuck": "Una forma per volta: «Quanto è lontana dalla riga in mezzo?» Poi la stessa distanza di là."
+    }
+   }
+  },
+  "P:harvest-table-count": {
+   "byType": {
+    "K-984": {
+     "say": "«Il contadino ha svuotato la cassetta. Contiamo che cosa c’è: ogni cosa che toccate vale un cerchio da colorare.»",
+     "first": "Metti in fila sul tavolo qualche pastello. Un bambino li tocca uno per uno e il gruppo dice i numeri. Poi dite i nomi della frutta e della verdura sul foglio e leggi la prima domanda.",
+     "stuck": "Il bambino posa un dito su una cosa e con l’altra mano colora subito un cerchio. Una cosa, un cerchio, e si va avanti così."
+    }
+   }
+  },
+  "K:heavy-light": {
+   "byType": {
+    "K-038": {
+     "say": "«Nella figura sembrano grandi uguali, ma nella vita vera no. Chiudete gli occhi e pensate di prenderli in braccio.»",
+     "first": "Un bambino tiene un libro su una mano e un foglio sull’altra, e fa la bilancia con le braccia. Poi ascoltate bene: leggi tu se su questo foglio si cerca il più pesante o il più leggero.",
+     "stuck": "Racconta: «Devi portarlo dal cortile fin qui. Quale ti fa fermare a riposare?» Poi torna alla parola che hai letto all’inizio."
+    }
+   }
+  },
+  "P:snow-tracks": {
+   "byType": {
+    "K-990": {
+     "say": "«Qualcuno è passato di qui e ha lasciato il segno del suo piede. Fate gli investigatori: chi era?»",
+     "first": "I bambini appoggiano una mano sul tavolo e contano le dita, poi guardano la suola della propria scarpa: che disegno ha? Dite i nomi delle figure e leggi le frasi una alla volta.",
+     "stuck": "Guardate una parte sola dell’impronta: quante dita? Si vede qualcosa davanti alle dita? Poi si passa alle zampe delle figure."
+    }
+   }
+  },
+  "P:how-many-are-we": {
+   "byType": {
+    "K-157": {
+     "say": "«Un cuscino vuoto vuol dire che oggi qualcuno non c’è. Contate i cuscini vuoti; dopo contiamo anche noi.»",
+     "first": "Ci si conta davvero: ogni bambino dice il suo numero e si siede. Di chi manca si dice il nome e gli si manda un saluto con la mano. Poi leggi il foglio, riga per riga.",
+     "stuck": "I bambini disegnati si coprono con un foglietto: restano solo i cuscini. In basso si colora una figura per ogni compagno del tavolo, e se ne avanzano va bene."
+    }
+   }
+  },
+  "K:foods-that-help-me-grow": {
+   "byType": {
+    "K-853": {
+     "say": "«Nel piatto della mensa i cibi stanno insieme. Qui sopra hanno tre case diverse: ascoltate il nome e trovate quella giusta.»",
+     "first": "Guardate le tre figure in alto e dite che cosa sono. Poi leggi un cibo per volta: i bambini alzano la mano quando sanno la casa, e si colora tutti insieme il primo cerchio.",
+     "stuck": "Si parte dalla domanda più facile: «È fatto con la farina?» Se no: «È una verdura?» Se ancora no, guardate insieme che cosa c’è nell’ultima casa. Nessuno deve dire se gli piace."
+    }
+   }
+  },
+  "K:build-towers-bridges": {
+   "byType": {
+    "K-749": {
+     "say": "«Qui qualcuno ha costruito con i blocchi. Quanti ne ha usati? Per ogni blocco colorate un tondo.»",
+     "first": "Fate insieme una torre di tre blocchi, se in sezione ci sono, e smontatela contando. Poi leggi la domanda e toccate il primo blocco della figura: si parte sempre da sotto.",
+     "stuck": "Il bambino fa un puntino su ogni blocco già contato. I tondi che restano bianchi non sono un errore: ce ne sono in più apposta."
+    }
+   }
+  },
+  "K:our-country-on-the-map": {
+   "byType": {
+    "K-816": {
+     "say": "«Questa è l’Italia vista da molto in alto, come la vede chi vola. Il dito fa il giro lungo il bordo, senza fretta.»",
+     "first": "Seguite il contorno nell’aria, poi sul foglio. Di’ tu i nomi delle isole grandi e falle toccare. Dopo leggi le domande.",
+     "stuck": "Girate il foglio intorno al bambino, non il bambino intorno al foglio: il bordo si segue un pezzo per volta. Per le isole: terra con il mare da tutte le parti."
+    }
+   }
+  },
+  "P:easter-egg-patterns": {
+   "byType": {
+    "K-995": {
+     "say": "«Le righe di queste uova hanno una regola. Dite i colori a voce alta, dall’alto in basso, e sentirete come continua.»",
+     "first": "Cantate un ritmo con le mani: battere, battere, ginocchia, battere, battere… Chi va avanti? Poi si legge il primo uovo con il dito, tutti insieme.",
+     "stuck": "Torna in cima all’uovo e dite di nuovo i colori, un po’ più in fretta. L’ultimo uovo lo inventa il bambino e va bene in ogni modo."
+    }
+   }
+  },
+  "K:neighborhood-map": {
+   "byType": {
+    "K-723": {
+     "say": "«Ascoltate la strada che vi racconto. La prima volta la fa il dito, la seconda volta la matita.»",
+     "first": "Cercate insieme sulla mappa i posti, uno alla volta, e date un colpetto con il dito. Il quartiere è inventato, perciò nessuno deve dire dove abita. Poi leggi la strada.",
+     "stuck": "Dividi la strada in due pezzi e racconta solo il primo. Dove sei arrivato? Da lì si riparte. Vanno bene tutte le vie che toccano i posti nominati."
+    }
+   }
+  },
+  "K:children-conference": {
+   "byType": {
+    "K-966": {
+     "say": "«In un’altra sezione hanno votato a che cosa giocare. Ogni segno è il voto di un bambino: contateli e scoprite com’è andata.»",
+     "first": "Votate anche voi per alzata di mano tra due girotondi, uno veloce e uno lento. Poi si guarda il foglio: un voto, un quadretto colorato.",
+     "stuck": "Si fa una crocetta sul voto appena si colora il suo quadretto. Alla fine si guarda quale fila arriva più in là."
+    }
+   }
+  },
+  "K:measure-fair": {
+   "byType": {
+    "K-956": {
+     "say": "«Questa volta il metro sono i mattoncini. Quanti ce ne stanno, uno dopo l’altro, dal principio alla fine?»",
+     "first": "Misurate un libro con i vostri mattoncini, se ne avete, oppure con pezzetti di carta tutti uguali. Dove si comincia? Poi si conta il primo della pagina insieme.",
+     "stuck": "Il dito salta da un mattoncino all’altro e la voce dice un numero a ogni salto. Le cifre da cerchiare gliele leggi tu."
+    }
+   }
+  },
+  "P:birds-that-leave": {
+   "byType": {
+    "K-158": {
+     "say": "«La rondine va lontano e poi ritorna. Ascoltate il suo viaggio e dite che cosa viene dopo.»",
+     "first": "Racconta il viaggio della pagina «Per l’insegnante», piano, stagione per stagione, e le braccia dei bambini fanno le ali. Poi si guardano le quattro figure e si cerca quella da cui si parte: il numero uno c’è già.",
+     "stuck": "Chiedi: «In questa figura fa caldo o freddo? Che cosa fa la rondine?» Se i numeri sono difficili, li scrivi tu e il bambino indica dove."
     }
    }
   }

@@ -22,6 +22,16 @@
     "K:compare-size-extremes",
     "K:count-how-many",
     "K:compare-groups#dove-sono-di-piu-dove-sono"
+   ],
+   "science": [
+    "K:animal-food",
+    "K:animal-babies",
+    "K:keeps-water-out"
+   ],
+   "social": [
+    "K:feelings",
+    "K:community-helpers",
+    "K:places-on-the-school-map"
    ]
   }
  }

@@ -22,7 +22,7 @@ add('K:listening-to-noises', 'K-903',
 add('K:same-or-different-words', 'K-914',
   '«Vi dico due parole. Qualche volta sono gemelle, qualche volta cambia solo il primo suono. Se serve, chiedetemi di ripeterle.»',
   'Provate con i pollici: «bocca – bocca», «bocca – rocca». Ripeti la seconda coppia lentamente. Dove è cambiata la parola?',
-  'Mettiti davanti al bambino, così vede la tua bocca. Lui ripete le due parole, poi decide.');
+  'Ripeti la coppia più piano, con un foglio davanti alla bocca. Il bambino ridice le due parole, poi decide.');
 add('K:whole-body-listening', 'K-924',
   '«Io dico una cosa da fare, una volta sola. Prima la fate voi con il corpo, poi cercate sul foglio chi sta facendo la stessa cosa.»',
   'In piedi, senza foglio: «Mettete una mano sulla testa». Poi: «Girate su voi stessi, piano». Chi si muove in un altro modo lo mostra con le mani. Dopo ci si siede e si comincia.',
@@ -95,7 +95,7 @@ add('K:predict-and-find-clues', 'K-940',
   'Rileggi l’inizio e chiedi che cosa si sa già. Poi rileggi una continuazione alla volta: «Può succedere?» Il numero lo mostri con le dita.');
 add('K:retell-beginning-middle-end', 'K-941',
   '«Vi racconto una fiaba con tre fratellini e un lupo che soffia forte. Poi le figure vanno messe in ordine come nella storia.»',
-  'Racconta la fiaba guardando le figure, con le voci. Tutti soffiano con il lupo. Poi cercate insieme da quale figura si comincia.',
+  'Racconta la fiaba con le voci, con i fogli ancora girati. Tutti soffiano con il lupo. Poi girate il foglio: quale figura viene per prima?',
   'Il bambino racconta con il dito sulla figura: «Prima… e poi…». Al posto dei numeri vanno bene i puntini.');
 add('K:problem-and-solution', 'K-942',
   '«A qualcuno è successo un guaio. Prima diciamo qual è, poi vi leggo tre soluzioni: quale aiuta davvero?»',

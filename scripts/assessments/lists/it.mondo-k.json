@@ -1,0 +1,1424 @@
+{
+ "$comment": "What the observations of the 5-year-olds in science with body and health and in living together take (it-units-world-k, 2027-01-01): 17 units and the six observations of the year. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^itk-sci-|^itk-soc-|^year-k-science|^year-k-social",
+ "pickCards": {
+  "itk-sci-autunno|K-964": {
+   "A": [
+    "^(?=.*Dove\\s*cresce\\s*la\\s*carota\\?).*→\\s*sotto\\s*terra$",
+    "^(?=.*Dove\\s*cresce\\s*la\\s*pera\\?).*→\\s*su\\s*un\\s*albero$",
+    "^(?=.*Dove\\s*cresce\\s*il\\s*pomodoro\\?).*→\\s*su\\s*una\\s*pianta\\s*bassa$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*cresce\\s*la\\s*patata\\?).*→\\s*sotto\\s*terra$",
+    "^(?=.*Dove\\s*cresce\\s*la\\s*mela\\?).*→\\s*su\\s*un\\s*albero$",
+    "^(?=.*Dove\\s*cresce\\s*la\\s*melanzana\\?).*→\\s*su\\s*una\\s*pianta\\s*bassa$"
+   ]
+  },
+  "itk-sci-autunno|K-322": {
+   "A": [
+    "^(?=.*Cadono\\s*le\\s*castagne\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’autunno$",
+    "^(?=.*Mettiamo\\s*le\\s*muffole\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’inverno$",
+    "^(?=.*Nascono\\s*i\\s*pulcini\\.\\s*Com’è\\s*l’albero\\?).*→\\s*la\\s*primavera$"
+   ],
+   "B": [
+    "^(?=.*Beviamo\\s*la\\s*cioccolata\\s*calda\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’inverno$",
+    "^(?=.*Raccogliamo\\s*le\\s*foglie\\s*secche\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’autunno$",
+    "^(?=.*Sbocciano\\s*i\\s*tulipani\\.\\s*Com’è\\s*l’albero\\?).*→\\s*la\\s*primavera$"
+   ]
+  },
+  "itk-sci-corpo|K-355": {
+   "A": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*il\\s*profumo\\s*del\\s*basilico\\?).*→\\s*il\\s*naso$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*se\\s*il\\s*maglione\\s*è\\s*morbido\\?).*→\\s*la\\s*mano$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*il\\s*tuono\\?).*→\\s*l’orecchio$"
+   ],
+   "B": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*vedo\\s*di\\s*che\\s*colore\\s*è\\s*il\\s*cielo\\?).*→\\s*l’occhio$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*se\\s*la\\s*marmellata\\s*è\\s*dolce\\?).*→\\s*la\\s*lingua$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*l’odore\\s*della\\s*minestra\\?).*→\\s*il\\s*naso$"
+   ]
+  },
+  "itk-sci-corpo|K-687": {
+   "A": [
+    "^(?=.*Ho\\s*sete\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*un\\s*bicchiere\\s*d’acqua$",
+    "^(?=.*Ho\\s*freddo\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*il\\s*cappotto$",
+    "^(?=.*Ho\\s*le\\s*mani\\s*piene\\s*di\\s*terra\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*il\\s*sapone$"
+   ],
+   "B": [
+    "^(?=.*Ho\\s*fame\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*una\\s*fetta\\s*di\\s*pane$",
+    "^(?=.*Ho\\s*sonno\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*il\\s*letto$",
+    "^(?=.*Ho\\s*un\\s*ginocchio\\s*sbucciato\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*un\\s*cerotto$"
+   ]
+  },
+  "itk-sci-salute|K-380": {
+   "A": [
+    "^(?=.*La\\s*cena\\s*è\\s*finita\\.\\s*Che\\s*cosa\\s*uso\\s*per\\s*pulire\\s*i\\s*denti\\?).*→\\s*lo\\s*spazzolino$",
+    "^(?=.*Ho\\s*le\\s*mani\\s*bagnate\\.\\s*Che\\s*cosa\\s*uso\\?).*→\\s*l’asciugamano$",
+    "^(?=.*Mi\\s*cola\\s*il\\s*naso\\.\\s*Che\\s*cosa\\s*uso\\?).*→\\s*il\\s*fazzoletto\\s*di\\s*carta$"
+   ],
+   "B": [
+    "^(?=.*Ho\\s*i\\s*capelli\\s*arruffati\\.\\s*Che\\s*cosa\\s*uso\\?).*→\\s*il\\s*pettine$",
+    "^(?=.*Torno\\s*dal\\s*giardino\\s*con\\s*le\\s*mani\\s*sporche\\.\\s*Che\\s*cosa\\s*uso\\?).*→\\s*il\\s*sapone$",
+    "^(?=.*È\\s*ora\\s*di\\s*andare\\s*a\\s*dormire\\.\\s*Che\\s*cosa\\s*mi\\s*metto\\?).*→\\s*il\\s*pigiama$"
+   ]
+  },
+  "itk-sci-salute|K-711": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*momento\\s*ci\\s*laviamo\\s*le\\s*mani\\?).*→\\s*prima\\s*di\\s*mangiare$",
+    "^(?=.*E\\s*qui,\\s*in\\s*quale\\s*momento\\s*ci\\s*laviamo\\s*le\\s*mani\\?).*→\\s*dopo\\s*aver\\s*toccato\\s*la\\s*terra$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*momento\\s*ci\\s*laviamo\\s*le\\s*mani\\?).*→\\s*dopo\\s*il\\s*bagno$",
+    "^(?=.*E\\s*qui,\\s*in\\s*quale\\s*momento\\s*ci\\s*laviamo\\s*le\\s*mani\\?).*→\\s*dopo\\s*aver\\s*accarezzato\\s*il\\s*cane$"
+   ]
+  },
+  "itk-sci-inverno|K-690": {
+   "A": [
+    "^(?=.*Piove\\s*e\\s*ci\\s*sono\\s*le\\s*pozzanghere\\.\\s*Che\\s*cosa\\s*mettiamo\\s*ai\\s*piedi\\?).*→\\s*gli\\s*stivali\\s*di\\s*gomma$",
+    "^(?=.*Fuori\\s*fa\\s*molto\\s*freddo\\.\\s*Che\\s*cosa\\s*mettiamo\\s*alle\\s*mani\\?).*→\\s*le\\s*muffole$",
+    "^(?=.*Il\\s*sole\\s*è\\s*forte\\.\\s*Che\\s*cosa\\s*mettiamo\\s*in\\s*testa\\?).*→\\s*il\\s*cappello\\s*di\\s*paglia$"
+   ],
+   "B": [
+    "^(?=.*Piove\\.\\s*Che\\s*cosa\\s*teniamo\\s*sopra\\s*la\\s*testa\\?).*→\\s*l’ombrello$",
+    "^(?=.*Fuori\\s*fa\\s*molto\\s*freddo\\.\\s*Che\\s*cosa\\s*mettiamo\\s*in\\s*testa\\?).*→\\s*il\\s*berretto\\s*di\\s*lana$",
+    "^(?=.*Il\\s*sole\\s*è\\s*forte\\.\\s*Che\\s*cosa\\s*mettiamo\\s*sulla\\s*pelle\\?).*→\\s*la\\s*crema\\s*solare$"
+   ]
+  },
+  "itk-sci-inverno|K-211": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*è\\s*fredda\\?).*→\\s*il\\s*gelato$",
+    "^(?=.*Quale\\s*cosa\\s*è\\s*calda\\?).*→\\s*la\\s*minestra\\s*appena\\s*fatta$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*è\\s*fredda\\?).*→\\s*i\\s*cubetti\\s*di\\s*ghiaccio$",
+    "^(?=.*Quale\\s*cosa\\s*è\\s*calda\\?).*→\\s*il\\s*fuoco$"
+   ]
+  },
+  "itk-sci-materiali|K-897": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*attira\\s*la\\s*calamita\\?).*→\\s*il\\s*chiodo\\s*di\\s*ferro$",
+    "^(?=.*E\\s*qui,\\s*che\\s*cosa\\s*attira\\s*la\\s*calamita\\?).*→\\s*la\\s*graffetta$",
+    "^(?=.*Che\\s*cosa\\s*resta\\s*attaccato\\s*alla\\s*calamita\\?).*→\\s*il\\s*bullone\\s*di\\s*ferro$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*attira\\s*la\\s*calamita\\?).*→\\s*la\\s*biglia\\s*di\\s*ferro$",
+    "^(?=.*E\\s*qui,\\s*che\\s*cosa\\s*attira\\s*la\\s*calamita\\?).*→\\s*il\\s*dado\\s*di\\s*ferro$",
+    "^(?=.*Che\\s*cosa\\s*resta\\s*attaccato\\s*alla\\s*calamita\\?).*→\\s*la\\s*testa\\s*di\\s*ferro\\s*del\\s*martello$"
+   ]
+  },
+  "itk-sci-materiali|K-055": {
+   "A": [
+    "^(?=.*L’acqua\\s*cade\\s*su\\s*queste\\s*tre\\s*cose\\.\\s*Quale\\s*non\\s*la\\s*lascia\\s*passare\\?).*→\\s*il\\s*sacchetto\\s*di\\s*plastica$",
+    "^(?=.*Che\\s*cosa\\s*non\\s*lascia\\s*passare\\s*l’acqua\\?).*→\\s*la\\s*tovaglia\\s*cerata$",
+    "^(?=.*Camminiamo\\s*nella\\s*pozzanghera\\.\\s*Che\\s*cosa\\s*tiene\\s*asciutti\\s*i\\s*piedi\\?).*→\\s*lo\\s*stivale\\s*di\\s*gomma$"
+   ],
+   "B": [
+    "^(?=.*L’orso\\s*esce\\s*sotto\\s*la\\s*pioggia\\.\\s*Che\\s*cosa\\s*lo\\s*tiene\\s*asciutto\\?).*→\\s*l’impermeabile$",
+    "^(?=.*Che\\s*cosa\\s*non\\s*lascia\\s*passare\\s*l’acqua\\?).*→\\s*il\\s*foglio\\s*di\\s*alluminio$",
+    "^(?=.*Piove\\s*e\\s*camminiamo\\s*in\\s*cortile\\.\\s*Che\\s*cosa\\s*tiene\\s*asciutta\\s*la\\s*testa\\?).*→\\s*l’ombrello$"
+   ]
+  },
+  "itk-sci-luce|K-967": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*fa\\s*quest’ombra\\?).*→\\s*le\\s*forbici$",
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*l’anatra$",
+    "^(?=.*E\\s*quest’ombra,\\s*quale\\s*cosa\\s*la\\s*fa\\?).*→\\s*il\\s*cucchiaio$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*fa\\s*quest’ombra\\?).*→\\s*l’ombrello$",
+    "^(?=.*Di\\s*chi\\s*è\\s*quest’ombra\\?).*→\\s*il\\s*coniglio$",
+    "^(?=.*E\\s*quest’ombra,\\s*quale\\s*cosa\\s*la\\s*fa\\?).*→\\s*la\\s*forchetta$"
+   ]
+  },
+  "itk-sci-luce|K-097": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*ci\\s*dà\\s*luce\\s*e\\s*calore\\s*di\\s*giorno\\?).*→\\s*il\\s*sole$",
+    "^(?=.*Quale\\s*di\\s*queste\\s*cose\\s*hanno\\s*costruito\\s*le\\s*persone\\?).*→\\s*l’aereo$",
+    "^(?=.*Che\\s*cosa\\s*si\\s*vede\\s*in\\s*cielo\\s*di\\s*notte,\\s*a\\s*volte\\s*tonda\\s*e\\s*a\\s*volte\\s*a\\s*spicchio\\?).*→\\s*la\\s*luna$"
+   ],
+   "B": [
+    "^(?=.*Da\\s*dove\\s*scende\\s*la\\s*pioggia\\?).*→\\s*le\\s*nuvole$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*vanno\\s*nello\\s*spazio\\s*gli\\s*astronauti\\?).*→\\s*il\\s*razzo$",
+    "^(?=.*Piove\\s*e\\s*c’è\\s*anche\\s*il\\s*sole\\.\\s*Che\\s*cosa\\s*può\\s*apparire\\s*in\\s*cielo\\?).*→\\s*l’arcobaleno$"
+   ]
+  },
+  "itk-sci-primavera|K-973": {
+   "A": [
+    "^(?=.*Chi\\s*ha\\s*sei\\s*zampe\\?).*→\\s*la\\s*formica$",
+    "^(?=.*Chi\\s*non\\s*ha\\s*zampe\\?).*→\\s*il\\s*lombrico$",
+    "^(?=.*Chi\\s*ha\\s*otto\\s*zampe\\?).*→\\s*il\\s*ragno$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*ha\\s*sei\\s*zampe\\?).*→\\s*la\\s*coccinella$",
+    "^(?=.*Chi\\s*non\\s*ha\\s*zampe\\?).*→\\s*la\\s*chiocciola$",
+    "^(?=.*Chi\\s*ha\\s*più\\s*zampe\\s*di\\s*tutti\\?).*→\\s*il\\s*porcellino\\s*di\\s*terra$"
+   ]
+  },
+  "itk-sci-primavera|K-205": {
+   "A": [
+    "^(?=.*Ecco\\s*la\\s*mucca\\.\\s*Chi\\s*è\\s*il\\s*suo\\s*piccolo\\?).*→\\s*il\\s*vitello$",
+    "^(?=.*Ecco\\s*la\\s*gallina\\.\\s*Chi\\s*è\\s*il\\s*suo\\s*piccolo\\?).*→\\s*il\\s*pulcino$"
+   ],
+   "B": [
+    "^(?=.*Ecco\\s*la\\s*pecora\\.\\s*Chi\\s*è\\s*il\\s*suo\\s*piccolo\\?).*→\\s*l’agnello$",
+    "^(?=.*Ecco\\s*il\\s*cavallo\\.\\s*Chi\\s*è\\s*il\\s*suo\\s*piccolo\\?).*→\\s*il\\s*puledro$"
+   ]
+  },
+  "itk-sci-animali|K-691": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*la\\s*mucca\\?).*→\\s*l’erba$",
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*la\\s*gallina\\?).*→\\s*i\\s*chicchi\\s*di\\s*mais$",
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*la\\s*rana\\?).*→\\s*la\\s*zanzara$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*il\\s*cavallo\\?).*→\\s*il\\s*fieno$",
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*lo\\s*scoiattolo\\?).*→\\s*la\\s*ghianda$",
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*il\\s*gufo\\?).*→\\s*il\\s*topo$"
+   ]
+  },
+  "itk-sci-animali|K-201": {
+   "A": [
+    "^(?=.*Quale\\s*è\\s*un\\s*essere\\s*vivente\\?).*→\\s*la\\s*farfalla$",
+    "^(?=.*Chi\\s*nasce,\\s*mangia\\s*e\\s*cresce\\?).*→\\s*il\\s*pesce$",
+    "^(?=.*Quale\\s*ha\\s*bisogno\\s*di\\s*acqua\\s*per\\s*vivere\\?).*→\\s*il\\s*pino$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*è\\s*un\\s*essere\\s*vivente\\?).*→\\s*l’uccellino$",
+    "^(?=.*Chi\\s*nasce,\\s*mangia\\s*e\\s*cresce\\?).*→\\s*la\\s*rana$",
+    "^(?=.*Quale\\s*ha\\s*bisogno\\s*di\\s*acqua\\s*per\\s*vivere\\?).*→\\s*il\\s*tulipano$"
+   ]
+  },
+  "itk-soc-accoglienza|K-981": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*laviamo\\s*le\\s*mani\\?).*→\\s*il\\s*bagno$",
+    "^(?=.*Dove\\s*guardiamo\\s*i\\s*libri\\?).*→\\s*la\\s*biblioteca$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*mangiamo\\s*tutti\\s*insieme\\?).*→\\s*la\\s*mensa$",
+    "^(?=.*Dove\\s*giochiamo\\s*all’aperto\\?).*→\\s*il\\s*giardino$"
+   ]
+  },
+  "itk-soc-accoglienza|K-961": {
+   "A": [
+    "^(?=.*Chi\\s*prepara\\s*il\\s*pranzo\\s*per\\s*tutti\\?).*→\\s*il\\s*cuoco$",
+    "^(?=.*Chi\\s*guida\\s*lo\\s*scuolabus\\?).*→\\s*l’autista$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*tiene\\s*puliti\\s*i\\s*corridoi\\s*e\\s*le\\s*sezioni\\?).*→\\s*la\\s*collaboratrice\\s*scolastica$",
+    "^(?=.*Chi\\s*insegna\\s*ai\\s*bambini\\?).*→\\s*il\\s*maestro$"
+   ]
+  },
+  "itk-soc-famiglia|K-716": {
+   "A": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*lavavano\\s*i\\s*panni\\s*i\\s*bisnonni\\?).*→\\s*il\\s*lavatoio$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*si\\s*faceva\\s*luce\\s*la\\s*sera,\\s*quando\\s*non\\s*c’era\\s*la\\s*corrente\\s*elettrica\\?).*→\\s*il\\s*lume\\s*a\\s*petrolio$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*si\\s*viaggiava,\\s*quando\\s*non\\s*c’erano\\s*i\\s*motori\\?).*→\\s*il\\s*carretto\\s*con\\s*il\\s*cavallo$"
+   ],
+   "B": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*scaldavano\\s*la\\s*casa\\s*i\\s*bisnonni\\?).*→\\s*la\\s*stufa\\s*a\\s*legna$",
+    "^(?=.*Quale\\s*telefono\\s*usavano\\s*una\\s*volta\\?).*→\\s*il\\s*telefono\\s*con\\s*la\\s*rotella$",
+    "^(?=.*Su\\s*che\\s*cosa\\s*cucinavano\\s*i\\s*bisnonni\\?).*→\\s*la\\s*cucina\\s*a\\s*legna$"
+   ]
+  },
+  "itk-soc-famiglia|K-978": {
+   "A": [
+    "^(?=.*Una\\s*famiglia\\s*fa\\s*le\\s*tagliatelle\\.\\s*Che\\s*cosa\\s*le\\s*serve\\?).*→\\s*il\\s*mattarello$",
+    "^(?=.*Una\\s*famiglia\\s*va\\s*a\\s*camminare\\s*in\\s*montagna\\.\\s*Che\\s*cosa\\s*le\\s*serve\\?).*→\\s*gli\\s*scarponi$",
+    "^(?=.*Una\\s*famiglia\\s*festeggia\\s*un\\s*compleanno\\.\\s*Che\\s*cosa\\s*le\\s*serve\\?).*→\\s*le\\s*candeline$"
+   ],
+   "B": [
+    "^(?=.*Una\\s*famiglia\\s*beve\\s*il\\s*tè\\s*con\\s*gli\\s*amici\\.\\s*Che\\s*cosa\\s*le\\s*serve\\?).*→\\s*la\\s*teiera$",
+    "^(?=.*Una\\s*famiglia\\s*apparecchia\\s*per\\s*il\\s*pranzo\\.\\s*Che\\s*cosa\\s*le\\s*serve\\?).*→\\s*il\\s*piatto\\s*e\\s*le\\s*posate$",
+    "^(?=.*Una\\s*famiglia\\s*parla\\s*con\\s*la\\s*nonna\\s*lontana\\.\\s*Che\\s*cosa\\s*le\\s*serve\\?).*→\\s*il\\s*cellulare$"
+   ]
+  },
+  "itk-soc-emozioni|K-334": {
+   "A": [
+    "^(?=.*Quale\\s*faccia\\s*è\\s*felice\\?).*→\\s*felice$",
+    "^(?=.*Quale\\s*faccia\\s*è\\s*arrabbiata\\?).*→\\s*arrabbiata$",
+    "^(?=.*Quale\\s*faccia\\s*è\\s*spaventata\\?).*→\\s*spaventata$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*faccia\\s*è\\s*triste\\?).*→\\s*triste$",
+    "^(?=.*Quale\\s*faccia\\s*è\\s*stanca\\?).*→\\s*stanca$",
+    "^(?=.*Quale\\s*faccia\\s*è\\s*sorpresa\\?).*→\\s*sorpresa$"
+   ]
+  },
+  "itk-soc-emozioni|K-873": {
+   "A": [
+    "^(?=.*C’è\\s*un\\s*gioco\\s*solo\\s*per\\s*due\\.\\s*Dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*fanno\\s*a\\s*turno\\s*con\\s*la\\s*clessidra$",
+    "^(?=.*E\\s*qui,\\s*dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*uno\\s*propone\\s*un’idea$"
+   ],
+   "B": [
+    "^(?=.*C’è\\s*un\\s*gioco\\s*solo\\s*per\\s*due\\.\\s*Dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*pedalano\\s*insieme$",
+    "^(?=.*E\\s*qui,\\s*dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*chiedono\\s*aiuto\\s*a\\s*un\\s*adulto$"
+   ]
+  },
+  "itk-soc-tempo|K-095": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*c’era\\s*sulla\\s*Terra\\s*prima\\s*delle\\s*persone\\?).*→\\s*i\\s*dinosauri$",
+    "^(?=.*Quale\\s*foto\\s*è\\s*stata\\s*fatta\\s*quando\\s*la\\s*nonna\\s*era\\s*bambina\\?).*→\\s*la\\s*foto\\s*vecchia$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*viveva\\s*tanto\\s*tempo\\s*fa\\s*dietro\\s*le\\s*mura\\s*con\\s*le\\s*torri\\?).*→\\s*il\\s*cavaliere\\s*e\\s*il\\s*castello$",
+    "^(?=.*Quale\\s*foto\\s*è\\s*la\\s*più\\s*nuova\\s*di\\s*tutte\\?).*→\\s*la\\s*foto\\s*di\\s*oggi$"
+   ]
+  },
+  "itk-soc-tempo|K-965": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*ci\\s*mettiamo\\s*sul\\s*viso\\s*a\\s*Carnevale\\?).*→\\s*la\\s*maschera$",
+    "^(?=.*Quale\\s*cosa\\s*si\\s*accende\\s*per\\s*il\\s*Capodanno\\s*cinese\\?).*→\\s*la\\s*lanterna\\s*rossa$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*si\\s*lancia\\s*per\\s*gioco\\s*a\\s*Carnevale\\?).*→\\s*i\\s*coriandoli$",
+    "^(?=.*Quale\\s*cosa\\s*si\\s*accende\\s*in\\s*molte\\s*case\\s*a\\s*Natale\\?).*→\\s*l’abete\\s*con\\s*le\\s*luci$"
+   ]
+  },
+  "itk-soc-sicurezza|K-977": {
+   "A": [
+    "^(?=.*Dove\\s*attraversano\\s*la\\s*strada\\s*in\\s*modo\\s*sicuro\\?).*→\\s*sulle\\s*strisce$",
+    "^(?=.*E\\s*qui,\\s*dove\\s*attraversano\\s*in\\s*modo\\s*sicuro\\?).*→\\s*sulle\\s*strisce\\s*con\\s*il\\s*semaforo\\s*verde$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*attraversano\\s*la\\s*strada\\s*in\\s*modo\\s*sicuro\\?).*→\\s*sulle\\s*strisce\\s*con\\s*il\\s*semaforo\\s*verde$",
+    "^(?=.*E\\s*qui,\\s*dove\\s*attraversano\\s*in\\s*modo\\s*sicuro\\?).*→\\s*sulle\\s*strisce$"
+   ]
+  },
+  "itk-soc-sicurezza|K-806": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*lasciamo\\s*agli\\s*adulti\\?).*→\\s*i\\s*fiammiferi$",
+    "^(?=.*E\\s*qui,\\s*quale\\s*cosa\\s*non\\s*tocchiamo\\?).*→\\s*il\\s*detersivo$",
+    "^(?=.*Quale\\s*cosa\\s*è\\s*pericolosa\\?).*→\\s*la\\s*presa\\s*elettrica$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*lasciamo\\s*agli\\s*adulti\\?).*→\\s*le\\s*medicine$",
+    "^(?=.*E\\s*qui,\\s*quale\\s*cosa\\s*non\\s*tocchiamo\\?).*→\\s*il\\s*ferro\\s*da\\s*stiro\\s*acceso$",
+    "^(?=.*Quale\\s*cosa\\s*è\\s*pericolosa\\?).*→\\s*il\\s*forno\\s*acceso$"
+   ]
+  },
+  "itk-soc-paese|K-213": {
+   "A": [
+    "^(?=.*Chi\\s*usa\\s*il\\s*trattore\\?).*→\\s*chi\\s*coltiva\\s*i\\s*campi$",
+    "^(?=.*Chi\\s*usa\\s*la\\s*sega\\?).*→\\s*chi\\s*lavora\\s*il\\s*legno$",
+    "^(?=.*Chi\\s*usa\\s*il\\s*termometro\\?).*→\\s*chi\\s*cura\\s*i\\s*malati$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*usa\\s*la\\s*pentola\\?).*→\\s*chi\\s*cucina$",
+    "^(?=.*Chi\\s*usa\\s*il\\s*rastrello\\?).*→\\s*chi\\s*cura\\s*il\\s*giardino$",
+    "^(?=.*Chi\\s*consegna\\s*le\\s*lettere\\?).*→\\s*chi\\s*porta\\s*la\\s*posta$"
+   ]
+  },
+  "itk-soc-paese|K-982": {
+   "A": [
+    "^(?=.*Dove\\s*troviamo\\s*le\\s*conchiglie\\?).*→\\s*il\\s*mare$",
+    "^(?=.*Dove\\s*crescono\\s*il\\s*riso\\s*e\\s*il\\s*grano,\\s*in\\s*campi\\s*grandi\\s*e\\s*piatti\\?).*→\\s*la\\s*pianura$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*saliamo\\s*con\\s*gli\\s*scarponi\\s*fino\\s*alla\\s*cima\\?).*→\\s*la\\s*montagna$",
+    "^(?=.*Dove\\s*passa\\s*il\\s*tram,\\s*in\\s*mezzo\\s*ai\\s*palazzi\\?).*→\\s*la\\s*città$"
+   ]
+  },
+  "itk-soc-insieme|K-966": {
+   "A": [
+    "^(?=.*Quale\\s*gioco\\s*ha\\s*più\\s*voti\\?).*→\\s*la\\s*palla,\\s*5\\s*voti$",
+    "^(?=.*Quale\\s*gioco\\s*ha\\s*meno\\s*voti\\?).*→\\s*nascondino,\\s*2\\s*voti$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*gioco\\s*ha\\s*più\\s*voti\\?).*→\\s*lo\\s*scivolo,\\s*6\\s*voti$",
+    "^(?=.*Quale\\s*gioco\\s*ha\\s*meno\\s*voti\\?).*→\\s*il\\s*girotondo,\\s*1\\s*voto$"
+   ]
+  },
+  "itk-soc-insieme|K-212": {
+   "A": [
+    "^(?=.*Di\\s*che\\s*cosa\\s*hanno\\s*bisogno\\s*tutti\\s*i\\s*bambini\\?).*→\\s*l’acqua$",
+    "^(?=.*E\\s*qui,\\s*di\\s*che\\s*cosa\\s*hanno\\s*bisogno\\s*tutti\\?).*→\\s*una\\s*casa$",
+    "^(?=.*Chi\\s*sta\\s*male,\\s*di\\s*che\\s*cosa\\s*ha\\s*bisogno\\?).*→\\s*le\\s*cure$"
+   ],
+   "B": [
+    "^(?=.*Di\\s*che\\s*cosa\\s*hanno\\s*bisogno\\s*tutti\\s*i\\s*bambini\\?).*→\\s*il\\s*pane$",
+    "^(?=.*E\\s*qui,\\s*di\\s*che\\s*cosa\\s*hanno\\s*bisogno\\s*tutti\\?).*→\\s*un\\s*letto\\s*per\\s*dormire$",
+    "^(?=.*Chi\\s*ha\\s*freddo,\\s*di\\s*che\\s*cosa\\s*ha\\s*bisogno\\?).*→\\s*un\\s*cappotto$"
+   ]
+  },
+  "itk-soc-mondo|K-784": {
+   "A": [
+    "^(?=.*Quale\\s*strumento\\s*suona\\s*quando\\s*ci\\s*soffiamo\\s*dentro\\?).*→\\s*il\\s*flauto\\s*di\\s*cannucce$",
+    "^(?=.*Quale\\s*strumento\\s*suona\\s*quando\\s*lo\\s*scuotiamo\\?).*→\\s*la\\s*maraca\\s*di\\s*bottiglia$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*strumento\\s*suona\\s*quando\\s*lo\\s*battiamo\\s*con\\s*le\\s*mani\\?).*→\\s*il\\s*tamburo\\s*di\\s*barattolo$",
+    "^(?=.*Quale\\s*strumento\\s*suona\\s*quando\\s*pizzichiamo\\s*gli\\s*elastici\\?).*→\\s*la\\s*chitarra\\s*di\\s*scatola$"
+   ]
+  },
+  "itk-soc-mondo|K-889": {
+   "A": [
+    "^(?=.*Dove\\s*sta\\s*il\\s*tablet\\s*mentre\\s*dormiamo\\?).*→\\s*in\\s*un’altra\\s*stanza$",
+    "^(?=.*Chi\\s*guarda\\s*il\\s*tablet\\s*nel\\s*modo\\s*giusto\\?).*→\\s*chi\\s*sta\\s*al\\s*tavolo,\\s*un\\s*po’\\s*lontano$"
+   ],
+   "B": [
+    "^(?=.*Suona\\s*il\\s*timer\\.\\s*Che\\s*cosa\\s*facciamo\\?).*→\\s*mettiamo\\s*giù\\s*il\\s*tablet$",
+    "^(?=.*In\\s*quale\\s*figura\\s*il\\s*tablet\\s*si\\s*guarda\\s*insieme\\s*a\\s*un\\s*adulto\\?).*→\\s*con\\s*il\\s*papà,\\s*dopo\\s*pranzo$"
+   ]
+  },
+  "itk-soc-saluto|K-705": {
+   "A": [
+    "^(?=.*Da\\s*piccoli\\s*bevevamo\\s*così\\.\\s*E\\s*adesso\\?).*→\\s*beviamo\\s*dal\\s*bicchiere$",
+    "^(?=.*Da\\s*piccoli\\s*disegnavamo\\s*così\\.\\s*E\\s*adesso\\?).*→\\s*disegniamo\\s*una\\s*casa$"
+   ],
+   "B": [
+    "^(?=.*Da\\s*piccoli\\s*dormivamo\\s*così\\.\\s*E\\s*adesso\\?).*→\\s*dormiamo\\s*nel\\s*letto$",
+    "^(?=.*Da\\s*piccoli\\s*ci\\s*muovevamo\\s*così\\.\\s*E\\s*adesso\\?).*→\\s*corriamo$"
+   ]
+  },
+  "itk-soc-saluto|K-589": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*mettiamo\\s*nello\\s*zaino\\s*per\\s*la\\s*scuola\\s*primaria\\?).*→\\s*l’astuccio$",
+    "^(?=.*Abbiamo\\s*fame\\s*durante\\s*l’intervallo\\.\\s*Che\\s*cosa\\s*serve\\s*nello\\s*zaino\\?).*→\\s*la\\s*merenda$",
+    "^(?=.*Alla\\s*primaria\\s*impariamo\\s*a\\s*scrivere\\.\\s*Su\\s*che\\s*cosa\\s*scriviamo\\?).*→\\s*il\\s*quaderno$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*mettiamo\\s*nello\\s*zaino\\s*per\\s*la\\s*scuola\\s*primaria\\?).*→\\s*il\\s*libro$",
+    "^(?=.*Abbiamo\\s*sete\\s*durante\\s*l’intervallo\\.\\s*Che\\s*cosa\\s*serve\\s*nello\\s*zaino\\?).*→\\s*la\\s*borraccia$",
+    "^(?=.*Alla\\s*primaria\\s*impariamo\\s*a\\s*scrivere\\.\\s*Con\\s*che\\s*cosa\\s*scriviamo\\?).*→\\s*la\\s*matita$"
+   ]
+  },
+  "year-k-science-beginning|K-205": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*il\\s*pulcino\\?).*→\\s*la\\s*gallina$",
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*il\\s*vitello\\?).*→\\s*la\\s*mucca$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*l’anatroccolo\\?).*→\\s*l’anatra$",
+    "^(?=.*Che\\s*cosa\\s*diventa\\s*l’agnello\\?).*→\\s*la\\s*pecora$"
+   ]
+  },
+  "year-k-science-beginning|K-055": {
+   "A": [
+    "^(?=.*Piove\\s*forte\\.\\s*Sotto\\s*che\\s*cosa\\s*restiamo\\s*asciutti\\?).*→\\s*l’ombrello$",
+    "^(?=.*L’erba\\s*è\\s*bagnata\\.\\s*Che\\s*cosa\\s*tiene\\s*asciutti\\s*i\\s*piedi\\?).*→\\s*gli\\s*stivali$"
+   ],
+   "B": [
+    "^(?=.*Piove\\s*e\\s*andiamo\\s*in\\s*cortile\\.\\s*Che\\s*cosa\\s*tiene\\s*asciutti\\s*i\\s*vestiti\\?).*→\\s*l’impermeabile$",
+    "^(?=.*Piove\\s*sul\\s*nostro\\s*libro\\.\\s*Dove\\s*lo\\s*mettiamo\\s*perché\\s*resti\\s*asciutto\\?).*→\\s*nel\\s*sacchetto\\s*di\\s*plastica$"
+   ]
+  },
+  "year-k-science-beginning|K-691": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*la\\s*capra\\?).*→\\s*l’erba$",
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*il\\s*cane\\?).*→\\s*le\\s*crocchette$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*il\\s*coniglio\\?).*→\\s*il\\s*fieno$",
+    "^(?=.*Che\\s*cosa\\s*mangia\\s*il\\s*gatto\\?).*→\\s*le\\s*crocchette$"
+   ]
+  },
+  "year-k-science-middle|K-964": {
+   "A": [
+    "^(?=.*Dove\\s*cresce\\s*la\\s*cipolla\\?).*→\\s*sotto\\s*terra$",
+    "^(?=.*Dove\\s*cresce\\s*l’arancia\\?).*→\\s*su\\s*un\\s*albero$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*cresce\\s*il\\s*limone\\?).*→\\s*su\\s*un\\s*albero$",
+    "^(?=.*Dove\\s*cresce\\s*il\\s*ravanello\\?).*→\\s*sotto\\s*terra$"
+   ]
+  },
+  "year-k-science-middle|K-322": {
+   "A": [
+    "^(?=.*Mangiamo\\s*l’anguria\\s*fresca\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’estate$",
+    "^(?=.*Raccogliamo\\s*le\\s*ghiande\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’autunno$"
+   ],
+   "B": [
+    "^(?=.*Andiamo\\s*in\\s*spiaggia\\s*con\\s*il\\s*costume\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’estate$",
+    "^(?=.*La\\s*zucca\\s*è\\s*matura\\.\\s*Com’è\\s*l’albero\\?).*→\\s*l’autunno$"
+   ]
+  },
+  "year-k-science-middle|K-355": {
+   "A": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*guardo\\s*le\\s*figure\\s*di\\s*un\\s*libro\\?).*→\\s*l’occhio$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*se\\s*la\\s*sabbia\\s*è\\s*calda\\?).*→\\s*la\\s*mano$"
+   ],
+   "B": [
+    "^(?=.*Con\\s*che\\s*cosa\\s*vedo\\s*l’arcobaleno\\?).*→\\s*l’occhio$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*sento\\s*se\\s*un\\s*sasso\\s*è\\s*ruvido\\?).*→\\s*la\\s*mano$"
+   ]
+  },
+  "year-k-science-middle|K-687": {
+   "A": [
+    "^(?=.*Il\\s*sole\\s*scotta\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*il\\s*cappello$",
+    "^(?=.*Ho\\s*la\\s*gola\\s*secca\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*l’acqua$"
+   ],
+   "B": [
+    "^(?=.*Ho\\s*i\\s*piedi\\s*freddi\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*le\\s*calze$",
+    "^(?=.*Ho\\s*la\\s*pancia\\s*vuota\\.\\s*Di\\s*che\\s*cosa\\s*ho\\s*bisogno\\?).*→\\s*il\\s*pane$"
+   ]
+  },
+  "year-k-science-middle|K-380": {
+   "A": [
+    "^(?=.*Ho\\s*finito\\s*la\\s*doccia\\.\\s*Con\\s*che\\s*cosa\\s*mi\\s*asciugo\\?).*→\\s*l’asciugamano$",
+    "^(?=.*Che\\s*cosa\\s*metto\\s*sullo\\s*spazzolino\\?).*→\\s*il\\s*dentifricio$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*cane\\s*mi\\s*ha\\s*leccato\\s*le\\s*mani\\.\\s*Con\\s*che\\s*cosa\\s*le\\s*lavo\\?).*→\\s*il\\s*sapone$",
+    "^(?=.*Devo\\s*starnutire\\.\\s*Che\\s*cosa\\s*prendo\\?).*→\\s*il\\s*fazzoletto$"
+   ]
+  },
+  "year-k-science-middle|K-690": {
+   "A": [
+    "^(?=.*È\\s*arrivato\\s*il\\s*vento\\s*freddo\\.\\s*Che\\s*cosa\\s*mettiamo\\s*al\\s*collo\\?).*→\\s*la\\s*sciarpa$",
+    "^(?=.*Piove\\s*forte\\.\\s*Che\\s*cosa\\s*mettiamo\\s*sopra\\s*i\\s*vestiti\\?).*→\\s*l’impermeabile$"
+   ],
+   "B": [
+    "^(?=.*Fa\\s*caldo\\s*e\\s*andiamo\\s*al\\s*mare\\.\\s*Che\\s*cosa\\s*mettiamo\\s*ai\\s*piedi\\?).*→\\s*i\\s*sandali$",
+    "^(?=.*Fa\\s*freddo\\.\\s*Che\\s*cosa\\s*mettiamo\\s*prima\\s*di\\s*uscire\\?).*→\\s*il\\s*cappotto$"
+   ]
+  },
+  "year-k-science-end|K-897": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*tira\\s*a\\s*sé\\s*la\\s*calamita\\?).*→\\s*un\\s*dado\\s*di\\s*ferro$",
+    "^(?=.*Che\\s*cosa\\s*si\\s*muove\\s*verso\\s*la\\s*calamita\\?).*→\\s*il\\s*chiodo$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*tira\\s*a\\s*sé\\s*la\\s*calamita\\?).*→\\s*la\\s*graffetta$",
+    "^(?=.*Che\\s*cosa\\s*si\\s*muove\\s*verso\\s*la\\s*calamita\\?).*→\\s*il\\s*bullone$"
+   ]
+  },
+  "year-k-science-end|K-967": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*fa\\s*quest’ombra\\?).*→\\s*la\\s*chiave$",
+    "^(?=.*E\\s*quest’ombra,\\s*quale\\s*cosa\\s*la\\s*fa\\?).*→\\s*l’annaffiatoio$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*fa\\s*quest’ombra\\?).*→\\s*il\\s*martello$",
+    "^(?=.*E\\s*quest’ombra,\\s*quale\\s*cosa\\s*la\\s*fa\\?).*→\\s*la\\s*bicicletta$"
+   ]
+  },
+  "year-k-science-end|K-973": {
+   "A": [
+    "^(?=.*Chi\\s*ha\\s*sei\\s*zampe\\?).*→\\s*l’ape$",
+    "^(?=.*Chi\\s*striscia\\s*e\\s*non\\s*ha\\s*zampe\\?).*→\\s*la\\s*lumaca$"
+   ],
+   "B": [
+    "^(?=.*Conta\\s*bene:\\s*chi\\s*ne\\s*ha\\s*otto\\?).*→\\s*il\\s*ragno$",
+    "^(?=.*Chi\\s*striscia\\s*e\\s*non\\s*ha\\s*zampe\\?).*→\\s*il\\s*lombrico$"
+   ]
+  },
+  "year-k-science-end|K-201": {
+   "A": [
+    "^(?=.*Chi\\s*nasce,\\s*mangia\\s*e\\s*cresce\\?).*→\\s*il\\s*coniglio$",
+    "^(?=.*Quale\\s*è\\s*un\\s*essere\\s*vivente\\?).*→\\s*il\\s*girasole$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*nasce,\\s*mangia\\s*e\\s*cresce\\?).*→\\s*la\\s*farfalla$",
+    "^(?=.*Quale\\s*è\\s*un\\s*essere\\s*vivente\\?).*→\\s*il\\s*pino$"
+   ]
+  },
+  "year-k-social-beginning|K-334": {
+   "A": [
+    "^(?=.*Chi\\s*è\\s*contento\\?).*→\\s*contento$",
+    "^(?=.*Chi\\s*è\\s*arrabbiato\\?).*→\\s*arrabbiato$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*è\\s*triste\\?).*→\\s*triste$",
+    "^(?=.*Chi\\s*ha\\s*sonno\\?).*→\\s*assonnato$"
+   ]
+  },
+  "year-k-social-beginning|K-213": {
+   "A": [
+    "^(?=.*Chi\\s*spegne\\s*gli\\s*incendi\\?).*→\\s*chi\\s*spegne\\s*gli\\s*incendi$",
+    "^(?=.*Chi\\s*prepara\\s*da\\s*mangiare\\s*al\\s*ristorante\\?).*→\\s*chi\\s*cucina$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*ci\\s*visita\\s*quando\\s*stiamo\\s*male\\?).*→\\s*chi\\s*cura$",
+    "^(?=.*Chi\\s*costruisce\\s*i\\s*tavoli\\s*e\\s*le\\s*sedie\\?).*→\\s*chi\\s*fa\\s*mobili$"
+   ]
+  },
+  "year-k-social-beginning|K-981": {
+   "A": [
+    "^(?=.*Dove\\s*andiamo\\s*quando\\s*è\\s*pronto\\s*il\\s*pranzo\\?).*→\\s*la\\s*mensa$",
+    "^(?=.*Dove\\s*c’è\\s*lo\\s*scivolo\\?).*→\\s*il\\s*giardino$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*andiamo\\s*quando\\s*ci\\s*scappa\\s*la\\s*pipì\\?).*→\\s*il\\s*bagno$",
+    "^(?=.*Dove\\s*corriamo\\s*e\\s*saltiamo\\s*quando\\s*fuori\\s*piove\\?).*→\\s*il\\s*salone$"
+   ]
+  },
+  "year-k-social-middle|K-716": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*usavano\\s*i\\s*bisnonni\\s*e\\s*oggi\\s*si\\s*usa\\s*poco\\?).*→\\s*il\\s*lavatoio$",
+    "^(?=.*Che\\s*cosa\\s*si\\s*accendeva\\s*la\\s*sera,\\s*prima\\s*della\\s*luce\\s*elettrica\\?).*→\\s*il\\s*lume$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*di\\s*casa\\s*usavano\\s*i\\s*bisnonni\\s*e\\s*oggi\\s*si\\s*usa\\s*poco\\?).*→\\s*la\\s*vecchia\\s*cucina$",
+    "^(?=.*Con\\s*che\\s*cosa\\s*si\\s*andava\\s*al\\s*mercato,\\s*prima\\s*delle\\s*automobili\\?).*→\\s*il\\s*carretto$"
+   ]
+  },
+  "year-k-social-middle|K-873": {
+   "A": [
+    "^(?=.*Due\\s*bambini\\s*vogliono\\s*la\\s*stessa\\s*cosa\\.\\s*Dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*mettono\\s*i\\s*pennarelli\\s*in\\s*mezzo$",
+    "^(?=.*E\\s*in\\s*queste\\s*figure,\\s*dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*fanno\\s*a\\s*turno$"
+   ],
+   "B": [
+    "^(?=.*Due\\s*bambini\\s*vogliono\\s*la\\s*stessa\\s*cosa\\.\\s*Dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*portano\\s*il\\s*secchiello\\s*insieme$",
+    "^(?=.*E\\s*in\\s*queste\\s*figure,\\s*dove\\s*trovano\\s*un\\s*accordo\\?).*→\\s*uno\\s*propone\\s*un’idea$"
+   ]
+  },
+  "year-k-social-middle|K-095": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*viene\\s*prima\\s*di\\s*tutto\\s*il\\s*resto\\?).*→\\s*i\\s*dinosauri$",
+    "^(?=.*Quale\\s*figura\\s*racconta\\s*di\\s*re\\s*e\\s*cavalieri\\?).*→\\s*il\\s*castello$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*è\\s*più\\s*vicino\\s*a\\s*oggi\\?).*→\\s*la\\s*foto\\s*vecchia$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*soltanto\\s*nei\\s*libri\\s*e\\s*nei\\s*musei,\\s*perché\\s*nessuno\\s*lo\\s*ha\\s*mai\\s*visto\\s*vivo\\?).*→\\s*i\\s*dinosauri$"
+   ]
+  },
+  "year-k-social-middle|K-961": {
+   "A": [
+    "^(?=.*Chi\\s*cucina\\s*per\\s*la\\s*mensa\\?).*→\\s*il\\s*cuoco$",
+    "^(?=.*Chi\\s*porta\\s*i\\s*bambini\\s*a\\s*scuola\\s*con\\s*lo\\s*scuolabus\\?).*→\\s*l’autista$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*spazza\\s*il\\s*corridoio\\?).*→\\s*la\\s*collaboratrice\\s*scolastica$",
+    "^(?=.*Chi\\s*sta\\s*in\\s*sezione\\s*con\\s*i\\s*bambini\\?).*→\\s*la\\s*maestra$"
+   ]
+  },
+  "year-k-social-end|K-806": {
+   "A": [
+    "^(?=.*Quale\\s*cosa\\s*può\\s*accendere\\s*un\\s*fuoco\\s*e\\s*la\\s*lasciamo\\s*ai\\s*grandi\\?).*→\\s*i\\s*fiammiferi$",
+    "^(?=.*Quale\\s*cosa\\s*prendiamo\\s*solo\\s*da\\s*un\\s*adulto\\?).*→\\s*le\\s*medicine$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*cosa\\s*può\\s*tagliare\\?).*→\\s*il\\s*coltello\\s*da\\s*cucina$",
+    "^(?=.*Quale\\s*cosa\\s*non\\s*si\\s*beve\\s*mai\\?).*→\\s*il\\s*detersivo$"
+   ]
+  },
+  "year-k-social-end|K-982": {
+   "A": [
+    "^(?=.*Dove\\s*facciamo\\s*il\\s*castello\\s*di\\s*sabbia\\?).*→\\s*il\\s*mare$",
+    "^(?=.*Dove\\s*troviamo\\s*i\\s*pendii,\\s*i\\s*boschi\\s*e\\s*la\\s*cima\\?).*→\\s*la\\s*montagna$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*i\\s*palazzi\\s*alti\\s*e\\s*tante\\s*strade\\?).*→\\s*la\\s*città$",
+    "^(?=.*Dove\\s*lavora\\s*il\\s*trattore,\\s*in\\s*campi\\s*piatti\\s*fino\\s*all’orizzonte\\?).*→\\s*la\\s*pianura$"
+   ]
+  },
+  "year-k-social-end|K-212": {
+   "A": [
+    "^(?=.*Senza\\s*quale\\s*cosa\\s*non\\s*si\\s*può\\s*stare\\?).*→\\s*il\\s*pane$",
+    "^(?=.*Di\\s*che\\s*cosa\\s*ha\\s*bisogno\\s*chiunque,\\s*grande\\s*o\\s*piccolo\\?).*→\\s*una\\s*casa$"
+   ],
+   "B": [
+    "^(?=.*Senza\\s*quale\\s*cosa\\s*non\\s*si\\s*può\\s*stare\\?).*→\\s*l’acqua$",
+    "^(?=.*Di\\s*che\\s*cosa\\s*ha\\s*bisogno\\s*chiunque,\\s*grande\\s*o\\s*piccolo\\?).*→\\s*le\\s*cure\\s*mediche$"
+   ]
+  },
+  "year-k-social-end|K-784": {
+   "A": [
+    "^(?=.*Quale\\s*strumento\\s*si\\s*suona\\s*con\\s*il\\s*fiato\\?).*→\\s*la\\s*tromba$",
+    "^(?=.*Quale\\s*strumento\\s*si\\s*suona\\s*battendo\\?).*→\\s*il\\s*tamburo$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*strumento\\s*si\\s*suona\\s*con\\s*il\\s*fiato\\?).*→\\s*il\\s*flauto$",
+    "^(?=.*Quale\\s*strumento\\s*si\\s*suona\\s*pizzicando\\s*le\\s*corde\\?).*→\\s*la\\s*chitarra$"
+   ]
+  }
+ },
+ "units": {
+  "itk-sci-autunno": {
+   "instruction": {
+    "K-964": "Guarda la figura. Cerchia il posto dove cresce.",
+    "K-322": "Guarda la figura. Cerchia l’albero di quella stagione."
+   },
+   "take": {
+    "K-964": 3,
+    "K-322": 3
+   },
+   "seeds": {
+    "K-964": 3,
+    "K-322": 3
+   },
+   "kindOnly": {
+    "K-964": "fk",
+    "K-322": "fk"
+   },
+   "keyAttr": {
+    "K-964": "mk",
+    "K-322": "mk"
+   },
+   "shapesOk": [
+    "K-964",
+    "K-322"
+   ],
+   "dropType": {
+    "K-341": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-sci-corpo": {
+   "instruction": {
+    "K-355": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-687": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-355": 3,
+    "K-687": 3
+   },
+   "seeds": {
+    "K-355": 3,
+    "K-687": 3
+   },
+   "kindOnly": {
+    "K-355": "fk",
+    "K-687": "fk"
+   },
+   "keyAttr": {
+    "K-355": "mk",
+    "K-687": "mk"
+   },
+   "shapesOk": [
+    "K-355",
+    "K-687"
+   ],
+   "dropType": {}
+  },
+  "itk-sci-salute": {
+   "instruction": {
+    "K-380": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-711": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-380": 3,
+    "K-711": 2
+   },
+   "seeds": {
+    "K-380": 3,
+    "K-711": 3
+   },
+   "kindOnly": {
+    "K-380": "fk",
+    "K-711": "fk"
+   },
+   "keyAttr": {
+    "K-380": "mk",
+    "K-711": "mk"
+   },
+   "shapesOk": [
+    "K-380",
+    "K-711"
+   ],
+   "dropType": {}
+  },
+  "itk-sci-inverno": {
+   "instruction": {
+    "K-690": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-211": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-690": 3,
+    "K-211": 2
+   },
+   "seeds": {
+    "K-690": 3,
+    "K-211": 3
+   },
+   "kindOnly": {
+    "K-690": "fk",
+    "K-211": "fk"
+   },
+   "keyAttr": {
+    "K-690": "mk",
+    "K-211": "mk"
+   },
+   "shapesOk": [
+    "K-690",
+    "K-211"
+   ],
+   "dropType": {}
+  },
+  "itk-sci-materiali": {
+   "instruction": {
+    "K-897": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-055": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-897": 3,
+    "K-055": 3
+   },
+   "seeds": {
+    "K-897": 3,
+    "K-055": 3
+   },
+   "kindOnly": {
+    "K-897": "fk",
+    "K-055": "fk"
+   },
+   "keyAttr": {
+    "K-897": "mk",
+    "K-055": "mk"
+   },
+   "shapesOk": [
+    "K-897",
+    "K-055"
+   ],
+   "dropType": {}
+  },
+  "itk-sci-luce": {
+   "instruction": {
+    "K-967": "Guarda l’ombra. Cerchia la figura giusta.",
+    "K-097": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-967": 3,
+    "K-097": 3
+   },
+   "seeds": {
+    "K-967": 3,
+    "K-097": 3
+   },
+   "kindOnly": {
+    "K-967": "fk",
+    "K-097": "fk"
+   },
+   "keyAttr": {
+    "K-967": "mk",
+    "K-097": "mk"
+   },
+   "shapesOk": [
+    "K-967",
+    "K-097"
+   ],
+   "dropType": {}
+  },
+  "itk-sci-primavera": {
+   "instruction": {
+    "K-973": "Conta le zampe con il dito. Cerchia la figura giusta.",
+    "K-205": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-973": 3,
+    "K-205": 2
+   },
+   "seeds": {
+    "K-973": 3,
+    "K-205": 3
+   },
+   "kindOnly": {
+    "K-973": "fk",
+    "K-205": "fk"
+   },
+   "keyAttr": {
+    "K-973": "mk",
+    "K-205": "mk"
+   },
+   "shapesOk": [
+    "K-973",
+    "K-205"
+   ],
+   "dropType": {}
+  },
+  "itk-sci-animali": {
+   "instruction": {
+    "K-691": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-201": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-691": 3,
+    "K-201": 3
+   },
+   "seeds": {
+    "K-691": 3,
+    "K-201": 3
+   },
+   "kindOnly": {
+    "K-691": "fk",
+    "K-201": "fk"
+   },
+   "keyAttr": {
+    "K-691": "mk",
+    "K-201": "mk"
+   },
+   "shapesOk": [
+    "K-691",
+    "K-201"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-accoglienza": {
+   "instruction": {
+    "K-981": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-961": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-981": 2,
+    "K-961": 2
+   },
+   "seeds": {
+    "K-981": 3,
+    "K-961": 3
+   },
+   "kindOnly": {
+    "K-981": "fk",
+    "K-961": "fk"
+   },
+   "keyAttr": {
+    "K-981": "mk",
+    "K-961": "mk"
+   },
+   "shapesOk": [
+    "K-981",
+    "K-961"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-famiglia": {
+   "instruction": {
+    "K-716": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-978": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-716": 3,
+    "K-978": 3
+   },
+   "seeds": {
+    "K-716": 3,
+    "K-978": 3
+   },
+   "kindOnly": {
+    "K-716": "fk",
+    "K-978": "fk"
+   },
+   "keyAttr": {
+    "K-716": "mk",
+    "K-978": "mk"
+   },
+   "shapesOk": [
+    "K-716",
+    "K-978"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-emozioni": {
+   "instruction": {
+    "K-334": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-873": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-334": 3,
+    "K-873": 2
+   },
+   "seeds": {
+    "K-334": 3,
+    "K-873": 3
+   },
+   "kindOnly": {
+    "K-334": "fk",
+    "K-873": "fk"
+   },
+   "keyAttr": {
+    "K-334": "mk",
+    "K-873": "mk"
+   },
+   "shapesOk": [
+    "K-334",
+    "K-873"
+   ],
+   "dropType": {
+    "K-331": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-soc-tempo": {
+   "instruction": {
+    "K-095": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-965": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-095": 2,
+    "K-965": 2
+   },
+   "seeds": {
+    "K-095": 3,
+    "K-965": 3
+   },
+   "kindOnly": {
+    "K-095": "fk",
+    "K-965": "fk"
+   },
+   "keyAttr": {
+    "K-095": "mk",
+    "K-965": "mk"
+   },
+   "shapesOk": [
+    "K-095",
+    "K-965"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-sicurezza": {
+   "instruction": {
+    "K-977": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-806": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-977": 2,
+    "K-806": 3
+   },
+   "seeds": {
+    "K-977": 3,
+    "K-806": 3
+   },
+   "kindOnly": {
+    "K-977": "fk",
+    "K-806": "fk"
+   },
+   "keyAttr": {
+    "K-977": "mk",
+    "K-806": "mk"
+   },
+   "shapesOk": [
+    "K-977",
+    "K-806"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-paese": {
+   "instruction": {
+    "K-213": "Guarda la figura e ascolta la domanda. Cerchia la persona giusta.",
+    "K-982": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-213": 3,
+    "K-982": 2
+   },
+   "seeds": {
+    "K-213": 3,
+    "K-982": 3
+   },
+   "kindOnly": {
+    "K-213": "fk",
+    "K-982": "fk"
+   },
+   "keyAttr": {
+    "K-213": "mk",
+    "K-982": "mk"
+   },
+   "shapesOk": [
+    "K-213",
+    "K-982"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-insieme": {
+   "instruction": {
+    "K-966": "Ogni puntino è il voto di un bambino. Conta i puntini e cerchia la figura giusta.",
+    "K-212": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-966": 2,
+    "K-212": 3
+   },
+   "seeds": {
+    "K-966": 3,
+    "K-212": 3
+   },
+   "kindOnly": {
+    "K-966": "fk",
+    "K-212": "fk"
+   },
+   "keyAttr": {
+    "K-966": "mk",
+    "K-212": "mk"
+   },
+   "shapesOk": [
+    "K-966",
+    "K-212"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-mondo": {
+   "instruction": {
+    "K-784": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-889": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-784": 2,
+    "K-889": 2
+   },
+   "seeds": {
+    "K-784": 3,
+    "K-889": 3
+   },
+   "kindOnly": {
+    "K-784": "fk",
+    "K-889": "fk"
+   },
+   "keyAttr": {
+    "K-784": "mk",
+    "K-889": "mk"
+   },
+   "shapesOk": [
+    "K-784",
+    "K-889"
+   ],
+   "dropType": {}
+  },
+  "itk-soc-saluto": {
+   "instruction": {
+    "K-705": "Guarda com’era prima. Cerchia la figura di adesso.",
+    "K-589": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-705": 2,
+    "K-589": 3
+   },
+   "seeds": {
+    "K-705": 3,
+    "K-589": 3
+   },
+   "kindOnly": {
+    "K-705": "fk",
+    "K-589": "fk"
+   },
+   "keyAttr": {
+    "K-705": "mk",
+    "K-589": "mk"
+   },
+   "shapesOk": [
+    "K-705",
+    "K-589"
+   ],
+   "dropType": {}
+  },
+  "year-k-science-beginning": {
+   "instruction": {
+    "K-205": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-055": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-691": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-205": 2,
+    "K-055": 2,
+    "K-691": 2
+   },
+   "seeds": {
+    "K-205": 3,
+    "K-055": 3,
+    "K-691": 3
+   },
+   "kindOnly": {
+    "K-205": "fk",
+    "K-055": "fk",
+    "K-691": "fk"
+   },
+   "keyAttr": {
+    "K-205": "mk",
+    "K-055": "mk",
+    "K-691": "mk"
+   },
+   "shapesOk": [
+    "K-205",
+    "K-055",
+    "K-691"
+   ]
+  },
+  "year-k-science-middle": {
+   "instruction": {
+    "K-964": "Guarda la figura. Cerchia il posto dove cresce.",
+    "K-322": "Guarda la figura. Cerchia l’albero di quella stagione.",
+    "K-355": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-687": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-380": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-690": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-964": 2,
+    "K-322": 2,
+    "K-355": 2,
+    "K-687": 2,
+    "K-380": 2,
+    "K-690": 2
+   },
+   "seeds": {
+    "K-964": 3,
+    "K-322": 3,
+    "K-355": 3,
+    "K-687": 3,
+    "K-380": 3,
+    "K-690": 3
+   },
+   "kindOnly": {
+    "K-964": "fk",
+    "K-322": "fk",
+    "K-355": "fk",
+    "K-687": "fk",
+    "K-380": "fk",
+    "K-690": "fk"
+   },
+   "keyAttr": {
+    "K-964": "mk",
+    "K-322": "mk",
+    "K-355": "mk",
+    "K-687": "mk",
+    "K-380": "mk",
+    "K-690": "mk"
+   },
+   "shapesOk": [
+    "K-964",
+    "K-322",
+    "K-355",
+    "K-687",
+    "K-380",
+    "K-690"
+   ]
+  },
+  "year-k-science-end": {
+   "instruction": {
+    "K-897": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-967": "Guarda l’ombra. Cerchia la figura giusta.",
+    "K-973": "Conta le zampe con il dito. Cerchia la figura giusta.",
+    "K-201": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-897": 2,
+    "K-967": 2,
+    "K-973": 2,
+    "K-201": 2
+   },
+   "seeds": {
+    "K-897": 3,
+    "K-967": 3,
+    "K-973": 3,
+    "K-201": 3
+   },
+   "kindOnly": {
+    "K-897": "fk",
+    "K-967": "fk",
+    "K-973": "fk",
+    "K-201": "fk"
+   },
+   "keyAttr": {
+    "K-897": "mk",
+    "K-967": "mk",
+    "K-973": "mk",
+    "K-201": "mk"
+   },
+   "shapesOk": [
+    "K-897",
+    "K-967",
+    "K-973",
+    "K-201"
+   ]
+  },
+  "year-k-social-beginning": {
+   "instruction": {
+    "K-334": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-213": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-981": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-334": 2,
+    "K-213": 2,
+    "K-981": 2
+   },
+   "seeds": {
+    "K-334": 3,
+    "K-213": 3,
+    "K-981": 3
+   },
+   "kindOnly": {
+    "K-334": "fk",
+    "K-213": "fk",
+    "K-981": "fk"
+   },
+   "keyAttr": {
+    "K-334": "mk",
+    "K-213": "mk",
+    "K-981": "mk"
+   },
+   "shapesOk": [
+    "K-334",
+    "K-213",
+    "K-981"
+   ]
+  },
+  "year-k-social-middle": {
+   "instruction": {
+    "K-716": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-873": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-095": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-961": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-716": 2,
+    "K-873": 2,
+    "K-095": 2,
+    "K-961": 2
+   },
+   "seeds": {
+    "K-716": 3,
+    "K-873": 3,
+    "K-095": 3,
+    "K-961": 3
+   },
+   "kindOnly": {
+    "K-716": "fk",
+    "K-873": "fk",
+    "K-095": "fk",
+    "K-961": "fk"
+   },
+   "keyAttr": {
+    "K-716": "mk",
+    "K-873": "mk",
+    "K-095": "mk",
+    "K-961": "mk"
+   },
+   "shapesOk": [
+    "K-716",
+    "K-873",
+    "K-095",
+    "K-961"
+   ]
+  },
+  "year-k-social-end": {
+   "instruction": {
+    "K-806": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-982": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-212": "Ascolta la domanda. Cerchia la figura giusta.",
+    "K-784": "Ascolta la domanda. Cerchia la figura giusta."
+   },
+   "take": {
+    "K-806": 2,
+    "K-982": 2,
+    "K-212": 2,
+    "K-784": 2
+   },
+   "seeds": {
+    "K-806": 3,
+    "K-982": 3,
+    "K-212": 3,
+    "K-784": 3
+   },
+   "kindOnly": {
+    "K-806": "fk",
+    "K-982": "fk",
+    "K-212": "fk",
+    "K-784": "fk"
+   },
+   "keyAttr": {
+    "K-806": "mk",
+    "K-982": "mk",
+    "K-212": "mk",
+    "K-784": "mk"
+   },
+   "shapesOk": [
+    "K-806",
+    "K-982",
+    "K-212",
+    "K-784"
+   ]
+  }
+ },
+ "drop": {
+  "itk-sci-autunno": {
+   "K:autumn-finds-sort": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:our-tree-through-the-year": "[units-world-k] The tree of the yard is looked at again in every season; the part with the seasons asks what it teaches.",
+   "K:fruit-vegetable": "[units-world-k] Asked in the observation at the beginning of the year.",
+   "K:animals-prepare-for-winter": "[units-world-k] Asked in the observation in the middle of the year."
+  },
+  "itk-sci-corpo": {
+   "K:human-body": "[units-world-k] The names of the parts are heard when the child is the robot.",
+   "K:human-body#il-mio-viso-e-le-parti": "[units-world-k] Nobody judges a face, not even a drawn one: pairs are found in front of the mirror.",
+   "K:joints-where-i-bend": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:what-my-body-does": "[units-world-k] The heart is felt with the hand after running; a card cannot show it.",
+   "K:human-life-cycle": "[units-world-k] How people grow is told with pictures of invented people; it is not asked."
+  },
+  "itk-sci-salute": {
+   "K:tooth-brushing": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:sleep-play": "[units-world-k] The evening is different in every family: no question about it has one right answer.",
+   "K:healthy-food": "[units-world-k] Food is tasted and talked about, never judged: no card sorts it.",
+   "K:foods-that-help-me-grow": "[units-world-k] Tasting is free, and nobody is watched while eating.",
+   "K:body-needs#sto-bene-o-sto-male-lo": "[units-world-k] How a child feels is no matter for an observation: the insegnante listens every day."
+  },
+  "itk-sci-inverno": {
+   "K:seasons#vestiti-dell-estate-e-dell-inverno": "[units-world-k] The part on dressing for the weather asks it.",
+   "K:weather-temperature": "[units-world-k] The weather of the week is looked at every morning at the window.",
+   "K:snow-ice-melt": "[units-world-k] Seen in the part the teacher watches at the end of this check."
+  },
+  "itk-sci-materiali": {
+   "K:air-is-there": "[units-world-k] The air is caught and felt: the try-out itself shows it.",
+   "K:what-dissolves": "[units-world-k] What dissolves is seen in the glass, after stirring.",
+   "K:ramp-to-target": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:push-pull": "[units-world-k] Pushing is heard and seen in the last part, when the hand opens.",
+   "K:what-things-are-for": "[units-world-k] Asked in the observation at the beginning of the year.",
+   "K:follow-a-build-sheet": "[units-world-k] The pinwheel turns or does not turn: the thing itself gives the answer."
+  },
+  "itk-sci-luce": {
+   "K:day-night": "[units-world-k] Asked in the observation at the beginning of the year.",
+   "K:sun-warms": "[units-world-k] Warm and cool stones are felt with the hand in the yard."
+  },
+  "itk-sci-primavera": {
+   "K:seed-journal": "[units-world-k] The bean grows over weeks: the drawings of the journal show what the child has seen.",
+   "K:kita-garden": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:plant-needs": "[units-world-k] What a plant needs is heard at the end of the last part.",
+   "P:caterpillar-to-butterfly": "[units-world-k] The life of a butterfly is played with the whole body.",
+   "P:birds-that-leave": "[units-world-k] The journey of the swallow is told and played."
+  },
+  "itk-sci-animali": {
+   "K:animal-groups-homes": "[units-world-k] Nest, den and hive are talked over with the picture; whoever has never seen them is not asked.",
+   "K:caring-for-animals": "[units-world-k] Care is seen on the day an animal is there.",
+   "K:recycling": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "P:peel-to-soil": "[units-world-k] The peels need weeks in the earth; the group looks together.",
+   "K:good-for-tomorrow": "[units-world-k] A tap that is turned off is seen every day."
+  },
+  "itk-soc-accoglienza": {
+   "K:kita-group-rules": "[units-world-k] Rules are lived in the section, not asked on a card.",
+   "K:put-materials-back": "[units-world-k] Asked in the observation at the beginning of the year.",
+   "K:me-and-a-friend": "[units-world-k] No child is compared with another one.",
+   "K:making-a-new-friend": "[units-world-k] Seen in the part the teacher watches at the end of this check."
+  },
+  "itk-soc-famiglia": {
+   "K:family": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:many-kinds-of-families": "[units-world-k] Every family counts: there is no right and no wrong answer."
+  },
+  "itk-soc-emozioni": {
+   "K:feelings#come-mi-sento-oggi": "[units-world-k] How a child feels today is nobody’s test.",
+   "K:calm-down": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:kind-words": "[units-world-k] Kind words are heard in play.",
+   "K:by-accident-or-on-purpose": "[units-world-k] Whether it was on purpose is talked over with puppets; a card would judge children.",
+   "K:space-bubble": "[units-world-k] Saying no is a right and is never observed.",
+   "K:keep-trying": "[units-world-k] Trying again is not measured."
+  },
+  "itk-soc-tempo": {
+   "K:yesterday-today-tomorrow": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:say-the-date": "[units-world-k] The calendar is done together every morning.",
+   "K:months-and-birthdays": "[units-world-k] The train of the months hangs on the wall and is used all year.",
+   "K:festivals-of-the-world#la-befana-un-racconto-dell-epifania": "[units-world-k] A tale is listened to and played."
+  },
+  "itk-soc-sicurezza": {
+   "K:road-safety": "[units-world-k] The part on crossing asks it in the street itself.",
+   "K:safety-gear": "[units-world-k] Helmets are put on and looked at in the section.",
+   "K:emergency-112": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:trusted-adults": "[units-world-k] Secrets and trust are never the matter of an observation.",
+   "K:my-home-address": "[units-world-k] The address of a child belongs to the family and is not written down."
+  },
+  "itk-soc-paese": {
+   "K:neighborhood-map": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:visit-nearby": "[units-world-k] The visit itself is the lesson.",
+   "K:our-country-on-the-map": "[units-world-k] The shape of Italy is a first meeting."
+  },
+  "itk-soc-insieme": {
+   "K:rights-of-every-child": "[units-world-k] Rights are not earned with a right answer; the part on needs touches them.",
+   "K:helping-others": "[units-world-k] Help is seen in the days of the section, and nobody counts it.",
+   "K:fair-for-everyone": "[units-world-k] What is fair has more than one good answer.",
+   "K:pretend-bakery": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:pretend-bakery#ti-do-mi-dai-il-baratto": "[units-world-k] A swap is good when both are pleased: no card knows that."
+  },
+  "itk-soc-mondo": {
+   "K:sound-story": "[units-world-k] Seen in the part the teacher watches at the end of this check.",
+   "K:songs-from-around-the-world": "[units-world-k] Greetings are sung together.",
+   "K:screen-feels-bad-get-help": "[units-world-k] What frightens a child is not asked."
+  },
+  "itk-soc-saluto": {
+   "K:big-questions": "[units-world-k] Big questions have no key.",
+   "K:goodbye-kindergarten": "[units-world-k] Seen in the part the teacher watches at the end of this check."
+  }
+ }
+}

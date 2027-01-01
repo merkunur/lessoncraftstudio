@@ -3707,10 +3707,10 @@
     },
     {
      "id": "INF25.F12",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The things a body needs to live."
+   "why": "The things a body needs to live; the child shows where it hurts and says it to an adult."
   },
   "K:push-pull": {
    "rows": [
@@ -4198,9 +4198,13 @@
     {
      "id": "INF25.5.O3",
      "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.C3",
+     "rel": "teaches"
     }
    ],
-   "why": "Places of a school found on its map."
+   "why": "The children walk through their school together, find the places again and guide somebody; then the places on its map."
   },
   "K:gym-course-on-paper": {
    "rows": [

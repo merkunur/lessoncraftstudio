@@ -9,10 +9,10 @@
    "itp-mat-quanti-siamo",
    "itp-bosco",
    "itp-animali-del-bosco",
-   "itp-pioggia-e-vento",
    "itp-il-mio-corpo",
-   "itp-mat-forme",
+   "itp-pioggia-e-vento",
    "itp-diritti",
+   "itp-mat-forme",
    "itp-la-mia-casa",
    "itp-luce-e-buio",
    "itp-aspettando-natale",
@@ -65,7 +65,7 @@
     "mani": "Impronte: una mano nel colore a tempera lavabile, una mano sul foglio grande della porta. Accanto scriviamo il nome in stampato maiuscolo.",
     "libro": "Guardiamo un libro di figure sulla giornata a scuola, senza leggere tutto: «Qui che cosa fanno? Lo facciamo anche noi?»",
     "osservo": "Osserviamo a che cosa si aggrappa ogni bambino quando saluta (un oggetto, una persona, un angolo) e glielo teniamo pronto anche domani.",
-    "cura": "Il distacco ha un gesto suo, sempre uguale: un bacio, un ciao alla finestra. Chi accompagna può essere chiunque: chiediamo «Chi viene con te oggi?», mai «Dov’è la mamma?»."
+    "cura": "Il distacco ha un gesto suo, sempre uguale: un abbraccio, un ciao alla finestra. Chi accompagna può essere chiunque: chiediamo «Chi viene con te oggi?» e salutiamo quella persona."
    },
    "points": [
     {
@@ -188,7 +188,10 @@
      ],
      "lines": [
       "INF25.5.C3"
-     ]
+     ],
+     "titles": {
+      "percorsi-e-labirinti-facile-k406-4": "Aiuta la bambina ad arrivare all’altalena"
+     }
     }
    ]
   },
@@ -205,8 +208,8 @@
    "why": "A tre anni «io» è una parola nuova e grandissima. Le diamo spazio: uno specchio, un nome, una cosa che mi piace. Nessuno viene paragonato a un altro.",
    "settimana": {
     "cerchio": "Lo specchio passa di mano in mano (uno di plastica infrangibile): «Chi c’è lì dentro?» Ognuno saluta la propria faccia.",
-    "filastrocca": "Nostra, si tocca la parte del viso: «Ho due occhi per guardare, / ho due orecchie per ascoltare, / ho un nasino e una boccuccia / che ti manda una pernacchiuccia!»",
-    "fuori": "«Chi sa saltare a piedi uniti? Chi sa rotolare?» Ognuno mostra una cosa che sa fare, gli altri provano.",
+    "filastrocca": "Nostra, si tocca la parte del viso: «Ho due occhi per guardare, / ho due orecchie per ascoltare, / ho un nasino e una linguetta / che ti fa una pernacchietta!»",
+    "fuori": "«Io so saltare a piedi uniti!» Ognuno mostra una cosa che sa fare, e chi ha voglia la prova.",
     "gioco": "Una scatola di cappelli, sciarpe e borse davanti allo specchio: chi sono adesso?",
     "mani": "Un foglio alto come il bambino, disteso per terra: seguiamo il contorno del corpo con un pastello grosso, poi il bambino lo colora come vuole.",
     "libro": "Un libro fatto da noi: una foto per ogni bambino (con il permesso della famiglia), un nome, una cosa che gli piace.",
@@ -516,7 +519,7 @@
      "strand": "literacy",
      "point": "K:describe-and-say-more",
      "id": "tema-frutta",
-     "title": "Indovina il frutto",
+     "title": "Indovina che cos’è: tre indizi",
      "goal": "Diciamo tre indizi, uno alla volta, e lasciamo il tempo di pensare.",
      "activity": "«È giallo, è lungo, si sbuccia…» Poi un bambino guarda nel sacchetto e dà lui un indizio.",
      "types": [
@@ -580,9 +583,21 @@
      "title": "Dal grappolo al succo",
      "goal": "Pigiamo l’uva insieme ai bambini e diciamo che cosa vediamo cambiare.",
      "activity": "Uva lavata in un sacchetto trasparente ben chiuso: si preme con le mani. Che cosa esce?",
-     "needs": "it-theme-1",
      "lines": [
       "INF25.5.C1"
+     ],
+     "types": [
+      "K-797"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
      ]
     },
     {
@@ -629,19 +644,19 @@
    "grade": "P",
    "subject": "theme",
    "month": "October",
-   "metaTitle": "Foglie, castagne e funghi: il bosco a 3 e 4 anni",
-   "metaDescription": "Il bosco d’autunno, 3 e 4 anni: {L} attività con foglie, castagne e pigne per raccogliere, contare, fare ritmi e sapere che un fungo si guarda e non si tocca.",
+   "metaTitle": "Autunno: foglie, castagne e funghi a 3 e 4 anni",
+   "metaDescription": "Il bosco d’autunno, 3 e 4 anni: {L} attività con foglie e pigne per raccogliere, mettere in fila, giocare alla tombola e sapere che un fungo si guarda e basta.",
    "weeks": 1,
    "why": "Un parco con tre alberi basta: sotto c’è già tutto il bosco. Raccogliamo, portiamo dentro, mettiamo in fila. E impariamo una regola seria: il fungo si guarda e si chiama un grande.",
    "settimana": {
     "cerchio": "Al centro un cesto con le cose trovate fuori: ognuno ne prende una e dice com’è. Punge? Rotola? Profuma?",
     "filastrocca": "Nostra, le mani scendono piano: «Foglia gialla, foglia rossa, / scendi giù senza una scossa. / Scendi piano, scendi giù, / dormi sotto anche tu!»",
     "fuori": "Nel parco con un secchiello a testa: foglie grandi, pigne, sassi più grandi di un pugno. Camminiamo nelle foglie secche e ascoltiamo il rumore.",
-    "gioco": "La tana: una coperta sul tavolo, foglie di stoffa, tre animali di peluche che vanno a dormire.",
+    "gioco": "La tana: una coperta sul tavolo, foglie di stoffa, tre animali di peluche che vanno a dormire. Sulla mensola alta il riccio della castagna, da guardare con un grande.",
     "mani": "Strofinamento: una foglia sotto il foglio, sopra si passa il pastello di cera steso. La foglia appare!",
     "libro": "Il libretto «Che cosa punge?»: nel bosco ci sono due ricci, uno è un animale e l’altro è la casa della castagna.",
     "osservo": "Osserviamo che cosa raccoglie ogni bambino: chi cerca solo foglie rosse, chi solo sassi. È già un modo di ordinare il mondo.",
-    "cura": "Le castagne matte non si mangiano e quelle buone sono dure: con i più piccoli le usiamo solo seduti con un adulto, contate prima e dopo. Bacche e funghi restano dove sono. Mani lavate al ritorno."
+    "cura": "In mano ai bambini vanno solo foglie, bastoni e cose più grandi di un pugno: castagne, ghiande e bacche le tiene l’adulto, e si guardano. I funghi restano dove sono. Mani lavate al ritorno."
    },
    "points": [
     {
@@ -671,7 +686,7 @@
      "strand": "math",
      "point": "P:nature-pattern-mat",
      "id": "tema-bosco",
-     "title": "Castagna, foglia, castagna",
+     "title": "Foglia gialla, foglia rossa: la fila del bosco",
      "goal": "Cominciamo noi la fila e la diciamo cantando, poi ci fermiamo e aspettiamo.",
      "activity": "Una fila lunga sul pavimento: pigna, foglia, pigna… Che cosa viene adesso?",
      "types": [
@@ -712,7 +727,7 @@
      "id": "tema-bosco",
      "title": "Un fungo! Lo guardo e chiamo un grande",
      "goal": "Mostriamo con il corpo che cosa si fa: mi fermo, guardo, tengo le mani dietro, chiamo.",
-     "activity": "Il gioco del fungo: un fungo di cartone nel giardino. Chi lo vede si ferma, mette le mani dietro e chiama «Maestra, un fungo!»",
+     "activity": "Il gioco del fungo: un fungo di cartone nel giardino. Chi lo vede si ferma, mette le mani dietro e chiama: «Un fungo!»",
      "types": [
       "K-145"
      ],
@@ -772,8 +787,8 @@
     "cerchio": "Un animale di peluche sta nascosto sotto un telo: vediamo solo la coda. Chi è?",
     "filastrocca": "Nostra, sottovoce: «Riccio riccio, dove vai? / Tra le foglie dormirai. / Fuori piove, dentro no: / a primavera tornerò!»",
     "fuori": "Facciamo un mucchio di foglie in un angolo del giardino e lo lasciamo lì tutto l’inverno: è una casa per il riccio, se passa.",
-    "gioco": "La tana, il nido, il buco nell’albero: scatole di cartone grandi con un cuscino. Chi abita qui?",
-    "mani": "Il riccio di pasta di sale: una palla schiacciata e tanti rametti corti piantati da un adulto e dai bambini insieme.",
+    "gioco": "La tana, il nido, il buco nell’albero: scatole di cartone grandi e aperte, con un cuscino. Chi abita qui?",
+    "mani": "Il riccio di pasta morbida: una palla grande e tanti bastoncini larghi con la punta tonda, da piantare e da togliere.",
     "libro": "Un libro di figure sugli animali del bosco: prima cerchiamo l’animale, poi la sua casa.",
     "osservo": "Osserviamo chi ha paura degli animali, anche finti: può guardare da lontano, in braccio, e decidere lui quando avvicinarsi.",
     "cura": "Un animale vero non si tocca e non gli si dà il latte: chiamiamo un grande. Lo diciamo sempre allo stesso modo."
@@ -893,7 +908,10 @@
      ],
      "lines": [
       "INF25.5.C3"
-     ]
+     ],
+     "titles": {
+      "percorsi-e-labirinti-facile-k405-4": "Aiuta lo scoiattolo ad arrivare alla pigna"
+     }
     }
    ]
   },
@@ -913,7 +931,7 @@
     "filastrocca": "Tradizionale, si dice piano piano: «Piove, piove, / la gatta non si muove, / si accende la candela, / si dice buonasera!»",
     "fuori": "Usciamo sotto una pioggia leggera con stivali e mantella: ascoltiamo la pioggia sull’ombrello, cerchiamo le pozzanghere, ci saltiamo dentro.",
     "gioco": "La giornata del vento: fazzoletti leggeri e un ventaglio di cartone. Chi fa volare il fazzoletto fino al muro?",
-    "mani": "La girandola: quattro ali di carta già tagliate, la punta con il fermacampione la mette l’adulto, il colore lo mettono i bambini.",
+    "mani": "La girandola: quattro ali di carta già tagliate. Il colore lo mettono i bambini, la punta la mette l’adulto e la copre con il nastro.",
     "libro": "Il libretto «Il temporale»: Linda va via dalla finestra. E dopo il tuono, che cosa arriva?",
     "osservo": "Osserviamo chi ha paura del tuono: gli diamo un compito, battere il tamburo del temporale quando lo dice lui.",
     "cura": "Calzini di ricambio per tutti nell’armadietto. Se c’è temporale con i lampi si resta dentro. La storia di Martino la racconta chi la festeggia; chi non la conosce la ascolta come una storia di freddo e di aiuto."
@@ -1070,7 +1088,7 @@
     "filastrocca": "Tradizionale, tutti in cerchio, si va giù all’ultimo verso: «Giro giro tondo, / casca il mondo, / casca la terra, / tutti giù per terra!»",
     "fuori": "Passeggiata delle orecchie: camminiamo in silenzio e a ogni rumore nuovo alziamo una mano.",
     "gioco": "Gli animali che dormono: tutti sdraiati e fermi, chi sente il triangolo si sveglia piano.",
-    "mani": "Barattoli degli odori con il coperchio bucato: arancia, menta, cannella, caffè. Si annusa e basta, il barattolo lo tiene l’adulto.",
+    "mani": "Barattoli di plastica con il coperchio bucato: arancia, menta, cannella. Si annusa e basta, il barattolo lo tiene l’adulto, e prima si guardano le allergie.",
     "libro": "Un libro da toccare fatto con noi: una pagina di velluto, una di carta vetrata fine, una di spugna.",
     "osservo": "Osserviamo chi non sopporta certi rumori o certe cose sotto le dita: può farlo con le calze, con un bastoncino, oppure guardare.",
     "cura": "Niente bende sugli occhi se il bambino non vuole: basta chiuderli o guardare in su. Chi usa occhiali o apparecchi acustici li mostra solo se ne ha voglia."
@@ -1163,7 +1181,6 @@
      "title": "Sto bene o sto male? Mi fa male qui",
      "goal": "Ci chiniamo, chiediamo «Dove ti fa male?» e crediamo a quello che il bambino mostra.",
      "activity": "L’orsetto ha la bua: dove? Un bambino mette il cerotto di carta sul punto giusto.",
-     "needs": "it-science-1",
      "copies": [
       [
        7
@@ -1171,6 +1188,9 @@
      ],
      "lines": [
       "INF25.2.O4"
+     ],
+     "types": [
+      "K-809"
      ]
     },
     {
@@ -1179,7 +1199,7 @@
      "id": "tema-il-mio-corpo",
      "title": "Il burattino che si piega",
      "goal": "Muoviamo un braccio alla volta davanti allo specchio e diciamo dove si piega.",
-     "activity": "«Il burattino alza un braccio, il burattino si siede!» Uno comanda, tutti si muovono così.",
+     "activity": "«Il burattino piega un ginocchio, il burattino gira la testa!» Uno comanda, tutti si muovono così.",
      "types": [
       "K-003"
      ],
@@ -1244,7 +1264,7 @@
     "mani": "La mano di ognuno su un foglio grande intorno a un cerchio: «Eccoci tutti».",
     "libro": "Un libro di figure sui bambini del mondo: guardiamo che cosa fanno di uguale a noi.",
     "osservo": "Osserviamo quante volte al giorno un bambino può decidere davvero qualcosa. Proviamo ad aggiungerne una.",
-    "cura": "Non parliamo di diritti negati con i più piccoli. Se un bambino racconta una cosa pesante, lo ascoltiamo subito e poi parliamo con la coordinatrice, non con gli altri bambini."
+    "cura": "Non parliamo di diritti negati con i più piccoli. Se un bambino racconta una cosa pesante, ascoltalo con calma e segui la nota «Giocare, imparare, essere curato», parola per parola."
    },
    "points": [
     {
@@ -1371,7 +1391,7 @@
     "mani": "Una casa per la famiglia di dita: scatola da scarpe, finestre ritagliate dall’adulto, stoffe da incollare.",
     "libro": "Il libretto «La mia famiglia»: il nonno, la nonna, e poi tutti a cena. A casa tua chi c’è a cena? Racconta solo chi ha voglia.",
     "osservo": "Osserviamo nel gioco della casa quali parole e quali gesti porta ogni bambino, senza fare domande.",
-    "cura": "Diciamo «le persone che vivono con te», non «mamma e papà». Un bambino può disegnare una casa sola, due case, una casa lontana. Nessun disegno viene corretto."
+    "cura": "Diciamo «le persone che vivono con te». Un bambino può disegnare una casa sola, due case, una casa lontana. Nessun disegno viene corretto."
    },
    "points": [
     {
@@ -1527,11 +1547,11 @@
     "cerchio": "Chiudiamo le tende, accendiamo una sola lampada e parliamo sottovoce: che cosa si vede ancora?",
     "filastrocca": "Nostra, da dire piano: «Buio buio, dove sei? / Sotto il letto? Vieni, dai! / Con la luce che ho qui in mano / te ne vai piano pianino!»",
     "fuori": "Quando fa quasi buio, o al mattino presto, guardiamo quali luci sono accese nella strada: lampioni, finestre, fari, semaforo.",
-    "gioco": "La grotta: una coperta su due sedie e una torcia per volta. Si entra in due, si racconta una storia piccola.",
+    "gioco": "La grotta: una coperta su un tavolo basso e una torcia per volta. Si entra in due, si racconta una storia piccola.",
     "mani": "La lanterna di carta: un barattolo di plastica trasparente, carta velina colorata da incollare, dentro una lucina a pile chiusa.",
     "libro": "Il libretto «È sera»: la bambina dice buonanotte alla luna. E il gufo che cosa dice?",
     "osservo": "Osserviamo chi vuole tenere la mano nel buio e chi vuole tenere la torcia: diamo a ognuno quello che gli serve.",
-    "cura": "Solo luci a pile, con lo sportellino avvitato: mai candele accese né pile a bottone in mano ai bambini. La torcia non si punta negli occhi. Di Santa Lucia parla chi la festeggia: in molte città del Nord porta i doni, a Siracusa è la festa della città."
+    "cura": "Solo luci a pile, con lo sportellino avvitato: niente fiamme e niente pile a bottone in mano ai bambini. La torcia non si punta negli occhi. Di Santa Lucia parla chi la festeggia: in alcune città del Nord arriva di notte con l’asinello, a Siracusa è la festa della città."
    },
    "points": [
     {
@@ -1673,11 +1693,11 @@
    "weeks": 1,
    "why": "Aspettare è difficile a tre anni. Lo rendiamo visibile: una cosa piccola al giorno, un profumo di biscotti, una storia. Chi festeggia racconta, chi non festeggia impasta e ascolta con noi.",
    "settimana": {
-    "cerchio": "La scatola dell’attesa: ogni mattina si apre una casella con un gesto da fare insieme, non un regalo: un canto, un abbraccio a chi lo vuole, una passeggiata.",
+    "cerchio": "La scatola dell’attesa: ogni mattina si apre una casella con un gesto da fare insieme: un canto, un abbraccio a chi lo vuole, una passeggiata.",
     "filastrocca": "Nostra: «Impasta impasta la farina, / una manina, un’altra manina, / uno stellino, un cuoricino, / e il forno scalda il biscottino!»",
     "fuori": "Cerchiamo le luci e le vetrine del quartiere, e un pino vero: come punge, come profuma?",
-    "gioco": "La bottega dei pacchetti: scatole, carta di giornale, nastri larghi. Si incarta, si regala, si apre, si ricomincia.",
-    "mani": "Decorazioni di pasta di sale: stelle e cuori con gli stampi, il buco per il nastro lo fa l’adulto.",
+    "gioco": "L’ufficio dei pacchetti: scatole vuote, carta di giornale, nastri larghi e corti. Si incarta, si apre, si ricomincia.",
+    "mani": "Decorazioni di feltro e di cartone: stelle e cuori grandi come una mano, da colorare e da appendere. Il buco per il nastro lo fa l’adulto.",
     "libro": "Il libretto «Il presepe»: il bue e l’asinello ci sono già, i tre re sono lontani. Chi arriva?",
     "osservo": "Osserviamo chi si stanca della festa: luci, musica, attesa sono tante. Un angolo senza decorazioni resta tranquillo.",
     "cura": "Per i biscotti controlliamo le allergie (uova, latte, glutine, frutta a guscio) e scegliamo una ricetta che possano mangiare tutti. Bacche e vischio restano fuori dalla sezione. La Stella e il presepe sono il racconto di chi crede: lo diciamo così."
@@ -1736,7 +1756,7 @@
      "id": "tema-aspettando-natale",
      "title": "Quale è diverso dagli altri?",
      "goal": "Mettiamo in fila poche decorazioni uguali e una diversa, e aspettiamo che la trovino.",
-     "activity": "Tre stelle e una campana in fila: chi non è come gli altri? Un bambino prepara la fila dopo.",
+     "activity": "Tre pigne grandi e un nastro rosso in fila: chi non è come gli altri? Un bambino prepara la fila dopo.",
      "types": [
       "K-039"
      ],
@@ -1798,15 +1818,15 @@
    "grade": "P",
    "subject": "theme",
    "month": "December",
-   "metaTitle": "Le feste nelle nostre famiglie: 3 e 4 anni",
-   "metaDescription": "Le feste nelle nostre famiglie, 3 e 4 anni: {L} attività per raccontare come si fa festa, preparare un messaggio, ballare in cerchio e contare i compleanni.",
+   "metaTitle": "Feste e tradizioni in famiglia: attività 3 e 4 anni",
+   "metaDescription": "Feste e tradizioni in famiglia, 3 e 4 anni: {L} attività per raccontare come si fa festa, preparare un messaggio, ballare in cerchio e contare i compleanni.",
    "weeks": 1,
-   "why": "Ogni famiglia ha le sue feste: Natale, Eid al-fitr, il Capodanno cinese, un compleanno. Chi le festeggia racconta che cosa si mangia, che cosa si canta. Gli altri ascoltano e fanno domande.",
+   "why": "Ogni famiglia ha le sue feste: Natale, Eid al-fitr, il Capodanno cinese, un compleanno. Chi le festeggia racconta che cosa si mangia, che cosa si canta. Gli altri ascoltano e fanno domande. Prima delle vacanze restano spesso due o tre giorni: scegliamo un’attività sola e riprendiamo le altre a gennaio.",
    "settimana": {
     "cerchio": "«Racconta una festa»: chi vuole porta un oggetto da casa (un piatto, un nastro, una canzone sul telefono di chi accompagna) e lo mostra.",
     "filastrocca": "Nostra, si batte il tempo sulle gambe: «Festa a casa tua, / festa a casa mia: / chi porta il pane, / chi l’allegria!»",
     "fuori": "Prepariamo un albero del giardino a festa: strisce di stoffa che si muovono al vento.",
-    "gioco": "La festa della bambola: si apparecchia, si balla, si soffia su candele di legno.",
+    "gioco": "La festa della bambola: si apparecchia, si balla, si soffia su una torta di legno.",
     "mani": "Una ghirlanda di mani: ognuno disegna e colora la propria, l’adulto ritaglia, insieme si incolla in cerchio.",
     "libro": "Un libro di fotografie della sezione: feste vere delle nostre famiglie, con il loro permesso, una frase per foto.",
     "osservo": "Osserviamo chi non racconta: forse a casa quest’anno non c’è festa. Gli diamo un compito bello, non una domanda.",
@@ -1883,7 +1903,7 @@
      "id": "tema-feste",
      "title": "A casa nostra si fa così",
      "goal": "Ascoltiamo le abitudini di casa e diciamo «Da te si fa così, da me si fa cosà».",
-     "activity": "«Quando è il mio compleanno io…» Si soffia, si canta, si mangia la pasta della nonna: ognuno mima la sua.",
+     "activity": "«Da me, prima di uscire, si saluta il gatto.» Ognuno mima un’abitudine sua, tutti la rifanno.",
      "types": [
       "K-978"
      ],
@@ -1933,16 +1953,16 @@
    "metaTitle": "La Befana e il ritorno a scuola: 3 e 4 anni",
    "metaDescription": "La Befana e il ritorno a scuola, 3 e 4 anni: {L} attività per ascoltare il racconto, smontare l’albero, aggiustare un gioco e dire i giorni della settimana.",
    "weeks": 1,
-   "why": "Si torna dopo le vacanze: qualcuno piange come a settembre, ed è normale. Riprendiamo le abitudini una per volta. Si racconta che la Befana sia passata di notte con la scopa: è una storia, e le storie si ascoltano tutte.",
+   "why": "Si torna dopo le vacanze: qualcuno piange come il primo giorno, e va bene così. Riprendiamo le abitudini una per volta. Si racconta che la Befana sia passata di notte con la scopa: è una storia, e le storie si ascoltano tutte. Se si rientra a metà settimana, il tema continua in quella dopo.",
    "settimana": {
     "cerchio": "Ci salutiamo come il primo giorno, con la palla che rotola. Poi chi vuole racconta una cosa delle vacanze, anche piccola: «Ho dormito».",
     "filastrocca": "Tradizionale: «La Befana vien di notte / con le scarpe tutte rotte, / con le toppe alla sottana: / viva, viva la Befana!»",
     "fuori": "In cerca di gemme: gli alberi sembrano vuoti, ma guardiamo bene la punta dei rami.",
-    "gioco": "Una scopa piccola, un fazzoletto da testa, una gonna lunga: chi vuole vola per la stanza.",
+    "gioco": "Una scopa piccola, uno scialle, una gonna lunga: chi vuole vola per la stanza.",
     "mani": "Una calza di carta grande da decorare con stoffe e pastelli: è un sacchetto per i disegni, non per i dolci.",
     "libro": "Raccontiamo noi, senza libro: «Una vecchina con la scopa cerca le case nel buio. Lascia qualcosa nella calza e se ne va piano». E voi, l’avete sentita?",
-    "osservo": "Osserviamo chi ha bisogno di ricominciare da capo con il distacco: per una settimana torniamo ai saluti lunghi di settembre.",
-    "cura": "Non chiediamo «Che cosa ti ha portato la Befana?»: non arriva in tutte le case. Nessun bambino è stato «cattivo», il carbone è un dolce per scherzo. Caramelle dure e piccole non entrano in sezione."
+    "osservo": "Osserviamo chi ha bisogno di ricominciare da capo con il distacco: per una settimana torniamo ai saluti lunghi dell’inizio dell’anno.",
+    "cura": "Non arriva in tutte le case, e nessuno deve raccontare che cosa ha ricevuto. Nessun bambino è stato «cattivo», il carbone è un dolce per scherzo. Caramelle dure e piccole non entrano in sezione."
    },
    "points": [
     {
@@ -1950,9 +1970,8 @@
      "point": "K:festivals-of-the-world",
      "id": "tema-befana",
      "title": "La Befana: si racconta che…",
-     "goal": "Raccontiamo la storia con una scopa e un fazzoletto, e diciamo sempre «Si racconta che…».",
-     "activity": "Tre cose sotto un telo: una scopa, una calza, un fazzoletto. Di chi sono?",
-     "needs": "it-social-1",
+     "goal": "Raccontiamo la storia con una scopa e una gonna lunga, e diciamo sempre «Si racconta che…».",
+     "activity": "Una gonna lunga e una scopa entrano in sezione: «Si racconta che…». Poi chi vuole fa un volo intorno al tappeto.",
      "copies": [
       [
        7
@@ -1960,6 +1979,9 @@
      ],
      "lines": [
       "INF25.1.O6"
+     ],
+     "types": [
+      "K-815"
      ]
     },
     {
@@ -1996,18 +2018,16 @@
      "types": [
       "K-613"
      ],
-     "copies": [
-      [
-       6,
-       "3 anni"
-      ],
-      [
-       1,
-       "4 anni"
-      ]
-     ],
      "lines": [
       "INF25.5.O2"
+     ],
+     "titles": {
+      "il-calendario-facile-k613-6": "La settimana da colorare: il giorno di oggi (3 anni)",
+      "il-calendario-k613": "La settimana da colorare: il giorno di oggi (4 anni)"
+     },
+     "pages": [
+      "il-calendario-facile-k613-6",
+      "il-calendario-k613"
      ]
     },
     {
@@ -2069,7 +2089,10 @@
      ],
      "lines": [
       "INF25.4.C6"
-     ]
+     ],
+     "titles": {
+      "disegno-guidato-facile-k402-2": "Ripassa un orsacchiotto passo dopo passo"
+     }
     }
    ]
   },
@@ -2081,15 +2104,15 @@
    "subject": "theme",
    "month": "January",
    "metaTitle": "Inverno e ghiaccio: attività per 3 e 4 anni",
-   "metaDescription": "Inverno e ghiaccio, 3 e 4 anni: {L} attività per toccare il ghiaccio che si scioglie, leggere le impronte nel fango, contare i guanti e muoversi con ogni tempo.",
+   "metaDescription": "Inverno e ghiaccio, 3 e 4 anni: {L} attività per toccare il ghiaccio che si scioglie, leggere le impronte nel fango, contare bambini e slitte, muoversi fuori.",
    "weeks": 1,
    "why": "Non nevica dappertutto, ma il freddo arriva ovunque: il fiato che fuma, la brina sull’erba, un cubetto che si scioglie in mano. Usciamo anche oggi, basta vestirsi.",
    "settimana": {
-    "cerchio": "Un cubetto di ghiaccio grande in una ciotola passa in cerchio: chi vuole lo tocca con un dito. Alla fine del cerchio è più piccolo!",
+    "cerchio": "Un blocco di ghiaccio più grande di un pugno passa in cerchio in una ciotola: chi vuole lo tocca con un dito. Alla fine del giro è ancora uguale?",
     "filastrocca": "Nostra, con le mani che si strofinano: «Freddo al naso, freddo al piede, / soffia il fiato e lui si vede! / Strofi strofi le manine, / calde calde, piccoline!»",
     "fuori": "Fiato che fuma, erba che scricchiola, pozzanghera con la pelle di ghiaccio: la tocchiamo con un bastone, non ci saliamo sopra.",
     "gioco": "Gli orsi nella tana: si dorme sotto la coperta, poi si esce a cercare una pigna, poi si torna a dormire.",
-    "mani": "Ghiaccio colorato: acqua e colorante alimentare in stampi grandi; il giorno dopo si dipinge con il cubetto infilato su un bastoncino largo.",
+    "mani": "Ghiaccio colorato: acqua e colorante alimentare in stampi grandi; il giorno dopo si dipinge con il blocco infilato su un bastoncino largo.",
     "libro": "Il libretto «Fa freddo»: il cappello, la sciarpa… e chi altro ha freddo?",
     "osservo": "Osserviamo le mani: chi le ha fredde e non lo dice. Le scaldiamo noi con le nostre.",
     "cura": "Prima di uscire cappello e guanti per tutti, con una scorta in sezione per chi non li ha, senza commenti. Il ghiaccio non si mette in bocca. Su uno stagno gelato non si va mai."
@@ -2122,7 +2145,7 @@
      "strand": "math",
      "point": "K:check-more-fewer-same",
      "id": "tema-inverno",
-     "title": "Guanti e bambini: di più, di meno, uguale",
+     "title": "Bambini e slitte: di più, di meno, uguale",
      "goal": "Accoppiamo le cose una per una con i bambini, prima di dire quale gruppo è più grande.",
      "activity": "Tre bambini, due sciarpe: bastano? Ognuno prende, e si vede.",
      "types": [
@@ -2220,15 +2243,15 @@
    "subject": "theme",
    "month": "January",
    "metaTitle": "Mi vesto da solo: autonomia a 3 e 4 anni",
-   "metaDescription": "Mi vesto da solo, 3 e 4 anni: {L} attività per mettere calze e scarpe nell’ordine giusto, chiedere aiuto, riprovare e ascoltare una cosa alla volta.",
+   "metaDescription": "Mi vesto da solo, 3 e 4 anni: {L} attività per capire che cosa si mette prima, chiedere aiuto, riprovare con calma e ascoltare una cosa alla volta.",
    "weeks": 1,
    "why": "Infilare un braccio nella manica è un lavoro serio. Diamo tempo: dieci minuti in più prima di uscire valgono più di una scheda. E se non riesce ancora, diciamo «ancora».",
    "settimana": {
     "cerchio": "Il cappotto magico: lo mettiamo per terra a rovescio, il colletto verso i piedi, mani nelle maniche… e hop, sopra la testa! Proviamo tutti.",
-    "filastrocca": "Nostra: «Prima il piede dentro il calzino, / poi nella scarpa, bel pulcino. / Una mano qua, una mano là, / tira su la zip: eccomi qua!»",
+    "filastrocca": "Nostra: «Entra la mano, spuntano le dita: / la manica lunga è già finita! / Una mano qua, una mano là, / tira su la zip: eccomi qua!»",
     "fuori": "Chi è pronto aspetta sulla panchina e guarda gli altri: non è una gara, si parte tutti insieme.",
     "gioco": "La lavanderia: bacinelle, molle da bucato grandi, un filo basso. Si stendono calze vere e si cercano le coppie.",
-    "mani": "Il quadro delle chiusure: su un cartone una zip grande, un velcro, un bottone largo quanto un palmo.",
+    "mani": "Il quadro delle chiusure: su un cartone una zip grande, un velcro, un alamaro di stoffa largo quanto un palmo.",
     "libro": "Raccontiamo noi: «Tommaso mette la scarpa. È stretta! Aspetta… è l’altro piede!». I bambini ridono e guardano i loro piedi.",
     "osservo": "Osserviamo dove si ferma ognuno e aiutiamo solo lì: teniamo ferma la giacca, la mano la infila lui.",
     "cura": "«Mi aiuti?» è una frase da grandi. Chi si bagna o si sporca si cambia in un posto riservato, senza parole davanti agli altri. Nessuna tabella con le stelline."
@@ -2282,8 +2305,8 @@
      "point": "K:grows-along",
      "id": "tema-faccio-da-solo",
      "title": "Piccolo, medio, grande: di chi è?",
-     "goal": "Portiamo scarpe e calze di grandezze diverse e lasciamo che i bambini scoprano di chi sono.",
-     "activity": "Tre scarpe: del bambolotto, mia, della maestra. A chi va bene questa?",
+     "goal": "Portiamo grembiuli, tazze e cappelli di grandezze diverse e lasciamo che i bambini scoprano di chi sono.",
+     "activity": "Tre grembiuli: della bambola, di un bambino, di chi cucina. A chi va bene questo?",
      "types": [
       "K-131"
      ],
@@ -2305,9 +2328,9 @@
      "strand": "science",
      "point": "P:dressing-order",
      "id": "tema-faccio-da-solo",
-     "title": "Prima le calze, poi le scarpe",
+     "title": "Che cosa metto prima?",
      "goal": "Lasciamo tempo per provare, anche nell’ordine sbagliato, e ne ridiamo insieme.",
-     "activity": "La scarpa sotto e la calza sopra? Proviamo con la bambola e guardiamo che cosa succede!",
+     "activity": "La bambola si è vestita da sola: le mutande sopra i pantaloni! La rivestiamo un pezzo per volta.",
      "types": [
       "K-991"
      ],
@@ -2383,25 +2406,25 @@
    "metaTitle": "Gli uccellini in inverno: attività 3 e 4 anni",
    "metaDescription": "Gli uccellini in inverno, 3 e 4 anni: {L} attività per conoscere il pettirosso, contare gli uccelli alla mangiatoia e confrontare ali e braccia.",
    "weeks": 1,
-   "why": "Con il freddo gli uccelli si avvicinano alle case. Basta un davanzale, una mangiatoia e un minuto di silenzio: il pettirosso ha il petto arancione, il merlo il becco giallo.",
+   "why": "Con il freddo gli uccelli si avvicinano alle case. Basta un davanzale, una mangiatoia e un minuto di silenzio: poi arriva qualcuno, e tutti trattengono il fiato.",
    "settimana": {
     "cerchio": "Facciamo il verso: cip cip piano, cra cra forte. Poi un minuto di silenzio alla finestra: ne sentiamo uno vero?",
     "filastrocca": "Nostra, le dita sono uccellini: «Due uccellini sul rametto, / uno Gino, uno Carletto. / Vola Gino, vola via! / Torna, Gino, a casa mia!»",
     "fuori": "Appendiamo la mangiatoia lontano dal posto dei gatti e vicino a un cespuglio. Ogni giorno la stessa ora, lo stesso posto per guardare.",
     "gioco": "Il nido: un cerchio di cuscini, uova di stoffa, chi cova e chi porta da mangiare.",
-    "mani": "La mangiatoia: una bottiglia di plastica tagliata dall’adulto, due rami infilati; i bambini versano i semi con un misurino.",
+    "mani": "La mangiatoia: un vassoio di legno con un tetto di cartone impermeabile. I bambini lo dipingono, l’adulto lo appende e mette i semi.",
     "libro": "Il libretto «Chi vola?», poi un libro con foto grandi di uccelli: ne scegliamo tre e impariamo solo quei tre nomi.",
     "osservo": "Osserviamo chi riesce a stare fermo a lungo quando c’è qualcosa di vero da vedere: spesso è chi in cerchio non sta fermo mai.",
-    "cura": "Nella mangiatoia semi non salati, niente pane né avanzi. I semi non sono per i bambini: arachidi e semi interi possono soffocare e dare allergie, li versa chi non è allergico, seduto, con l’adulto. Mani lavate dopo."
+    "cura": "Nella mangiatoia semi non salati, niente pane né avanzi. I semi non sono per i bambini: possono soffocare e dare allergie, li versa l’adulto. Mani lavate dopo."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "tema-uccellini",
-     "title": "Chi vola? Il pinguino no!",
+     "title": "Vola, vola… chi vola?",
      "goal": "Leggiamo il libretto e voliamo con le braccia a ogni sì.",
-     "activity": "Ape, farfalla, pinguino: chi vola fa il giro della stanza, chi nuota si sdraia e nuota.",
+     "activity": "«Vola, vola… la gallina!» Chi pensa di sì vola intorno al tappeto, chi pensa di no rimane al suo posto.",
      "types": [
       "K-629",
       "K-631"
@@ -2411,8 +2434,8 @@
       "libretti-k631-chivola"
      ],
      "titles": {
-      "libretti-k629-chivola": "Libretto: Chi vola? Il pinguino no!",
-      "libretti-k631-chivola": "Leggo e parlo: Chi vola? Il pinguino no!"
+      "libretti-k629-chivola": "Libretto: Chi vola?",
+      "libretti-k631-chivola": "Leggo e parlo: Chi vola?"
      },
      "lines": [
       "INF25.4.C2"
@@ -2471,7 +2494,7 @@
      "strand": "science",
      "point": "K:people-and-animal-bodies",
      "id": "tema-uccellini",
-     "title": "Ali e braccia, becco e bocca",
+     "title": "Ali e braccia: il suo corpo e il mio",
      "goal": "Confrontiamo il corpo dell’uccello con il nostro toccando il nostro.",
      "activity": "«Io ho le braccia, lui ha le ali!» Uno dice la parte dell’uccello, tutti toccano la propria.",
      "types": [
@@ -2506,7 +2529,10 @@
      ],
      "lines": [
       "INF25.5.C3"
-     ]
+     ],
+     "titles": {
+      "percorsi-e-labirinti-facile-k405-7": "Aiuta il gufo ad arrivare alla quercia"
+     }
     }
    ]
   },

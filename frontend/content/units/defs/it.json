@@ -3654,6 +3654,2797 @@
    "weeks": 1
   },
   {
+   "id": "itk-sci-autunno",
+   "slug": "autunno-scuola-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Autunno: foglie, frutti e semi",
+   "metaTitle": "Autunno, scuola dell’infanzia, 5 anni: UDA e schede",
+   "metaDescription": "Autunno alla scuola dell’infanzia: {L} attività in {W} settimane con foglie e semi da ordinare, l’albero del cortile, la frutta di stagione e gli animali.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-sci-corpo",
+   "slug": "corpo-e-cinque-sensi-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Il mio corpo e i cinque sensi",
+   "metaTitle": "I cinque sensi e il corpo: UDA infanzia, 5 anni",
+   "metaDescription": "I cinque sensi e lo schema corporeo a 5 anni: {L} attività in {W} settimane con giochi, sagome e schede su viso, articolazioni, battito del cuore e crescita.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-362"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#il-mio-viso-e-le-parti",
+     "types": [
+      "K-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "types": [
+      "K-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-my-body-does",
+     "types": [
+      "K-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-sci-salute",
+   "slug": "igiene-e-salute-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Mi curo di me: mani, denti, sonno e cibo",
+   "metaTitle": "Igiene personale e alimentazione: infanzia, 5 anni",
+   "metaDescription": "Igiene e alimentazione alla scuola dell’infanzia: {L} attività in {W} settimane su mani, denti, riposo, assaggi e starnuti, e su come dire che qualcosa fa male.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:foods-that-help-me-grow",
+     "types": [
+      "K-853"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:germ-busters",
+     "types": [
+      "K-711"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:body-needs",
+     "id": "K:body-needs#sto-bene-o-sto-male-lo",
+     "types": [
+      "K-809"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-sci-inverno",
+   "slug": "inverno-acqua-e-ghiaccio-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Inverno: che tempo fa, acqua e ghiaccio",
+   "metaTitle": "Inverno e tempo atmosferico: infanzia, 5 anni",
+   "metaDescription": "Inverno alla scuola dell’infanzia: {L} attività in {W} settimane con il calendario del tempo che fa, i vestiti giusti, caldo e freddo e l’esperimento del ghiaccio.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#vestiti-dell-estate-e-dell-inverno",
+     "types": [
+      "K-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-364",
+      "K-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#caldo-o-freddo",
+     "types": [
+      "K-211"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-sci-materiali",
+   "slug": "esperimenti-acqua-aria-materiali-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Provo, costruisco, scopro",
+   "metaTitle": "Esperimenti per la scuola dell’infanzia, 5 anni",
+   "metaDescription": "Esperimenti scientifici per bambini di 5 anni: {L} attività in {W} settimane con aria, acqua, zucchero e sabbia, calamite, scivoli e una girandola da costruire.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:air-is-there",
+     "types": [
+      "K-051"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-dissolves",
+     "types": [
+      "K-045"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:keeps-water-out",
+     "types": [
+      "K-055"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:follow-a-build-sheet",
+     "types": [
+      "K-026"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "itk-sci-luce",
+   "slug": "luce-ombre-giorno-e-notte-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Luce, ombre, giorno e notte",
+   "metaTitle": "Luce e ombra, giorno e notte: infanzia, 5 anni",
+   "metaDescription": "Luce e ombra alla scuola dell’infanzia: {L} attività in {W} settimane con la torcia, l’ombra in cortile, il caldo del sole e le cose che si vedono in cielo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-sci-primavera",
+   "slug": "primavera-orto-e-animali-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Primavera: orto, semi e piccoli animali",
+   "metaTitle": "Primavera e orto a scuola: UDA infanzia, 5 anni",
+   "metaDescription": "Primavera alla scuola dell’infanzia: {L} attività in {W} settimane con il diario del fagiolo, i ravanelli dell’orto, il bruco, le rondini e i cuccioli.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "itk-sci-animali",
+   "slug": "animali-e-ambiente-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Animali e ambiente: li conosco, li rispetto",
+   "metaTitle": "Animali e ambiente, infanzia 5 anni: UDA e schede",
+   "metaDescription": "Animali ed educazione ambientale a 5 anni: {L} attività in {W} settimane su tane e cibo, cura, viventi e non viventi, raccolta differenziata e compost.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-383"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:peel-to-soil",
+     "types": [
+      "K-151"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-soc-accoglienza",
+   "slug": "accoglienza-scuola-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "La nostra sezione: regole, luoghi, amici",
+   "metaTitle": "Le regole della sezione: UDA scuola infanzia, 5 anni",
+   "metaDescription": "Le regole della sezione a 5 anni: {L} attività in {W} settimane per fare patti con i disegni, girare la scuola, conoscere chi ci lavora e trovare un amico.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-soc-famiglia",
+   "slug": "la-mia-famiglia-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "La mia famiglia e la mia storia",
+   "metaTitle": "La famiglia, scuola dell’infanzia: UDA 5 anni",
+   "metaDescription": "La famiglia alla scuola dell’infanzia: {L} attività in {W} settimane con pupazzi e disegni, tante famiglie diverse, le abitudini di casa e gli oggetti dei nonni.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-soc-emozioni",
+   "slug": "emozioni-e-amicizia-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Come mi sento, come ti senti",
+   "metaTitle": "Educazione alle emozioni, infanzia 5 anni: UDA",
+   "metaDescription": "Educazione alle emozioni alla scuola dell’infanzia: {L} attività in {W} settimane per dare un nome a ciò che sento, ritrovare la calma, fare pace e riprovare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-331",
+      "K-334"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#come-mi-sento-oggi",
+     "types": [
+      "K-335"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "types": [
+      "K-301"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "itk-soc-tempo",
+   "slug": "giorni-mesi-e-feste-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Il tempo che passa: mesi, compleanni, feste",
+   "metaTitle": "Giorni della settimana e mesi: infanzia, 5 anni",
+   "metaDescription": "I giorni della settimana e i mesi a 5 anni: {L} attività in {W} settimane con ieri e domani, il treno dei compleanni, la Befana, le feste e i dinosauri.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:yesterday-today-tomorrow",
+     "types": [
+      "K-072"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:say-the-date",
+     "types": [
+      "K-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:months-and-birthdays",
+     "types": [
+      "K-091"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#la-befana-un-racconto-dell-epifania",
+     "types": [
+      "K-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:very-long-ago",
+     "types": [
+      "K-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-soc-sicurezza",
+   "slug": "sicurezza-e-strada-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Al sicuro: strada, casa e chi mi aiuta",
+   "metaTitle": "Educazione stradale, infanzia 5 anni: UDA e schede",
+   "metaDescription": "Educazione stradale e sicurezza a 5 anni: {L} attività in {W} settimane con semaforo e strisce, casco e seggiolino, pericoli in casa, il 112 e adulti di fiducia.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-soc-paese",
+   "slug": "il-mio-paese-e-litalia-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Il mio paese, i mestieri, l’Italia",
+   "metaTitle": "I mestieri e il mio paese: UDA infanzia, 5 anni",
+   "metaDescription": "I mestieri e il paese alla scuola dell’infanzia: {L} attività in {W} settimane con la mappa del quartiere, un’uscita vicina, mare e monti e lo stivale d’Italia.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:visit-nearby",
+     "types": [
+      "K-173"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-982"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:our-country-on-the-map",
+     "types": [
+      "K-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-soc-insieme",
+   "slug": "insieme-diritti-e-scambio-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Insieme: decidiamo, aiutiamo, scambiamo",
+   "metaTitle": "Educazione civica, infanzia 5 anni: UDA e schede",
+   "metaDescription": "Educazione civica alla scuola dell’infanzia: {L} attività in {W} settimane su voto, diritti dei bambini, aiuto, giustizia, il gioco del mercato e il baratto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pretend-bakery",
+     "id": "K:pretend-bakery#ti-do-mi-dai-il-baratto",
+     "types": [
+      "K-817"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "itk-soc-mondo",
+   "slug": "lingue-schermi-e-suoni-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Suoni, saluti e schermi",
+   "metaTitle": "Strumenti musicali e suoni: UDA infanzia, 5 anni",
+   "metaDescription": "Musica e schermi alla scuola dell’infanzia: {L} attività in {W} settimane con strumenti costruiti, una storia di suoni, canti del mondo e regole del tablet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:digital-tools-safely",
+     "types": [
+      "K-889"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-soc-saluto",
+   "slug": "verso-la-scuola-primaria-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Sono grande: verso la scuola primaria",
+   "metaTitle": "Continuità infanzia-primaria: attività per i 5 anni",
+   "metaDescription": "Continuità tra infanzia e primaria: {L} attività in {W} settimane per dire che cosa so fare, visitare la scuola nuova, porre domande grandi e salutare gli amici.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "types": [
+      "K-589"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "types": [
+      "K-590"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itp-benvenuti",
+   "slug": "accoglienza-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Benvenuti, piccoli e grandi",
+   "metaTitle": "Accoglienza alla scuola dell’infanzia: attività 3 anni",
+   "metaDescription": "Accoglienza alla scuola dell’infanzia, 3 e 4 anni: 6 attività per salutarsi, trovare il proprio gancio, conoscere gli spazi e rimettere a posto i giochi.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#tema-benvenuti",
+     "pages": [
+      "mi-presento-facile-k922-7"
+     ],
+     "standards": [
+      "INF25.4.C1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:my-coat-hook",
+     "id": "P:my-coat-hook#tema-benvenuti",
+     "pages": [
+      "abbinamenti-visivi-facile-k149-6",
+      "abbinamenti-visivi-k149"
+     ],
+     "titles": {
+      "abbinamenti-visivi-facile-k149-6": "Il mio attaccapanni: accoglienza in sezione (3 anni)",
+      "abbinamenti-visivi-k149": "Il mio attaccapanni: accoglienza in sezione (4 anni)"
+     },
+     "standards": [
+      "INF25.4.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-in-the-wrong-place",
+     "id": "K:what-is-in-the-wrong-place#tema-benvenuti",
+     "pages": [
+      "indicatori-spaziali-facile-k140-6",
+      "indicatori-spaziali-k140"
+     ],
+     "titles": {
+      "indicatori-spaziali-facile-k140-6": "L’armadio dei giochi: che cosa è fuori posto? (3 anni)",
+      "indicatori-spaziali-k140": "L’armadio dei giochi: che cosa è fuori posto? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:put-materials-back",
+     "id": "K:put-materials-back#tema-benvenuti",
+     "pages": [
+      "abbinamento-facile-k871-7"
+     ],
+     "standards": [
+      "CIVI.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:places-on-the-school-map",
+     "id": "K:places-on-the-school-map#tema-benvenuti",
+     "pages": [
+      "membri-della-famiglia-facile-k981-7"
+     ],
+     "standards": [
+      "INF25.5.C3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-benvenuti",
+     "pages": [
+      "percorsi-e-labirinti-facile-k406-4"
+     ],
+     "titles": {
+      "percorsi-e-labirinti-facile-k406-4": "Aiuta la bambina ad arrivare all’altalena"
+     },
+     "standards": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-questo-sono-io",
+   "slug": "questo-sono-io-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Questo sono io",
+   "metaTitle": "Questo sono io: attività per bambini di 3 e 4 anni",
+   "metaDescription": "Questo sono io, 3 e 4 anni: 6 attività per guardarsi allo specchio, dire che cosa piace, raccontare la propria giornata e scoprire che cosa si sa già fare.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#tema-questo-sono-io",
+     "pages": [
+      "mi-presento-k323"
+     ],
+     "standards": [
+      "INF25.4.O3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:my-day",
+     "id": "K:my-day#tema-questo-sono-io",
+     "pages": [
+      "il-calendario-facile-k886-7"
+     ],
+     "standards": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "K:human-body#tema-questo-sono-io",
+     "pages": [
+      "mi-presento-facile-k344"
+     ],
+     "standards": [
+      "INF25.2.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "K:i-can#tema-questo-sono-io",
+     "pages": [
+      "mi-presento-facile-k705-7"
+     ],
+     "standards": [
+      "INF25.1.C1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "K:turn-a-shape-into-a-picture#tema-questo-sono-io",
+     "pages": [
+      "mi-presento-facile-k770-6",
+      "mi-presento-k770"
+     ],
+     "titles": {
+      "mi-presento-facile-k770-6": "Il cerchio che diventa… un disegno tutto mio (3 anni)",
+      "mi-presento-k770": "Il cerchio che diventa… un disegno tutto mio (4 anni)"
+     },
+     "standards": [
+      "INF25.3.C2",
+      "INF25.4.C6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#tema-questo-sono-io",
+     "pages": [
+      "mappe-e-punti-cardinali-facile-k152-7",
+      "mappe-e-punti-cardinali-k152-2"
+     ],
+     "titles": {
+      "mappe-e-punti-cardinali-facile-k152-7": "Il percorso motorio: sopra, sotto, attraverso (3 anni)",
+      "mappe-e-punti-cardinali-k152-2": "Il percorso motorio: sopra, sotto, attraverso (4 anni)"
+     },
+     "standards": [
+      "INF25.2.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-amici",
+   "slug": "amici-e-giochi-insieme-3-4-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Amici: giochiamo insieme",
+   "metaTitle": "Amici e giochi insieme: attività per 3 e 4 anni",
+   "metaDescription": "Amici e giochi insieme, 3 e 4 anni: 6 attività per invitare un compagno, dividere la merenda, fare la pace dopo un litigio e dipingere un quadro di tutti.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-amici",
+     "pages": [
+      "libretti-k629-aricreazione",
+      "libretti-k631-aricreazione"
+     ],
+     "titles": {
+      "libretti-k629-aricreazione": "Libretto: A ricreazione",
+      "libretti-k631-aricreazione": "Leggo e parlo: A ricreazione"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:fair-shares",
+     "id": "K:fair-shares#tema-amici",
+     "pages": [
+      "confronto-quantita-facile-k130-6",
+      "confronto-quantita-k130"
+     ],
+     "titles": {
+      "confronto-quantita-facile-k130-6": "Dividiamo con un amico: quanti a te, quanti a me? (3 anni)",
+      "confronto-quantita-k130": "Dividiamo con un amico: quanti a te, quanti a me? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#tema-amici",
+     "pages": [
+      "mi-presento-facile-k750-7"
+     ],
+     "standards": [
+      "INF25.1.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "K:making-a-new-friend#tema-amici",
+     "pages": [
+      "igiene-e-buone-abitudini-facile-k807-7"
+     ],
+     "standards": [
+      "INF25.4.C1"
+     ],
+     "standardsRel": {
+      "INF25.4.C1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:solve-a-toy-problem",
+     "id": "K:solve-a-toy-problem#tema-amici",
+     "pages": [
+      "le-emozioni-facile-k873-7"
+     ],
+     "standards": [
+      "INF25.1.O4",
+      "INF25.1.C4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:art-materials-and-tools",
+     "id": "K:art-materials-and-tools#tema-amici",
+     "pages": [
+      "abbinamento-facile-k082-6",
+      "abbinamento-k082"
+     ],
+     "titles": {
+      "abbinamento-facile-k082-6": "Dipingere insieme: pennello, spugna e rullo (3 anni)",
+      "abbinamento-k082": "Dipingere insieme: pennello, spugna e rullo (4 anni)"
+     },
+     "standards": [
+      "INF25.3.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-frutta",
+   "slug": "frutta-uva-e-vendemmia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "La frutta e la vendemmia",
+   "metaTitle": "La frutta e la vendemmia: attività per 3 e 4 anni",
+   "metaDescription": "La frutta e la vendemmia, 3 e 4 anni: 6 attività per scoprire l’uva, contare la frutta sul tavolo, indovinare al tatto e riconoscere frutta e verdura.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#tema-frutta",
+     "pages": [
+      "indovina-la-parola-facile-k928-7"
+     ],
+     "standards": [
+      "INF25.4.C1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#tema-frutta",
+     "pages": [
+      "carte-illustrate-facile-frutta-k324-50"
+     ],
+     "standards": [
+      "INF25.4.O2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "P:harvest-table-count#tema-frutta",
+     "pages": [
+      "contare-immagini-facile-k984-6",
+      "contare-immagini-k984"
+     ],
+     "titles": {
+      "contare-immagini-facile-k984-6": "Frutta e verdura d’autunno: conto fino a cinque (3 anni)",
+      "contare-immagini-k984": "Frutta e verdura d’autunno: conto fino a cinque (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:from-the-farm-not-the-factory",
+     "id": "K:from-the-farm-not-the-factory#tema-frutta",
+     "pages": [
+      "storie-in-sequenza-facile-k797-6",
+      "storie-in-sequenza-k797"
+     ],
+     "titles": {
+      "storie-in-sequenza-facile-k797-6": "La vendemmia: che cosa succede all’uva? (3 anni)",
+      "storie-in-sequenza-k797": "La vendemmia: che cosa succede all’uva? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#tema-frutta",
+     "pages": [
+      "classifichiamo-le-scienze-facile-k202-2"
+     ],
+     "standards": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-frutta",
+     "pages": [
+      "pregrafismo-facile-frutta-k236-50"
+     ],
+     "standards": [
+      "INF25.2.O3",
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-bosco",
+   "slug": "foglie-castagne-e-bosco-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Foglie, castagne e funghi",
+   "metaTitle": "Autunno: foglie, castagne e funghi a 3 e 4 anni",
+   "metaDescription": "Il bosco d’autunno, 3 e 4 anni: 5 attività con foglie e pigne per raccogliere, mettere in fila, giocare alla tombola e sapere che un fungo si guarda e basta.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-bosco",
+     "pages": [
+      "libretti-k629-checosapunge",
+      "libretti-k631-checosapunge"
+     ],
+     "titles": {
+      "libretti-k629-checosapunge": "Libretto: Che cosa punge?",
+      "libretti-k631-checosapunge": "Leggo e parlo: Che cosa punge?"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "P:nature-pattern-mat#tema-bosco",
+     "pages": [
+      "sequenze-e-ritmi-facile-k154-8"
+     ],
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:autumn-finds-sort",
+     "id": "K:autumn-finds-sort#tema-bosco",
+     "pages": [
+      "classifichiamo-le-scienze-facile-k745-7"
+     ],
+     "standards": [
+      "INF25.5.O5",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "P:mushroom-show-an-adult#tema-bosco",
+     "pages": [
+      "igiene-e-buone-abitudini-facile-k145-6",
+      "igiene-e-buone-abitudini-k145"
+     ],
+     "titles": {
+      "igiene-e-buone-abitudini-facile-k145-6": "Un fungo nel bosco: che cosa faccio? (3 anni)",
+      "igiene-e-buone-abitudini-k145": "Un fungo nel bosco: che cosa faccio? (4 anni)"
+     },
+     "standards": [
+      "INF25.2.C5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:forest-bingo",
+     "id": "P:forest-bingo#tema-bosco",
+     "pages": [
+      "bingo-facile-k998-6",
+      "bingo-k998"
+     ],
+     "titles": {
+      "bingo-facile-k998-6": "La tombola del bosco: che cosa trovo in autunno? (3 anni)",
+      "bingo-k998": "La tombola del bosco: che cosa trovo in autunno? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O1",
+      "INF25.5.O5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-animali-del-bosco",
+   "slug": "animali-del-bosco-in-autunno-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Gli animali del bosco",
+   "metaTitle": "Gli animali del bosco in autunno: 3 e 4 anni",
+   "metaDescription": "Gli animali del bosco in autunno, 3 e 4 anni: 6 attività sul riccio, lo scoiattolo, la volpe e la rondine: dove vivono, chi dorme, chi parte, come camminano.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:new-word-in-a-story",
+     "id": "K:new-word-in-a-story#tema-animali-del-bosco",
+     "pages": [
+      "vocabolario-illustrato-facile-k926-7"
+     ],
+     "standards": [
+      "INF25.4.O4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#tema-animali-del-bosco",
+     "pages": [
+      "i-sinonimi-facile-k935-8"
+     ],
+     "standards": [
+      "INF25.4.O2",
+      "INF25.2.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-with-a-strip",
+     "id": "K:compare-with-a-strip#tema-animali-del-bosco",
+     "pages": [
+      "misurazione-facile-k164-6",
+      "misurazione-k164"
+     ],
+     "titles": {
+      "misurazione-facile-k164-6": "Quale coda è più lunga? Confronto lungo e corto (3 anni)",
+      "misurazione-k164": "Quale coda è più lunga? Confronto lungo e corto (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "K:animals-prepare-for-winter#tema-animali-del-bosco",
+     "pages": [
+      "abbinamenti-di-scienze-facile-k963-7"
+     ],
+     "standards": [
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#tema-animali-del-bosco",
+     "pages": [
+      "ambienti-degli-animali-k383"
+     ],
+     "standards": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-animali-del-bosco",
+     "pages": [
+      "percorsi-e-labirinti-facile-k405-4"
+     ],
+     "titles": {
+      "percorsi-e-labirinti-facile-k405-4": "Aiuta lo scoiattolo ad arrivare alla pigna"
+     },
+     "standards": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-pioggia-e-vento",
+   "slug": "pioggia-vento-e-san-martino-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Pioggia, vento e un mantello a metà",
+   "metaTitle": "Pioggia, vento e San Martino: attività 3 e 4 anni",
+   "metaDescription": "Pioggia, vento e San Martino, 3 e 4 anni: 6 attività per suonare un temporale, trovare gli stivali, guardare la girandola e ascoltare la storia del mantello.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-pioggia-e-vento",
+     "pages": [
+      "libretti-k629-iltemporale",
+      "libretti-k631-iltemporale"
+     ],
+     "titles": {
+      "libretti-k629-iltemporale": "Libretto: Il temporale",
+      "libretti-k631-iltemporale": "Leggo e parlo: Il temporale"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:saint-martin-story",
+     "id": "P:saint-martin-story#tema-pioggia-e-vento",
+     "pages": [
+      "storie-in-sequenza-facile-k985-6",
+      "storie-in-sequenza-k985"
+     ],
+     "titles": {
+      "storie-in-sequenza-facile-k985-6": "San Martino: il mantello diviso in due (3 anni)",
+      "storie-in-sequenza-k985": "San Martino: il mantello diviso in due (4 anni)"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "P:boot-pairs#tema-pioggia-e-vento",
+     "pages": [
+      "abbinamenti-visivi-facile-k989-6",
+      "abbinamenti-visivi-k989"
+     ],
+     "titles": {
+      "abbinamenti-visivi-facile-k989-6": "Stivali e muffole: trova le coppie uguali (3 anni)",
+      "abbinamenti-visivi-k989": "Stivali e muffole: trova le coppie uguali (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "K:wind-watch#tema-pioggia-e-vento",
+     "pages": [
+      "il-tempo-atmosferico-facile-k688-6",
+      "il-tempo-atmosferico-k688"
+     ],
+     "titles": {
+      "il-tempo-atmosferico-facile-k688-6": "C’è vento oggi? Me lo dice la girandola (3 anni)",
+      "il-tempo-atmosferico-k688": "C’è vento oggi? Me lo dice la girandola (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-ready",
+     "id": "K:weather-ready#tema-pioggia-e-vento",
+     "pages": [
+      "il-tempo-atmosferico-facile-k690-7"
+     ],
+     "standards": [
+      "INF25.2.C5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:sound-story",
+     "id": "K:sound-story#tema-pioggia-e-vento",
+     "pages": [
+      "i-cinque-sensi-facile-k084-7"
+     ],
+     "standards": [
+      "INF25.3.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-il-mio-corpo",
+   "slug": "il-corpo-e-i-cinque-sensi-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Il mio corpo sente tutto",
+   "metaTitle": "Il corpo e i cinque sensi: attività 3 e 4 anni",
+   "metaDescription": "Il corpo e i cinque sensi, 3 e 4 anni: 7 attività per ascoltare rumori, sentire liscio e ruvido sotto i piedi, contare occhi e mani, muovere un burattino.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "K:listening-to-noises#tema-il-mio-corpo",
+     "pages": [
+      "i-cinque-sensi-facile-k903-7"
+     ],
+     "standards": [
+      "INF25.3.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:human-body",
+     "id": "K:human-body#tema-il-mio-corpo",
+     "pages": [
+      "il-corpo-umano-k360"
+     ],
+     "standards": [
+      "INF25.5.O5",
+      "INF25.2.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#tema-il-mio-corpo",
+     "pages": [
+      "i-cinque-sensi-facile-k355-7"
+     ],
+     "standards": [
+      "INF25.5.O1",
+      "INF25.3.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:slippery-or-rough",
+     "id": "K:slippery-or-rough#tema-il-mio-corpo",
+     "pages": [
+      "confronto-grandezze-facile-k099-6",
+      "confronto-grandezze-k099"
+     ],
+     "titles": {
+      "confronto-grandezze-facile-k099-6": "Liscio o ruvido? Un gioco con il tatto (3 anni)",
+      "confronto-grandezze-k099": "Liscio o ruvido? Un gioco con il tatto (4 anni)"
+     },
+     "standards": [
+      "INF25.3.O1",
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:body-needs",
+     "id": "K:body-needs#tema-il-mio-corpo",
+     "pages": [
+      "il-corpo-umano-facile-k809-7"
+     ],
+     "standards": [
+      "INF25.2.O4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:body-in-motion",
+     "id": "K:body-in-motion#tema-il-mio-corpo",
+     "pages": [
+      "il-corpo-umano-facile-k003-6",
+      "il-corpo-umano-k003"
+     ],
+     "titles": {
+      "il-corpo-umano-facile-k003-6": "Il burattino e il mio corpo: testa, braccia e gambe (3 anni)",
+      "il-corpo-umano-k003": "Il burattino e il mio corpo: testa, braccia e gambe (4 anni)"
+     },
+     "standards": [
+      "INF25.2.C4",
+      "INF25.2.C2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:my-left-my-right",
+     "id": "K:my-left-my-right#tema-il-mio-corpo",
+     "pages": [
+      "indicatori-spaziali-facile-k089-6",
+      "indicatori-spaziali-k089"
+     ],
+     "titles": {
+      "indicatori-spaziali-facile-k089-6": "Vicino, lontano, in mezzo: dove sono i bambini? (3 anni)",
+      "indicatori-spaziali-k089": "Vicino, lontano, in mezzo: dove sono i bambini? (4 anni)"
+     },
+     "standards": [
+      "INF25.2.C3",
+      "INF25.5.O3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-diritti",
+   "slug": "i-diritti-dei-bambini-3-4-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Ogni bambino ha dei diritti",
+   "metaTitle": "I diritti dei bambini a 3 e 4 anni: attività",
+   "metaDescription": "I diritti dei bambini, 3 e 4 anni, per il 20 novembre: 5 attività per ascoltarsi, votare un gioco, giocare tutti e dire «prima chiedimi».",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "K:talk-rules#tema-diritti",
+     "pages": [
+      "carte-illustrate-facile-k923-7"
+     ],
+     "standards": [
+      "INF25.4.C1",
+      "CIVI.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:children-conference",
+     "id": "K:children-conference#tema-diritti",
+     "pages": [
+      "confronto-quantita-facile-k966-7"
+     ],
+     "standards": [
+      "INF25.1.C3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "K:rights-of-every-child#tema-diritti",
+     "pages": [
+      "abbinamenti-di-scienze-facile-k751-7"
+     ],
+     "standards": [
+      "INF25.1.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:things-for-everyone",
+     "id": "K:things-for-everyone#tema-diritti",
+     "pages": [
+      "le-emozioni-facile-k103-6",
+      "le-emozioni-k103"
+     ],
+     "titles": {
+      "le-emozioni-facile-k103-6": "I giochi sono di tutti: bambole, camion e pentole (3 anni)",
+      "le-emozioni-k103": "I giochi sono di tutti: bambole, camion e pentole (4 anni)"
+     },
+     "standards": [
+      "CIVI.4",
+      "INF25.1.C3"
+     ],
+     "standardsRel": {
+      "INF25.1.C3": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:space-bubble",
+     "id": "K:space-bubble#tema-diritti",
+     "pages": [
+      "le-emozioni-facile-k710-7"
+     ],
+     "standards": [
+      "CIVI.5",
+      "CIVI.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-la-mia-casa",
+   "slug": "casa-e-famiglia-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Casa, dolce casa",
+   "metaTitle": "Casa e famiglia: attività per bambini di 3 e 4 anni",
+   "metaDescription": "Casa e famiglia, 3 e 4 anni: 6 attività su tante case e tante famiglie diverse, la tavola da apparecchiare, le cose che scottano e una casa da costruire.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-la-mia-casa",
+     "pages": [
+      "libretti-k629-lamiafamiglia",
+      "libretti-k631-lamiafamiglia"
+     ],
+     "titles": {
+      "libretti-k629-lamiafamiglia": "Libretto: La mia famiglia",
+      "libretti-k631-lamiafamiglia": "Leggo e parlo: La mia famiglia"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shared-meal",
+     "id": "K:shared-meal#tema-la-mia-casa",
+     "pages": [
+      "indicatori-spaziali-facile-k969-6",
+      "indicatori-spaziali-k969"
+     ],
+     "titles": {
+      "indicatori-spaziali-facile-k969-6": "Apparecchiamo la tavola: uno per ogni bambino (3 anni)",
+      "indicatori-spaziali-k969": "Apparecchiamo la tavola: uno per ogni bambino (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C2",
+      "INF25.5.C4",
+      "CIVI.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#tema-la-mia-casa",
+     "pages": [
+      "membri-della-famiglia-facile-k714-7"
+     ],
+     "standards": [
+      "INF25.1.C2",
+      "CIVI.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:moving-house",
+     "id": "K:moving-house#tema-la-mia-casa",
+     "pages": [
+      "storie-in-sequenza-facile-k305-6",
+      "storie-in-sequenza-k305"
+     ],
+     "titles": {
+      "storie-in-sequenza-facile-k305-6": "La casa nuova: che cosa porto con me? (3 anni)",
+      "storie-in-sequenza-k305": "La casa nuova: che cosa porto con me? (4 anni)"
+     },
+     "standards": [
+      "INF25.1.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-away-from-harmful-things",
+     "id": "K:keep-away-from-harmful-things#tema-la-mia-casa",
+     "pages": [
+      "igiene-e-buone-abitudini-facile-k806-7"
+     ],
+     "standards": [
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:build-by-steps",
+     "id": "K:build-by-steps#tema-la-mia-casa",
+     "pages": [
+      "forme-geometriche-facile-k106-6",
+      "forme-geometriche-k106"
+     ],
+     "titles": {
+      "forme-geometriche-facile-k106-6": "Costruzioni con i cubi: una casa passo dopo passo (3 anni)",
+      "forme-geometriche-k106": "Costruzioni con i cubi: una casa passo dopo passo (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O3"
+     ],
+     "standardsRel": {
+      "INF25.5.O3": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "itp-luce-e-buio",
+   "slug": "luce-e-buio-santa-lucia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Luce e buio",
+   "metaTitle": "Luce, buio e Santa Lucia: attività 3 e 4 anni",
+   "metaDescription": "Luce, buio e Santa Lucia, 3 e 4 anni: 6 attività con la torcia per giocare con le ombre, distinguere giorno e notte e farsi vedere quando fuori è scuro.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-luce-e-buio",
+     "pages": [
+      "libretti-k629-esera",
+      "libretti-k631-esera"
+     ],
+     "titles": {
+      "libretti-k629-esera": "Libretto: È sera",
+      "libretti-k631-esera": "Leggo e parlo: È sera"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#tema-luce-e-buio",
+     "pages": [
+      "abbinamenti-visivi-facile-colazione-k057-2"
+     ],
+     "standards": [
+      "INF25.5.C5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "K:flashlight-shadows#tema-luce-e-buio",
+     "pages": [
+      "abbinamenti-di-scienze-facile-k967-7"
+     ],
+     "standards": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "K:day-night#tema-luce-e-buio",
+     "pages": [
+      "classifichiamo-le-scienze-facile-k208-2"
+     ],
+     "standards": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "P:be-seen#tema-luce-e-buio",
+     "pages": [
+      "educazione-stradale-facile-k997-6",
+      "educazione-stradale-k997"
+     ],
+     "titles": {
+      "educazione-stradale-facile-k997-6": "Mi vedono al buio: che cosa brilla? (3 anni)",
+      "educazione-stradale-k997": "Mi vedono al buio: che cosa brilla? (4 anni)"
+     },
+     "standards": [
+      "INF25.2.C5",
+      "CIVI.2"
+     ],
+     "standardsRel": {
+      "CIVI.2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:film-storyboard",
+     "id": "K:film-storyboard#tema-luce-e-buio",
+     "pages": [
+      "storie-in-sequenza-facile-k085-6",
+      "storie-in-sequenza-k085"
+     ],
+     "titles": {
+      "storie-in-sequenza-facile-k085-6": "Il teatro delle ombre: una storia in ordine (3 anni)",
+      "storie-in-sequenza-k085": "Il teatro delle ombre: una storia in ordine (4 anni)"
+     },
+     "standards": [
+      "INF25.3.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-aspettando-natale",
+   "slug": "aspettando-il-natale-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Aspettando il Natale",
+   "metaTitle": "Aspettando il Natale: attività per 3 e 4 anni",
+   "metaDescription": "Aspettando il Natale, 3 e 4 anni: 5 attività per impastare biscotti, preparare la lista, ascoltare la storia del presepe e cercare le figure uguali.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-aspettando-natale",
+     "pages": [
+      "libretti-k629-ilpresepe",
+      "libretti-k631-ilpresepe"
+     ],
+     "titles": {
+      "libretti-k629-ilpresepe": "Libretto: Il presepe",
+      "libretti-k631-ilpresepe": "Leggo e parlo: Il presepe"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:make-a-list",
+     "id": "K:make-a-list#tema-aspettando-natale",
+     "pages": [
+      "produzione-scritta-facile-k189-6",
+      "produzione-scritta-k189"
+     ],
+     "titles": {
+      "produzione-scritta-facile-k189-6": "La lista della spesa: la leggo e faccio la mia (3 anni)",
+      "produzione-scritta-k189": "La lista della spesa: la leggo e faccio la mia (4 anni)"
+     },
+     "standards": [
+      "INF25.4.C5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#tema-aspettando-natale",
+     "pages": [
+      "discriminazione-visiva-facile-natale-k039-3"
+     ],
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#tema-aspettando-natale",
+     "pages": [
+      "sequenze-e-cicli-di-vita-facile-k987-6",
+      "sequenze-e-cicli-di-vita-k987"
+     ],
+     "titles": {
+      "sequenze-e-cicli-di-vita-facile-k987-6": "Biscotti e pane fatti da noi: prima, poi, alla fine (3 anni)",
+      "sequenze-e-cicli-di-vita-k987": "Biscotti e pane fatti da noi: prima, poi, alla fine (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-aspettando-natale",
+     "pages": [
+      "pregrafismo-facile-natale-k236-29"
+     ],
+     "standards": [
+      "INF25.2.O3",
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-feste",
+   "slug": "feste-nelle-famiglie-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Le nostre feste",
+   "metaTitle": "Feste e tradizioni in famiglia: attività 3 e 4 anni",
+   "metaDescription": "Feste e tradizioni in famiglia, 3 e 4 anni: 5 attività per raccontare come si fa festa, preparare un messaggio, ballare in cerchio e contare i compleanni.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "P:song-in-pictures#tema-feste",
+     "pages": [
+      "storie-in-sequenza-facile-k155-6",
+      "storie-in-sequenza-k155"
+     ],
+     "titles": {
+      "storie-in-sequenza-facile-k155-6": "Giro giro tondo: la filastrocca in figure (3 anni)",
+      "storie-in-sequenza-k155": "Giro giro tondo: la filastrocca in figure (4 anni)"
+     },
+     "standards": [
+      "INF25.4.C2",
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:months-and-birthdays",
+     "id": "K:months-and-birthdays#tema-feste",
+     "pages": [
+      "giorni-e-mesi-facile-k091-7"
+     ],
+     "standards": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#tema-feste",
+     "pages": [
+      "abbinamenti-di-scienze-facile-k965-7"
+     ],
+     "standards": [
+      "INF25.1.O6",
+      "CIVI.4"
+     ],
+     "standardsRel": {
+      "CIVI.4": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:family-traditions",
+     "id": "K:family-traditions#tema-feste",
+     "pages": [
+      "membri-della-famiglia-facile-k978-7"
+     ],
+     "standards": [
+      "INF25.1.C2",
+      "INF25.1.O6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:my-own-message",
+     "id": "K:my-own-message#tema-feste",
+     "pages": [
+      "produzione-scritta-facile-k190-6",
+      "produzione-scritta-k190"
+     ],
+     "titles": {
+      "produzione-scritta-facile-k190-6": "Un messaggio per te: disegno, segno e spedisco (3 anni)",
+      "produzione-scritta-k190": "Un messaggio per te: disegno, segno e spedisco (4 anni)"
+     },
+     "standards": [
+      "INF25.4.C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-befana",
+   "slug": "befana-e-ritorno-a-scuola-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "La Befana e il ritorno",
+   "metaTitle": "La Befana e il ritorno a scuola: 3 e 4 anni",
+   "metaDescription": "La Befana e il ritorno a scuola, 3 e 4 anni: 6 attività per ascoltare il racconto, smontare l’albero, aggiustare un gioco e dire i giorni della settimana.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#tema-befana",
+     "pages": [
+      "storie-in-sequenza-facile-k815-7"
+     ],
+     "standards": [
+      "INF25.1.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "P:tree-coming-down#tema-befana",
+     "pages": [
+      "contare-immagini-facile-k144-6",
+      "contare-immagini-k144"
+     ],
+     "titles": {
+      "contare-immagini-facile-k144-6": "Dopo Natale, via l’albero: quanti addobbi restano? (3 anni)",
+      "contare-immagini-k144": "Dopo Natale, via l’albero: quanti addobbi restano? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:days-of-week",
+     "id": "K:days-of-week#tema-befana",
+     "pages": [
+      "il-calendario-facile-k613-6",
+      "il-calendario-k613"
+     ],
+     "titles": {
+      "il-calendario-facile-k613-6": "La settimana da colorare: il giorno di oggi (3 anni)",
+      "il-calendario-k613": "La settimana da colorare: il giorno di oggi (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:yesterday-today-tomorrow",
+     "id": "K:yesterday-today-tomorrow#tema-befana",
+     "pages": [
+      "il-calendario-facile-k072-7"
+     ],
+     "standards": [
+      "INF25.1.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:repair-not-throw-away",
+     "id": "K:repair-not-throw-away#tema-befana",
+     "pages": [
+      "abbinamenti-di-scienze-facile-k976-6",
+      "abbinamenti-di-scienze-k976"
+     ],
+     "titles": {
+      "abbinamenti-di-scienze-facile-k976-6": "Si aggiusta! Che cosa serve per riparare? (3 anni)",
+      "abbinamenti-di-scienze-k976": "Si aggiusta! Che cosa serve per riparare? (4 anni)"
+     },
+     "standards": [
+      "CIVI.8",
+      "INF25.1.C4"
+     ],
+     "standardsRel": {
+      "INF25.1.C4": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "K:how-to-draw#tema-befana",
+     "pages": [
+      "disegno-guidato-facile-k402-2"
+     ],
+     "titles": {
+      "disegno-guidato-facile-k402-2": "Ripassa un orsacchiotto passo dopo passo"
+     },
+     "standards": [
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-inverno",
+   "slug": "inverno-ghiaccio-e-neve-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Che freddo! Il ghiaccio",
+   "metaTitle": "Inverno e ghiaccio: attività per 3 e 4 anni",
+   "metaDescription": "Inverno e ghiaccio, 3 e 4 anni: 5 attività per toccare il ghiaccio che si scioglie, leggere le impronte nel fango, contare bambini e slitte, muoversi fuori.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-inverno",
+     "pages": [
+      "libretti-k629-fafreddo",
+      "libretti-k631-fafreddo"
+     ],
+     "titles": {
+      "libretti-k629-fafreddo": "Libretto: Fa freddo",
+      "libretti-k631-fafreddo": "Leggo e parlo: Fa freddo"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:check-more-fewer-same",
+     "id": "K:check-more-fewer-same#tema-inverno",
+     "pages": [
+      "confronto-quantita-facile-k128-6",
+      "confronto-quantita-k128"
+     ],
+     "titles": {
+      "confronto-quantita-facile-k128-6": "Di più, di meno, uguale: cappelli, sciarpe e slitte (3 anni)",
+      "confronto-quantita-k128": "Di più, di meno, uguale: cappelli, sciarpe e slitte (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "K:snow-ice-melt#tema-inverno",
+     "pages": [
+      "sequenze-e-cicli-di-vita-facile-k747-7"
+     ],
+     "standards": [
+      "INF25.5.C1",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "P:snow-tracks#tema-inverno",
+     "pages": [
+      "abbinamenti-di-scienze-facile-k990-6",
+      "abbinamenti-di-scienze-k990"
+     ],
+     "titles": {
+      "abbinamenti-di-scienze-facile-k990-6": "Impronte di animali: di chi sono? (3 anni)",
+      "abbinamenti-di-scienze-k990": "Impronte di animali: di chi sono? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-in-all-weathers",
+     "id": "K:move-in-all-weathers#tema-inverno",
+     "pages": [
+      "il-tempo-atmosferico-facile-k101-6",
+      "il-tempo-atmosferico-k101"
+     ],
+     "titles": {
+      "il-tempo-atmosferico-facile-k101-6": "Fuori con ogni tempo: mi muovo e mi scaldo (3 anni)",
+      "il-tempo-atmosferico-k101": "Fuori con ogni tempo: mi muovo e mi scaldo (4 anni)"
+     },
+     "standards": [
+      "CIVI.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-faccio-da-solo",
+   "slug": "mi-vesto-da-solo-autonomia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Mi vesto da solo",
+   "metaTitle": "Mi vesto da solo: autonomia a 3 e 4 anni",
+   "metaDescription": "Mi vesto da solo, 3 e 4 anni: 6 attività per capire che cosa si mette prima, chiedere aiuto, riprovare con calma e ascoltare una cosa alla volta.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:follow-steps-in-order",
+     "id": "K:follow-steps-in-order#tema-faccio-da-solo",
+     "pages": [
+      "leggi-ed-esegui-facile-k934-6",
+      "leggi-ed-esegui-k934"
+     ],
+     "titles": {
+      "leggi-ed-esegui-facile-k934-6": "Ascolto e faccio: prima questo, poi quello (3 anni)",
+      "leggi-ed-esegui-k934": "Ascolto e faccio: prima questo, poi quello (4 anni)"
+     },
+     "standards": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ask-for-help",
+     "id": "K:ask-for-help#tema-faccio-da-solo",
+     "pages": [
+      "abbinamento-facile-k932-7"
+     ],
+     "standards": [
+      "INF25.4.C1"
+     ],
+     "standardsRel": {
+      "INF25.4.C1": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:grows-along",
+     "id": "K:grows-along#tema-faccio-da-solo",
+     "pages": [
+      "confronto-grandezze-facile-k131-6",
+      "confronto-grandezze-k131"
+     ],
+     "titles": {
+      "confronto-grandezze-facile-k131-6": "Piccolo, medio, grande: di chi è? (3 anni)",
+      "confronto-grandezze-k131": "Piccolo, medio, grande: di chi è? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4"
+     ],
+     "standardsRel": {
+      "INF25.5.C4": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "P:dressing-order#tema-faccio-da-solo",
+     "pages": [
+      "sequenze-e-cicli-di-vita-facile-k991-6",
+      "sequenze-e-cicli-di-vita-k991"
+     ],
+     "titles": {
+      "sequenze-e-cicli-di-vita-facile-k991-6": "Vestirsi in autonomia: che cosa metto prima? (3 anni)",
+      "sequenze-e-cicli-di-vita-k991": "Vestirsi in autonomia: che cosa metto prima? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C2",
+      "CIVI.1"
+     ],
+     "standardsRel": {
+      "CIVI.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-trying",
+     "id": "K:keep-trying#tema-faccio-da-solo",
+     "pages": [
+      "le-emozioni-facile-k870-7"
+     ],
+     "standards": [
+      "INF25.1.C1",
+      "INF25.2.O5"
+     ],
+     "standardsRel": {
+      "INF25.2.O5": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#tema-faccio-da-solo",
+     "pages": [
+      "mappe-e-punti-cardinali-facile-k152-8",
+      "mappe-e-punti-cardinali-k152-3"
+     ],
+     "titles": {
+      "mappe-e-punti-cardinali-facile-k152-8": "Il percorso motorio: sopra, sotto, attraverso (3 anni)",
+      "mappe-e-punti-cardinali-k152-3": "Il percorso motorio: sopra, sotto, attraverso (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C3",
+      "INF25.2.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-uccellini",
+   "slug": "uccellini-in-inverno-scuola-infanzia-3-anni",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Gli uccellini d’inverno",
+   "metaTitle": "Gli uccellini in inverno: attività 3 e 4 anni",
+   "metaDescription": "Gli uccellini in inverno, 3 e 4 anni: 5 attività per conoscere il pettirosso, contare gli uccelli alla mangiatoia e confrontare ali e braccia.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-uccellini",
+     "pages": [
+      "libretti-k629-chivola",
+      "libretti-k631-chivola"
+     ],
+     "titles": {
+      "libretti-k629-chivola": "Libretto: Chi vola?",
+      "libretti-k631-chivola": "Leggo e parlo: Chi vola?"
+     },
+     "standards": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:fact-text-key-details",
+     "id": "K:fact-text-key-details#tema-uccellini",
+     "pages": [
+      "carta-d-identita-degli-animali-facile-k945-6",
+      "carta-d-identita-degli-animali-k945"
+     ],
+     "titles": {
+      "carta-d-identita-degli-animali-facile-k945-6": "Il pettirosso: ascolto e scopro (3 anni)",
+      "carta-d-identita-degli-animali-k945": "Il pettirosso: ascolto e scopro (4 anni)"
+     },
+     "standards": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "P:bird-table-count#tema-uccellini",
+     "pages": [
+      "confronto-quantita-facile-k150-6",
+      "confronto-quantita-k150"
+     ],
+     "titles": {
+      "confronto-quantita-facile-k150-6": "Uccellini alla mangiatoia: dove ce ne sono di più? (3 anni)",
+      "confronto-quantita-k150": "Uccellini alla mangiatoia: dove ce ne sono di più? (4 anni)"
+     },
+     "standards": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:people-and-animal-bodies",
+     "id": "K:people-and-animal-bodies#tema-uccellini",
+     "pages": [
+      "il-corpo-umano-facile-k215-6",
+      "il-corpo-umano-k215"
+     ],
+     "titles": {
+      "il-corpo-umano-facile-k215-6": "Uccellini e bambini: il corpo a confronto (3 anni)",
+      "il-corpo-umano-k215": "Uccellini e bambini: il corpo a confronto (4 anni)"
+     },
+     "standards": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-uccellini",
+     "pages": [
+      "percorsi-e-labirinti-facile-k405-7"
+     ],
+     "titles": {
+      "percorsi-e-labirinti-facile-k405-7": "Aiuta il gufo ad arrivare alla quercia"
+     },
+     "standards": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
    "id": "itp-mat-quanti-siamo",
    "slug": "quanti-siamo-scuola-infanzia-3-anni",
    "status": "live",
@@ -4209,16 +7000,72 @@
    ]
   },
   {
+   "id": "plan-k-science",
+   "slug": "programmazione-annuale-scienze-infanzia-5-anni",
+   "grade": "K",
+   "subject": "science",
+   "title": "La conoscenza del mondo, 5 anni: programmazione annuale di {weeks} settimane",
+   "metaTitle": "La conoscenza del mondo, 5 anni: programmazione annuale",
+   "metaDescription": "La conoscenza del mondo a 5 anni: programmazione di {weeks} settimane con {units} unità, da autunno, corpo e salute agli esperimenti, all’orto e agli animali.",
+   "units": [
+    "itk-sci-autunno",
+    "itk-sci-corpo",
+    "itk-sci-salute",
+    "itk-sci-inverno",
+    "itk-sci-materiali",
+    "itk-sci-luce",
+    "itk-sci-primavera",
+    "itk-sci-animali"
+   ]
+  },
+  {
+   "id": "plan-k-social",
+   "slug": "programmazione-annuale-il-se-e-l-altro-infanzia-5-anni",
+   "grade": "K",
+   "subject": "social",
+   "title": "Il sé e l’altro, 5 anni: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Il sé e l’altro, 5 anni: programmazione annuale",
+   "metaDescription": "Il sé e l’altro ed educazione civica a 5 anni: programmazione di {weeks} settimane con {units} unità, dalle regole della sezione alle emozioni e alla sicurezza.",
+   "units": [
+    "itk-soc-accoglienza",
+    "itk-soc-famiglia",
+    "itk-soc-emozioni",
+    "itk-soc-tempo",
+    "itk-soc-sicurezza",
+    "itk-soc-paese",
+    "itk-soc-insieme",
+    "itk-soc-mondo",
+    "itk-soc-saluto"
+   ]
+  },
+  {
    "id": "plan-p-theme",
    "slug": "programmazione-annuale-temi-scuola-infanzia-3-4-anni",
    "grade": "P",
    "subject": "theme",
    "title": "Un anno di temi alla scuola dell’infanzia",
    "metaTitle": "Programmazione annuale infanzia: {units} temi per 3 e 4 anni",
-   "metaDescription": "{units} temi settimanali per la scuola dell’infanzia, 3 e 4 anni, da ottobre a maggio: parole, primi numeri, natura e movimento, con le schede di ogni settimana.",
+   "metaDescription": "{units} temi settimanali per la scuola dell’infanzia, 3 e 4 anni, da settembre a maggio: parole, primi numeri, natura e movimento, con le schede di ogni settimana.",
    "units": [
+    "itp-benvenuti",
+    "itp-questo-sono-io",
+    "itp-amici",
+    "itp-frutta",
     "itp-mat-quanti-siamo",
+    "itp-bosco",
+    "itp-animali-del-bosco",
+    "itp-il-mio-corpo",
+    "itp-pioggia-e-vento",
+    "itp-diritti",
     "itp-mat-forme",
+    "itp-la-mia-casa",
+    "itp-luce-e-buio",
+    "itp-aspettando-natale",
+    "itp-feste",
+    "itp-befana",
+    "itp-inverno",
+    "itp-faccio-da-solo",
+    "itp-uccellini",
     "itp-mat-ritmi",
     "itp-mat-pesante-leggero",
     "itp-mat-bottega"

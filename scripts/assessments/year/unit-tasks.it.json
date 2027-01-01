@@ -1630,6 +1630,437 @@
      "af3ce9df8cad5c3a"
     ]
    ]
+  },
+  "itk-sci-autunno": {
+   "of": "a3f50313c05bc532",
+   "A": [
+    [
+     "ef7c8b0b4c205506",
+     "6329bdc7cc1b83af",
+     "9de174a870b7f385"
+    ],
+    [
+     "48374e1403065b7b",
+     "161ffae5e614992f",
+     "f1cd6d8aa0e7dfa5"
+    ]
+   ],
+   "B": [
+    [
+     "34c0bb5d047a9ffc",
+     "beb71e6ddc24499f",
+     "d71a73c5cae523e9"
+    ],
+    [
+     "aff9c8552d460cf9",
+     "6e7da94fa943073a",
+     "448ac5c78482c519"
+    ]
+   ]
+  },
+  "itk-sci-corpo": {
+   "of": "4940aa1b8729d8d9",
+   "A": [
+    [
+     "2941e7b7fdca2d42",
+     "32bdca417cf73fc1",
+     "8027ff8173de7e8b"
+    ],
+    [
+     "7f76a0698b38fbe7",
+     "577e4a9f844b0c6e",
+     "abbeccdeb45a261a"
+    ]
+   ],
+   "B": [
+    [
+     "acf9c2b18966bfa4",
+     "dbc3e85d5a475a9c",
+     "f8aeed1dc2d0a413"
+    ],
+    [
+     "b269438051e23fc6",
+     "d7022969c905f7c3",
+     "867f23c1bb7a4444"
+    ]
+   ]
+  },
+  "itk-sci-salute": {
+   "of": "81e004e210613aa2",
+   "A": [
+    [
+     "a7eaa94d32c2b8f4",
+     "c57c340ea7d97633",
+     "fee0c75d684abe91"
+    ],
+    [
+     "805068cc7b426ee4",
+     "6f2249d465a76811"
+    ]
+   ],
+   "B": [
+    [
+     "083f63eb17405d64",
+     "88c2ae3923d85a4c",
+     "bd73a19d23e187de"
+    ],
+    [
+     "5a572c37e0dc6e3c",
+     "ecc43af62eba79f7"
+    ]
+   ]
+  },
+  "itk-sci-inverno": {
+   "of": "d16999978ceada7f",
+   "A": [
+    [
+     "668580a173503c96",
+     "acd7d4d2338a30b5"
+    ],
+    [
+     "d2271b0eb2b9c2e5",
+     "8f6badfbe4854e56",
+     "0b0c3fb27d35582f"
+    ]
+   ],
+   "B": [
+    [
+     "39aace7f94044d95",
+     "d7ac5138bf375ac1"
+    ],
+    [
+     "38c002be1a192fe4",
+     "9b486341de726793",
+     "9200eabec944c5a8"
+    ]
+   ]
+  },
+  "itk-sci-materiali": {
+   "of": "42d38b2cbae69aab",
+   "A": [
+    [
+     "abda55f4c6d489ce",
+     "fb7ce500fdb1cf70",
+     "d8349de7c85aaac4"
+    ],
+    [
+     "f6ad31ffb24d54ec",
+     "25e2dc126fa7d913",
+     "36851895e6b22953"
+    ]
+   ],
+   "B": [
+    [
+     "87253c15d4431adc",
+     "2ca4467d8cc81101",
+     "f9eb88db5e1313e5"
+    ],
+    [
+     "7c095bbd82af2a66",
+     "c4f4fb2aafeda233",
+     "69b121496b43fd94"
+    ]
+   ]
+  },
+  "itk-sci-luce": {
+   "of": "0075a5e16d2d3bcb",
+   "A": [
+    [
+     "de39bb2bdf837328",
+     "d9bb6e57df8a0e37",
+     "dc19b77a7aaf8e94"
+    ],
+    [
+     "58b9e0b710ec8e33",
+     "b2843974c18398cb",
+     "f94632930ecadeb2"
+    ]
+   ],
+   "B": [
+    [
+     "81dad27db57946e0",
+     "afe7e74d6d6f92c3",
+     "9af79fc991638a11"
+    ],
+    [
+     "245d4d47253e1110",
+     "edb1eba0cb7a380c",
+     "3d734ea4da734d7c"
+    ]
+   ]
+  },
+  "itk-sci-primavera": {
+   "of": "781644086911e8d7",
+   "A": [
+    [
+     "068fb8eb0e9c07aa",
+     "3593e3cfca90d54d",
+     "d28ab038a03a7c1b"
+    ],
+    [
+     "c97916031fb73dce",
+     "c94a2e38197596d4"
+    ]
+   ],
+   "B": [
+    [
+     "8fc1b8c3ed16c248",
+     "c53f2bd3d61e7968",
+     "2670133d124df314"
+    ],
+    [
+     "53b5d0f65b3d3e7d",
+     "30e53a2b9874656c"
+    ]
+   ]
+  },
+  "itk-sci-animali": {
+   "of": "63b1c3ab5eab6cfe",
+   "A": [
+    [
+     "dea162356f1dda3e",
+     "d447db93a8c8b36b",
+     "674dd644b9a3cfa6"
+    ],
+    [
+     "bc1e8ca42fc6b289",
+     "631ee94adaba3659",
+     "a3906af2f320631a"
+    ]
+   ],
+   "B": [
+    [
+     "c3416d665647f9d1",
+     "ba8b8e6f914bbab2",
+     "79f1d88a6b841621"
+    ],
+    [
+     "23ec8af0883eda02",
+     "ae68bf3eb6e6f42a",
+     "640c6280c16ce5a2"
+    ]
+   ]
+  },
+  "itk-soc-accoglienza": {
+   "of": "6e878cf3fc21931d",
+   "A": [
+    [
+     "57707f7d22964c30",
+     "9b376ac308933ebd"
+    ],
+    [
+     "77531a282d902ad9",
+     "aebd6aeb25e23d6a"
+    ]
+   ],
+   "B": [
+    [
+     "e9cd93f87da9b37c",
+     "50e36f24ddab3f09"
+    ],
+    [
+     "7316146a5a10bb43",
+     "18aa7a43d41cf61d"
+    ]
+   ]
+  },
+  "itk-soc-famiglia": {
+   "of": "6a949927dfeae54b",
+   "A": [
+    [
+     "38d9ef8b23e0c88c",
+     "4cf0c3ccd2427f48",
+     "8daa3a6748aeccc1"
+    ],
+    [
+     "aa96a338e48b03f5",
+     "9263505446c37a45",
+     "cdf35853c39eeb5e"
+    ]
+   ],
+   "B": [
+    [
+     "6af383b235a6508d",
+     "bc2af6b8c4150158",
+     "0b5b5aa64fed1489"
+    ],
+    [
+     "4766a42b05ed4915",
+     "b3df4abbd4563fab",
+     "570ded73da0cba75"
+    ]
+   ]
+  },
+  "itk-soc-emozioni": {
+   "of": "4fb71170958b39c5",
+   "A": [
+    [
+     "65be01fcca285180",
+     "b3f3d1ae9d1a43bd",
+     "4e57e1c758daf7c0"
+    ],
+    [
+     "4287597244bad2c9",
+     "763c597ec0d9e7cf"
+    ]
+   ],
+   "B": [
+    [
+     "ca25cfc641b7b205",
+     "0116bcf3039457b7",
+     "e7633749228b0396"
+    ],
+    [
+     "683bb55351a9f58f",
+     "572e64dc73023a48"
+    ]
+   ]
+  },
+  "itk-soc-tempo": {
+   "of": "2abf52f54c0f842b",
+   "A": [
+    [
+     "b04aeabb917cbb29",
+     "ad1c32a712545a66"
+    ],
+    [
+     "ae9ca12e8ed3fae4",
+     "81f2b3a1bea4f258"
+    ]
+   ],
+   "B": [
+    [
+     "468a916b2445639e",
+     "ea9ffee03e364aa3"
+    ],
+    [
+     "1e08fff4e5f56178",
+     "95fff77cd8429e94"
+    ]
+   ]
+  },
+  "itk-soc-sicurezza": {
+   "of": "d9cf2e0a04d02eec",
+   "A": [
+    [
+     "cb4176e576bc20da",
+     "f8245f887900e94b"
+    ],
+    [
+     "f3dc8cc9edfe1aa4",
+     "16522eb1ebe97870",
+     "cf8ca9c578f6ab80"
+    ]
+   ],
+   "B": [
+    [
+     "7039d5741fe6b840",
+     "5d94a74df952c21f"
+    ],
+    [
+     "c2d16c9d699b7ec4",
+     "5ed538107e3eb70b",
+     "189d89cb7e237079"
+    ]
+   ]
+  },
+  "itk-soc-paese": {
+   "of": "7e5e809989b1f70c",
+   "A": [
+    [
+     "cc4c77476aa6ebc0",
+     "e1e9660802748855",
+     "0a02d6918c05328a"
+    ],
+    [
+     "28b7e61c46a79426",
+     "934b22ecb2680e97"
+    ]
+   ],
+   "B": [
+    [
+     "1367eba3336469c8",
+     "696d22206a47c8a5",
+     "756bab9a8a65315e"
+    ],
+    [
+     "6bd51a7076c8e350",
+     "2428eba6d0257c07"
+    ]
+   ]
+  },
+  "itk-soc-insieme": {
+   "of": "c7f67d69ddbe9abc",
+   "A": [
+    [
+     "097a517cebfb156d",
+     "9bda61829d6e7fd4"
+    ],
+    [
+     "955ab15738751a7b",
+     "fee2a9a5b9fb15b4",
+     "749c7f33143c057a"
+    ]
+   ],
+   "B": [
+    [
+     "4a878e3ce068b02a",
+     "73b9177dfb495572"
+    ],
+    [
+     "c3f249e97f5c2cb2",
+     "4996dcfff70e2824",
+     "bd6712aaa059c8a7"
+    ]
+   ]
+  },
+  "itk-soc-mondo": {
+   "of": "c4181f1af5e1976d",
+   "A": [
+    [
+     "1247d91556fa61b9",
+     "01f9f1ab4a68e30d"
+    ],
+    [
+     "989131af9928daf9",
+     "88f547d888ad4c2b"
+    ]
+   ],
+   "B": [
+    [
+     "5299dcf41a1e2d28",
+     "1030f40bc945fe23"
+    ],
+    [
+     "cfa5fc15010e50f9",
+     "36a6599e2ab2e645"
+    ]
+   ]
+  },
+  "itk-soc-saluto": {
+   "of": "9fcecdac64ff67f3",
+   "A": [
+    [
+     "7155e98d418c0ef1",
+     "d1bd0402669972a0"
+    ],
+    [
+     "ee0e0d7f5f9ce774",
+     "64236d43f192c071",
+     "3669597020548f91"
+    ]
+   ],
+   "B": [
+    [
+     "1753c44c9828e636",
+     "3d7990ff9a55c71d"
+    ],
+    [
+     "0b999032b18a92dc",
+     "e457fa455b5329d5",
+     "37b1daa4cf7a6b59"
+    ]
+   ]
   }
  }
 }

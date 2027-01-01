@@ -367,5 +367,21 @@
  "wrSecure_K_math": "Da solo",
  "wrSecure_K_thinking": "Da solo",
  "wrFullGuide_K_math": "L’elenco completo con gli esempi è nelle pagine per l’insegnante.",
- "wrFullGuide_K_thinking": "L’elenco completo con gli esempi è nelle pagine per l’insegnante."
+ "wrFullGuide_K_thinking": "L’elenco completo con gli esempi è nelle pagine per l’insegnante.",
+ "yearCheckTitle_K_science": "Osservazione: la conoscenza del mondo, {time}",
+ "yearPageMetaTitle_K_science": "Osservazione scienze infanzia 5 anni: griglia e schede",
+ "obsNoFigures_K_science": "1",
+ "wrColPoint_K_science": "Osserva",
+ "wrNotYet_K_science": "Con aiuto",
+ "wrNearly_K_science": "Ci sta arrivando",
+ "wrSecure_K_science": "Da solo",
+ "wrFullGuide_K_science": "L’elenco completo con gli esempi è nelle pagine per l’insegnante.",
+ "yearCheckTitle_K_social": "Osservazione: il sé e l’altro, {time}",
+ "yearPageMetaTitle_K_social": "Osservazione il sé e l’altro, 5 anni: griglia e schede",
+ "obsNoFigures_K_social": "1",
+ "wrColPoint_K_social": "Osserva",
+ "wrNotYet_K_social": "Con aiuto",
+ "wrNearly_K_social": "Ci sta arrivando",
+ "wrSecure_K_social": "Da solo",
+ "wrFullGuide_K_social": "L’elenco completo con gli esempi è nelle pagine per l’insegnante."
 }

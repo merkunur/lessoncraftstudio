@@ -5,7 +5,7 @@
   {
    "id": "indicazioni-2025-infanzia",
    "slug": "indicazioni-nazionali-2025-scuola-infanzia-campi-di-esperienza",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "registry": "it",
    "framework": "indicazioni-2025-infanzia",
@@ -22,10 +22,10 @@
    "metaDescription": "Le Indicazioni nazionali 2025 per la scuola dell’infanzia, campo per campo: per quanti obiettivi trovi qui una proposta, con attività e schede per i 5 anni.",
    "counts": {
     "objectives": 71,
-    "taught": 32,
+    "taught": 61,
     "near": 0,
     "open": 0,
-    "lessons": 135,
+    "lessons": 221,
     "parts": 6,
     "partsTaught": 6
    },
@@ -40,7 +40,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 3
+        "taught": 10
        },
        "units": [
         {
@@ -86,6 +86,174 @@
            "title": "Il gioco dell’oca: avanti e indietro"
           }
          ]
+        },
+        {
+         "unit": "animali-e-ambiente-infanzia-5-anni",
+         "unitTitle": "Animali e ambiente: li conosco, li rispetto",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mi prendo cura di un animale"
+          },
+          {
+           "n": 7,
+           "title": "Acqua, luce, carta: non spreco"
+          }
+         ]
+        },
+        {
+         "unit": "accoglienza-scuola-infanzia-5-anni",
+         "unitTitle": "La nostra sezione: regole, luoghi, amici",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le regole della nostra sezione"
+          },
+          {
+           "n": 5,
+           "title": "Io e te: uguali e diversi"
+          }
+         ]
+        },
+        {
+         "unit": "la-mia-famiglia-infanzia-5-anni",
+         "unitTitle": "La mia famiglia e la mia storia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La mia famiglia"
+          },
+          {
+           "n": 2,
+           "title": "Tante famiglie, tutte famiglie"
+          },
+          {
+           "n": 3,
+           "title": "In casa nostra facciamo così"
+          },
+          {
+           "n": 4,
+           "title": "Una volta e oggi"
+          }
+         ]
+        },
+        {
+         "unit": "emozioni-e-amicizia-infanzia-5-anni",
+         "unitTitle": "Come mi sento, come ti senti",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Che faccia hai? Le emozioni"
+          },
+          {
+           "n": 2,
+           "title": "Come mi sento oggi?"
+          },
+          {
+           "n": 5,
+           "title": "Un gioco per due: troviamo l’accordo"
+          },
+          {
+           "n": 6,
+           "title": "Apposta o per sbaglio? Poi si rimedia"
+          },
+          {
+           "n": 8,
+           "title": "Sbaglio, ci riprovo"
+          }
+         ]
+        },
+        {
+         "unit": "giorni-mesi-e-feste-infanzia",
+         "unitTitle": "Il tempo che passa: mesi, compleanni, feste",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ieri, oggi, domani"
+          },
+          {
+           "n": 4,
+           "title": "La Befana: un racconto dell’Epifania"
+          },
+          {
+           "n": 5,
+           "title": "Feste da noi e in altre famiglie"
+          },
+          {
+           "n": 6,
+           "title": "Tanto, tanto tempo fa"
+          }
+         ]
+        },
+        {
+         "unit": "il-mio-paese-e-litalia-infanzia",
+         "unitTitle": "Il mio paese, i mestieri, l’Italia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "L’Italia ha la forma di uno stivale"
+          }
+         ]
+        },
+        {
+         "unit": "insieme-diritti-e-scambio-infanzia",
+         "unitTitle": "Insieme: decidiamo, aiutiamo, scambiamo",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Decidiamo insieme: si vota"
+          },
+          {
+           "n": 2,
+           "title": "Ho dei diritti, come tutti i bambini"
+          },
+          {
+           "n": 3,
+           "title": "Chi ha bisogno di una mano?"
+          },
+          {
+           "n": 4,
+           "title": "Che cosa è giusto per tutti?"
+          },
+          {
+           "n": 6,
+           "title": "Giochiamo al mercato"
+          },
+          {
+           "n": 7,
+           "title": "Ti do, mi dai: il baratto"
+          }
+         ]
+        },
+        {
+         "unit": "verso-la-scuola-primaria-infanzia",
+         "unitTitle": "Sono grande: verso la scuola primaria",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "So fare, e prima non lo sapevo"
+          },
+          {
+           "n": 2,
+           "title": "Che cosa vuol dire diventare grandi?"
+          },
+          {
+           "n": 3,
+           "title": "Che cosa mi aspetto dalla prima?"
+          },
+          {
+           "n": 4,
+           "title": "Ciao, scuola dell’infanzia: il mio ricordo"
+          }
+         ]
         }
        ]
       },
@@ -96,7 +264,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 2
+        "taught": 7
        },
        "units": [
         {
@@ -147,6 +315,89 @@
            "title": "Striscio, saltello, trotto: mimo i verbi"
           }
          ]
+        },
+        {
+         "unit": "corpo-e-cinque-sensi-infanzia",
+         "unitTitle": "Il mio corpo e i cinque sensi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il mio corpo dalla testa ai piedi"
+          },
+          {
+           "n": 2,
+           "title": "Una volta sola o due? Il viso e le parti in coppia"
+          },
+          {
+           "n": 4,
+           "title": "Dove si piega il mio corpo?"
+          },
+          {
+           "n": 5,
+           "title": "Corro, salto, riposo: che cosa sento?"
+          },
+          {
+           "n": 6,
+           "title": "Di che cosa ha bisogno il mio corpo?"
+          }
+         ]
+        },
+        {
+         "unit": "igiene-e-salute-infanzia-5-anni",
+         "unitTitle": "Mi curo di me: mani, denti, sonno e cibo",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mani pulite e buone abitudini"
+          },
+          {
+           "n": 2,
+           "title": "Mi lavo i denti, mattina e sera"
+          },
+          {
+           "n": 3,
+           "title": "Dormire, giocare, riposare: la mia sera"
+          },
+          {
+           "n": 7,
+           "title": "Sto bene o sto male? Lo dico a un grande"
+          }
+         ]
+        },
+        {
+         "unit": "inverno-acqua-e-ghiaccio-infanzia",
+         "unitTitle": "Inverno: che tempo fa, acqua e ghiaccio",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Pronto per ogni tempo"
+          }
+         ]
+        },
+        {
+         "unit": "accoglienza-scuola-infanzia-5-anni",
+         "unitTitle": "La nostra sezione: regole, luoghi, amici",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "I luoghi della scuola: che cosa ci faccio?"
+          }
+         ]
+        },
+        {
+         "unit": "emozioni-e-amicizia-infanzia-5-anni",
+         "unitTitle": "Come mi sento, come ti senti",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Ritrovo la calma e chiedo aiuto"
+          }
+         ]
         }
        ]
       },
@@ -157,7 +408,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -168,6 +419,32 @@
           {
            "n": 2,
            "title": "Che rumore è? Ascolto con gli occhi chiusi"
+          }
+         ]
+        },
+        {
+         "unit": "corpo-e-cinque-sensi-infanzia",
+         "unitTitle": "Il mio corpo e i cinque sensi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "I cinque sensi"
+          }
+         ]
+        },
+        {
+         "unit": "lingue-schermi-e-suoni-infanzia",
+         "unitTitle": "Suoni, saluti e schermi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Costruisco uno strumento"
+          },
+          {
+           "n": 2,
+           "title": "Suoniamo una storia"
           }
          ]
         }
@@ -476,6 +753,39 @@
            "title": "Traccio i numeri da 11 a 20"
           }
          ]
+        },
+        {
+         "unit": "emozioni-e-amicizia-infanzia-5-anni",
+         "unitTitle": "Come mi sento, come ti senti",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Parole che fanno bene, parole che fanno male"
+          }
+         ]
+        },
+        {
+         "unit": "lingue-schermi-e-suoni-infanzia",
+         "unitTitle": "Suoni, saluti e schermi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Canzoni e saluti da tutto il mondo"
+          }
+         ]
+        },
+        {
+         "unit": "verso-la-scuola-primaria-infanzia",
+         "unitTitle": "Sono grande: verso la scuola primaria",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Che cosa mi aspetto dalla prima?"
+          }
+         ]
         }
        ]
       },
@@ -486,7 +796,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 8
+        "taught": 10
        },
        "units": [
         {
@@ -822,6 +1132,266 @@
            "title": "Labirinti: trovo la strada"
           }
          ]
+        },
+        {
+         "unit": "autunno-scuola-infanzia-5-anni",
+         "unitTitle": "Autunno: foglie, frutti e semi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Che cosa abbiamo trovato? Foglie, semi e frutti"
+          },
+          {
+           "n": 2,
+           "title": "L’albero del nostro cortile, una stagione dopo l’altra"
+          },
+          {
+           "n": 3,
+           "title": "Dove cresce? Sotto terra, sulla pianta, sull’albero"
+          },
+          {
+           "n": 4,
+           "title": "Frutta e verdura"
+          },
+          {
+           "n": 5,
+           "title": "Le quattro stagioni"
+          },
+          {
+           "n": 6,
+           "title": "Che cosa fanno gli animali in inverno?"
+          }
+         ]
+        },
+        {
+         "unit": "corpo-e-cinque-sensi-infanzia",
+         "unitTitle": "Il mio corpo e i cinque sensi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il mio corpo dalla testa ai piedi"
+          },
+          {
+           "n": 2,
+           "title": "Una volta sola o due? Il viso e le parti in coppia"
+          },
+          {
+           "n": 3,
+           "title": "I cinque sensi"
+          },
+          {
+           "n": 7,
+           "title": "Da neonato a nonno: come si cresce"
+          }
+         ]
+        },
+        {
+         "unit": "inverno-acqua-e-ghiaccio-infanzia",
+         "unitTitle": "Inverno: che tempo fa, acqua e ghiaccio",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vestiti dell’estate e dell’inverno"
+          },
+          {
+           "n": 2,
+           "title": "Che tempo fa? La mia settimana"
+          },
+          {
+           "n": 3,
+           "title": "Caldo o freddo?"
+          },
+          {
+           "n": 5,
+           "title": "Dove si scioglie prima il ghiaccio?"
+          }
+         ]
+        },
+        {
+         "unit": "esperimenti-acqua-aria-materiali-infanzia",
+         "unitTitle": "Provo, costruisco, scopro",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Che cosa si scioglie nell’acqua?"
+          },
+          {
+           "n": 3,
+           "title": "Impermeabile o no? Il cappotto di pioggia per l’orso"
+          },
+          {
+           "n": 5,
+           "title": "La calamita: che cosa attira?"
+          },
+          {
+           "n": 6,
+           "title": "Spingo o tiro?"
+          },
+          {
+           "n": 7,
+           "title": "A che cosa serve?"
+          }
+         ]
+        },
+        {
+         "unit": "luce-ombre-giorno-e-notte-infanzia",
+         "unitTitle": "Luce, ombre, giorno e notte",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Giorno e notte"
+          },
+          {
+           "n": 2,
+           "title": "Giochi d’ombra con la torcia"
+          },
+          {
+           "n": 3,
+           "title": "Sole o ombra: dove fa più caldo?"
+          },
+          {
+           "n": 4,
+           "title": "Che cosa c’è in cielo?"
+          }
+         ]
+        },
+        {
+         "unit": "primavera-orto-e-animali-infanzia",
+         "unitTitle": "Primavera: orto, semi e piccoli animali",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il diario del mio fagiolo"
+          },
+          {
+           "n": 2,
+           "title": "Semino, annaffio, raccolgo"
+          },
+          {
+           "n": 3,
+           "title": "Di che cosa ha bisogno una pianta per crescere"
+          },
+          {
+           "n": 4,
+           "title": "Dal bruco alla farfalla"
+          },
+          {
+           "n": 5,
+           "title": "Quante zampe hai?"
+          },
+          {
+           "n": 6,
+           "title": "Le rondini tornano"
+          },
+          {
+           "n": 7,
+           "title": "I cuccioli degli animali"
+          }
+         ]
+        },
+        {
+         "unit": "animali-e-ambiente-infanzia-5-anni",
+         "unitTitle": "Animali e ambiente: li conosco, li rispetto",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ogni animale ha la sua casa"
+          },
+          {
+           "n": 2,
+           "title": "Che cosa mangiano gli animali?"
+          },
+          {
+           "n": 4,
+           "title": "Esseri viventi e non viventi"
+          },
+          {
+           "n": 6,
+           "title": "Dove vanno le bucce?"
+          }
+         ]
+        },
+        {
+         "unit": "accoglienza-scuola-infanzia-5-anni",
+         "unitTitle": "La nostra sezione: regole, luoghi, amici",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "I luoghi della scuola: che cosa ci faccio?"
+          }
+         ]
+        },
+        {
+         "unit": "la-mia-famiglia-infanzia-5-anni",
+         "unitTitle": "La mia famiglia e la mia storia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Una volta e oggi"
+          }
+         ]
+        },
+        {
+         "unit": "giorni-mesi-e-feste-infanzia",
+         "unitTitle": "Il tempo che passa: mesi, compleanni, feste",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Che giorno è oggi?"
+          },
+          {
+           "n": 3,
+           "title": "I mesi e i nostri compleanni"
+          },
+          {
+           "n": 4,
+           "title": "La Befana: un racconto dell’Epifania"
+          },
+          {
+           "n": 5,
+           "title": "Feste da noi e in altre famiglie"
+          }
+         ]
+        },
+        {
+         "unit": "sicurezza-e-strada-infanzia-5-anni",
+         "unitTitle": "Al sicuro: strada, casa e chi mi aiuta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "La strada per andare a scuola"
+          }
+         ]
+        },
+        {
+         "unit": "il-mio-paese-e-litalia-infanzia",
+         "unitTitle": "Il mio paese, i mestieri, l’Italia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La mappa del quartiere"
+          },
+          {
+           "n": 4,
+           "title": "Mare, montagna, pianura, città"
+          },
+          {
+           "n": 5,
+           "title": "L’Italia ha la forma di uno stivale"
+          }
+         ]
         }
        ]
       },
@@ -832,7 +1402,7 @@
        "state": "taught",
        "counts": {
         "objectives": 20,
-        "taught": 6
+        "taught": 19
        },
        "units": [
         {
@@ -1259,6 +1829,255 @@
           {
            "n": 7,
            "title": "Che cosa ci va? Ogni fila ha la sua regola"
+          }
+         ]
+        },
+        {
+         "unit": "autunno-scuola-infanzia-5-anni",
+         "unitTitle": "Autunno: foglie, frutti e semi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "L’albero del nostro cortile, una stagione dopo l’altra"
+          },
+          {
+           "n": 5,
+           "title": "Le quattro stagioni"
+          },
+          {
+           "n": 6,
+           "title": "Che cosa fanno gli animali in inverno?"
+          }
+         ]
+        },
+        {
+         "unit": "corpo-e-cinque-sensi-infanzia",
+         "unitTitle": "Il mio corpo e i cinque sensi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il mio corpo dalla testa ai piedi"
+          },
+          {
+           "n": 2,
+           "title": "Una volta sola o due? Il viso e le parti in coppia"
+          },
+          {
+           "n": 4,
+           "title": "Dove si piega il mio corpo?"
+          },
+          {
+           "n": 5,
+           "title": "Corro, salto, riposo: che cosa sento?"
+          },
+          {
+           "n": 6,
+           "title": "Di che cosa ha bisogno il mio corpo?"
+          }
+         ]
+        },
+        {
+         "unit": "igiene-e-salute-infanzia-5-anni",
+         "unitTitle": "Mi curo di me: mani, denti, sonno e cibo",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Sto bene o sto male? Lo dico a un grande"
+          }
+         ]
+        },
+        {
+         "unit": "inverno-acqua-e-ghiaccio-infanzia",
+         "unitTitle": "Inverno: che tempo fa, acqua e ghiaccio",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vestiti dell’estate e dell’inverno"
+          }
+         ]
+        },
+        {
+         "unit": "esperimenti-acqua-aria-materiali-infanzia",
+         "unitTitle": "Provo, costruisco, scopro",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "La palla e lo scivolo: colpisci il bersaglio"
+          },
+          {
+           "n": 7,
+           "title": "A che cosa serve?"
+          },
+          {
+           "n": 8,
+           "title": "Costruisco una girandola seguendo le figure"
+          }
+         ]
+        },
+        {
+         "unit": "luce-ombre-giorno-e-notte-infanzia",
+         "unitTitle": "Luce, ombre, giorno e notte",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Giochi d’ombra con la torcia"
+          }
+         ]
+        },
+        {
+         "unit": "primavera-orto-e-animali-infanzia",
+         "unitTitle": "Primavera: orto, semi e piccoli animali",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Il diario del mio fagiolo"
+          },
+          {
+           "n": 2,
+           "title": "Semino, annaffio, raccolgo"
+          }
+         ]
+        },
+        {
+         "unit": "animali-e-ambiente-infanzia-5-anni",
+         "unitTitle": "Animali e ambiente: li conosco, li rispetto",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mi prendo cura di un animale"
+          },
+          {
+           "n": 6,
+           "title": "Dove vanno le bucce?"
+          }
+         ]
+        },
+        {
+         "unit": "accoglienza-scuola-infanzia-5-anni",
+         "unitTitle": "La nostra sezione: regole, luoghi, amici",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "I luoghi della scuola: che cosa ci faccio?"
+          },
+          {
+           "n": 4,
+           "title": "Ogni cosa al suo posto"
+          },
+          {
+           "n": 5,
+           "title": "Io e te: uguali e diversi"
+          },
+          {
+           "n": 6,
+           "title": "Vuoi giocare con me?"
+          }
+         ]
+        },
+        {
+         "unit": "emozioni-e-amicizia-infanzia-5-anni",
+         "unitTitle": "Come mi sento, come ti senti",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Che faccia hai? Le emozioni"
+          },
+          {
+           "n": 2,
+           "title": "Come mi sento oggi?"
+          },
+          {
+           "n": 3,
+           "title": "Ritrovo la calma e chiedo aiuto"
+          },
+          {
+           "n": 4,
+           "title": "Parole che fanno bene, parole che fanno male"
+          },
+          {
+           "n": 8,
+           "title": "Sbaglio, ci riprovo"
+          }
+         ]
+        },
+        {
+         "unit": "giorni-mesi-e-feste-infanzia",
+         "unitTitle": "Il tempo che passa: mesi, compleanni, feste",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "La Befana: un racconto dell’Epifania"
+          },
+          {
+           "n": 5,
+           "title": "Feste da noi e in altre famiglie"
+          }
+         ]
+        },
+        {
+         "unit": "il-mio-paese-e-litalia-infanzia",
+         "unitTitle": "Il mio paese, i mestieri, l’Italia",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "I mestieri e i loro strumenti"
+          }
+         ]
+        },
+        {
+         "unit": "insieme-diritti-e-scambio-infanzia",
+         "unitTitle": "Insieme: decidiamo, aiutiamo, scambiamo",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Decidiamo insieme: si vota"
+          },
+          {
+           "n": 2,
+           "title": "Ho dei diritti, come tutti i bambini"
+          }
+         ]
+        },
+        {
+         "unit": "lingue-schermi-e-suoni-infanzia",
+         "unitTitle": "Suoni, saluti e schermi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Canzoni e saluti da tutto il mondo"
+          }
+         ]
+        },
+        {
+         "unit": "verso-la-scuola-primaria-infanzia",
+         "unitTitle": "Sono grande: verso la scuola primaria",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "So fare, e prima non lo sapevo"
+          },
+          {
+           "n": 2,
+           "title": "Che cosa vuol dire diventare grandi?"
+          },
+          {
+           "n": 4,
+           "title": "Ciao, scuola dell’infanzia: il mio ricordo"
           }
          ]
         }

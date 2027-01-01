@@ -24168,7 +24168,7 @@
     },
     {
      "id": "INF25.F12",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -32064,6 +32064,11 @@
     },
     {
      "id": "INF25.5.O3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.2.C3",
      "rel": "teaches",
      "grade": "P"
     },

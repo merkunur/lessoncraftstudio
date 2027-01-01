@@ -200,9 +200,11 @@
     {
      "point": "K:body-needs",
      "id": "sto-bene-o-sto-male-lo",
-     "needs": "it-science-1",
      "title": "Sto bene o sto male? Lo dico a un grande",
-     "line": "INF25.F12 INF25.2.O4 CIVI.1"
+     "line": "INF25.F12 INF25.2.O4 CIVI.1",
+     "types": [
+      "K-809"
+     ]
     }
    ]
   },

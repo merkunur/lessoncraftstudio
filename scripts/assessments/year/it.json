@@ -525,6 +525,431 @@
    "firstWeeks": 12
   },
   {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "osservazioni-conoscenza-del-mondo-infanzia-5-anni",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "itk-sci-materiali",
+     "lesson": "K:magnets-push-and-pull",
+     "n": 5,
+     "title": "La calamita: che cosa attira?",
+     "type": "K-897",
+     "rank": null,
+     "placed": "Found out by trying: the unit in which the children predict, try and tell."
+    },
+    {
+     "unit": "itk-sci-luce",
+     "lesson": "K:flashlight-shadows",
+     "n": 2,
+     "title": "Giochi d’ombra con la torcia",
+     "type": "K-967",
+     "rank": null,
+     "placed": "A shadow keeps the outline of its thing: seen with the torch."
+    },
+    {
+     "unit": "itk-sci-primavera",
+     "lesson": "K:garden-minibeasts",
+     "n": 5,
+     "title": "Quante zampe hai?",
+     "type": "K-973",
+     "rank": null,
+     "placed": "Looking closely and counting legs without touching the animal."
+    },
+    {
+     "unit": "itk-sci-animali",
+     "lesson": "K:living-nonliving",
+     "n": 4,
+     "title": "Esseri viventi e non viventi",
+     "type": "K-201",
+     "rank": null,
+     "placed": "Living or not: what classe prima builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "itk-sci-autunno",
+     "lesson": "K:harvest-festival",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-sci-corpo",
+     "lesson": "K:five-senses",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-sci-salute",
+     "lesson": "K:hygiene-habits",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-sci-inverno",
+     "lesson": "K:weather-ready",
+     "reason": "Looked at earlier in the year."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "osservazioni-conoscenza-del-mondo-infanzia-5-anni",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "itk-sci-autunno",
+     "lesson": "K:harvest-festival",
+     "n": 3,
+     "title": "Dove cresce? Sotto terra, sulla pianta, sull’albero",
+     "type": "K-964",
+     "rank": 1
+    },
+    {
+     "unit": "itk-sci-autunno",
+     "lesson": "K:seasons",
+     "n": 5,
+     "title": "Le quattro stagioni",
+     "type": "K-322",
+     "rank": 2
+    },
+    {
+     "unit": "itk-sci-corpo",
+     "lesson": "K:five-senses",
+     "n": 3,
+     "title": "I cinque sensi",
+     "type": "K-355",
+     "rank": 1
+    },
+    {
+     "unit": "itk-sci-corpo",
+     "lesson": "K:body-needs",
+     "n": 6,
+     "title": "Di che cosa ha bisogno il mio corpo?",
+     "type": "K-687",
+     "rank": 2
+    },
+    {
+     "unit": "itk-sci-salute",
+     "lesson": "K:hygiene-habits",
+     "n": 1,
+     "title": "Mani pulite e buone abitudini",
+     "type": "K-380",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:germ-busters",
+       "n": 6,
+       "title": "Starnutisco nel gomito",
+       "type": "K-711"
+      }
+     ]
+    },
+    {
+     "unit": "itk-sci-inverno",
+     "lesson": "K:weather-ready",
+     "n": 4,
+     "title": "Pronto per ogni tempo",
+     "type": "K-690",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:weather-temperature#caldo-o-freddo",
+       "n": 3,
+       "title": "Caldo o freddo?",
+       "type": "K-211"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 42,
+    "of": 84,
+    "units": [
+     {
+      "unit": "itk-sci-autunno",
+      "lastDay": 10
+     },
+     {
+      "unit": "itk-sci-corpo",
+      "lastDay": 20
+     },
+     {
+      "unit": "itk-sci-salute",
+      "lastDay": 30
+     },
+     {
+      "unit": "itk-sci-inverno",
+      "lastDay": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "osservazioni-conoscenza-del-mondo-infanzia-5-anni",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "itk-sci-primavera",
+     "lesson": "K:animal-babies",
+     "n": 7,
+     "title": "I cuccioli degli animali",
+     "type": "K-205",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "itk-sci-animali",
+     "lesson": "K:animal-food",
+     "n": 2,
+     "title": "Che cosa mangiano gli animali?",
+     "type": "K-691",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "itk-sci-materiali",
+     "lesson": "K:keeps-water-out",
+     "n": 3,
+     "title": "Impermeabile o no? Il cappotto di pioggia per l’orso",
+     "type": "K-055",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "osservazioni-il-se-e-l-altro-infanzia-5-anni",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "itk-soc-sicurezza",
+     "lesson": "K:keep-away-from-harmful-things",
+     "n": 4,
+     "title": "In casa: questo non lo tocco",
+     "type": "K-806",
+     "rank": null,
+     "placed": "What is left to the adults: to be safe before summer."
+    },
+    {
+     "unit": "itk-soc-paese",
+     "lesson": "K:what-is-this-place-like",
+     "n": 4,
+     "title": "Mare, montagna, pianura, città",
+     "type": "K-982",
+     "rank": null,
+     "placed": "Sea, mountains, plain, town: the shapes of Italy."
+    },
+    {
+     "unit": "itk-soc-insieme",
+     "lesson": "K:wants-needs",
+     "n": 5,
+     "title": "Desideri e bisogni",
+     "type": "K-212",
+     "rank": null,
+     "placed": "What everyone needs: first step towards the rights of children."
+    },
+    {
+     "unit": "itk-soc-mondo",
+     "lesson": "K:build-instruments",
+     "n": 1,
+     "title": "Costruisco uno strumento",
+     "type": "K-784",
+     "rank": null,
+     "placed": "How an instrument is played: seen and heard in the unit."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "itk-soc-accoglienza",
+     "lesson": "K:places-on-the-school-map",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-famiglia",
+     "lesson": "K:family-traditions",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:feelings",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-tempo",
+     "lesson": "K:festivals-of-the-world",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-saluto",
+     "lesson": "K:looking-forward-to-school",
+     "reason": "The last unit looks at it itself, in the same days."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "osservazioni-il-se-e-l-altro-infanzia-5-anni",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "itk-soc-accoglienza",
+     "lesson": "K:school-helpers",
+     "n": 3,
+     "title": "Chi lavora nella nostra scuola?",
+     "type": "K-961",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:places-on-the-school-map",
+       "n": 2,
+       "title": "I luoghi della scuola: che cosa ci faccio?",
+       "type": "K-981"
+      }
+     ]
+    },
+    {
+     "unit": "itk-soc-famiglia",
+     "lesson": "K:long-ago-today",
+     "n": 4,
+     "title": "Una volta e oggi",
+     "type": "K-716",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:family-traditions",
+       "n": 3,
+       "title": "In casa nostra facciamo così",
+       "type": "K-978"
+      }
+     ]
+    },
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:solve-a-toy-problem",
+     "n": 5,
+     "title": "Un gioco per due: troviamo l’accordo",
+     "type": "K-873",
+     "rank": null,
+     "ruled": "Finding an agreement: what the autumn in the group was for.",
+     "level": 2
+    },
+    {
+     "unit": "itk-soc-tempo",
+     "lesson": "K:very-long-ago",
+     "n": 6,
+     "title": "Tanto, tanto tempo fa",
+     "type": "K-095",
+     "rank": null,
+     "ruled": "Before and after in long times: the unit just before the observation.",
+     "level": 2
+    }
+   ],
+   "taughtBy": {
+    "half": 43,
+    "of": 86,
+    "units": [
+     {
+      "unit": "itk-soc-accoglienza",
+      "lastDay": 10
+     },
+     {
+      "unit": "itk-soc-famiglia",
+      "lastDay": 18
+     },
+     {
+      "unit": "itk-soc-emozioni",
+      "lastDay": 30
+     },
+     {
+      "unit": "itk-soc-tempo",
+      "lastDay": 40
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "itk-soc-accoglienza",
+     "lesson": "K:places-on-the-school-map",
+     "reason": "Asked at the beginning of the year."
+    },
+    {
+     "unit": "itk-soc-famiglia",
+     "lesson": "K:family-traditions",
+     "reason": "The observation of the middle of the year stays short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:feelings",
+     "reason": "Asked at the beginning of the year."
+    },
+    {
+     "unit": "itk-soc-tempo",
+     "lesson": "K:festivals-of-the-world",
+     "reason": "Feasts are told and not looked at: not every child keeps the same ones."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "osservazioni-il-se-e-l-altro-infanzia-5-anni",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "itk-soc-accoglienza",
+     "lesson": "K:places-on-the-school-map",
+     "n": 2,
+     "title": "I luoghi della scuola: che cosa ci faccio?",
+     "type": "K-981",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:feelings",
+     "n": 1,
+     "title": "Che faccia hai? Le emozioni",
+     "type": "K-334",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "itk-soc-paese",
+     "lesson": "K:community-helpers",
+     "n": 3,
+     "title": "I mestieri e i loro strumenti",
+     "type": "K-213",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -1266,6 +1691,198 @@
       "K:pay-with-whole-euros"
      ],
      "reason": "Making a small amount with coins: counting put to use in play."
+    }
+   ]
+  },
+  "year-k-science-beginning": {
+   "add": [
+    {
+     "unit": "itk-sci-animali",
+     "lesson": "K:animal-food",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    },
+    {
+     "unit": "itk-sci-primavera",
+     "lesson": "K:animal-babies",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    },
+    {
+     "unit": "itk-sci-materiali",
+     "lesson": "K:keeps-water-out",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:animal-babies",
+     "K:animal-food",
+     "K:keeps-water-out"
+    ]
+   }
+  },
+  "year-k-science-end": {
+   "drop": [
+    {
+     "unit": "itk-sci-autunno",
+     "lesson": "K:harvest-festival",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-sci-corpo",
+     "lesson": "K:five-senses",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-sci-salute",
+     "lesson": "K:hygiene-habits",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-sci-inverno",
+     "lesson": "K:weather-ready",
+     "reason": "Looked at earlier in the year."
+    }
+   ],
+   "place": [
+    {
+     "unit": "itk-sci-materiali",
+     "lessons": [
+      "K:magnets-push-and-pull"
+     ],
+     "reason": "Found out by trying: the unit in which the children predict, try and tell."
+    },
+    {
+     "unit": "itk-sci-luce",
+     "lessons": [
+      "K:flashlight-shadows"
+     ],
+     "reason": "A shadow keeps the outline of its thing: seen with the torch."
+    },
+    {
+     "unit": "itk-sci-primavera",
+     "lessons": [
+      "K:garden-minibeasts"
+     ],
+     "reason": "Looking closely and counting legs without touching the animal."
+    },
+    {
+     "unit": "itk-sci-animali",
+     "lessons": [
+      "K:living-nonliving"
+     ],
+     "reason": "Living or not: what classe prima builds on."
+    }
+   ]
+  },
+  "year-k-social-beginning": {
+   "add": [
+    {
+     "unit": "itk-soc-paese",
+     "lesson": "K:community-helpers",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    }
+   ]
+  },
+  "year-k-social-middle": {
+   "drop": [
+    {
+     "unit": "itk-soc-accoglienza",
+     "lesson": "K:places-on-the-school-map",
+     "reason": "Asked at the beginning of the year."
+    },
+    {
+     "unit": "itk-soc-famiglia",
+     "lesson": "K:family-traditions",
+     "reason": "The observation of the middle of the year stays short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:feelings",
+     "reason": "Asked at the beginning of the year."
+    },
+    {
+     "unit": "itk-soc-tempo",
+     "lesson": "K:festivals-of-the-world",
+     "reason": "Feasts are told and not looked at: not every child keeps the same ones."
+    }
+   ],
+   "add": [
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:solve-a-toy-problem",
+     "level": 2,
+     "reason": "Finding an agreement: what the autumn in the group was for."
+    },
+    {
+     "unit": "itk-soc-tempo",
+     "lesson": "K:very-long-ago",
+     "level": 2,
+     "reason": "Before and after in long times: the unit just before the observation."
+    }
+   ],
+   "impossible": "Four units are finished by the middle of the year, and at five an observation is a game with a small group: these parts are what two sittings can hold."
+  },
+  "year-k-social-end": {
+   "drop": [
+    {
+     "unit": "itk-soc-accoglienza",
+     "lesson": "K:places-on-the-school-map",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-famiglia",
+     "lesson": "K:family-traditions",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-emozioni",
+     "lesson": "K:feelings",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-tempo",
+     "lesson": "K:festivals-of-the-world",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-soc-saluto",
+     "lesson": "K:looking-forward-to-school",
+     "reason": "The last unit looks at it itself, in the same days."
+    }
+   ],
+   "place": [
+    {
+     "unit": "itk-soc-sicurezza",
+     "lessons": [
+      "K:keep-away-from-harmful-things"
+     ],
+     "reason": "What is left to the adults: to be safe before summer."
+    },
+    {
+     "unit": "itk-soc-paese",
+     "lessons": [
+      "K:what-is-this-place-like"
+     ],
+     "reason": "Sea, mountains, plain, town: the shapes of Italy."
+    },
+    {
+     "unit": "itk-soc-insieme",
+     "lessons": [
+      "K:wants-needs"
+     ],
+     "reason": "What everyone needs: first step towards the rights of children."
+    },
+    {
+     "unit": "itk-soc-mondo",
+     "lessons": [
+      "K:build-instruments"
+     ],
+     "reason": "How an instrument is played: seen and heard in the unit."
     }
    ]
   }

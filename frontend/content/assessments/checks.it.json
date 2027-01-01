@@ -8831,6 +8831,2598 @@
      "observeLine": "Parte {part}: recitare a ritmo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
     }
    }
+  },
+  {
+   "unit": "itk-sci-autunno",
+   "slug": "autunno-scuola-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Dove cresce? Sotto terra, sulla pianta, sull’albero",
+     "type": "K-964",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Le quattro stagioni",
+     "type": "K-322",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "4e65565ed4289a3e",
+       "13687673716fba6e",
+       "098bbd7174e913a4"
+      ],
+      [
+       "0e22f870f87561c7",
+       "368925fa5e179b98",
+       "f5d753034165ad30"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "fc3c4dff71bce05d",
+       "b35b0440235ce493",
+       "59aeee2584f819ed"
+      ],
+      [
+       "55ba4ab29a1049b7",
+       "0efb34a7e3c82e03",
+       "9856a797e78a6cdf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-745",
+    "level": 2,
+    "taskA": "castagne",
+    "taskB": "zucchetta",
+    "points": [
+     {
+      "id": "guarda",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "cestino",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "perche",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: i due cestini. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-corpo",
+   "slug": "corpo-e-cinque-sensi-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "I cinque sensi",
+     "type": "K-355",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Di che cosa ha bisogno il mio corpo?",
+     "type": "K-687",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a0a6a5b4dd487f0d",
+       "7136eb6528aef317",
+       "035bfeb82a1e0a15"
+      ],
+      [
+       "98db779785bd714c",
+       "12d57c1451861ff8",
+       "13169031683ceb9b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a8efbe497004c27f",
+       "70eb11e706ce0c6e",
+       "90b4ea8edb582428"
+      ],
+      [
+       "93c83694312cc080",
+       "6ccfdb91c3608d8d",
+       "617be87d2539abc5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-001",
+    "level": 2,
+    "taskA": "braccio",
+    "taskB": "gamba",
+    "points": [
+     {
+      "id": "trova",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "nome",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "prova",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: il robot si muove. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-salute",
+   "slug": "igiene-e-salute-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mani pulite e buone abitudini",
+     "type": "K-380",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Starnutisco nel gomito",
+     "type": "K-711",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "536196923039978c",
+       "94fde28e3ffcee46",
+       "665503c8f3f73575"
+      ],
+      [
+       "9ceaaa2bcb03a1ab",
+       "c92e6f153c01d365"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "07b62a68c00319db",
+       "ff3e156373c6ff23",
+       "216433e17315f23c"
+      ],
+      [
+       "31518a1640face2d",
+       "f3cb6e5abec9f175"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-968",
+    "level": 2,
+    "taskA": "sopra",
+    "taskB": "sotto",
+    "points": [
+     {
+      "id": "dappertutto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gesto",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "quando",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: i denti del modellino. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-inverno",
+   "slug": "inverno-acqua-e-ghiaccio-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Caldo o freddo?",
+     "type": "K-211",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Pronto per ogni tempo",
+     "type": "K-690",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1f793f943ab61c3a",
+       "1348f3eecd5e7eab"
+      ],
+      [
+       "1dadfb2a1f919bbe",
+       "59dd4093c0098c74",
+       "93d457a351336898"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fbfa458b32abf483",
+       "5310ac4f252a2834"
+      ],
+      [
+       "7b8eee31bc1b814f",
+       "2a748135360461a6",
+       "b3cab0293a7c076e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-747",
+    "level": 2,
+    "taskA": "mano",
+    "taskB": "acqua",
+    "points": [
+     {
+      "id": "prevede",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "osserva",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "racconta",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: la prova del ghiaccio. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-materiali",
+   "slug": "esperimenti-acqua-aria-materiali-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Impermeabile o no? Il cappotto di pioggia per l’orso",
+     "type": "K-055",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "La calamita: che cosa attira?",
+     "type": "K-897",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b541ce8ee86739a0",
+       "17bd0434fc8919ab",
+       "a82c1d1290a777f7"
+      ],
+      [
+       "3eeddf7147b3851d",
+       "1c6776bf7575b40a",
+       "c726f15ff244ddc5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e1eaf0014361a5ba",
+       "8590de7d54726da0",
+       "695fe737a0b3ce1b"
+      ],
+      [
+       "38b0130ea67e6c76",
+       "d582ba8806895310",
+       "f32cf805cb2941af"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-697",
+    "level": 2,
+    "taskA": "birillo",
+    "taskB": "bottiglia",
+    "points": [
+     {
+      "id": "lascia",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "cambia",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dice",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: la palla sullo scivolo. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-luce",
+   "slug": "luce-ombre-giorno-e-notte-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Giochi d’ombra con la torcia",
+     "type": "K-967",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Che cosa c’è in cielo?",
+     "type": "K-097",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c3b951d7da4a46e3",
+       "ba3804432aa0dad8",
+       "eb671a3424702c4b"
+      ],
+      [
+       "9f868d6c624bfdcd",
+       "b50eaac59c99681e",
+       "1f48e2cbbfd06274"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0412167107b2b4c3",
+       "95bda06ef3f1043a",
+       "22e567cbddebd58f"
+      ],
+      [
+       "9b5e50402fdbf711",
+       "32295de13482c138",
+       "322c9afed1f988ce"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-967",
+    "level": 2,
+    "taskA": "grande",
+    "taskB": "piccola",
+    "points": [
+     {
+      "id": "dove",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "cambia",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "prima",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: l’ombra che cambia. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-primavera",
+   "slug": "primavera-orto-e-animali-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Quante zampe hai?",
+     "type": "K-973",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "I cuccioli degli animali",
+     "type": "K-205",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c791244930fc3c9c",
+       "897b4650c0686b0d",
+       "3e86dd8763406b60"
+      ],
+      [
+       "eca7be49cc792eed",
+       "edd5dab64d4f673d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "08581bc22c81776c",
+       "24b3e6e279252a8e",
+       "433b7f594502cd9c"
+      ],
+      [
+       "2ae2970d346d221d",
+       "755265f3edcdb948"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-972",
+    "level": 2,
+    "taskA": "basilico",
+    "taskB": "ravanelli",
+    "points": [
+     {
+      "id": "lavori",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "misura",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "dopo",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: seminare nel vaso. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-sci-animali",
+   "slug": "animali-e-ambiente-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Che cosa mangiano gli animali?",
+     "type": "K-691",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Esseri viventi e non viventi",
+     "type": "K-201",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "06d5043ec8bcdeec",
+       "915d4241173c6926",
+       "c1d2cf162695cf9e"
+      ],
+      [
+       "b135b3380dd016f8",
+       "d404ebb33a7978f4",
+       "a9c1de3115d4001d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4787aa0e63525796",
+       "8e1bc19ac687b238",
+       "616966e1d891b1e0"
+      ],
+      [
+       "157c79b3d9a6a321",
+       "91a396a56e7a3773",
+       "572bb43718ba3709"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-357",
+    "level": 2,
+    "taskA": "telo-a",
+    "taskB": "telo-b",
+    "points": [
+     {
+      "id": "materiale",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "posto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "spiega",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: di che cosa è fatto?. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-accoglienza",
+   "slug": "accoglienza-scuola-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "I luoghi della scuola: che cosa ci faccio?",
+     "type": "K-981",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Chi lavora nella nostra scuola?",
+     "type": "K-961",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "084e5f10e11cd7f3",
+       "e6a50c5e2d560647"
+      ],
+      [
+       "403d9f2b9cf4e516",
+       "d33e9954fc6d5f76"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "aa372746ff8a7889",
+       "3cd7c112fa1f3c58"
+      ],
+      [
+       "53615c308aa6e36c",
+       "9ce2bee89eb13d87"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-807",
+    "level": 2,
+    "taskA": "treno",
+    "taskB": "bottega",
+    "points": [
+     {
+      "id": "avvicina",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "no",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: il burattino che vuole giocare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-famiglia",
+   "slug": "la-mia-famiglia-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "In casa nostra facciamo così",
+     "type": "K-978",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Una volta e oggi",
+     "type": "K-716",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8bbcef40df8fa071",
+       "90fb89318651b5dc",
+       "f83c7a4accc35e59"
+      ],
+      [
+       "e7b8ab174d8bf020",
+       "1c4b0d98e99c6d5a",
+       "84ba1e3ac082bde3"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c22b7a8208444f6e",
+       "800bb7c958a1729e",
+       "54c8c70f35639f4a"
+      ],
+      [
+       "1e359721dad00dd1",
+       "3be6a2595660493b",
+       "d6023a38ebdc7597"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-370",
+    "level": 2,
+    "taskA": "casa-a",
+    "taskB": "casa-b",
+    "points": [
+     {
+      "id": "chi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legame",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vita",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: la casa dei pupazzi. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-emozioni",
+   "slug": "emozioni-e-amicizia-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Che faccia hai? Le emozioni",
+     "type": "K-334",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Un gioco per due: troviamo l’accordo",
+     "type": "K-873",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6d15355e3d535c6b",
+       "5dec74f113320969",
+       "d5add44ee8702fd5"
+      ],
+      [
+       "f423e535ccf28086",
+       "b15942ff8ca4d3f1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "30ea7ab5343f1732",
+       "2da5e20bcb7fa3e1",
+       "1e0b62f1198ac8b4"
+      ],
+      [
+       "f84665385b7d45be",
+       "04eb5a542cae753c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-708",
+    "level": 2,
+    "taskA": "orso",
+    "taskB": "volpe",
+    "points": [
+     {
+      "id": "modo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tempo",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "aiuto",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: il pupazzo agitato. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-tempo",
+   "slug": "giorni-mesi-e-feste-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Feste da noi e in altre famiglie",
+     "type": "K-965",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Tanto, tanto tempo fa",
+     "type": "K-095",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0786e588b50ab247",
+       "be1b043eb2a8b34a"
+      ],
+      [
+       "50c233c34be0c04f",
+       "3153b7b9b97243f3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1030b11250f095c6",
+       "d9bd700bd04c6411"
+      ],
+      [
+       "aeba3e103624ea20",
+       "467d5f6715de489f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-072",
+    "level": 2,
+    "taskA": "foto-a",
+    "taskB": "foto-b",
+    "points": [
+     {
+      "id": "sedia",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parola",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "racconta",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: le tre sedie. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-sicurezza",
+   "slug": "sicurezza-e-strada-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "La strada per andare a scuola",
+     "type": "K-977",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "In casa: questo non lo tocco",
+     "type": "K-806",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "79daa6666af319b7",
+       "82c25c0b985bac8f"
+      ],
+      [
+       "45b406c77eb8b25c",
+       "e40253ee5d63ed5a",
+       "befdfb5cd186e6c8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3de247556ed6a1ad",
+       "61936b246015e7cc"
+      ],
+      [
+       "a5a1a1bbd0f34d06",
+       "d9f36347b01f64a7",
+       "2af3025a8419fac6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-970",
+    "level": 2,
+    "taskA": "scala",
+    "taskB": "fumo",
+    "points": [
+     {
+      "id": "numero",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "dove",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "resta",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: la telefonata per finta. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-paese",
+   "slug": "il-mio-paese-e-litalia-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "I mestieri e i loro strumenti",
+     "type": "K-213",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Mare, montagna, pianura, città",
+     "type": "K-982",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "de7840d6c5e5fe1c",
+       "76616442cd069c3f",
+       "945b940d1cfaa388"
+      ],
+      [
+       "e113b70e99866e40",
+       "5b91060d45a93ab7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c9f17021e4474ede",
+       "f7b8eb057026d9fc",
+       "f2b70849ab6b33a5"
+      ],
+      [
+       "7bf8eb19cfb157e0",
+       "e03a291876fa1b67"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-723",
+    "level": 2,
+    "taskA": "biblioteca",
+    "taskB": "farmacia",
+    "points": [
+     {
+      "id": "trova",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "strada",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: il pupazzo che si è perso. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-insieme",
+   "slug": "insieme-diritti-e-scambio-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Decidiamo insieme: si vota",
+     "type": "K-966",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Desideri e bisogni",
+     "type": "K-212",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "898a51fb093a4cf3",
+       "c623c28c4e6d2a2e"
+      ],
+      [
+       "5d956fb1297250c2",
+       "70d0bec7b38867d4",
+       "623c9ca905220dde"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4156b46798be97d8",
+       "ab9d492f8d05cefd"
+      ],
+      [
+       "9c40125e7d366bfa",
+       "d8e0a2387ae1663a",
+       "ee8aca9070c051d8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-888",
+    "level": 2,
+    "taskA": "pane",
+    "taskB": "fiori",
+    "points": [
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "paga",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "controlla",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: la spesa al mercato. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-mondo",
+   "slug": "lingue-schermi-e-suoni-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Costruisco uno strumento",
+     "type": "K-784",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Il tablet: quando, quanto, con chi",
+     "type": "K-889",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "71eb086f6d3658d3",
+       "bb16a547cd03d8d1"
+      ],
+      [
+       "2c5516524ae6ac16",
+       "ea1713df3eec2f7c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d3c60715d2871896",
+       "64a177de04f0f408"
+      ],
+      [
+       "1a30e375e0fbe33c",
+       "9ff9ce8ccf53f292"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-084",
+    "level": 2,
+    "taskA": "topolino",
+    "taskB": "riccio",
+    "points": [
+     {
+      "id": "fortepiano",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "momento",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "silenzio",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: i suoni della storia. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-soc-saluto",
+   "slug": "verso-la-scuola-primaria-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "So fare, e prima non lo sapevo",
+     "type": "K-705",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Che cosa mi aspetto dalla prima?",
+     "type": "K-589",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cca1ea1db2755b9c",
+       "3a69d26cfeb38af3"
+      ],
+      [
+       "f350f2e62af5d3cb",
+       "191a9644afd8e313",
+       "70d45d07209f6d65"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b886ea68219120e7",
+       "54b7ddc55c191c0d"
+      ],
+      [
+       "b1a50e6ad3d51c22",
+       "5613551760b87a78",
+       "16a6d5af0b8510b0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-590",
+    "level": 2,
+    "taskA": "cose",
+    "taskB": "fotografie",
+    "points": [
+     {
+      "id": "sceglie",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "racconta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dono",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: un ricordo da raccontare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
   }
  ]
 }

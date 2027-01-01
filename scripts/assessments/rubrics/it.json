@@ -2916,5 +2916,1501 @@
     }
    }
   ]
+ },
+ "itk-sci-autunno": {
+  "type": "K-745",
+  "level": 2,
+  "taskA": "castagne",
+  "taskB": "zucchetta",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Guarda bene ogni cosa, poi scegli il cestino.",
+  "childNote": "Qui metti le cose nei cestini.",
+  "teacherNote": "Due cestini, uno per le foglie e uno per i semi e i frutti, e sei cose mescolate su un panno. Osservazione A: tre foglie diverse, una castagna grande (mai quella dell’ippocastano, che è velenosa), una pigna, una mela. Osservazione B: tre foglie diverse, una zucchetta, una pigna, una pannocchia piccola. Scegli cose più larghe di una moneta da due euro; tu resti al tavolo e niente va in bocca. Non dire i nomi prima. Chiedi soltanto: «Perché qui?».",
+  "ui": {
+   "observeLine": "Parte {part}: i due cestini. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino riempie i cestini",
+   "tpObsPart": "I due cestini"
+  },
+  "points": [
+   {
+    "id": "guarda",
+    "name": "Esplora la cosa che ha in mano",
+    "kind": "conventions",
+    "label": "Esplora",
+    "notYet": {
+     "shows": "La prende e la posa subito.",
+     "example": "La castagna finisce in tasca."
+    },
+    "nearly": {
+     "shows": "La gira o la annusa quando glielo proponi.",
+     "example": "«Com’è sotto?» Allora la volta."
+    },
+    "secure": {
+     "shows": "La gira, la tocca, la annusa per conto suo.",
+     "example": "Passa il dito sui chicchi della pannocchia."
+    },
+    "next": {
+     "notYet": "Uscite di nuovo a raccogliere, due cose sole a testa: attività 1, «Che cosa abbiamo trovato? Foglie, semi e frutti».",
+     "nearly": "Mettete una cosa in un sacchetto di stoffa: la mano la conosce prima degli occhi.",
+     "secure": "Prepara lui un mistero per gli altri con una cosa trovata."
+    }
+   },
+   {
+    "id": "cestino",
+    "name": "Sceglie il cestino",
+    "kind": "content",
+    "label": "Cestino",
+    "notYet": {
+     "shows": "Mette le cose dove c’è posto.",
+     "example": "Il cestino più vicino si riempie."
+    },
+    "nearly": {
+     "shows": "Le foglie vanno bene, con semi e frutti aspetta un segno.",
+     "example": "La pigna resta a metà strada, in mano."
+    },
+    "secure": {
+     "shows": "Ogni cosa arriva nel cestino adatto.",
+     "example": "Anche la foglia accartocciata finisce con le foglie."
+    },
+    "next": {
+     "notYet": "Cominciate con due cose sole, molto diverse.",
+     "nearly": "Guardate che cosa cade dall’albero del cortile: attività 2, «L’albero del nostro cortile, una stagione dopo l’altra».",
+     "secure": "Divide di nuovo il mucchio con una regola nuova, inventata da lui."
+    }
+   },
+   {
+    "id": "perche",
+    "name": "Spiega la scelta",
+    "kind": "content",
+    "label": "Perché",
+    "notYet": {
+     "shows": "Alza le spalle o parla d’altro.",
+     "example": "«Anche mio cugino ha un cane.»"
+    },
+    "nearly": {
+     "shows": "Dice un pezzo della spiegazione.",
+     "example": "«È una foglia.»"
+    },
+    "secure": {
+     "shows": "Dice che cosa ha visto o a che cosa serve.",
+     "example": "«Questa è una pianta piccola, dorme dentro.»"
+    },
+    "next": {
+     "notYet": "Spiega tu ad alta voce una tua scelta, anche sbagliata.",
+     "nearly": "Finisci la frase con lui: «La metto qui perché…»",
+     "secure": "Chiedi da dove viene ogni frutto: attività 3, «Dove cresce? Sotto terra, sulla pianta, sull’albero»."
+    }
+   }
+  ]
+ },
+ "itk-sci-corpo": {
+  "type": "K-001",
+  "level": 2,
+  "taskA": "braccio",
+  "taskB": "gamba",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Sei un robot con le giunture arrugginite.",
+  "childNote": "Qui fai il robot.",
+  "teacherNote": "In piedi, con spazio intorno. Osservazione A: il braccio (spalla, gomito, polso, dita). Osservazione B: la gamba (anca, ginocchio, caviglia). Il bambino tocca il proprio corpo; tu mostri soltanto sul tuo. Con un bambino che non muove le gambe usa sempre l’osservazione A, con chi non muove le braccia la B. I nomi valgono in qualunque lingua.",
+  "ui": {
+   "observeLine": "Parte {part}: il robot si muove. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino fa il robot",
+   "tpObsPart": "Il robot si muove"
+  },
+  "points": [
+   {
+    "id": "trova",
+    "name": "Trova i punti che si piegano",
+    "kind": "content",
+    "label": "Trova",
+    "notYet": {
+     "shows": "Tocca un punto che resta dritto.",
+     "example": "La mano si ferma sulla coscia."
+    },
+    "nearly": {
+     "shows": "Ne trova uno, di solito il più grande.",
+     "example": "Il ginocchio. E poi? «Basta.»"
+    },
+    "secure": {
+     "shows": "Ne trova almeno due.",
+     "example": "Il ginocchio, e subito dopo la caviglia."
+    },
+    "next": {
+     "notYet": "Rifate il gioco dell’oliatore: attività 4, «Dove si piega il mio corpo?».",
+     "nearly": "Chiedi: «E più giù, c’è un altro punto che si piega?»",
+     "secure": "Cerca le pieghe di un pupazzo snodato, o di una sdraio."
+    }
+   },
+   {
+    "id": "nome",
+    "name": "Dice i nomi",
+    "kind": "conventions",
+    "label": "Nomi",
+    "notYet": {
+     "shows": "Parla di tutta la parte.",
+     "example": "«La gamba!»"
+    },
+    "nearly": {
+     "shows": "Dice un nome giusto.",
+     "example": "«Il gomito… e questo non lo so.»"
+    },
+    "secure": {
+     "shows": "Dice il nome di almeno due punti.",
+     "example": "«Gomito e polso.»"
+    },
+    "next": {
+     "notYet": "Cantate una filastrocca che tocca il corpo: attività 1, «Il mio corpo dalla testa ai piedi».",
+     "nearly": "Di’ il nome che manca mentre piega quel punto.",
+     "secure": "Insegna i nomi a un burattino che li confonde tutti."
+    }
+   },
+   {
+    "id": "prova",
+    "name": "Prova che cosa cambia",
+    "kind": "content",
+    "label": "Prova",
+    "notYet": {
+     "shows": "Il gioco diventa una corsa.",
+     "example": "Il robot è già dall’altra parte del salone."
+    },
+    "nearly": {
+     "shows": "Piega e distende quando lo fai anche tu.",
+     "example": "Ti guarda il braccio e copia."
+    },
+    "secure": {
+     "shows": "Mostra un movimento senza la piega, poi con la piega.",
+     "example": "Con la gamba dritta non si siede; piega, e si siede."
+    },
+    "next": {
+     "notYet": "Giocate alle statue: ferme, morbide, ferme.",
+     "nearly": "Chiedi: «Ci arrivi al naso con il braccio dritto?»",
+     "secure": "Inventate una danza che parte da un solo punto: attività 5, «Corro, salto, riposo: che cosa sento?»."
+    }
+   }
+  ]
+ },
+ "itk-sci-salute": {
+  "type": "K-968",
+  "level": 2,
+  "taskA": "sopra",
+  "taskB": "sotto",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Oggi hai in mano lo spazzolino grande.",
+  "childNote": "Qui lavi i denti del modellino.",
+  "teacherNote": "Una confezione delle uova di plastica trasparente, lavata con il sapone, con le gobbe in alto è una fila di denti; va bene anche una vaschetta del ghiaccio pulita, capovolta. Osservazione A: i denti di sopra, tienila sospesa. Osservazione B: i denti di sotto, appoggiala sul tavolo. Un velo di tempera lavabile davanti, dietro, sopra e sulle gobbe in fondo, uguale nelle due versioni, ancora umido o appena asciutto; lo spazzolino è bagnato. Prova prima tu: se non viene via, aggiungi una goccia di sapone alla tempera. Non dire che ne è rimasta una. Quando il bambino ha finito, chiedi: «Quando si fa?». Non chiedere che cosa succede a casa sua.",
+  "ui": {
+   "observeLine": "Parte {part}: i denti del modellino. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino spazzola",
+   "tpObsPart": "I denti del modellino"
+  },
+  "points": [
+   {
+    "id": "dappertutto",
+    "name": "Arriva dappertutto",
+    "kind": "content",
+    "label": "Dappertutto",
+    "notYet": {
+     "shows": "Spazzola dove la macchia si vede di più.",
+     "example": "Davanti brilla, e saluta il pubblico."
+    },
+    "nearly": {
+     "shows": "Trova un altro lato se gira il modellino con te.",
+     "example": "«Ah, anche qui!»"
+    },
+    "secure": {
+     "shows": "Passa davanti, dietro e in fondo.",
+     "example": "Si china per vedere la parte nascosta."
+    },
+    "next": {
+     "notYet": "Tornate dai dentisti del modellino: attività 2, «Mi lavo i denti, mattina e sera».",
+     "nearly": "Dite insieme il giro: fuori, dentro, sopra.",
+     "secure": "Lascia una macchia nascosta per un altro dentista."
+    }
+   },
+   {
+    "id": "gesto",
+    "name": "Muove lo spazzolino con cura",
+    "kind": "conventions",
+    "label": "Gesto",
+    "notYet": {
+     "shows": "Appoggia lo spazzolino o lo usa come un pennello.",
+     "example": "Le macchie si allargano su tutti i denti."
+    },
+    "nearly": {
+     "shows": "Comincia piano, poi va di fretta.",
+     "example": "Dieci colpi energici e il modellino vola."
+    },
+    "secure": {
+     "shows": "Fa gesti piccoli, uno accanto all’altro.",
+     "example": "Una gobba alla volta, con la lingua tra i denti."
+    },
+    "next": {
+     "notYet": "Prova prima sul dorso della mano, per sentire quanto è leggero.",
+     "nearly": "Mettete la canzone lenta, quella di due minuti.",
+     "secure": "Mostra il gesto a un bambino più piccolo."
+    }
+   },
+   {
+    "id": "quando",
+    "name": "Sa quando si fa",
+    "kind": "content",
+    "label": "Quando",
+    "notYet": {
+     "shows": "Racconta un’altra cosa.",
+     "example": "«Il mio è blu.»"
+    },
+    "nearly": {
+     "shows": "Nomina un momento della giornata.",
+     "example": "«La sera.»"
+    },
+    "secure": {
+     "shows": "Nomina mattina e sera, o dice dopo i pasti e prima di dormire.",
+     "example": "«Dopo la colazione e prima della nanna.»"
+    },
+    "next": {
+     "notYet": "Mettete in fila la sera con le figure: attività 3, «Dormire, giocare, riposare: la mia sera».",
+     "nearly": "Chiedi: «E quando ci svegliamo?»",
+     "secure": "Collegatelo alle mani: attività 1, «Mani pulite e buone abitudini»."
+    }
+   }
+  ]
+ },
+ "itk-sci-inverno": {
+  "type": "K-747",
+  "level": 2,
+  "taskA": "mano",
+  "taskB": "acqua",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Prima dici che cosa succederà, poi guardi.",
+  "childNote": "Qui provi con il ghiaccio.",
+  "teacherNote": "Due pezzi di ghiaccio uguali, grandi, e due piattini. Osservazione A: uno in mano, sopra il piattino, e uno nel piattino. Osservazione B: uno in una ciotola d’acqua tiepida e uno nel piattino. Nel primo posto bastano pochi minuti. Chi ha freddo alle dita posa il ghiaccio o lo passa nell’altra mano. Una previsione sbagliata vale quanto una giusta: guarda come ci pensa.",
+  "ui": {
+   "observeLine": "Parte {part}: la prova del ghiaccio. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti durante la prova",
+   "tpObsPart": "La prova del ghiaccio"
+  },
+  "points": [
+   {
+    "id": "prevede",
+    "name": "Dice che cosa succederà",
+    "kind": "content",
+    "label": "Prevede",
+    "notYet": {
+     "shows": "Aspetta la prova senza dire la sua.",
+     "example": "«Mettiamolo, dai!»"
+    },
+    "nearly": {
+     "shows": "Sceglie un piattino con il dito.",
+     "example": "Indica: «Quello»."
+    },
+    "secure": {
+     "shows": "Sceglie e dà una ragione.",
+     "example": "«La mano, perché è calda.»"
+    },
+    "next": {
+     "notYet": "Giocate a scommettere su cose piccole: cade o resta su?",
+     "nearly": "Aggiungi tu: «Perché secondo te…?»",
+     "secure": "Fatelo anche con il tempo di domani: attività 2, «Che tempo fa? La mia settimana»."
+    }
+   },
+   {
+    "id": "osserva",
+    "name": "Guarda che cosa cambia",
+    "kind": "conventions",
+    "label": "Osserva",
+    "notYet": {
+     "shows": "Il ghiaccio diventa una barca o una ruota.",
+     "example": "Lo fa correre sul tavolo: sciiivola!"
+    },
+    "nearly": {
+     "shows": "Guarda quando lo richiami.",
+     "example": "«Com’è adesso?» Torna e si abbassa a guardare."
+    },
+    "secure": {
+     "shows": "Segue la prova e nota una differenza.",
+     "example": "«Qui c’è già l’acqua!»"
+    },
+    "next": {
+     "notYet": "Mettete un solo ghiaccio in un posto e passate a salutarlo: attività 5, «Dove si scioglie prima il ghiaccio?».",
+     "nearly": "Fate un segno per terra ogni volta che tornate a guardare.",
+     "secure": "Propone un terzo posto per la prossima prova."
+    }
+   },
+   {
+    "id": "racconta",
+    "name": "Racconta la prova",
+    "kind": "content",
+    "label": "Racconta",
+    "notYet": {
+     "shows": "Dice com’era toccarlo.",
+     "example": "«Brrr, pizzica!»"
+    },
+    "nearly": {
+     "shows": "Dice come è finita.",
+     "example": "«Non c’è più.»"
+    },
+    "secure": {
+     "shows": "Racconta com’era prima e com’è diventato.",
+     "example": "«Era duro, poi è diventato piccolo e adesso è acqua.»"
+    },
+    "next": {
+     "notYet": "Racconta tu la prima metà e fermati.",
+     "nearly": "Chiedi: «E prima, com’era?»",
+     "secure": "Cerca altre cose fredde che si scaldano: attività 3, «Caldo o freddo?»."
+    }
+   }
+  ]
+ },
+ "itk-sci-materiali": {
+  "type": "K-697",
+  "level": 2,
+  "taskA": "birillo",
+  "taskB": "bottiglia",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Lo scivolo è tuo: cambialo come vuoi.",
+  "childNote": "Qui costruisci lo scivolo.",
+  "teacherNote": "Un’asse, quattro libri uguali, una palla morbida. Prova prima tu con un libro solo e segna dove la palla si ferma: il bersaglio sta un passo più in là, alla stessa distanza nelle due osservazioni. Osservazione A: il birillo, cioè un rotolo di cartone in piedi. Osservazione B: una bottiglia di plastica vuota. Si comincia con un libro solo. Lascia fare almeno tre tentativi. L’asse non si tiene in mano e nessuno ci sale.",
+  "ui": {
+   "observeLine": "Parte {part}: la palla sullo scivolo. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino prova",
+   "tpObsPart": "La palla sullo scivolo"
+  },
+  "points": [
+   {
+    "id": "lascia",
+    "name": "Lascia andare la palla",
+    "kind": "conventions",
+    "label": "Lascia",
+    "notYet": {
+     "shows": "Lancia la palla o la accompagna fino in fondo.",
+     "example": "La palla arriva, in braccio a lui."
+    },
+    "nearly": {
+     "shows": "Qualche volta apre la mano, qualche volta spinge.",
+     "example": "L’ultima ha avuto una spintina."
+    },
+    "secure": {
+     "shows": "Apre la mano e guarda.",
+     "example": "Il palmo si alza e resta fermo in aria."
+    },
+    "next": {
+     "notYet": "Fate partire la palla da un cartoncino che si solleva.",
+     "nearly": "Parlate di che cosa fa una spinta: attività 6, «Spingo o tiro?».",
+     "secure": "Spiega ad altri come si fa a non barare."
+    }
+   },
+   {
+    "id": "cambia",
+    "name": "Cambia qualcosa dello scivolo",
+    "kind": "content",
+    "label": "Cambia",
+    "notYet": {
+     "shows": "Ripete il tentativo così com’è.",
+     "example": "Ancora, e ancora, sempre più forte con la voce."
+    },
+    "nearly": {
+     "shows": "Cambia lo scivolo, tante cose insieme.",
+     "example": "Due libri in più e la palla parte da un altro punto."
+    },
+    "secure": {
+     "shows": "Cambia una cosa e riprova.",
+     "example": "Aggiunge un libro. Troppo! Lo toglie."
+    },
+    "next": {
+     "notYet": "Costruite insieme due scivoli diversi e fateli gareggiare.",
+     "nearly": "Decidete prima che cosa resta uguale: attività 4, «La palla e lo scivolo: colpisci il bersaglio».",
+     "secure": "Mira a un bersaglio che sceglie un compagno."
+    }
+   },
+   {
+    "id": "dice",
+    "name": "Dice che cosa ha cambiato",
+    "kind": "content",
+    "label": "Dice",
+    "notYet": {
+     "shows": "Racconta l’avventura della palla.",
+     "example": "«È andata in vacanza sotto l’armadio.»"
+    },
+    "nearly": {
+     "shows": "Mostra con le mani.",
+     "example": "Indica i libri, e fa «su»."
+    },
+    "secure": {
+     "shows": "Mette insieme quello che ha cambiato e quello che è successo.",
+     "example": "«Con più libri va più lontano.»"
+    },
+    "next": {
+     "notYet": "Racconta tu il tentativo mentre succede.",
+     "nearly": "Chiedi: «Prima quanti libri c’erano?»",
+     "secure": "Fa un disegno che un altro può seguire: attività 8, «Costruisco una girandola seguendo le figure»."
+    }
+   }
+  ]
+ },
+ "itk-sci-luce": {
+  "type": "K-967",
+  "level": 2,
+  "taskA": "grande",
+  "taskB": "piccola",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "La torcia la muovi tu.",
+  "childNote": "Qui giochi con la torcia.",
+  "teacherNote": "Una stanza in penombra, una torcia a led, un animale di plastica e un foglio bianco alla parete. Osservazione A: il cavallo, l’ombra deve crescere. Osservazione B: la mucca, l’ombra deve rimpicciolire. Parti con la torcia a circa mezzo metro dall’animale. La luce non va mai negli occhi. Chi non ama il buio lavora con la porta aperta.",
+  "ui": {
+   "observeLine": "Parte {part}: l’ombra che cambia. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino usa la torcia",
+   "tpObsPart": "L’ombra che cambia"
+  },
+  "points": [
+   {
+    "id": "dove",
+    "name": "Trova l’ombra",
+    "kind": "content",
+    "label": "Dove",
+    "notYet": {
+     "shows": "La cerca vicino alla torcia.",
+     "example": "Gira la torcia di qua e di là e cerca l’ombra dietro il manico."
+    },
+    "nearly": {
+     "shows": "La trova spostando la luce per caso.",
+     "example": "«Eccola! Era qui!»"
+    },
+    "secure": {
+     "shows": "Sa da che parte guardare prima di accendere.",
+     "example": "Si volta già verso la parete."
+    },
+    "next": {
+     "notYet": "Giocate con il sole in cortile: dov’è la tua ombra?",
+     "nearly": "Mettete l’animale in mezzo e girategli intorno: attività 2, «Giochi d’ombra con la torcia».",
+     "secure": "Sposta l’ombra dall’altra parte senza toccare l’animale."
+    }
+   },
+   {
+    "id": "cambia",
+    "name": "Fa cambiare l’ombra",
+    "kind": "content",
+    "label": "Cambia",
+    "notYet": {
+     "shows": "Fa ballare la luce sul soffitto.",
+     "example": "Le stelle! Anche quello è un bello spettacolo."
+    },
+    "nearly": {
+     "shows": "L’ombra cambia e poi torna com’era.",
+     "example": "Avanti, indietro, avanti, e ride."
+    },
+    "secure": {
+     "shows": "Sposta la torcia o l’animale finché l’ombra è come gliel’hai chiesta.",
+     "example": "Si avvicina piano e si ferma."
+    },
+    "next": {
+     "notYet": "Tieni tu la torcia, lui dice: più vicino, più lontano.",
+     "nearly": "Segnate con il nastro il posto da cui l’ombra è enorme.",
+     "secure": "Fa stare nell’ombra di un animale piccolo quella di uno grande."
+    }
+   },
+   {
+    "id": "prima",
+    "name": "Lo dice prima di muoversi",
+    "kind": "conventions",
+    "label": "Prima",
+    "notYet": {
+     "shows": "Si muove e ride di quello che succede.",
+     "example": "«Oooh!»"
+    },
+    "nearly": {
+     "shows": "Lo dice mentre succede.",
+     "example": "«Cresce!»"
+    },
+    "secure": {
+     "shows": "Lo dice prima.",
+     "example": "«Adesso mi avvicino e diventa un gigante.»"
+    },
+    "next": {
+     "notYet": "Ferma la mano e chiedi: «E se vai là?»",
+     "nearly": "Fate una scommessa prima di ogni spostamento.",
+     "secure": "Cerca ombre corte e lunghe in cortile: attività 3, «Sole o ombra: dove fa più caldo?»."
+    }
+   }
+  ]
+ },
+ "itk-sci-primavera": {
+  "type": "K-972",
+  "level": 2,
+  "taskA": "basilico",
+  "taskB": "ravanelli",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Oggi l’orto è affidato a te.",
+  "childNote": "Qui semini.",
+  "teacherNote": "Un vaso vuoto, terriccio, semi in un piattino, una caraffa piccola con poca acqua, una paletta. Osservazione A: basilico. Osservazione B: ravanelli. Le cose stanno sul tavolo senza un ordine. I semi li tieni d’occhio tu e li metti via alla fine; mani lavate con il sapone. Non dire che cosa viene dopo: se il bambino si ferma, chiedi soltanto «E adesso?».",
+  "ui": {
+   "observeLine": "Parte {part}: seminare nel vaso. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino semina",
+   "tpObsPart": "Seminare nel vaso"
+  },
+  "points": [
+   {
+    "id": "lavori",
+    "name": "Mette in fila i lavori",
+    "kind": "content",
+    "label": "Lavori",
+    "notYet": {
+     "shows": "Comincia da quello che gli piace di più.",
+     "example": "L’acqua! Il vaso è una piscina."
+    },
+    "nearly": {
+     "shows": "Salta un passo e torna indietro.",
+     "example": "«Ah, i semi!»"
+    },
+    "secure": {
+     "shows": "Un lavoro prepara quello dopo.",
+     "example": "Riempie, scava con un dito, semina, copre, bagna."
+    },
+    "next": {
+     "notYet": "Fate un vaso in due, un lavoro a testa.",
+     "nearly": "Guardate insieme le figure dell’orto: attività 2, «Semino, annaffio, raccolgo».",
+     "secure": "Prepara il vaso e racconta a chi guarda che cosa farà dopo."
+    }
+   },
+   {
+    "id": "misura",
+    "name": "Usa la quantità giusta",
+    "kind": "conventions",
+    "label": "Quanto",
+    "notYet": {
+     "shows": "Versa tutto quello che c’è.",
+     "example": "Il piattino è vuoto, i semi sono amici e stanno insieme."
+    },
+    "nearly": {
+     "shows": "Rallenta quando dici una parola.",
+     "example": "«Ne basta un pizzico?» Ne rimette metà nel piattino."
+    },
+    "secure": {
+     "shows": "Mette pochi semi e bagna piano.",
+     "example": "Tocca la terra con il dito e posa la caraffa."
+    },
+    "next": {
+     "notYet": "Giocate con terra e acqua senza semi: com’è asciutta, com’è bagnata?",
+     "nearly": "Fate un segno sulla caraffa.",
+     "secure": "Decide lui quando il vaso ha sete: attività 3, «Di che cosa ha bisogno una pianta per crescere»."
+    }
+   },
+   {
+    "id": "dopo",
+    "name": "Sa che cosa succederà",
+    "kind": "content",
+    "label": "E poi",
+    "notYet": {
+     "shows": "Cerca la pianta nel vaso, subito.",
+     "example": "Scava per vedere se è già nata."
+    },
+    "nearly": {
+     "shows": "Dice che nascerà qualcosa.",
+     "example": "«Viene una pianta.»"
+    },
+    "secure": {
+     "shows": "Dice di che cosa ha bisogno e che ci vuole tempo.",
+     "example": "«Le do l’acqua e aspetto tanti giorni.»"
+    },
+    "next": {
+     "notYet": "Segnate ogni giorno di attesa: attività 1, «Il diario del mio fagiolo».",
+     "nearly": "Chiedi: «Domani la vedremo?»",
+     "secure": "Inventa un cartello che dice agli altri come trattare il vaso."
+    }
+   }
+  ]
+ },
+ "itk-sci-animali": {
+  "type": "K-357",
+  "level": 2,
+  "taskA": "telo-a",
+  "taskB": "telo-b",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tocca ogni cosa prima di decidere.",
+  "childNote": "Qui separi i rifiuti puliti.",
+  "teacherNote": "Sei cose pulite su un telo e tre contenitori della scuola, con i colori del vostro Comune: carta, plastica, umido. Osservazione A: un foglio, una scatolina di cartone, un vasetto di yogurt, una bottiglietta, una buccia di banana, un torsolo. Osservazione B: un giornale, un tubo di cartone, una vaschetta di plastica della frutta, un sacchetto di plastica della pasta, una buccia di patata, una foglia d’insalata. Niente vetro, niente bordi taglienti. Se nel vostro Comune una cosa va altrove, decide il foglio del Comune.",
+  "ui": {
+   "observeLine": "Parte {part}: di che cosa è fatto?. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino separa",
+   "tpObsPart": "Di che cosa è fatto?"
+  },
+  "points": [
+   {
+    "id": "materiale",
+    "name": "Scopre il materiale",
+    "kind": "content",
+    "label": "Materiale",
+    "notYet": {
+     "shows": "Gioca con la cosa per quello che è.",
+     "example": "Il tubo è un cannocchiale."
+    },
+    "nearly": {
+     "shows": "Lo scopre se provate insieme a piegarlo.",
+     "example": "Tu pieghi, lui piega: «Carta!»"
+    },
+    "secure": {
+     "shows": "Prova con le mani e dice di che cosa è fatta.",
+     "example": "Strappa un angolo: «È carta»."
+    },
+    "next": {
+     "notYet": "Una caccia alla plastica, poi una alla carta, nella sezione.",
+     "nearly": "Chiudete gli occhi e ascoltate il rumore di ogni cosa.",
+     "secure": "Cerca una cosa fatta di due materiali."
+    }
+   },
+   {
+    "id": "posto",
+    "name": "Sceglie il contenitore",
+    "kind": "content",
+    "label": "Contenitore",
+    "notYet": {
+     "shows": "Riempie un contenitore solo.",
+     "example": "Ci stanno tutte, che bravo cesto."
+    },
+    "nearly": {
+     "shows": "Ne mette alcune al posto adatto e poi chiede.",
+     "example": "«La buccia dove va?»"
+    },
+    "secure": {
+     "shows": "Quasi tutte arrivano dove devono.",
+     "example": "La bottiglietta di qua, il cartone di là, senza guardare te."
+    },
+    "next": {
+     "notYet": "Rifate la staffetta lenta: attività 5, «Raccolta differenziata: ogni cosa al suo posto».",
+     "nearly": "Mettete davanti a ogni contenitore una cosa di esempio.",
+     "secure": "Segue una buccia fino alla terra: attività 6, «Dove vanno le bucce?»."
+    }
+   },
+   {
+    "id": "spiega",
+    "name": "Spiega la scelta",
+    "kind": "conventions",
+    "label": "Spiega",
+    "notYet": {
+     "shows": "La cosa è già nel contenitore e lui è altrove.",
+     "example": "Corre a prenderne un’altra."
+    },
+    "nearly": {
+     "shows": "Dice il nome della cosa.",
+     "example": "«È un vasetto.»"
+    },
+    "secure": {
+     "shows": "Dice perché sta lì.",
+     "example": "«È di plastica, ed è vuoto.»"
+    },
+    "next": {
+     "notYet": "Sbaglia apposta e fatti correggere.",
+     "nearly": "Completa con lui: «Va qui perché è di…»",
+     "secure": "Pensa a come si potrebbe usare ancora: attività 7, «Acqua, luce, carta: non spreco»."
+    }
+   }
+  ]
+ },
+ "itk-soc-accoglienza": {
+  "type": "K-807",
+  "level": 2,
+  "taskA": "treno",
+  "taskB": "bottega",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Il burattino nuovo ascolta i tuoi consigli.",
+  "childNote": "Qui aiuti un burattino.",
+  "teacherNote": "Quattro burattini: tre giocano, uno guarda. Osservazione A: il gioco del treno. Osservazione B: la bottega. Il bambino muove e fa parlare il quarto, tu gli altri. La prima volta rispondete «Adesso no, il treno è pieno» oppure «Adesso no, stiamo contando». Guarda solo la scena dei burattini: non fare confronti con quello che succede in giardino.",
+  "ui": {
+   "observeLine": "Parte {part}: il burattino che vuole giocare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti durante la scena",
+   "tpObsPart": "Il burattino che vuole giocare"
+  },
+  "points": [
+   {
+    "id": "avvicina",
+    "name": "Fa avvicinare il burattino",
+    "kind": "conventions",
+    "label": "Avvicina",
+    "notYet": {
+     "shows": "Il burattino cade in mezzo al gioco.",
+     "example": "Bum! Il treno deraglia."
+    },
+    "nearly": {
+     "shows": "Il burattino arriva e resta lì.",
+     "example": "Si siede accanto ai binari e guarda."
+    },
+    "secure": {
+     "shows": "Il burattino si avvicina e si fa notare con garbo.",
+     "example": "Saluta con la mano e aspetta una risposta."
+    },
+    "next": {
+     "notYet": "Rimettete in scena il castello dei burattini: attività 6, «Vuoi giocare con me?».",
+     "nearly": "Chiedi al burattino: «Loro lo sanno che ci sei?»",
+     "secure": "Il suo burattino accoglie uno che arriva."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Trova le parole",
+    "kind": "content",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Parlano le mani, non il burattino.",
+     "example": "Prende un vagone e lo tira a sé."
+    },
+    "nearly": {
+     "shows": "Dice una parola o usa una frase tua.",
+     "example": "«Gioco?»"
+    },
+    "secure": {
+     "shows": "Chiede di entrare o propone un compito.",
+     "example": "«Posso fare il capostazione?»"
+    },
+    "next": {
+     "notYet": "Raccogliete tre frasi che aprono un gioco, e un gesto per ciascuna.",
+     "nearly": "Presta al burattino l’inizio: «Posso fare il…»",
+     "secure": "Inventa la regola per quando si è in troppi: attività 1, «Le regole della nostra sezione»."
+    }
+   },
+   {
+    "id": "no",
+    "name": "Trova una strada dopo «adesso no»",
+    "kind": "content",
+    "label": "E se no",
+    "notYet": {
+     "shows": "La scena finisce lì.",
+     "example": "Il burattino va a dormire nella scatola."
+    },
+    "nearly": {
+     "shows": "Il burattino richiede la stessa cosa.",
+     "example": "«E adesso? E adesso?»"
+    },
+    "secure": {
+     "shows": "Il burattino aspetta, cambia idea o cerca un altro gioco.",
+     "example": "«Allora io faccio la galleria!»"
+    },
+    "next": {
+     "notYet": "Fagli vedere due finali, e sceglie lui quale preferisce.",
+     "nearly": "Chiedi: «C’è un altro posto libero?»",
+     "secure": "Trova che cosa piace a entrambi: attività 5, «Io e te: uguali e diversi»."
+    }
+   }
+  ]
+ },
+ "itk-soc-famiglia": {
+  "type": "K-370",
+  "level": 2,
+  "taskA": "casa-a",
+  "taskB": "casa-b",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "La famiglia la inventi tu.",
+  "childNote": "Qui inventi una famiglia di pupazzi.",
+  "teacherNote": "La casa delle bambole e un cesto con otto pupazzi di età diverse. Osservazione A e osservazione B hanno pupazzi e case diversi. Il bambino sceglie chi abita lì. È sempre una famiglia inventata: non chiedere mai «E a casa tua?», e nelle tue pagine scrivi solo le parole usate. Ogni famiglia va bene, di qualunque numero e forma.",
+  "ui": {
+   "observeLine": "Parte {part}: la casa dei pupazzi. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa ascolti mentre il bambino presenta la famiglia",
+   "tpObsPart": "La casa dei pupazzi"
+  },
+  "points": [
+   {
+    "id": "chi",
+    "name": "Dice chi sono",
+    "kind": "content",
+    "label": "Chi è",
+    "notYet": {
+     "shows": "Dà a tutti un nome proprio, o il nome di un animale.",
+     "example": "«Questo è Gino, e anche questo è Gino.»"
+    },
+    "nearly": {
+     "shows": "Usa una parola di famiglia.",
+     "example": "«La mamma, e gli altri.»"
+    },
+    "secure": {
+     "shows": "Usa almeno tre parole di famiglia.",
+     "example": "«La nonna, il fratello, la zia che viene il sabato.»"
+    },
+    "next": {
+     "notYet": "Bussate alla porta: «Buongiorno, chi abita qui?»",
+     "nearly": "Raccogliete parole nuove per dire chi è chi: attività 1, «La mia famiglia».",
+     "secure": "Presenta la stessa persona da due punti di vista: figlia e sorella."
+    }
+   },
+   {
+    "id": "legame",
+    "name": "Dice come stanno insieme",
+    "kind": "content",
+    "label": "Legami",
+    "notYet": {
+     "shows": "I pupazzi sono uno accanto all’altro.",
+     "example": "Tutti seduti sul divano, in silenzio."
+    },
+    "nearly": {
+     "shows": "Lega due pupazzi.",
+     "example": "«È il suo bambino.»"
+    },
+    "secure": {
+     "shows": "Lega più pupazzi fra loro.",
+     "example": "«Lei è la mamma di lui, e il nonno è il papà della mamma.»"
+    },
+    "next": {
+     "notYet": "Fai parlare un pupazzo: «Ciao, io sono sua sorella!»",
+     "nearly": "Chiedi: «E questo di chi è il nonno?»",
+     "secure": "Guardate quante famiglie diverse ci sono: attività 2, «Tante famiglie, tutte famiglie»."
+    }
+   },
+   {
+    "id": "vita",
+    "name": "Racconta che cosa fanno",
+    "kind": "conventions",
+    "label": "Racconta",
+    "notYet": {
+     "shows": "Sposta i mobili con grande impegno.",
+     "example": "Il frigorifero sta bene in bagno."
+    },
+    "nearly": {
+     "shows": "Racconta una cosa.",
+     "example": "«Mangiano.»"
+    },
+    "secure": {
+     "shows": "Racconta una piccola scena.",
+     "example": "«La zia torna tardi e loro le lasciano la minestra.»"
+    },
+    "next": {
+     "notYet": "Comincia tu una giornata dei pupazzi e fermati a metà.",
+     "nearly": "Chiedi: «E dopo cena?»",
+     "secure": "Inventa un’abitudine che ha solo quella famiglia: attività 3, «In casa nostra facciamo così»."
+    }
+   }
+  ]
+ },
+ "itk-soc-emozioni": {
+  "type": "K-708",
+  "level": 2,
+  "taskA": "orso",
+  "taskB": "volpe",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tu conosci qualche modo per tornare calmi.",
+  "childNote": "Qui aiuti un pupazzo.",
+  "teacherNote": "Un pupazzo che trema e saltella tra le tue mani. Osservazione A: l’orso, a cui si è strappato il disegno. Osservazione B: la volpe, che ha perso il turno. Il bambino mostra, il pupazzo imita. Scegli un momento in cui il bambino è tranquillo, mai dopo un litigio vero. Si parla del pupazzo e non di quello che fa arrabbiare lui.",
+  "ui": {
+   "observeLine": "Parte {part}: il pupazzo agitato. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino aiuta il pupazzo",
+   "tpObsPart": "Il pupazzo agitato"
+  },
+  "points": [
+   {
+    "id": "modo",
+    "name": "Mostra un modo",
+    "kind": "content",
+    "label": "Modo",
+    "notYet": {
+     "shows": "Dice al pupazzo di smettere.",
+     "example": "«Basta, orso!»"
+    },
+    "nearly": {
+     "shows": "Comincia un gesto e cerca il tuo sguardo.",
+     "example": "Mette una mano sulla pancia: «Così?»"
+    },
+    "secure": {
+     "shows": "Mostra un modo intero, dall’inizio alla fine.",
+     "example": "«Ti siedi. Mano qui. Soffi piano. Ancora.»"
+    },
+    "next": {
+     "notYet": "Riprovate i modi della bufera, uno al giorno: attività 3, «Ritrovo la calma e chiedo aiuto».",
+     "nearly": "Appendete le figure dei modi dove può indicarle.",
+     "secure": "Ne mostra un secondo, per chi non ama il primo."
+    }
+   },
+   {
+    "id": "tempo",
+    "name": "Lascia il tempo di calmarsi",
+    "kind": "conventions",
+    "label": "Tempo",
+    "notYet": {
+     "shows": "Dopo un secondo passa a un altro gioco.",
+     "example": "«Fatto! È guarito.»"
+    },
+    "nearly": {
+     "shows": "Resta se resti anche tu.",
+     "example": "Conta insieme a te fino a cinque."
+    },
+    "secure": {
+     "shows": "Aspetta e guarda come sta il pupazzo.",
+     "example": "«Ancora no. Adesso sì.»"
+    },
+    "next": {
+     "notYet": "Guardate fino in fondo la sabbia che scende nel barattolo.",
+     "nearly": "Chiedi: «Com’è adesso la sua pancia?»",
+     "secure": "Inventa una ninnananna corta per chi è in bufera."
+    }
+   },
+   {
+    "id": "aiuto",
+    "name": "Sa a chi si chiede aiuto",
+    "kind": "content",
+    "label": "Aiuto",
+    "notYet": {
+     "shows": "Risponde con un personaggio.",
+     "example": "«Un drago!»"
+    },
+    "nearly": {
+     "shows": "Pensa a qualcuno quando glielo chiedi.",
+     "example": "«Chi sta in cucina?»"
+    },
+    "secure": {
+     "shows": "Propone un aiuto e le parole per chiederlo.",
+     "example": "«Gli diciamo: puoi stare qui con me?»"
+    },
+    "next": {
+     "notYet": "Mettete vicino all’angolo morbido le foto dei grandi della scuola.",
+     "nearly": "Prestagli la frase: «Mi serve…»",
+     "secure": "Aiuta due pupazzi che vogliono la stessa cosa: attività 5, «Un gioco per due: troviamo l’accordo»."
+    }
+   }
+  ]
+ },
+ "itk-soc-tempo": {
+  "type": "K-072",
+  "level": 2,
+  "taskA": "foto-a",
+  "taskB": "foto-b",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tre sedie: quello che è stato, quello che è adesso, quello che sarà.",
+  "childNote": "Qui cambi sedia e racconti.",
+  "teacherNote": "Le tre sedie in fila e tre figure o fotografie di cose vissute insieme in sezione: una del giorno prima, una di oggi, una che dovete ancora fare. Osservazione A e osservazione B hanno figure diverse. Le mostri una alla volta, mescolate, e chiedi: «Su quale sedia?». Solo fatti della scuola, così nessuno deve parlare di casa. Vale il gesto, vale la parola in un’altra lingua.",
+  "ui": {
+   "observeLine": "Parte {part}: le tre sedie. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti davanti alle tre sedie",
+   "tpObsPart": "Le tre sedie"
+  },
+  "points": [
+   {
+    "id": "sedia",
+    "name": "Sceglie la sedia",
+    "kind": "content",
+    "label": "Sedia",
+    "notYet": {
+     "shows": "Si siede dove sta più comodo.",
+     "example": "La sedia di mezzo ha il cuscino."
+    },
+    "nearly": {
+     "shows": "Distingue oggi, le altre due si scambiano.",
+     "example": "La festa che faremo finisce fra le cose passate."
+    },
+    "secure": {
+     "shows": "Trova la sedia per tutte e tre le figure.",
+     "example": "Guarda, pensa, si sposta di una."
+    },
+    "next": {
+     "notYet": "Cominciate con due sedie: già fatto, non ancora.",
+     "nearly": "Spostatevi tutti di un giorno: attività 1, «Ieri, oggi, domani».",
+     "secure": "Aggiunge una quarta sedia: l’altro ieri."
+    }
+   },
+   {
+    "id": "parola",
+    "name": "Usa la parola del tempo",
+    "kind": "conventions",
+    "label": "Parola",
+    "notYet": {
+     "shows": "Racconta la figura senza dire quando.",
+     "example": "«C’è la farina.»"
+    },
+    "nearly": {
+     "shows": "Dice la parola quando fai il gesto.",
+     "example": "Il tuo pollice dietro la spalla: «Ieri!»"
+    },
+    "secure": {
+     "shows": "Dice ieri, oggi, domani al posto giusto.",
+     "example": "«Domani giochiamo a tombola.»"
+    },
+    "next": {
+     "notYet": "Fate il gesto e la parola ogni mattina nel cerchio.",
+     "nearly": "Giratelo sul calendario della sezione: attività 2, «Che giorno è oggi?».",
+     "secure": "Inventa una frase matta, «Domani ho mangiato», e la aggiusta."
+    }
+   },
+   {
+    "id": "racconta",
+    "name": "Racconta il fatto",
+    "kind": "content",
+    "label": "Racconta",
+    "notYet": {
+     "shows": "Nomina una cosa che vede.",
+     "example": "«Il pane.»"
+    },
+    "nearly": {
+     "shows": "Dice che cosa si fa nella figura.",
+     "example": "«Impastare.»"
+    },
+    "secure": {
+     "shows": "Il verbo dice se è passato o deve arrivare.",
+     "example": "«Abbiamo impastato.» «Faremo la tombola.»"
+    },
+    "next": {
+     "notYet": "Ripeti la sua parola dentro una frase intera.",
+     "nearly": "Chiedi: «L’abbiamo già fatto o lo faremo?»",
+     "secure": "Racconta una cosa dell’anno passato: attività 3, «I mesi e i nostri compleanni»."
+    }
+   }
+  ]
+ },
+ "itk-soc-sicurezza": {
+  "type": "K-970",
+  "level": 2,
+  "taskA": "scala",
+  "taskB": "fumo",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "È un gioco: il telefono è spento.",
+  "childNote": "Qui giochi a chiamare aiuto.",
+  "teacherNote": "Due telefoni senza batteria. Tu rispondi dal 112 con voce tranquilla: «Centododici, dove ti trovi?». Osservazione A: il pinguino è caduto dalla scala. Osservazione B: la rana è già uscita in cortile con gli altri e vede il fumo venire da una finestra. Il posto è la vostra scuola. Alla fine il pupazzo sta bene, e lo dici. Ricorda al bambino che prima si cerca un adulto. Chi non vuole giocare risponde dal 112 al posto tuo.",
+  "ui": {
+   "observeLine": "Parte {part}: la telefonata per finta. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti durante la telefonata",
+   "tpObsPart": "La telefonata per finta"
+  },
+  "points": [
+   {
+    "id": "numero",
+    "name": "Fa il numero",
+    "kind": "conventions",
+    "label": "Numero",
+    "notYet": {
+     "shows": "Preme tanti tasti.",
+     "example": "Bip, bip, bip, bip: «Pronto, nonna?»"
+    },
+    "nearly": {
+     "shows": "Dice il numero e cerca i tasti.",
+     "example": "«Uno… uno… e poi?»"
+    },
+    "secure": {
+     "shows": "Fa uno, uno, due.",
+     "example": "Tre tasti e il telefono all’orecchio."
+    },
+    "next": {
+     "notYet": "Battete il ritmo del numero con le mani.",
+     "nearly": "Scrivete il numero grande e passateci sopra il dito.",
+     "secure": "Insegna il ritmo a un pupazzo smemorato."
+    }
+   },
+   {
+    "id": "dove",
+    "name": "Dice dove si trova",
+    "kind": "content",
+    "label": "Dove",
+    "notYet": {
+     "shows": "Mostra con la mano.",
+     "example": "«Qui!»"
+    },
+    "nearly": {
+     "shows": "Dice un posto che chi ascolta non può trovare.",
+     "example": "«A scuola, vicino all’albero.»"
+    },
+    "secure": {
+     "shows": "Dice il nome della scuola, la via o il paese.",
+     "example": "«Alla scuola Arcobaleno.»"
+    },
+    "next": {
+     "notYet": "Imparate insieme come si chiama la vostra scuola.",
+     "nearly": "Aggiungete la via, cantata: attività 7, «So il mio indirizzo».",
+     "secure": "Trova un punto che si vede bene da fuori: la fontana, la chiesa."
+    }
+   },
+   {
+    "id": "resta",
+    "name": "Dice che cosa succede e resta in linea",
+    "kind": "content",
+    "label": "Resta",
+    "notYet": {
+     "shows": "Mette giù o ride.",
+     "example": "Il telefono vola nel cesto."
+    },
+    "nearly": {
+     "shows": "Risponde alle domande con una parola.",
+     "example": "«Caduto.»"
+    },
+    "secure": {
+     "shows": "Racconta e aspetta la domanda che viene.",
+     "example": "«Il pinguino è caduto e non si alza. Sì, resto qui.»"
+    },
+    "next": {
+     "notYet": "Giocate con il paravento, prima nella parte di chi risponde: attività 5, «Il 112: chiamo aiuto».",
+     "nearly": "Chiedi: «Chi si è fatto male?» e lascia una pausa.",
+     "secure": "Distingue che cosa è da 112 e che cosa no: un ginocchio sbucciato, un fumo nero."
+    }
+   }
+  ]
+ },
+ "itk-soc-paese": {
+  "type": "K-723",
+  "level": 2,
+  "taskA": "biblioteca",
+  "taskB": "farmacia",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Conosci bene la nostra mappa.",
+  "childNote": "Qui accompagni un pupazzo sulla mappa.",
+  "teacherNote": "La mappa che avete costruito sul pavimento, con strade di nastro e scatole. Il pupazzo parte sempre dalla scuola. Osservazione A: deve arrivare alla biblioteca. Osservazione B: alla farmacia. Se nel vostro quartiere non ci sono, aggiungi due scatole con la loro figura, ognuna a due curve dalla scuola. Il bambino cammina con le dita o con il pupazzo.",
+  "ui": {
+   "observeLine": "Parte {part}: il pupazzo che si è perso. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino fa da guida",
+   "tpObsPart": "Il pupazzo che si è perso"
+  },
+  "points": [
+   {
+    "id": "trova",
+    "name": "Trova i due posti",
+    "kind": "content",
+    "label": "Trova",
+    "notYet": {
+     "shows": "Visita le scatole che gli piacciono.",
+     "example": "Prima si va a vedere chi c’è nel garage."
+    },
+    "nearly": {
+     "shows": "Trova la scuola e cerca l’altro posto con te.",
+     "example": "«È quella con i libri?»"
+    },
+    "secure": {
+     "shows": "Trova partenza e arrivo da solo.",
+     "example": "«Siamo qui. Andiamo là.»"
+    },
+    "next": {
+     "notYet": "Giocate alla caccia delle scatole: dov’è la fontana?",
+     "nearly": "Tornate a guardare la mappa dall’alto: attività 1, «La mappa del quartiere».",
+     "secure": "Aggiunge alla mappa un posto che manca."
+    }
+   },
+   {
+    "id": "strada",
+    "name": "Segue le strade",
+    "kind": "conventions",
+    "label": "Strada",
+    "notYet": {
+     "shows": "Il pupazzo vola.",
+     "example": "Sopra i tetti si fa prima."
+    },
+    "nearly": {
+     "shows": "Segue la strada e a una curva taglia.",
+     "example": "Attraversa l’aiuola in linea retta."
+    },
+    "secure": {
+     "shows": "Resta sulle strade fino all’arrivo.",
+     "example": "Alla curva gira, poi riprende."
+    },
+    "next": {
+     "notYet": "Camminate davvero lungo il nastro, un piede davanti all’altro.",
+     "nearly": "Chiedi: «Qui il pupazzo dove mette i piedi?»",
+     "secure": "Trova una seconda strada per lo stesso posto."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Spiega la strada",
+    "kind": "content",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Muove il pupazzo in silenzio.",
+     "example": "Brum, brum."
+    },
+    "nearly": {
+     "shows": "Dice «di qua» e indica.",
+     "example": "«Di qua, e poi di qua.»"
+    },
+    "secure": {
+     "shows": "Usa almeno due parole di posto.",
+     "example": "«Passi davanti alla chiesa e poi giri: è accanto al parco.»"
+    },
+    "next": {
+     "notYet": "Dite insieme dove sta ogni scatola: accanto, davanti, dietro.",
+     "nearly": "Ripeti la sua frase e mettici la parola che manca.",
+     "secure": "Guida un compagno con la benda verso un posto visitato davvero: attività 2, «Andiamo in biblioteca, al mercato, in piazza»."
+    }
+   }
+  ]
+ },
+ "itk-soc-insieme": {
+  "type": "K-888",
+  "level": 2,
+  "taskA": "pane",
+  "taskB": "fiori",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Hai cinque gettoni in tasca. Il mercato è aperto.",
+  "childNote": "Qui fai la spesa.",
+  "teacherNote": "Un banco con quattro cose e il prezzo di ognuna in pallini, da due a quattro. Osservazione A: il banco del pane. Osservazione B: il banco dei fiori. Tu vendi e parli poco. Il bambino ha cinque gettoni o coperchi larghi. Un solo acquisto: se vuole continuare, è un altro giro di gioco e non si annota.",
+  "ui": {
+   "observeLine": "Parte {part}: la spesa al mercato. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti mentre il bambino compra",
+   "tpObsPart": "La spesa al mercato"
+  },
+  "points": [
+   {
+    "id": "parole",
+    "name": "Parla con chi vende",
+    "kind": "conventions",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Prende la cosa e va via.",
+     "example": "La pagnotta è già sotto il braccio."
+    },
+    "nearly": {
+     "shows": "Indica e dice il nome.",
+     "example": "«Il panino.»"
+    },
+    "secure": {
+     "shows": "Chiede, e saluta o ringrazia.",
+     "example": "«Buongiorno, vorrei questo. Grazie!»"
+    },
+    "next": {
+     "notYet": "Recitate insieme due battute: una di chi compra, una di chi vende.",
+     "nearly": "Aspetta un momento prima di consegnare.",
+     "secure": "Fa il venditore che accoglie un cliente indeciso."
+    }
+   },
+   {
+    "id": "paga",
+    "name": "Paga quello che costa",
+    "kind": "content",
+    "label": "Paga",
+    "notYet": {
+     "shows": "Dà una manciata di gettoni, o nessuno.",
+     "example": "«Tieni, tutti!»"
+    },
+    "nearly": {
+     "shows": "Mette i gettoni sui pallini con il tuo aiuto.",
+     "example": "Uno resta scoperto e lo aggiunge."
+    },
+    "secure": {
+     "shows": "Un gettone per ogni pallino.",
+     "example": "Ne posa quattro sui quattro pallini e tiene l’ultimo."
+    },
+    "next": {
+     "notYet": "Aprite un banco con prezzi di uno e due: attività 6, «Giochiamo al mercato».",
+     "nearly": "Chiedi: «C’è un pallino senza gettone?»",
+     "secure": "Compra due cose insieme."
+    }
+   },
+   {
+    "id": "controlla",
+    "name": "Capisce che cosa gli resta",
+    "kind": "content",
+    "label": "Resta",
+    "notYet": {
+     "shows": "I gettoni sono soldatini in marcia.",
+     "example": "Il quinto guida la fila."
+    },
+    "nearly": {
+     "shows": "Guarda nella tasca quando glielo chiedi.",
+     "example": "«Hai ancora gettoni?» «Uno.»"
+    },
+    "secure": {
+     "shows": "Dice che cosa può o non può più comprare.",
+     "example": "«Con uno non prendo niente, mi serve un amico.»"
+    },
+    "next": {
+     "notYet": "Svuotate la tasca sul tavolo e contate insieme.",
+     "nearly": "Chiedi: «Ti basta per quello?»",
+     "secure": "Provate a scambiare senza gettoni: attività 7, «Ti do, mi dai: il baratto»."
+    }
+   }
+  ]
+ },
+ "itk-soc-mondo": {
+  "type": "K-084",
+  "level": 2,
+  "taskA": "topolino",
+  "taskB": "riccio",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Quando tocca a te, la storia la fanno le tue mani.",
+  "childNote": "Qui fai i suoni di una storia.",
+  "teacherNote": "Una storia di quattro momenti, raccontata con quattro figure. Osservazione A: un topolino in soffitta cammina piano, la pioggia batte forte sul tetto, silenzio, il topolino scappa. Osservazione B: un riccio cammina piano nel prato, un camion passa forte sulla strada, silenzio, il riccio scappa. Strumenti a scelta: mani, tamburo, maraca, carta. Provate una volta insieme, la seconda volta guardi.",
+  "ui": {
+   "observeLine": "Parte {part}: i suoni della storia. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa guardi e ascolti durante la storia",
+   "tpObsPart": "I suoni della storia"
+  },
+  "points": [
+   {
+    "id": "fortepiano",
+    "name": "Suona piano e suona forte",
+    "kind": "content",
+    "label": "Forte e piano",
+    "notYet": {
+     "shows": "Suona sempre allo stesso modo.",
+     "example": "Il topolino pesa come un elefante."
+    },
+    "nearly": {
+     "shows": "Cambia dopo un tuo segno.",
+     "example": "La tua mano scende, e anche il tamburo."
+    },
+    "secure": {
+     "shows": "Cambia da solo insieme alla storia.",
+     "example": "Un dito per i passi, tutte e due le mani per la tempesta."
+    },
+    "next": {
+     "notYet": "Giocate al volume: la mano in alto, la mano in basso.",
+     "nearly": "Scegliete un suono per ogni personaggio: attività 2, «Suoniamo una storia».",
+     "secure": "Suona una cosa velocissima e pianissimo."
+    }
+   },
+   {
+    "id": "momento",
+    "name": "Entra al momento giusto",
+    "kind": "conventions",
+    "label": "Momento",
+    "notYet": {
+     "shows": "Suona per tutta la storia.",
+     "example": "Il concerto è cominciato e non finisce più."
+    },
+    "nearly": {
+     "shows": "Entra un attimo dopo.",
+     "example": "Guarda la figura, guarda te, poi suona."
+    },
+    "secure": {
+     "shows": "Segue le figure.",
+     "example": "La figura cambia e cambia il suono."
+    },
+    "next": {
+     "notYet": "Un bambino suona, un altro indica la figura.",
+     "nearly": "Fai un respiro grande prima di ogni figura.",
+     "secure": "Dirige lui, e tu suoni."
+    }
+   },
+   {
+    "id": "silenzio",
+    "name": "Rispetta il silenzio",
+    "kind": "content",
+    "label": "Silenzio",
+    "notYet": {
+     "shows": "Nel silenzio racconta qualcosa.",
+     "example": "«Sai che il mio zaino ha le ruote?»"
+    },
+    "nearly": {
+     "shows": "Si ferma, e le dita continuano piano.",
+     "example": "Tic, tic, tic."
+    },
+    "secure": {
+     "shows": "Si ferma e ascolta.",
+     "example": "Mani in aria, occhi grandi."
+    },
+    "next": {
+     "notYet": "Contate insieme quanto riuscite a stare zitti: tre secondi sono tanti.",
+     "nearly": "Posate gli strumenti prima della figura del silenzio.",
+     "secure": "Costruisce uno strumento che suona pianissimo: attività 1, «Costruisco uno strumento»."
+    }
+   }
+  ]
+ },
+ "itk-soc-saluto": {
+  "type": "K-590",
+  "level": 2,
+  "taskA": "cose",
+  "taskB": "fotografie",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Quest’anno ne sono successe tante.",
+  "childNote": "Qui racconti un ricordo della scuola.",
+  "teacherNote": "Osservazione A: un cesto con sei cose della sezione, per esempio una conchiglia, un pennello, il libro più letto. Osservazione B: sei fotografie di momenti vissuti insieme. Fate in modo che in ogni scelta ci sia anche un giorno in cui il bambino c’era. Ogni ricordo va bene, anche uno triste o buffo. Se non vuole raccontare, può disegnare e dire una parola.",
+  "ui": {
+   "observeLine": "Parte {part}: un ricordo da raccontare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa ascolti mentre il bambino racconta",
+   "tpObsPart": "Un ricordo da raccontare"
+  },
+  "points": [
+   {
+    "id": "sceglie",
+    "name": "Sceglie un ricordo",
+    "kind": "conventions",
+    "label": "Sceglie",
+    "notYet": {
+     "shows": "Le guarda tutte, e poi guarda fuori.",
+     "example": "Il cesto è una barca e si parte."
+    },
+    "nearly": {
+     "shows": "Sceglie fra due che gli proponi.",
+     "example": "«Questa o questa?» «Questa.»"
+    },
+    "secure": {
+     "shows": "Sceglie e sa perché.",
+     "example": "«Questa, perché eravamo tutti bagnati.»"
+    },
+    "next": {
+     "notYet": "Fate passare una cosa al giorno nel cerchio.",
+     "nearly": "Salutate le cose della scuola una per una: attività 4, «Ciao, scuola dell’infanzia: il mio ricordo».",
+     "secure": "Aggiunge al cesto una cosa che manca."
+    }
+   },
+   {
+    "id": "racconta",
+    "name": "Racconta che cosa è successo",
+    "kind": "content",
+    "label": "Racconta",
+    "notYet": {
+     "shows": "Dice che cos’è.",
+     "example": "«Una conchiglia.»"
+    },
+    "nearly": {
+     "shows": "Racconta un pezzo rispondendo a una domanda.",
+     "example": "«Chi c’era?» «Io e Omar.»"
+    },
+    "secure": {
+     "shows": "Racconta chi c’era e che cosa è successo.",
+     "example": "«Omar ha trovato la conchiglia e dentro c’era la sabbia.»"
+    },
+    "next": {
+     "notYet": "Comincia tu: «Quel giorno pioveva, e…»",
+     "nearly": "Chiedi: «E poi?», una volta sola.",
+     "secure": "Racconta lo stesso giorno con gli occhi di un altro."
+    }
+   },
+   {
+    "id": "dono",
+    "name": "Pensa a chi verrà",
+    "kind": "content",
+    "label": "Per chi verrà",
+    "notYet": {
+     "shows": "Parla della cosa che ha in mano.",
+     "example": "«È mia, l’ho trovata io.»"
+    },
+    "nearly": {
+     "shows": "Dice qualcosa di gentile.",
+     "example": "«Ciao, bambini.»"
+    },
+    "secure": {
+     "shows": "Lascia un consiglio o un trucco utile.",
+     "example": "«Il rubinetto di destra spruzza, state attenti.»"
+    },
+    "next": {
+     "notYet": "Fate entrare in sezione un bambino più piccolo e mostrategli un posto.",
+     "nearly": "Chiedi: «Che cosa deve sapere chi arriva?»",
+     "secure": "Racconta che cosa si aspetta lui dal posto nuovo: attività 3, «Che cosa mi aspetto dalla prima?»."
+    }
+   }
+  ]
  }
 }

@@ -1067,7 +1067,8 @@ export async function getFacetCounts(
   return {
     theme: toSortedArray(themeCounts),
     'exercise-type': toSortedArray(exerciseTypeCounts),
-    'educational-level': toSortedArray(levelCounts),
+    // the grades stand in their own order, not by size
+    'educational-level': levelKeys.filter((k) => levelCounts.has(k)).map((k) => ({ axisKey: k, count: levelCounts.get(k) as number })),
   };
 }
 

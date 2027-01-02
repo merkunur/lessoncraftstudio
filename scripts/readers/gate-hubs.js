@@ -87,7 +87,7 @@ const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})(?:avgi
 const GUESS_WORDS = /\bguess|\berrat|\bratet\b|\braten\b|(?<!\p{L})giss\p{L}*/iu;
 /** a book's own title («Gjett hva jeg har!», a guessing game) and ONE quoted example word of a new sound (gj «gjett») are not
  *  advice to guess (2026-12-22); every other text is read whole */
-const adviceIn = (v) => (/\/[^/]+\.title$/.test(v.where) ? '' : v.text.replace(/«[^»\s]+»/gu, '«»'));
+const adviceIn = (v) => (/\/[^/]+\.title$/.test(v.where) ? '' : v.text.replace(/«[^»\s]+»|“[^”\s]+”/gu, '«»'));
 const SAYS_GUESS = { test: (t) => GUESS_WORDS.test(t) || !!(L().guess && L().guess.test(t)) };
 const unitOf = (id) => id.replace(/-/g, '');
 const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();

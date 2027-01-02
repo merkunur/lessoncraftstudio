@@ -100,3 +100,6 @@ One line per defect: language · page or picture · what is wrong · the correct
 - it · two nearly equal labels in lesson guides: «L’uomo, i viventi e l’ambiente» and «L’uomo i viventi e l’ambiente» (science 2012, traguardi and goals). Found 2 January.
 - it · units of technology (2025) link to the part «Informatica» of the mathematics page, because the first part with that name wins. Found 2 January.
 - all · library picture vehicles/car: the grille carries a small diamond that resembles a real car maker's badge; take it out at the source. Found 2 January (pt reader «Vou à lua»).
+- all · the old colour sloth (orange, sitting, long tail) still stands on 278 live pages and in the readers de im-tierpark p4, da huset-uden-vaegge p5, it la-foresta-pluviale p7-8: list `stage-p/pt/rdr-2a/SLOTH-RENEW.tsv` (language, type, slug). The true drawing is in since 2 January; render the pages again (`m/renew-small.sh`, `m/small-live.sh`, language by language).
+- readers es, pt: the heading of the second sheet breaks between «hoja» / «folha» and the number 2 in longer titles (shared layout, reader-book.js: a fixed space there). Found 2 January.
+- de · G1-313 `laute-hoeren-und-schreiben-zootiere-g1313-4` cannot be rebuilt (theme zoo animals has only 6 nouns that may be cut into sounds, 8 are needed): it keeps the old sloth until its theme is changed or the page is merged.

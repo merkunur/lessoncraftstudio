@@ -54,12 +54,14 @@ function lang(loc) {
   // checklist pages owed: every framework of the language's registries whose subject the live units teach
   const subjOf = (s) => ({ math: ['math'], ela: ['ela', 'literacy'], literacy: ['ela', 'literacy'], sachunterricht: ['science-social', 'science', 'social', 'health'], science: ['science', 'science-social'], social: ['social', 'science-social'], health: ['health'] }[s] || [s]);
   const taught = new Set(subjects.flatMap(subjOf));
+  // (2 January 2027) one page may print several documents (one search = one page: the Italian 2012 and 2025 goals of a subject): its definition names them all
+  const framesOf = Object.fromEntries(arr(read(path.join(C, 'curriculum-pages', 'defs', loc + '.json'))).map((d) => [d.id, d.frameworks || []]));
   const owed = [];
   const regDir = path.join(C, 'curricula');
   for (const r of fs.existsSync(regDir) ? fs.readdirSync(regDir) : []) {
     if (r !== loc && !r.startsWith(loc + '-')) continue;
     const f = read(path.join(regDir, r, 'framework.json'));
-    for (const fw of (f && f.frameworks) || []) if (taught.has(fw.subject)) owed.push({ reg: r, key: fw.key, subject: fw.subject, has: cpages.some((p) => p.framework === fw.key) });
+    for (const fw of (f && f.frameworks) || []) if (taught.has(fw.subject)) owed.push({ reg: r, key: fw.key, subject: fw.subject, has: cpages.some((p) => p.framework === fw.key || (framesOf[p.id] || []).includes(fw.key)) });
     // a framework without a live page is owed only when a page of it would pass the page rule (assemble.js thin():
     // 15 taught, or nearly all of a small grade): measured, by assembling each of its grades without writing anything
     for (const o of owed) if (!o.has && o.reg === r) o.owed = couldHavePage(loc, o, f);

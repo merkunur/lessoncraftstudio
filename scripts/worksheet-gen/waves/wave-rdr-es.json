@@ -410,6 +410,96 @@
      "copy": 1,
      "unit": "el-coyote-y-el-queso",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tren-de-las-tres",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "abre-abre",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-letra-perdida",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tres-tristes-tigres",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cuatro-cobijas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-globo-se-escapa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pinguino-con-calor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-kilo-de-besos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-saxofon-de-felix",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-verguenza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-examen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "walter-explora",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-resbaladilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-computadora-lenta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-rinoceronte-en-clase",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-supermercado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "adivina-adivinador",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-refrigerador",
+     "seedVariant": 1
     }
    ]
   },
@@ -624,6 +714,216 @@
      "copy": 1,
      "unit": "que-cochinito",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-huevo-mas-chico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gato-en-el-arbol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cubeta-que-suena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-girasol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-telarana",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-hora-es",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tiburon-cuenta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-regalo-de-la-tia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lavamos-el-carro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopa-de-letras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mochila-de-viaje",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-yeso-de-dante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-grillo-se-calla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caracol-cartero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-vaso-de-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-loro-en-el-taxi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pelota-de-la-foca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-catarina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-pinata-bonita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "las-monarcas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-robot-de-cajas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-elote-de-la-abuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-camion-que-canta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mosquito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "achu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-libro-en-el-metro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pesca-del-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-chango-y-la-camara",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-oso-se-cayo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-nube-rosa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-perro-de-don-beto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-domino",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mole-del-cocinero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-avion-de-papel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "se-fue-la-luz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-dona-que-camina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-hermano-lee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gallo-contra-reloj",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-dedo-en-el-globo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "voy-a-la-tienda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-volcan-del-salon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-patineta",
+     "seedVariant": 1
     }
    ]
   },
@@ -707,6 +1007,41 @@
     {
      "copy": 1,
      "unit": "el-platano-del-mono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cubeta-que-suena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tiburon-cuenta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lavamos-el-carro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mochila-de-viaje",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-vaso-de-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pelota-de-la-foca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-hermano-lee",
      "seedVariant": 1
     }
    ]
@@ -1311,6 +1646,306 @@
     {
      "copy": 1,
      "unit": "que-cochinito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tren-de-las-tres",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "abre-abre",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-letra-perdida",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tres-tristes-tigres",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cuatro-cobijas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-globo-se-escapa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pinguino-con-calor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-kilo-de-besos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-saxofon-de-felix",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-verguenza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-examen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "walter-explora",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-resbaladilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-computadora-lenta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-rinoceronte-en-clase",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-supermercado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "adivina-adivinador",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-refrigerador",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-huevo-mas-chico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gato-en-el-arbol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cubeta-que-suena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-girasol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-telarana",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-hora-es",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tiburon-cuenta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-regalo-de-la-tia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lavamos-el-carro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopa-de-letras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mochila-de-viaje",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-yeso-de-dante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-grillo-se-calla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caracol-cartero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-vaso-de-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-loro-en-el-taxi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pelota-de-la-foca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-catarina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-pinata-bonita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "las-monarcas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-robot-de-cajas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-elote-de-la-abuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-camion-que-canta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mosquito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "achu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-libro-en-el-metro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pesca-del-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-chango-y-la-camara",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-oso-se-cayo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-nube-rosa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-perro-de-don-beto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-domino",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mole-del-cocinero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-avion-de-papel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "se-fue-la-luz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-dona-que-camina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-hermano-lee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gallo-contra-reloj",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-dedo-en-el-globo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "voy-a-la-tienda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-volcan-del-salon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-patineta",
      "seedVariant": 1
     }
    ]

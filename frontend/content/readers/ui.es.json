@@ -3,7 +3,7 @@
  "navAll": "Todos los minilibros",
  "indexEyebrow": "{grades} · Aprender a leer",
  "indexTitle": "Minilibros para aprender a leer, para imprimir",
- "indexLead": "Libros pequeños para niños que están aprendiendo a leer. Cada minilibro es una hoja que se dobla en una portada y tres páginas. Los minilibros paso a paso presentan las letras en un orden fijo, de las primeras sílabas a las sílabas trabadas y las palabras largas. Los minilibros con ilustraciones están escritos para los niveles {levels}.",
+ "indexLead": "Libros pequeños para niños que están aprendiendo a leer. Cada minilibro es una hoja que se dobla en una portada y tres páginas; los minilibros con ilustraciones más largos tienen dos hojas y siete páginas. Los minilibros paso a paso presentan las letras en un orden fijo, de las primeras sílabas a las sílabas trabadas y las palabras largas. Los minilibros con ilustraciones están escritos para los niveles {levels}.",
  "factBooks": "{n} minilibros",
  "factSets": "{n} etapas",
  "factSet": "1 etapa",

@@ -29,9 +29,11 @@
     },
     {
      "point": "3:water-rises-when-immersed",
-     "needs": "it-science-5",
      "title": "L’acqua sale: il volume di un sasso",
-     "line": "SCI.3.3 SCI.T3"
+     "line": "SCI.3.3 SCI.T3",
+     "types": [
+      "G3-255"
+     ]
     },
     {
      "point": "3:mixing-substances",
@@ -283,9 +285,11 @@
     },
     {
      "point": "3:dynamometer",
-     "needs": "it-science-6",
      "title": "Il dinamometro: quanta forza serve?",
-     "line": "SCI.3.3 SCI.T3 TEC.T3"
+     "line": "SCI.3.3 SCI.T3 TEC.T3",
+     "types": [
+      "G3-256"
+     ]
     },
     {
      "point": "3:levers-spin-and-gears",

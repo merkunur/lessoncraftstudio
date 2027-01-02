@@ -52,7 +52,7 @@ add('1:hinge-lock-zipper', 'G1-013',
   'La mano fa finta di usare la cosa della figura, senza fretta. Poi si guarda la mano: che cosa ha fatto?');
 add('1:materials-recycling', 'G1-364',
   '«Di che cosa è fatta? Nel riquadro ci sono cinque parole: leggiamole insieme. Ne scrivete una su ogni riga, e la stessa parola può servire due volte.»',
-  'Bussa con le nocche sulla cattedra, sul vetro della finestra e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.',
+  'Bussa con le nocche sulla cattedra, sull’armadio e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.',
   'Chiedi: «Se cade per terra, si rompe, si ammacca, si piega o non succede niente?» Chi scrive con fatica copia soltanto le prime tre lettere e dice il resto.');
 add('1:sort-by-property', 'G1-898',
   '«Liscio o ruvido? Io leggo il nome della cosa, voi pensate a che cosa sentirebbero le dita e cerchiate. Sotto disegnate tre cose vostre e mettetele in ordine.»',

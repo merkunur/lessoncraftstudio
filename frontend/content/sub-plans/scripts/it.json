@@ -3600,6 +3600,11 @@
      "say": "«Guardate il disegno e pensate di averlo davvero davanti. Con quale parte del corpo lo scoprite meglio? Cerchiate quella.»",
      "first": "Tutti chiudono gli occhi. Tu fai tintinnare le chiavi, poi sfreghi un foglio. «Come ve ne siete accorti?» Ripeti con le orecchie tappate e gli occhi aperti: che cosa è cambiato?",
      "stuck": "Chiedi: «Se non potessi toccarlo, te ne accorgeresti lo stesso? E a occhi chiusi?» Chi sceglie un altro senso e sa spiegare perché ha ragionato bene: scrivi la sua idea sul retro."
+    },
+    "G1-357": {
+     "say": "«Cinque sensi, e ogni disegno ha bisogno di uno più degli altri. Guardate, scegliete, tirate la linea fino alla casella.»",
+     "first": "Chiudi gli occhi e di’ tre cose di quest’aula che riconosci lo stesso. Adesso tocca a loro, in silenzio: poi si racconta quale senso ha lavorato di più.",
+     "stuck": "L’alunno finge di avere la cosa davanti a sé. Che cosa farebbe per primo: guardarla, toccarla, assaggiarla? Una linea sola per disegno."
     }
    }
   },
@@ -3661,7 +3666,24 @@
    "byType": {
     "G1-364": {
      "say": "«Di che cosa è fatta? Nel riquadro ci sono cinque parole: leggiamole insieme. Ne scrivete una su ogni riga, e la stessa parola può servire due volte.»",
-     "first": "Bussa con le nocche sulla cattedra, sul vetro della finestra e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.",
+     "first": "Bussa con le nocche sulla cattedra, sull’armadio e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.",
+     "stuck": "Chiedi: «Se cade per terra, si rompe, si ammacca, si piega o non succede niente?» Chi scrive con fatica copia soltanto le prime tre lettere e dice il resto."
+    }
+   },
+   "byPack": {
+    "itsci3-settimana-2": {
+     "say": "«Di che cosa è fatta? Nel riquadro ci sono cinque parole: leggiamole insieme. Ne scrivete una su ogni riga, e la stessa parola può servire due volte.»",
+     "first": "Bussa con le nocche sulla cattedra, sull’armadio e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.",
+     "stuck": "Chiedi: «Se cade per terra, si rompe, si ammacca, si piega o non succede niente?» Chi scrive con fatica copia soltanto le prime tre lettere e dice il resto."
+    },
+    "itsci3-settimana-9": {
+     "say": "«Di che cosa è fatta? Nel riquadro ci sono cinque parole: leggiamole insieme. Ne scrivete una su ogni riga, e la stessa parola può servire due volte.»",
+     "first": "Bussa con le nocche sulla cattedra, sull’armadio e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.",
+     "stuck": "Chiedi: «Se cade per terra, si rompe, si ammacca, si piega o non succede niente?» Chi scrive con fatica copia soltanto le prime tre lettere e dice il resto."
+    },
+    "itsci3-settimana-23": {
+     "say": "«Di che cosa è fatta? Nel riquadro ci sono cinque parole: leggiamole insieme. Ne scrivete una su ogni riga, e la stessa parola può servire due volte.»",
+     "first": "Bussa con le nocche sulla cattedra, sull’armadio e su un quaderno. A occhi chiusi si riconoscono? Ogni materiale ha una voce sua. Poi leggete a turno le parole del riquadro.",
      "stuck": "Chiedi: «Se cade per terra, si rompe, si ammacca, si piega o non succede niente?» Chi scrive con fatica copia soltanto le prime tre lettere e dice il resto."
     }
    }
@@ -6461,6 +6483,726 @@
      "say": "«Il Comune lavora per chi abita lì: libri, strade, documenti, trasporti. Leggete i problemi e uniteli al servizio che può dare una mano. Alla fine ne inventate uno voi.»",
      "first": "Al telefono, con la mano all’orecchio: «Pronto, Comune? C’è un cane che si è perso in piazza». Chi risponderà? Un alunno fa il centralino e passa la chiamata a un altro.",
      "stuck": "Nel nome di ogni servizio c’è un indizio: l’alunno lo spiega con parole sue. Se non conosce «anagrafe», digli che è l’ufficio dei nomi e delle date di nascita."
+    }
+   }
+  },
+  "1:feel-nature": {
+   "byType": {
+    "G2-081": {
+     "say": "«Ioana ha scritto una pagina di taccuino. Leggetela bene, poi scrivete la vostra, dal vostro posto: che cosa vedete, sentite, toccate adesso?»",
+     "first": "Mezzo minuto senza parole. Tu ascolti insieme a loro. Poi ognuno dice un suono che prima non aveva notato: il termosifone, una penna, i passi nel corridoio. Da quel suono comincia la pagina.",
+     "stuck": "Per la prima parte si rilegge soltanto la riga che serve. Per la propria pagina si sceglie una cosa piccola e vicina, anche una matita, e la si descrive in tre parole."
+    }
+   }
+  },
+  "3:from-seed-to-fruit": {
+   "byType": {
+    "G3-126": {
+     "say": "«Una ciliegia tagliata a metà ha quattro parti da trovare. Scrivete le lettere, poi le parole che mancano. Nessuno ha bisogno di assaggiarla.»",
+     "first": "Disegna un cerchio con dentro un cerchio più piccolo e chiedi che frutto potrebbe essere. Pesca? Oliva? Che cosa c’è sempre proprio in mezzo, e perché sta così nascosto?",
+     "stuck": "Si va da fuori verso dentro, come se si sbucciasse piano. Quello che si toglie per primo sta all’esterno, quello che può diventare un albero sta nel punto più protetto."
+    }
+   }
+  },
+  "2:plant-parts": {
+   "byType": {
+    "G2-364": {
+     "say": "«Ogni parte della pianta ha un lavoro. Leggete i lavori uno per uno, cercate chi li fa e scrivete il numero della sua etichetta.»",
+     "first": "La classe diventa una pianta: i piedi sono sotto terra, il corpo tiene su, le mani si aprono. Chi beve? Chi sta dritto? Fate il gesto, senza dire il nome della parte.",
+     "stuck": "L’alunno si chiede se quel lavoro si fa al buio o alla luce, in basso o in alto. Poi cerca il numero più vicino a quel punto."
+    }
+   }
+  },
+  "3:graph-a-growing-plant": {
+   "byType": {
+    "G3-127": {
+     "say": "«Un fagiolo, sei settimane, sei misure. Nel grafico mancano due punti: metteteli al posto giusto e unite tutto. Poi guardate la linea e rispondete.»",
+     "first": "Con il braccio fai vedere una pianta che cresce: prima niente, poi piano, poi in fretta, poi quasi ferma. La classe ti imita. Quale linea avrebbe lasciato, la tua mano, sulla lavagna?",
+     "stuck": "Due dita: una parte dalla settimana e sale, l’altra parte dai centimetri e va di lato. Dove si toccano si fa il punto. Il pezzo più ripido è quello in cui cresce di più."
+    }
+   }
+  },
+  "2:woodlouse-choice": {
+   "byType": {
+    "G2-066": {
+     "say": "«Due prove con i porcellini di terra, e i numeri da mettere in tabella. Contate bene, poi rispondete. Oggi gli animali sono soltanto sulla carta.»",
+     "first": "Dividi la lavagna in due, una metà «asciutto» e una «umido». Chi pensa che i porcellini preferiscano la prima alza una mano, chi la seconda due. Scrivi i voti: alla fine si confrontano con la pagina.",
+     "stuck": "Si conta con la matita, segnando ogni animale con un puntino leggero. Per le due prove insieme si sommano le caselle della stessa riga."
+    }
+   }
+  },
+  "3:identify-meadow-plants": {
+   "byType": {
+    "G3-213": {
+     "say": "«Tre piante e una chiave di domande. Partite sempre dalla prima, rispondete sì o no e andate dove vi manda. Il nome arriva da solo.»",
+     "first": "Scegli di nascosto un quaderno dell’aula e fai tre domande da sì o no che portino proprio a quello: è a righe? È grande? Chi lo trova prepara tre domande nuove.",
+     "stuck": "Il dito resta sulla domanda finché la risposta è sicura. Se alla fine i petali o le foglie non corrispondono, si torna all’ultima domanda, non all’inizio."
+    }
+   }
+  },
+  "2:sink-float": {
+   "byType": {
+    "G2-382": {
+     "say": "«La stessa plastilina può finire in alto o in basso: dipende dalla forma. Colorate i cerchi, cercate che cosa galleggia e disegnate la vostra barchetta.»",
+     "first": "Un foglio aperto e uno appallottolato: lasciali cadere insieme. Pesano uguale, eppure… Nell’acqua, secondo voi, che cosa potrebbe cambiare con la forma? Si raccolgono idee e si guarda la pagina.",
+     "stuck": "L’alunno disegna con il dito il bordo di ogni forma: c’è un posto dove l’acqua resterebbe fuori? Poi cerca lo stesso fra gli oggetti di acciaio."
+    }
+   }
+  },
+  "3:migration-hibernation-dormancy": {
+   "byType": {
+    "G3-924": {
+     "say": "«Quando arriva il freddo ognuno ha il suo piano. Unite ogni essere vivente al suo modo di passare l’inverno, poi completate le frasi.»",
+     "first": "Tre gesti: braccia aperte, testa sulle mani, passi sul posto. Partire, dormire, restare. Nomina una cicogna, un pipistrello, una lepre, e lascia che si discuta quando i gesti sono diversi.",
+     "stuck": "La domanda che aiuta è: che cosa mangia? Se in gennaio quel cibo non c’è, restano poche soluzioni. Una linea dubbia si fa leggera."
+    }
+   }
+  },
+  "3:forest-food-web": {
+   "byType": {
+    "G3-713": {
+     "say": "«Nel bosco tutti sono legati da frecce. Ne mancano tre: leggete le frasi e disegnatele. La freccia parte da chi è mangiato.»",
+     "first": "Prendi un gomitolo immaginario e lancialo dalla quercia al bruco, dal bruco all’uccellino. Chi lo riceve dice il suo nome e a chi lo passa. Dopo quattro lanci che forma ha il filo?",
+     "stuck": "Ogni frase si legge mettendo un dito su chi è mangiato e uno su chi mangia. La freccia va dal primo dito al secondo, mai al contrario."
+    }
+   }
+  },
+  "3:life-by-the-sea": {
+   "byType": {
+    "G3-225": {
+     "say": "«Lo scoglio ha tre piani, come una casa, e non tutti possono abitare dappertutto. Scrivete le lettere, poi decidete dove vive ogni animale.»",
+     "first": "Tieni un libro in piedi: questo è lo scoglio. La tua mano è l’onda, che sale e scende. Dove resta sempre asciutto? Dove sempre bagnato? E in mezzo, come si vive?",
+     "stuck": "Si pensa a che cosa succede quando l’onda se ne va: chi ha un guscio che si chiude o che si attacca può aspettare, chi è morbido no."
+    }
+   }
+  },
+  "3:why-the-seasons-change": {
+   "byType": {
+    "G3-082": {
+     "say": "«Due Terre intorno allo stesso Sole. Guardate bene da che parte pende la N: l’Italia sta in quella metà. Poi scrivete lettere e parole.»",
+     "first": "Una penna inclinata nella mano è l’asse della Terra. Cammina intorno alla cattedra senza cambiare la sua inclinazione. Quando la punta guarda verso il centro? E quando dall’altra parte?",
+     "stuck": "L’alunno mette il dito sulla N e si chiede se pende verso il Sole o dalla parte opposta. Verso il Sole fa più caldo: da lì si parte."
+    }
+   }
+  },
+  "3:people-in-space-timeline": {
+   "byType": {
+    "G3-220": {
+     "say": "«Dal primo volo nello spazio a oggi, su una linea divisa in pezzi di dieci anni. Mettete le lettere al posto giusto e fate i conti.»",
+     "first": "Conta all’indietro da cinque, e al via tutti restano seduti ma staccano i piedi da terra. Quanti anni fa qualcuno è partito davvero per la prima volta? Si raccolgono tre ipotesi e si scrivono.",
+     "stuck": "Dell’anno si guardano prima le tre cifre a sinistra: dicono in quale pezzo della linea entrare. Nei conti si arriva alla decina e poi si salta di dieci."
+    }
+   }
+  },
+  "2:old-photo-questions": {
+   "byType": {
+    "G2-625": {
+     "say": "«Una foto di classe del 1955. Alcune cose si vedono, altre le pensiamo noi. Leggete le frasi e separatele. Poi tocca alle vostre due.»",
+     "first": "Guarda l’aula e di’: «C’è una giacca sulla sedia». Poi: «Qualcuno ha avuto caldo». Quale delle due può controllarla chiunque? La classe prova con altre due frasi, su quello che ha davanti.",
+     "stuck": "Per ogni frase si cerca un punto della foto da toccare con il dito. Se il dito non sa dove andare, quella frase l’ha fatta la testa."
+    }
+   }
+  },
+  "2:my-mental-map": {
+   "byType": {
+    "G2-034": {
+     "say": "«Nella testa abbiamo già una mappa di questa scuola. Leggete che cos’è, poi disegnate a memoria la strada dal cancello all’aula.»",
+     "first": "Occhi chiusi, mani ferme: con la mente entrate dal cancello e camminate. Quante porte? Quante scale? Chi vuole dice una cosa incontrata per strada. Il controllo camminando lo farà un altro giorno l’insegnante di classe.",
+     "stuck": "Si disegna prima il cancello in un angolo e l’aula in quello opposto. In mezzo si aggiunge solo quello che si ricorda, anche se resta un buco."
+    }
+   }
+  },
+  "3:primary-secondary": {
+   "byType": {
+    "G3-735": {
+     "say": "«Un oggetto, uno scritto, un’immagine, una voce: il passato parla in quattro modi. Scrivete il tipo di ogni fonte e poi guardate la moneta.»",
+     "first": "Di’ una frase a bassa voce, mostra la copertina di un libro, appoggia un righello. Se fra cento anni qualcuno li trovasse, che cosa saprebbe di oggi? E la tua voce, come potrebbe arrivargli?",
+     "stuck": "L’alunno si chiede che cosa farebbe con quella fonte: la tocco, la leggo, la guardo, la ascolto? Il verbo porta al nome."
+    }
+   }
+  },
+  "3:stone-age": {
+   "byType": {
+    "G3-734": {
+     "say": "«Due periodi, quattro confronti. Le parole giuste stanno sopra la tabella: ognuna ha un posto solo. Alla fine cercate che cosa è rimasto uguale.»",
+     "first": "Metà classe si alza e fa due passi sul posto, l’altra metà si siede comoda. Chi si sposta sempre e chi resta: come cambierebbe la casa? E il cibo? Ogni metà dice la sua idea.",
+     "stuck": "Si legge la parola e si chiede: la farei se domani dovessi partire? Poi si guarda che cosa c’è già scritto nella casella accanto."
+    }
+   }
+  },
+  "2:anthem-of-italy": {
+   "byType": {
+    "G2-301": {
+     "say": "«L’inno è una poesia di quasi duecento anni fa, e certe parole sono rimaste là. Unitele a quelle di oggi, poi tornate alla strofa.»",
+     "first": "Di’ in modo antico una cosa semplice: «Porgimi la penna». Che cosa ho chiesto? La classe traduce, poi inventa un’altra frase all’antica. Leggi tu la strofa, una volta, senza cantare.",
+     "stuck": "Si sostituisce la parola di oggi dentro il verso: la frase ha ancora senso? Quelle riconosciute subito si uniscono per prime, e ne restano meno."
+    }
+   }
+  },
+  "2:famous-buildings": {
+   "byType": {
+    "G2-901": {
+     "say": "«Questi edifici una volta lavoravano. Chi macinava, chi proteggeva? Unite ogni edificio al suo compito, poi date una nuova vita al vecchio mulino.»",
+     "first": "Disegna quattro linee: un muro alto, una torre, un arco, una ruota. Solo quattro segni. Che mestiere poteva avere un edificio con quella forma? Ogni idea vuole un perché.",
+     "stuck": "Il nome dell’edificio spesso contiene un indizio, e anche la sua forma. Per l’ultima domanda ogni uso va bene, purché ci siano un posto e delle persone."
+    }
+   }
+  },
+  "3:map-types": {
+   "byType": {
+    "G3-888": {
+     "say": "«I colori di una carta parlano, ma non dicono quello che sembra. Prima scoprite che cosa indicano, poi scegliete la carta adatta.»",
+     "first": "Chiedi dov’è, su una carta, il colore del mare. E l’erba, di che colore sarebbe? Se allora il verde non vuol dire prato, che cosa potrebbe dire? Le ipotesi restano alla lavagna.",
+     "stuck": "Si cerca un colore per volta e si guarda dove sta: vicino al mare, in alto, in mezzo? Per la seconda parte si chiede che cosa vuole sapere la persona."
+    }
+   }
+  },
+  "3:italy-peninsula-and-islands": {
+   "byType": {
+    "G3-271": {
+     "say": "«L’Italia ha dei vicini di casa. Trovate le loro lettere sulla carta, poi rispondete e unite. I nomi scritti sulla carta aiutano.»",
+     "first": "Stendi un braccio: la spalla è a nord, la mano nel mare. Chi può avvicinarsi a piedi, e da quale parte? Gli altri tre lati, che cosa toccano?",
+     "stuck": "Il dito parte dal mare di sinistra e sale lungo il confine, senza saltare. A ogni vicino che incontra si ferma e legge la lettera."
+    }
+   }
+  },
+  "2:republic-day-2-june": {
+   "byType": {
+    "G2-421": {
+     "say": "«Un giorno del 1946 gli italiani hanno scelto. Leggete la storia e mettete in ordine le quattro frasi.»",
+     "first": "Una scatola, una fessura, una persona alla volta: mima come si vota, senza parlare. Perché si piega il foglio? Perché non si guarda quello degli altri? Poi si legge che cosa si votava quel giorno.",
+     "stuck": "Di ogni frase si cerca la parola «prima» o «poi» che il testo suggerisce. Un fatto deve essere finito perché un altro cominci: quale non può mancare all’inizio?"
+    }
+   }
+  },
+  "3:timeline-decades": {
+   "byType": {
+    "G3-733": {
+     "say": "«I secoli hanno un trucco: bisogna aggiungere uno. Leggete l’esempio con calma, poi mettete gli anni sulla linea. In fondo ci sono due conti.»",
+     "first": "Chi ha compiuto otto anni è nel nono anno della sua vita. Strano? Con i secoli succede lo stesso. Fate la prova: chi ha appena compiuto nove anni, in quale anno della vita cammina?",
+     "stuck": "Si coprono le ultime due cifre dell’anno, si legge quello che resta e si aggiunge uno. Il numero romano si cerca sulla linea, non a memoria."
+    }
+   }
+  },
+  "3:who-made-a-source": {
+   "byType": {
+    "G3-861": {
+     "say": "«Una festa del 1908, raccontata da tre fonti inventate. Chi le ha fatte, e perché? Leggete tutto prima di unire.»",
+     "first": "Racconta la stessa ricreazione due volte: prima come chi ha vinto una partita, poi come chi ha dovuto raccogliere i palloni. È la stessa? Chi mente? Forse nessuno.",
+     "stuck": "Per ogni fonte due domande a matita: chi parla? A chi? La risposta sta nelle prime o nelle ultime parole."
+    }
+   }
+  },
+  "3:timeline-thousands-of-years": {
+   "byType": {
+    "G3-232": {
+     "say": "«Prima di Cristo e dopo Cristo: la linea ha un centro. Mettete ogni data nel suo pezzo, poi numerate dalla più lontana da noi.»",
+     "first": "Immagina una scala che scende in cantina: meno uno, meno due, meno tre. Chi è più in basso, chi sta al meno due o al meno otto? Con gli anni a.C. si fa lo stesso ragionamento.",
+     "stuck": "Prima si guarda la sigla, poi il numero. Le date con a.C. vanno tutte a sinistra; fra loro, il numero più grande è il più lontano."
+    }
+   }
+  },
+  "2:constitution-for-children": {
+   "byType": {
+    "G2-420": {
+     "say": "«La Costituzione è la legge più importante, e qui ce ne sono quattro articoli in parole semplici. Leggete le scene e trovate di quale parlano.»",
+     "first": "Di’: «Chi ha le scarpe con i lacci non può entrare». Aspetta le proteste. Che cosa non va? Chi lo dice, che non si può? Da qualche parte sta scritto, e oggi lo si cerca.",
+     "stuck": "La scena si riassume in una parola: uguali, natura, pace, scuola. Poi si cerca l’articolo che parla della stessa cosa."
+    }
+   }
+  },
+  "2:habitats-adaptations": {
+   "byType": {
+    "G2-380": {
+     "say": "«Ogni animale ha un attrezzo che nessun altro possiede. Leggete le frasi e cercate di chi parlano: attenzione, uno degli animali resta senza frase.»",
+     "first": "Alza la mano aperta, poi chiudi le dita bene unite. Con quale delle due sposteresti più acqua? Provate nell’aria, piano. Un corpo è fatto per un posto: oggi lo si scopre leggendo.",
+     "stuck": "L’alunno copre i disegni e si chiede che cosa fa quel corpo: aspira, salta, spinge, scava? Poi li scopre e cerca chi potrebbe farlo."
+    }
+   }
+  },
+  "1:draw-what-you-observe": {
+   "byType": {
+    "G2-076": {
+     "say": "«Chi disegna dal vero guarda due volte e disegna una. Prima trovate le parti della piantina, poi fate il vostro disegno e scrivete i nomi.»",
+     "first": "Traccia alla lavagna un bastoncino con due foglie uguali e una riga sotto. Che cosa manca, a questa pianta inventata? Chi la corregge aggiunge un pezzo e dice dove sta, sopra o sotto la terra.",
+     "stuck": "Si parte dal basso: che cosa c’è sotto, che cosa porta su l’acqua, che cosa si apre alla luce? Un pezzo per volta, con il dito fermo sul disegno."
+    }
+   }
+  },
+  "3:changes-of-state": {
+   "byType": {
+    "G3-719": {
+     "say": "«L’acqua cambia aspetto molte volte al giorno, e ogni volta succede qualcosa al calore. Leggete bene le frasi: il calore arriva o se ne va?»",
+     "first": "Strofina forte le mani per dieci secondi e appoggiale alle guance: calore che arriva. Adesso stacca le mani: calore che se ne va. Ripetete i due gesti mentre tu dici «la minestra sta sul fuoco», «il tè si raffredda nella tazza», «la mano tocca la neve», e discutete di quello che non torna.",
+     "stuck": "L’alunno si immagina accanto alla cosa della frase. Ci vorrebbe un fornello o un frigorifero per farla succedere? La risposta indica la strada del calore."
+    }
+   }
+  },
+  "3:skeleton-muscles": {
+   "byType": {
+    "G3-215": {
+     "say": "«Sotto la pelle c’è un’impalcatura, e ogni pezzo ha il suo lavoro. Unite ogni osso al compito giusto, poi completate le frasi che seguono.»",
+     "first": "Tutti seduti dritti: con due dita cercate sul vostro corpo un osso duro, poi un punto morbido, poi un posto dove ci si piega. Quanti posti che si piegano trovate in un braccio solo?",
+     "stuck": "L’osso si cerca sul proprio corpo, con la mano. Che cosa c’è lì vicino da proteggere, o da portare? Chi resta in dubbio lascia la linea per ultima."
+    }
+   }
+  },
+  "2:with-or-without-electricity": {
+   "byType": {
+    "G2-072": {
+     "say": "«Lo stesso lavoro si può fare con una macchina o con le mani. Cercate le coppie e tirate le linee. Le due domande in fondo si fanno da soli.»",
+     "first": "Mima un lavoro di casa senza dire niente, prima con le braccia e poi premendo un bottone immaginario. Che lavoro era? Un alunno ne sceglie un altro e lo mima nei due modi.",
+     "stuck": "L’alunno finisce la frase «Serve per…» davanti a un oggetto, poi cerca dall’altra parte chi finirebbe la frase allo stesso modo."
+    }
+   }
+  },
+  "3:energy-sources": {
+   "byType": {
+    "G3-725": {
+     "say": "«Alcune fonti di energia tornano da sole, altre un giorno saranno finite. Mettete le X, poi contate le caselle del disegno: sono numeri di esempio.»",
+     "first": "Disegna alla lavagna un secchio sotto una fontana e una bottiglia chiusa. Tutti bevono da tutti e due. Quale si riempie ancora? E quale, prima o poi, resta vuota?",
+     "stuck": "La domanda è una: fra cento anni ci sarà ancora, anche se oggi la usiamo? Per il conto delle caselle conviene andare di dieci in dieci."
+    }
+   }
+  },
+  "3:how-a-device-works": {
+   "byType": {
+    "G3-428": {
+     "say": "«Una torcia sembra una cosa sola, invece è una squadra. Unite ogni parte al suo lavoro. Sotto c’è un’altra macchina: il campanello.»",
+     "first": "Schiaccia con il dito un pulsante invisibile e chiedi alla classe di fare il suono, finché non lo lasci. Che cosa succede dentro, mentre il dito è giù? Si ascoltano tre idee, senza correggerle.",
+     "stuck": "Si immagina di togliere quella parte: che cosa non funzionerebbe più? Se la torcia resta buia o illumina male, c’è già un indizio."
+    }
+   }
+  },
+  "3:mixing-substances": {
+   "byType": {
+    "G3-024": {
+     "say": "«Alcune cose nell’acqua spariscono alla vista, altre si vedono ancora. Mettete le X, poi le parole nelle frasi. Oggi si ragiona, non si mescola.»",
+     "first": "Racconta di un bicchiere d’acqua in cui cade un sassolino, e poi di uno in cui cade un pizzico di sale. Con le mani, fate vedere che cosa fa ciascuno. Dove sta la differenza?",
+     "stuck": "L’alunno pensa a quando mescola con il cucchiaio: dopo un minuto ne troverebbe ancora i pezzi? Se non ha mai provato, mette un punto di domanda a matita."
+    }
+   }
+  },
+  "3:separate-a-mixture": {
+   "byType": {
+    "G3-025": {
+     "say": "«Tre cose mescolate in un barattolo, e una classe che le vuole separate. I passi ci sono tutti, ma in disordine. Numerateli, poi finite il testo.»",
+     "first": "Lascia cadere sulla cattedra una gomma, due graffette e un foglietto. Come li separeresti senza usare le dita? Ogni idea vale, anche la più strana, se funziona davvero.",
+     "stuck": "Si cerca il primo passo: che cosa va fatto finché è tutto asciutto? Poi si chiede, dopo ogni passo, che cosa è rimasto insieme e che cosa no."
+    }
+   }
+  },
+  "3:weather-data": {
+   "byType": {
+    "G3-864": {
+     "say": "«Una settimana di temperature, scritta in tabella. Alcune colonne del grafico mancano: disegnatele con il righello. Poi due conti.»",
+     "first": "Alza e abbassa la mano davanti alla lavagna, come una colonnina: «Lunedì… martedì…». La classe dice solo «più» o «meno». Dopo cinque giorni, chi sa raccontare com’è andata?",
+     "stuck": "Si cerca prima il numero a sinistra, poi si cammina con il dito fino al giorno giusto. Solo dopo si prende la matita. Per i conti basta la tabella."
+    }
+   }
+  },
+  "3:drinking-water": {
+   "byType": {
+    "G3-067": {
+     "say": "«Prima del rubinetto l’acqua ha già incontrato molte persone e molti posti. Unite ogni luogo al suo lavoro e completate le frasi.»",
+     "first": "Apri un rubinetto immaginario e fai il rumore. Da dove arriva? E prima? Ogni alunno torna indietro di un passo, finché qualcuno arriva alla montagna o sotto terra.",
+     "stuck": "Conviene chiedersi se in quel posto l’acqua è ancora da bere o è già stata usata. Dopo questa divisione restano poche linee."
+    }
+   }
+  },
+  "3:water-pollution": {
+   "byType": {
+    "G3-886": {
+     "say": "«Il lavandino non è un cestino. Per ogni cosa decidete: può andare giù con l’acqua, sì o no? Poi le parole che mancano.»",
+     "first": "Disegna un lavandino e una riga che scende, scende, e finisce in un fiume con un pesce. Chi arriva dall’altra parte del tubo? Ogni gruppo gli presta la voce per una frase.",
+     "stuck": "L’alunno immagina il pesce in fondo al tubo: quella cosa, per lui, sarebbe un guaio? Se non sa che cos’è, chiede al compagno che cosa contiene."
+    }
+   }
+  },
+  "3:weather-forecast-online": {
+   "byType": {
+    "G3-904": {
+     "say": "«È sabato e bisogna decidere. Leggete bene le ore e i simboli, poi scegliete che cosa conviene fare. Attenzione ai posti sicuri.»",
+     "first": "Tamburella con le dita sulla cattedra, prima piano e poi forte, e fermati. Che tempo era? Fatelo tutti insieme, con un tuono finale battuto una volta sola. Dove vorreste essere, in quel momento?",
+     "stuck": "Il dito va sull’ora della domanda e scende fino al simbolo. Per i posti si chiede: sono al coperto e lontano da quello che sta in alto?"
+    }
+   }
+  },
+  "3:climate-is-changing": {
+   "byType": {
+    "G3-166": {
+     "say": "«Questa è la storia vera di un ghiacciaio italiano. Leggete con calma: le date e i numeri servono dopo, per mettere in ordine e per il conto.»",
+     "first": "Fai un passo di un metro davanti alla lavagna. Il ghiacciaio della pagina si è ritirato di più di mille passi così. Da quest’aula, dove arrivereste? Ognuno prova a indovinare un posto.",
+     "stuck": "Si torna al testo e si sottolinea ogni anno che si incontra. Per l’ordine basta guardare quanto è grande il ghiaccio; per il conto si scrivono i due numeri in colonna."
+    }
+   }
+  },
+  "3:same-volume-new-shape": {
+   "byType": {
+    "G3-124": {
+     "say": "«L’acqua cambia casa, ma resta tutta? Leggete che cosa fa la classe della pagina con la caraffa, scrivete i numeri e decidete che cosa cambia.»",
+     "first": "Prendi un foglio e arrotolalo stretto, poi largo. È cambiato il foglio? E la forma? Ognuno lo ripete con una striscia di carta e lo racconta al vicino.",
+     "stuck": "Nel racconto c’è scritto quanta acqua viene versata: un po’ o tutta? L’alunno cerca la parola e la sottolinea. Da lì si risponde a tutto il resto."
+    }
+   }
+  },
+  "3:life-in-the-soil": {
+   "byType": {
+    "G3-121": {
+     "say": "«Con una chiave non si indovina, si risponde. Partite dall’alto, sì o no, e seguite la riga fino alla lettera. Poi ricominciate con un altro animale.»",
+     "first": "Pensa un oggetto dell’aula e rispondi soltanto sì o no. Dopo quante domande lo trovano? Le domande che ne eliminano metà sono le migliori: fatele notare.",
+     "stuck": "Un animale per volta, con il dito che non salta nessuna domanda. Se due risposte sembrano buone, si riguarda il disegno e si contano le zampe."
+    }
+   }
+  },
+  "3:fossils": {
+   "byType": {
+    "G3-600": {
+     "say": "«Un pesce di moltissimo tempo fa è diventato di pietra, e qualcuno l’ha trovato. Le frasi raccontano come, ma sono mescolate. Poi leggete di Bolca.»",
+     "first": "Premi il pollice su una gomma, poi sul dorso della mano: dopo un po’ il segno sparisce. Quando, invece, un segno resta per sempre? Raccogli tre risposte senza dire se sono giuste.",
+     "stuck": "Il pesce era vivo: quella è la prima scena da cercare. L’ultima ha dentro una persona. Le altre tre stanno in mezzo e una prepara l’altra."
+    }
+   }
+  },
+  "3:finnish-rocks": {
+   "byType": {
+    "G3-164": {
+     "say": "«Una roccia si riconosce dalle prove, non dal nome. Leggete la tabella riga per riga e poi scoprite chi sta parlando.»",
+     "first": "Descrivi un oggetto dell’aula soltanto con tre prove: è duro, non rotola, fa rumore se cade. Chi lo trova prepara tre prove per la classe. Senza nominare il colore è più difficile.",
+     "stuck": "L’alunno mette un righello sotto la riga della tabella. Ogni frase contiene due indizi: si controlla il primo, si scartano le rocce sbagliate, e si passa al secondo."
+    }
+   }
+  },
+  "3:slow-fast-earth-changes": {
+   "byType": {
+    "G3-922": {
+     "say": "«La Terra non sta mai ferma, ma ha due velocità. Segnate se il cambiamento è lento o improvviso, poi completate le frasi.»",
+     "first": "Muovi la mano lentissima lungo la lavagna, tanto che quasi non si vede, e poi fai uno schiocco. Due modi di cambiare. Chi ne conosce uno per il primo gesto e uno per il secondo?",
+     "stuck": "Si immagina una persona che guarda: le basterebbe un minuto per accorgersene, o dovrebbero guardare anche i suoi nipoti?"
+    }
+   }
+  },
+  "3:water-rises-when-immersed": {
+   "byType": {
+    "G3-255": {
+     "say": "«Quanto posto occupa un sasso? L’acqua lo dice. Leggete i numeri prima e dopo, calcolate la differenza e rispondete.»",
+     "first": "Chiedi a due alunni vicini di stringersi, e fai sedere accanto a loro, per finta, un gigante. Che cosa succede a chi c’era già? L’acqua fa la stessa cosa, ma può andare da una parte sola: quale?",
+     "stuck": "Il conto si fa riga per riga: dal numero più grande si toglie duecento. Chi scrive la somma si chiede se il sasso può essere più grande della caraffa."
+    }
+   }
+  },
+  "3:lungs-and-breathing": {
+   "byType": {
+    "G3-023": {
+     "say": "«Dentro e fuori, tutto il giorno, anche di notte. Decidete per ogni frase se l’aria entra o esce. Poi guardate il modello con la bottiglia.»",
+     "first": "Mani sulle costole, ai lati. Un respiro normale, senza gare: che cosa fanno le mani? Un altro. Adesso lo racconta chi ha chiuso gli occhi.",
+     "stuck": "L’alunno ripete il gesto della frase, piano, una volta sola, e ascolta se l’aria va o viene. Per il modello si cerca che cosa si gonfia."
+    }
+   }
+  },
+  "3:way-of-the-food": {
+   "byType": {
+    "G3-217": {
+     "say": "«Un boccone parte e comincia un viaggio lungo metri. Unite ogni tappa a quello che succede, poi finite le frasi.»",
+     "first": "Disegna alla lavagna una linea con quattro fermate, come quella di un autobus, senza nomi. Il passeggero è un pezzo di mela. Alla prima fermata che cosa gli succede? Le altre le scoprono loro.",
+     "stuck": "Si comincia da quello che si è già visto davvero, con uno specchio. Le altre tappe si mettono in fila, dall’alto verso il basso."
+    }
+   }
+  },
+  "3:magnet-poles": {
+   "byType": {
+    "G3-722": {
+     "say": "«Due calamite si cercano o si scansano: dipende da quali estremità avete vicine. Leggete le coppie, mettete le X e completate la regola.»",
+     "first": "Le tue mani sono due calamite: il palmo è un polo, il dorso è l’altro. Mostrale a due a due e chiedi alla classe di fare il gesto, insieme o lontane. Nessuno sa ancora se ha ragione.",
+     "stuck": "L’alunno scrive N e S su due pezzetti di carta e li avvicina come dice la frase. I due segni sono uguali o no?"
+    }
+   }
+  },
+  "3:dynamometer": {
+   "byType": {
+    "G3-256": {
+     "say": "«La stessa scatola, cinque modi di spostarla. L’elastico dice quanta forza serve. Leggete la tabella, disegnate le colonne, rispondete.»",
+     "first": "Spingi un quaderno sul banco con un dito, poi sollevalo con lo stesso dito. Provate tutti. Quale dei due è più faticoso? Nella tabella ci sono i numeri di una classe che l’ha misurato.",
+     "stuck": "Prima di colorare si fa un puntino all’altezza giusta, colonna per colonna. Le risposte stanno tutte nel grafico finito: più basso, più facile."
+    }
+   }
+  },
+  "3:friction": {
+   "byType": {
+    "G3-583": {
+     "say": "«Una macchinina, quattro superfici, sempre la stessa rampa. Disegnate le colonne della prova con il righello e fate i conti.»",
+     "first": "Fai scivolare una gomma sul banco con una spinta leggera, poi su un foglio di quaderno. Dove si ferma prima? Ognuno prova sul suo banco e confronta con il vicino.",
+     "stuck": "Il righello va messo sul numero della scala e portato fino alla colonna. Per il conto si cercano le due superfici nominate e si sottrae."
+    }
+   }
+  },
+  "3:uses-of-the-forest": {
+   "byType": {
+    "G3-049": {
+     "say": "«Il bosco ci dà molto più del legno per il fuoco. Unite ogni albero a quello che se ne fa, completate e rispondete.»",
+     "first": "Batti sul banco, sulla porta dell’armadio, su una matita. Da dove vengono? Chi trova nell’aula una cosa nata in un bosco che nessuno ha ancora detto?",
+     "stuck": "Si pensa a com’è fatto l’oggetto: deve essere leggero, robusto, morbido, o deve suonare bene? Le linee sicure si tirano per prime."
+    }
+   }
+  },
+  "2:who-does-what-in-town": {
+   "byType": {
+    "G2-757": {
+     "say": "«In municipio ogni ufficio sta a un piano diverso. Leggete la tabella dell’ingresso e mandate ogni persona al posto giusto.»",
+     "first": "La cattedra è l’ingresso del municipio. Un alunno, dal suo posto, dice: «Mi serve un certificato». Tu rispondi male apposta: «Vada in cucina!» Chi sa dove mandarlo davvero?",
+     "stuck": "L’alunno sottolinea nella frase la cosa che serve e la cerca nell’ultima colonna della tabella. Il piano sta sulla stessa riga."
+    }
+   }
+  },
+  "1:media-in-my-day": {
+   "byType": {
+    "G1-958": {
+     "say": "«Il pomeriggio di Emma è diviso in caselle di mezz’ora. Colorate secondo i tre colori, contate e rispondete. Poi un pomeriggio inventato e bello.»",
+     "first": "Mezz’ora è lunga o corta? Dipende. Nominate una cosa che in mezz’ora finisce subito e una che non finisce mai. Nessuno racconta quanto sta davanti a uno schermo: oggi si parla di Emma.",
+     "stuck": "Prima si fa un puntino colorato accanto a ogni parola, poi si colora. Per contare, ogni casella già presa riceve un segno piccolo."
+    }
+   }
+  },
+  "3:bronze-age-rock-carvings": {
+   "byType": {
+    "G3-233": {
+     "say": "«Migliaia di anni fa non si comprava il colore: si cercava. Leggete come facevano, unite e poi osservate bene le due figure.»",
+     "first": "Ripassa con la matita un angolo di foglio fino a renderlo scuro, e strofina con il dito. Ecco polvere che colora. Con che cosa potevano farlo, senza matite? Tre idee alla lavagna.",
+     "stuck": "Nel testo si sottolinea con un colore ogni materiale. Per le figure si segue il contorno con il dito: è una linea, una macchia, uno spruzzo?"
+    }
+   }
+  },
+  "3:finnish-rock-paintings": {
+   "byType": {
+    "G3-188": {
+     "say": "«Le persone della Valcamonica hanno lasciato figure sulla roccia, non parole. Leggete il testo e scoprite che cosa raccontano.»",
+     "first": "Disegna tre segni semplicissimi alla lavagna: un cerchio, una linea che ondeggia, un omino. Che cosa può raccontare chi li ha fatti? Ogni gruppo ne ricava una storia diversa, e nessuna si può controllare.",
+     "stuck": "Della figura si dice prima soltanto quello che si vede: quante ruote, quanti uomini, che cosa tengono in mano. Poi si cerca la frase che parla della stessa cosa."
+    }
+   }
+  },
+  "3:child-labour-law": {
+   "byType": {
+    "G3-079": {
+     "say": "«Una volta i bambini lavoravano anche in fabbrica. Due leggi hanno cominciato a cambiare le cose. Leggete, scrivete gli anni, rispondete.»",
+     "first": "Scrivi alla lavagna «9» e poi «12». Sono due età. Chi ha meno della prima, chi sta in mezzo? La classe guarda i due numeri, e tu leggi il testo ad alta voce, piano, una volta.",
+     "stuck": "L’età del bambino si confronta con quella della legge in vigore in quell’anno: è più piccolo o più grande? Per il conto si parte dall’anno e si sale fino al numero tondo."
+    }
+   }
+  },
+  "3:museum-and-archive": {
+   "byType": {
+    "G3-417": {
+     "say": "«Tre persone si occupano del passato, in tre posti diversi. Leggete il testo e riempite la tabella con le sue parole.»",
+     "first": "Appoggia sulla cattedra un foglio strappato in quattro. Uno lo trova, uno lo rimette insieme, uno lo conserva. Sono lavori diversi? Che cosa servirebbe a ciascuno?",
+     "stuck": "Una riga della tabella per volta: si cerca il nome nel testo e si legge solo la frase che comincia con quel nome."
+    }
+   }
+  },
+  "3:first-humans": {
+   "byType": {
+    "G3-230": {
+     "say": "«Prima di noi ci sono stati altri gruppi umani. Il testo dice chi è arrivato per primo. Leggete i numeri con calma: sono enormi.»",
+     "first": "Fai partire il tempo dalla porta: laggiù, due milioni e mezzo di anni fa. La cattedra è oggi. I nostri nonni, dove stanno? Tanto vicini alla cattedra che non si vedono.",
+     "stuck": "Si cerchiano nel testo i nomi dei gruppi e, accanto, il tempo. Chi ha il numero di anni più grande è il più lontano da noi."
+    }
+   }
+  },
+  "3:ice-melts-first-people-north": {
+   "byType": {
+    "G3-231": {
+     "say": "«Un gruppo nomade cambia posto con le stagioni. La mappa mostra dove va e che cosa trova. Leggetela come un calendario e rispondete.»",
+     "first": "Con due dita cammina sul bordo della cattedra e fermati quattro volte. Perché dovrei ripartire? Ogni fila trova un motivo che non sia «per noia». Poi si guarda la mappa.",
+     "stuck": "Il dito segue le frecce stagione per stagione e legge ad alta voce, piano, che cosa c’è da mangiare. La risposta sta sempre accanto al posto."
+    }
+   }
+  },
+  "3:kinds-of-writing": {
+   "byType": {
+    "G3-258": {
+     "say": "«Tre popoli, tre modi di scrivere. Leggete il breve testo e mettete ogni notizia nella sua casella della tabella.»",
+     "first": "Traccia alla lavagna un segno che vuol dire «sole», poi la lettera S. Con il primo dici una cosa sola. E con il secondo, quante parole puoi cominciare? Contatene dieci.",
+     "stuck": "Il testo ha una frase per ogni popolo: si cerca il nome, si resta su quella frase e si riempie la riga intera prima di passare alla prossima."
+    }
+   }
+  },
+  "3:inventions": {
+   "byType": {
+    "G3-736": {
+     "say": "«Cinque idee che hanno cambiato la vita, sparse su una linea lunghissima. Mettete ogni lettera al suo posto. Dopo ci sono due calcoli e una domanda.»",
+     "first": "Apri un quaderno e comincia a copiare una parola, lentamente, sbuffando. Per un libro intero quanto ci vorrebbe? La classe prova a indovinare: giorni, mesi? C’era chi lo faceva per mestiere.",
+     "stuck": "Chi ha più anni sta più lontano da oggi. Si ordinano prima i numeri su un foglietto, dal più grande, e solo dopo si scrivono le lettere."
+    }
+   }
+  },
+  "3:peoples-of-the-sea": {
+   "byType": {
+    "G3-270": {
+     "say": "«Si parte per mare. Tracciate la rotta fra i porti della carta, poi leggete che cosa trasporta la nave di Tiro e cerchiate.»",
+     "first": "Soffia piano sul palmo della mano: questo è il vento, e la nave parte. Che cosa caricheresti, se nel porto di arrivo non ci fossero alberi? E che cosa vorresti riportare indietro?",
+     "stuck": "Per la rotta si trovano prima i tre nomi e si mette un puntino su ognuno. Per la seconda parte si rilegge il testo: è una cosa caricata alla partenza o portata al ritorno?"
+    }
+   }
+  },
+  "3:history-in-media": {
+   "byType": {
+    "G3-418": {
+     "say": "«Una scena di un film inventato, piena di sorprese. Per ogni cosa decidete se è vera o inventata. Poi c’è una cosa che nessuno può sapere: perché?»",
+     "first": "Con aria seria di’: «Ieri un uomo delle caverne è venuto a comprare il pane». Chi alza la mano? Come fate a sapere che non è vero? Chiedi la prova, non la risposta.",
+     "stuck": "Certe cose non lasciano tracce, e allora resta il dubbio. Per le altre si chiede se allora esisteva già, e chi potrebbe averlo trovato scavando."
+    }
+   }
+  },
+  "3:otzi-and-first-metals": {
+   "byType": {
+    "G3-132": {
+     "say": "«Un uomo di più di cinquemila anni fa, e le cose che aveva con sé. Ogni oggetto racconta qualcosa: leggete il testo e unite.»",
+     "first": "Posa sulla cattedra tre cose qualunque, per esempio una chiave, un fazzoletto, una penna. Che cosa si capisce di chi le porta? E che cosa, invece, si può soltanto immaginare?",
+     "stuck": "L’alunno finisce la frase: «Se aveva questo, allora sapeva…». Poi cerca fra le risposte quella che dice la stessa cosa con altre parole."
+    }
+   }
+  },
+  "3:childrens-rights": {
+   "byType": {
+    "G3-708": {
+     "say": "«I diritti dei bambini hanno un numero, come le stanze. Leggete le storie e scrivete quale articolo serve a ognuna.»",
+     "first": "Di’: «Vorrei un cavallo». Poi: «Ho bisogno di un medico». Quale dei due deve essere garantito a tutti? La classe ne aggiunge uno per parte, pensando a bambini di qualunque Paese.",
+     "stuck": "Si cerca nella storia che cosa manca a quel bambino o a quella bambina. Poi si scorre la tabella finché la parola ritorna."
+    }
+   }
+  },
+  "3:map-scale": {
+   "byType": {
+    "G3-729": {
+     "say": "«Sulla carta i metri diventano centimetri. Con la scala tornate alle misure vere: leggete bene a quanto corrisponde un centimetro.»",
+     "first": "Allarga pollice e indice di un centimetro, circa: sulla carta è questo. Adesso un passo lungo: nella realtà è quest’altro. Quanti passi è larga l’aula? E sulla carta, allora, quanto spazio occupa?",
+     "stuck": "Si contano i centimetri uno per uno e per ognuno si dice ad alta voce «un metro». Per il contrario si parte dai metri e si torna ai centimetri."
+    }
+   }
+  },
+  "3:first-farmers": {
+   "byType": {
+    "G3-131": {
+     "say": "«Seminare ha cambiato tutto, una cosa dopo l’altra. Leggete il testo, poi unite ogni causa al suo effetto.»",
+     "first": "Comincia tu: «Piove, quindi…». Un alunno finisce, e il suo finale diventa il nuovo inizio. Dopo cinque passaggi dove siete arrivati? Ogni «quindi» deve stare in piedi.",
+     "stuck": "L’alunno legge la causa, dice «quindi» e prova tutte le fini, una alla volta, sottovoce. Quella che suona strana non è la sua."
+    }
+   }
+  },
+  "3:continents-oceans": {
+   "byType": {
+    "G3-396": {
+     "say": "«Il mondo intero su una pagina, e ogni numero ha un nome. Trovate prima la terra, poi l’acqua, e scrivete.»",
+     "first": "Con le mani fai una palla grande: la Terra. Dove mettiamo il ghiaccio? E l’Italia, sopra o sotto la metà? Ognuno la cerca sulla pagina e ci mette un dito.",
+     "stuck": "Si parte dall’Europa, che conosciamo, e si va verso i vicini: che cosa c’è a sud? E a est? Gli oceani si trovano dopo, fra un continente e l’altro."
+    }
+   }
+  },
+  "3:hunebedden": {
+   "byType": {
+    "G3-068": {
+     "say": "«Questa è la Sardegna, con tre torri molto antiche. Leggete la carta e poi mettete in ordine tre fatti lontanissimi fra loro.»",
+     "first": "Con cinque gomme prova a fare una torre senza colla, mentre la classe ti dà consigli. Perché sta su? Gli abitanti antichi della Sardegna ci sono riusciti con pietre enormi, senza cemento.",
+     "stuck": "Per le distanze si misura a occhio con due dita aperte, da un punto all’altro. Per l’ordine, il fatto con più anni sta più indietro nel tempo."
+    }
+   }
+  },
+  "3:why-people-write": {
+   "byType": {
+    "G3-257": {
+     "say": "«La scrittura non è nata in un giorno. Mettete in ordine i passi, dal primo oggetto fino ai segni, e poi unite.»",
+     "first": "Fai cadere quattro gomme in un astuccio e chiudilo. Fra un mese, chi saprà quante erano senza aprirlo? Che cosa si potrebbe lasciare fuori, per ricordarselo?",
+     "stuck": "Si cerca che cosa c’era quando nessuno disegnava ancora. Poi ogni passo semplifica quello di prima: dal più lento al più rapido."
+    }
+   }
+  },
+  "2:family-relationships": {
+   "byType": {
+    "G2-362": {
+     "say": "«Otto indovinelli sulla famiglia di Luca. Luca è inventato, e la sua famiglia pure. La stessa parola può servire più di una volta.»",
+     "first": "Alla lavagna scrivi «Luca» in basso e due righe che salgono. Chi sta lassù? E accanto? La classe aiuta a mettere le parole, sempre per Luca: di casa nostra, oggi, non si parla.",
+     "stuck": "L’indovinello si legge al contrario, dall’ultimo nome al primo, e a ogni «di» si fa un passo sullo schema. Dove ci si ferma c’è la risposta."
+    }
+   }
+  },
+  "3:twenty-regions-of-italy": {
+   "byType": {
+    "G3-272": {
+     "say": "«Otto regioni senza nome e otto città. Scrivete il numero di ogni regione, poi unite ciascuna al suo capoluogo.»",
+     "first": "Di’ una città e chiedi: «È una regione?» Poi il contrario. Dopo tre giri, chi spiega la differenza a chi si è confuso? Una contiene l’altra, come l’astuccio contiene la penna.",
+     "stuck": "Sulla carta alcune città sono già scritte vicino alla loro regione: si trovano quelle e si segue il numero. Le isole sono le più facili da riconoscere."
+    }
+   }
+  },
+  "3:landmarks-nature-and-technique": {
+   "byType": {
+    "G3-205": {
+     "say": "«Cinque luoghi italiani che tutto il mondo vuole proteggere. Cercateli sulla carta con il loro numero e scrivete in quale regione stanno.»",
+     "first": "Se potessi salvare un solo luogo d’Italia, quale? Un minuto per pensarci, poi a coppie. Chi ha detto un posto lontano? Chi un posto che si raggiunge a piedi?",
+     "stuck": "Il numero del luogo si cerca prima sulla carta. Poi si guarda quale nome di regione è scritto più vicino."
+    }
+   }
+  },
+  "2:choose-the-medium": {
+   "byType": {
+    "G2-422": {
+     "say": "«Un messaggio in disordine e uno a cui manca qualcosa. Mettete a posto il primo, scoprite che cosa manca nel secondo e riscrivetelo in modo gentile.»",
+     "first": "Avvicina la mano all’orecchio come un telefono: «Alle sei. Ciao». E riaggancia. Chi era? Che cosa devo fare, alle sei? La classe elenca che cosa avrebbe voluto sapere.",
+     "stuck": "L’alunno finge di ricevere il messaggio: capisce chi scrive? Capisce quando? Ogni domanda senza risposta indica un pezzo che manca."
+    }
+   }
+  },
+  "3:grid-map": {
+   "byType": {
+    "G3-616": {
+     "say": "«Una pianta della città divisa in caselle. Ogni posto ha una lettera e un numero, sempre in quest’ordine. Trovateli e scrivete.»",
+     "first": "Le file dei banchi sono numeri, le colonne lettere. Chiama «B, due» e chi sta lì alza la mano. Dopo quattro chiamate le fa un alunno. Chi ha risposto per sbaglio aiuta a capire perché.",
+     "stuck": "Un dito scende dalla lettera, l’altro parte dal numero, e si incontrano nella casella. Prima si scrive la lettera, subito, per non scambiarle."
+    }
+   }
+  },
+  "3:ways-to-decide": {
+   "byType": {
+    "G3-709": {
+     "say": "«Le votazioni sono finite: adesso si apre la scatola e si conta. Contate le schede, completate il verbale e controllate il totale.»",
+     "first": "Piega un foglietto in quattro e mostralo chiuso. Chi sa che cosa c’è scritto? Nessuno, e va bene così. Perché, secondo voi, chi conta lo apre davanti a tutti?",
+     "stuck": "Ogni scheda contata riceve un segno, così nessuna si conta due volte. Il totale dei voti, con bianche e nulle, deve tornare con il numero delle schede."
+    }
+   }
+  },
+  "3:symbols-homeland-community": {
+   "byType": {
+    "G3-273": {
+     "say": "«Uno stemma racconta una città con un disegno. Guardate bene i segni, uniteli e cercate che cosa vogliono dire.»",
+     "first": "Alla lavagna traccia uno scudo vuoto. Se fosse lo stemma di questa scuola, che cosa ci metterebbe la classe? Due segni al massimo, e ognuno con un perché.",
+     "stuck": "Spesso il nome della città, o una storia antica, è nascosto nel disegno. Si dice ad alta voce che cosa si vede, e poi si rileggono le scelte."
+    }
+   }
+  },
+  "3:neighbours-and-europe": {
+   "byType": {
+    "G3-073": {
+     "say": "«Quattro Paesi toccano l’Italia, e ognuno ha la sua capitale. Unitele. Poi trovate la direzione, partendo da Milano.»",
+     "first": "Con il braccio indica il nord dell’aula, dove vuoi tu, e fai dire gli altri tre punti. Il tuo banco è Milano. Chi abita alla tua destra? Chi davanti?",
+     "stuck": "Il dito sta su Milano e guarda la freccia della carta. Poi si sposta piano verso la capitale: sta andando in su, di lato, o tutte e due le cose?"
+    }
+   }
+  },
+  "3:craft-to-factory": {
+   "byType": {
+    "G3-427": {
+     "say": "«Una scarpa può nascere in una bottega o in una fabbrica. Decidete di chi parla ogni frase, poi mettete in ordine il lavoro.»",
+     "first": "Fai finta di cucire una suola, lentissimo, e poi di premere un bottone a ritmo, sempre lo stesso gesto. Chi dei due sa fare la scarpa intera? Chi ne fa di più in un giorno?",
+     "stuck": "Nella frase si cerca un indizio: poche o tante, uguali o su misura, una persona o molte? Per l’ordine si pensa che cosa deve già esserci."
+    }
+   }
+  },
+  "3:jobs-for-everyone": {
+   "byType": {
+    "G3-429": {
+     "say": "«I nomi dei mestieri cambiano quando a farli è una donna o un uomo. Scrivete l’altra forma. Alcuni nomi, invece, restano uguali.»",
+     "first": "Di’ «il giardiniere» e la classe risponde con l’altra forma. Poi «il panettiere», poi «la scrittrice». Dove le voci si confondono, fermati: è lì che la lingua sta cambiando.",
+     "stuck": "Si mette davanti «una donna che…» oppure «un uomo che…» e si prova ad alta voce. Spesso la fine della parola è la stessa di altre già conosciute."
     }
    }
   }

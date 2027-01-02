@@ -141,27 +141,35 @@
    "points": [
     {
      "point": "3:why-people-write",
-     "needs": "it-social-18",
      "title": "Perché si scrive? La nascita della scrittura",
-     "line": "STO.T2 STO.3.2 STO.3.6"
+     "line": "STO.T2 STO.3.2 STO.3.6",
+     "types": [
+      "G3-257"
+     ]
     },
     {
      "point": "3:kinds-of-writing",
-     "needs": "it-social-19",
      "title": "Cuneiforme, geroglifici, alfabeto",
-     "line": "STO.T2 STO.3.8"
+     "line": "STO.T2 STO.3.8",
+     "types": [
+      "G3-258"
+     ]
     },
     {
      "point": "3:river-civilisations",
-     "needs": "it-social-20",
      "title": "Tra i fiumi e lungo il Nilo: Sumeri ed Egizi",
-     "line": "STO.T2 STO.3.8 STO.3.7"
+     "line": "STO.T2 STO.3.8 STO.3.7",
+     "types": [
+      "G3-259"
+     ]
     },
     {
      "point": "3:peoples-of-the-sea",
-     "needs": "it-social-21",
      "title": "Popoli del mare: Cretesi, Fenici, Ebrei",
-     "line": "STO.T2 STO.3.6"
+     "line": "STO.T2 STO.3.6",
+     "types": [
+      "G3-270"
+     ]
     },
     {
      "point": "3:inventions",
@@ -253,9 +261,11 @@
    "points": [
     {
      "point": "3:italy-peninsula-and-islands",
-     "needs": "it-social-22",
      "title": "La penisola, i mari, le isole",
-     "line": "GEO.T3 GEO.T2"
+     "line": "GEO.T3 GEO.T2",
+     "types": [
+      "G3-271"
+     ]
     },
     {
      "point": "3:landscape-types-of-sweden",
@@ -275,9 +285,11 @@
     },
     {
      "point": "3:twenty-regions-of-italy",
-     "needs": "it-social-23",
      "title": "Le venti regioni e i loro capoluoghi",
-     "line": "GEO.T2 CIV.1.4 CIV.2.1"
+     "line": "GEO.T2 CIV.1.4 CIV.2.1",
+     "types": [
+      "G3-272"
+     ]
     },
     {
      "point": "3:five-biggest-cities-of-france",
@@ -357,15 +369,19 @@
     },
     {
      "point": "3:symbols-homeland-community",
-     "needs": "it-social-24",
      "title": "Stemmi, bandiere e la parola Patria",
-     "line": "CIV.2.5 CIV.2.4 CIV.2.3 CIV.1.4"
+     "line": "CIV.2.5 CIV.2.4 CIV.2.3 CIV.1.4",
+     "types": [
+      "G3-273"
+     ]
     },
     {
      "point": "3:european-union-and-un",
-     "needs": "it-social-25",
      "title": "L’Unione europea e l’ONU",
-     "line": "CIV.2.6 CIV.1.4"
+     "line": "CIV.2.6 CIV.1.4",
+     "types": [
+      "G2-423"
+     ]
     },
     {
      "point": "3:neighbours-and-europe",
@@ -481,9 +497,11 @@
     },
     {
      "point": "3:made-in-italy-research",
-     "needs": "it-social-26",
      "title": "Fatto in Italia: una piccola ricerca",
-     "line": "CIV.5.5 CIV.10.3 SCI.T9 STO.3.10"
+     "line": "CIV.5.5 CIV.10.3 SCI.T9 STO.3.10",
+     "types": [
+      "G2-424"
+     ]
     }
    ]
   },

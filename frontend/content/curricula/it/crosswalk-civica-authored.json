@@ -2426,10 +2426,10 @@
    "rows": [
     {
      "id": "CIV.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Mayor and council; the page is German, Italy has sindaco, giunta and consiglio."
+   "why": "Sindaco, Giunta and Consiglio of the Comune and who decides what: the Italian page, asked in the check (it3-soc)."
   },
   "3:community-role-play": {
    "rows": [

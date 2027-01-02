@@ -1,0 +1,33 @@
+'use strict';
+/** Italian substitute lessons, scienze, storia, geografia and educazione civica, classe terza (it-units-world-3): words the substitute says, shows or acts out that are no library picture on the page; each read beside its sheet. */
+module.exports = {
+  examples: {
+    "1:materials-recycling": {"armadio":"the real cupboard of the room"},
+    "1:media-in-my-day": {"presa":"«presa» = a square already counted"},
+    "2:battery-or-socket": {"giardino":"said aloud by the substitute, an idea to talk about"},
+    "2:constitution-for-children": {"scarpe":"said aloud: an unfair rule about laces"},
+    "2:old-photo-questions": {"giacca":"a sentence about the room, said aloud as an example"},
+    "2:who-does-what-in-town": {"cucina":"said wrongly on purpose by the substitute"},
+    "3:changes-of-state": {"frigorifero":"thought of: what would make it happen","guance":"the hands on the cheeks, acted out","tazza":"said aloud: tea that cools down"},
+    "3:childrens-rights": {"cavallo":"said aloud: a wish, not a need"},
+    "3:craft-to-factory": {"cucire":"acted out: sewing a sole"},
+    "3:drinking-water": {"montagna":"where the water comes from, said aloud"},
+    "3:energy-sources": {"bottiglia":"drawn on the blackboard by the substitute","fontana":"drawn on the blackboard by the substitute"},
+    "3:first-farmers": {"stare in piedi":"«deve stare in piedi» = the sentence must make sense"},
+    "3:history-in-media": {"pane":"said aloud in a sentence that cannot be true"},
+    "3:hunebedden": {"gomme":"the real rubbers of the desks"},
+    "3:italy-peninsula-and-islands": {"spalla":"acted out: the arm is Italy"},
+    "3:jobs-for-everyone": {"giardiniere":"said aloud: the name of a job to be changed","panettiere":"said aloud: the name of a job to be changed"},
+    "3:kinds-of-writing": {"sole":"drawn on the blackboard by the substitute"},
+    "3:map-types": {"erba":"said aloud: a colour to think of"},
+    "3:migration-hibernation-dormancy": {"cicogna":"said aloud: which gesture fits","volpe":"said aloud: which gesture fits","pipistrello":"said aloud: the class answers with a gesture"},
+    "3:mixing-substances": {"bicchiere":"told and shown with the hands","cucchiaio":"a memory of stirring, said aloud"},
+    "3:otzi-and-first-metals": {"fazzoletto":"a real thing put on the desk"},
+    "3:symbols-homeland-community": {"scudo":"an empty shield drawn on the blackboard"},
+    "3:twenty-regions-of-italy": {"isole":"the islands of the printed map"},
+    "3:uses-of-the-forest": {"armadio":"the real cupboard of the room"},
+    "3:water-pollution": {"cestino":"«il lavandino non è un cestino», said aloud","pesce":"drawn on the blackboard by the substitute","tubo":"the line drawn on the blackboard"},
+    "3:way-of-the-food": {"autobus":"the line with stops drawn on the blackboard","mela":"the passenger of the story told aloud"},
+    "3:why-people-write": {"gomme":"the real rubbers of the desks"},
+  },
+};

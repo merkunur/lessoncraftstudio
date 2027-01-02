@@ -15643,6 +15643,1126 @@
     "watch": "Non premiare chi fa il coraggioso e non prendere in giro chi si tira indietro. Le scene dei bambini vanno cambiate quel tanto che basta perché nessuno ci si riconosca. Ripeti la regola più semplice del mondo: un amico che ti spinge a fare una cosa pericolosa, in quel momento, non ti sta aiutando."
    },
    "routine": "Fermo immagine! Racconti una scena al presente e, proprio sul più bello, batti le mani: tutti si bloccano, e anche tu resti con il dito alzato. «Il monopattino nuovo è lì, il casco è in casa, al terzo piano, e la discesa chiama.» Da quel momento il film ha due finali, e li scrivono i bambini: metà classe racconta il primo, metà il secondo, e si recitano uno dopo l’altro. Quanto dura il tempo per pensare? Provate a misurarlo contando: tre respiri bastano quasi sempre. L’ultima scena la propone la classe, presa dal cortile."
+  },
+  "3:museum-and-archive": {
+   "title": "Archeologo, storica, archivista: chi fa che cosa?",
+   "objective": "Sa chi lavora con le tracce del passato, dove lo fa e con quali strumenti.",
+   "note": {
+    "mistake": "Chiama archeologo chiunque cerchi cose vecchie. I dinosauri, per lui, li dissotterra la stessa persona che trova le anfore.",
+    "words": "«Lo sta cercando, lo sta riparando o lo sta raccontando?»",
+    "watch": "Il cestino lo prepari tu, pulito e con qualche indizio divertente. I nomi dei mestieri si dicono al maschile e al femminile, a sorte. Chi trova davvero un coccio nell’orto lo lascia dov’è e avverte un adulto: è una regola, e piace moltissimo."
+   },
+   "routine": "Un cestino della carta, rovesciato con cura su un telo, racconta una giornata di scuola a chi non c’era. La classe ci lavora intorno a strati: prima si guarda, poi si disegna dove stava ogni cosa, e solo dopo la si solleva. Chi scrive i biglietti con la data? Chi rimette insieme il foglio strappato? Chi, alla fine, racconta che cosa è successo? A ogni gesto appiccica un nome di mestiere, e la scheda diventa il posto dove i mestieri si rincontrano."
+  },
+  "3:primary-secondary": {
+   "title": "Fonti materiali, scritte, visive, orali",
+   "objective": "Riconosce i quattro tipi di fonte e dice che cosa può raccontare ciascuna.",
+   "note": {
+    "mistake": "Crede che una fonte debba essere antica e scritta. Un cucchiaio, secondo lui, non racconta niente.",
+    "words": "«Con che cosa la interroghi: occhi, orecchie, mani?» «A quale domanda sa rispondere?» «E a quale no?»",
+    "watch": "Non chiedere oggetti di famiglia: non tutti ne hanno conservati, e qualche viaggio non lasciava posto in valigia. Bastano i tuoi, o quelli della scuola. Le fonti non sono «vere» o «false» in sé, dipende dalla domanda che fai."
+   },
+   "routine": "Che cosa resterà di noi fra cento anni? Nel baule immaginario entrano dieci cose di oggi, scelte dalla classe, e ciascuno difende la sua: una ciabatta, un audio, lo scontrino, un selfie, la barzelletta che tutti conoscono. Poi si aprono quattro valigie con quattro verbi, tocco, leggo, guardo, ascolto. Dove va la barzelletta, se nessuno l’ha mai scritta? E lo scontrino, che si legge e si tocca? I casi doppi non sono errori. Sono i più interessanti, e se ne parla per ultimi."
+  },
+  "3:who-made-a-source": {
+   "title": "Chi ha fatto questa fonte, e perché?",
+   "objective": "Chiede a una fonte chi l’ha fatta, per chi e perché, e confronta voci diverse.",
+   "note": {
+    "mistake": "Sceglie la fonte «giusta» e butta via le altre. Se due racconti sono diversi, per lui qualcuno dice bugie.",
+    "words": "«Da dove guardava?» «A chi lo stava dicendo?» «Chi c’era e non ha parlato?»",
+    "watch": "La festa della pagina è inventata, ed è scritto: servirà ripeterlo, perché la cercheranno sulla carta. Nella scena iniziale niente spaventi e nessun bambino coinvolto. Il «forse» scritto bene vale più di una certezza copiata."
+   },
+   "routine": "Due minuti di finta emergenza, preparata con un collega: entra, lascia cadere i libri, li raccoglie, saluta ed esce. Ciascuno scriva che cosa è successo, senza parlare con nessuno. Lette una dopo l’altra, le versioni non coincidono, e nessuno ha mentito. Chi stava in fondo non ha visto il libro rosso; chi disegnava ha sentito soltanto il tonfo. Nel secondo incontro si passa a una festa di paese del 1908, con tre testimoni che non si somigliano, e di ognuno si chiede il nome, il destinatario, lo scopo. Chi manca all’appello?"
+  },
+  "3:timeline-decades": {
+   "title": "Anno, decennio, secolo, millennio",
+   "objective": "Usa decenni, secoli e millenni e trova in quale secolo è un anno.",
+   "note": {
+    "mistake": "Mette il 1850 nel diciottesimo secolo, perché comincia per diciotto. L’errore è logico, e merita una spiegazione altrettanto logica.",
+    "words": "«Il primo secolo, da che anno parte?» «Allora il 1850 in quale foglio cade?»",
+    "watch": "I primi cento anni sono già il primo secolo: fallo vedere sul foglio numero uno, e il «più uno» non è più una magia. Le date che finiscono con due zeri sono un caso a parte. Lascia la striscia appesa, servirà fino a giugno."
+   },
+   "routine": "Trenta centimetri di carta per ogni secolo, ventuno fogli in fila sul muro del corridoio: dieci fogli fanno un millennio, e per percorrerli tutti ci vuole una passeggiata. Camminate insieme, e a ogni foglio si dice ad alta voce il numero romano che sta scritto in alto. Dove metti la tua nascita? Sta in un angolino, dopo la porta del bagno. E l’anno in cui hanno costruito la chiesa o il ponte che conoscete? La regola delle due cifre arriva quando serve, perché un cartellino è finito nel foglio sbagliato e qualcuno protesta."
+  },
+  "3:timeline-thousands-of-years": {
+   "title": "Avanti Cristo, dopo Cristo: leggo le date",
+   "objective": "Legge le date a.C. e d.C. e dice quale fatto è più lontano da noi.",
+   "note": {
+    "mistake": "Ragiona sul numero e basta: il 300 viene prima del 700, sempre. Dalla parte sbagliata del segno rosso la regola si rovescia.",
+    "words": "«Da che parte del segno sei?» «Il numero scende o sale, venendo verso di noi?»",
+    "watch": "Questo modo di contare lo usa tutto il mondo per comodità, e accanto ne esistono altri: chi in famiglia segue un altro calendario può raccontarlo. Evita i conti che attraversano il segno rosso con numeri difficili; con i secoli tondi vanno benissimo."
+   },
+   "routine": "Meno tre, meno due, meno uno, via. Avete appena contato alla rovescia, e gli anni prima di Cristo funzionano così. Una striscia di nastro attraversa il pavimento e a metà c’è un segno rosso: metà classe sta da una parte con cartellini che scendono, metà dall’altra con cartellini che salgono. Oggi è la cattedra, in fondo ai numeri che salgono: il più lontano da qui è il più antico. Si alza chi pensa di essere il più antico, e gli altri controllano. Per il momento il segno rosso non ha un anno zero, e questo è un piccolo mistero da raccontare."
+  },
+  "3:first-humans": {
+   "title": "I primi uomini: il fuoco e la pietra",
+   "objective": "Mette in ordine i primi gruppi umani e dice che cosa sappiamo da uno scavo.",
+   "note": {
+    "mistake": "Mette gli uomini primitivi in fila, dalla scimmia curva al signore dritto, come sulle magliette. E li fa incontrare con i dinosauri.",
+    "words": "«Da che cosa lo sappiamo?» «Chi c’era già da un pezzo?» «Questo lo dice l’osso o lo dici tu?»",
+    "watch": "Le date hanno sempre il «circa», e vanno lette, non imparate. Non veniamo dalle scimmie di oggi: abbiamo antenati comuni, molto lontani. Chi in famiglia ha un altro racconto delle origini lo può dire, e si passa oltre senza gare."
+   },
+   "routine": "Le mani fanno ombra, riparano, colpiscono, scavano, abbracciano. Elencate insieme tutto quello che sapete fare con le mani vuote, poi con un sasso qualunque in pugno, e guardate quanto si allunga la lista. È il primo regalo che gli esseri umani si sono fatti. Il secondo, il fuoco, si racconta con le luci basse, seduti stretti, senza candela: che cosa cambia in una notte, se c’è una fiamma in mezzo? Nel secondo incontro si legge un vero scavo italiano, e si sottolinea con due colori ciò che dicono gli oggetti e ciò che ci aggiungiamo noi."
+  },
+  "3:ice-melts-first-people-north": {
+   "title": "Cacciatori, raccoglitori, nomadi",
+   "objective": "Descrive la vita dei nomadi e spiega perché si spostavano.",
+   "note": {
+    "mistake": "Immagina che fossero poveri o sperduti. Invece conoscevano il territorio meglio di noi, e si spostavano apposta.",
+    "words": "«Che cosa è finito, qui?» «Dove lo ritrovano, in autunno?»",
+    "watch": "Non sappiamo chi cacciava e chi raccoglieva, quindi niente «gli uomini… e le donne…»: si dice «il gruppo». Anche oggi esistono popoli che si spostano, e non sono rimasti indietro. Chi ha fatto un trasloco lo racconta soltanto se vuole."
+   },
+   "routine": "Si trasloca. La classe ha un minuto per decidere che cosa prendere, sapendo che domani camminerà fino a sera e che tutto si porta in spalla. Il banco? No. L’astuccio? E a che serve, in un bosco? Dopo le prime liste ridicole la discussione diventa seria, e sul quaderno rimangono cinque cose con il loro perché. A quel punto manca la domanda principale: per quale motivo un gruppo se ne va da un posto che conosce? Seguite un anno intero sulla mappa, stagione dopo stagione."
+  },
+  "3:bronze-age-rock-carvings": {
+   "title": "Le grotte dipinte: leggo un’immagine",
+   "objective": "Osserva una pittura rupestre e separa quello che vede da quello che pensa.",
+   "note": {
+    "mistake": "Scrive tra le cose viste «un cacciatore coraggioso». Il coraggio non si vede, lo ha aggiunto lui.",
+    "words": "«Lo puoi toccare con il dito, sulla figura?» «E che cosa te lo fa pensare?» «Potrebbe essere anche altro?»",
+    "watch": "Nessuno sa con certezza perché dipingevano, nemmeno tu: è bello poterlo dire. Carboncino su carta, mai sui muri. Chi non sta bene al buio lavora vicino alla porta, con lo spiraglio di luce. Le grotte più delicate sono chiuse e se ne visita una copia."
+   },
+   "routine": "Buio, o quasi. Hai appeso sotto i banchi dei fogli da pacco stropicciati, e i bambini, seduti a terra, ci disegnano sopra un animale con un carboncino e poca luce, come chi lavorava con una lampada di grasso. È scomodo. Viene storto. Perché mai qualcuno, allora, strisciava fin laggiù per dipingere? Le ipotesi si scrivono con il «forse» davanti. Nel secondo incontro si guarda la riproduzione di una parete vera in silenzio, un minuto intero, e si riempiono due colonne, vedo e penso, che restano ben separate."
+  },
+  "3:first-farmers": {
+   "title": "I primi contadini del Neolitico",
+   "objective": "Collega causa ed effetto: chi semina resta, chi resta costruisce.",
+   "note": {
+    "mistake": "Racconta che un giorno qualcuno ha inventato l’agricoltura e tutti hanno smesso di cacciare. Ci sono volute migliaia di anni, e si è continuato a fare tutte e due le cose.",
+    "words": "«E questo che cosa ha cambiato?» «C’è stato anche un guaio?» «Chi li aiutava?»",
+    "watch": "Porta qualche spiga o un pugno di orzo da toccare, lontano da chi ha celiachia o allergie. Restare non è «meglio» di spostarsi: ciascuna vita ha i suoi vantaggi. Le prime pecore avevano poca lana, e i vestiti si facevano soprattutto con il lino."
+   },
+   "routine": "Se semini, devi aspettare. Con questa frase sola, scritta in cima alla lavagna, la classe costruisce una scala di conseguenze: se aspetti, allora non parti; se non parti, allora ti serve un tetto; se il raccolto è grande, allora dove lo metti? Ogni «allora» è un gradino e lo aggiunge una coppia diversa. Qualcuno, a un certo punto, scopre che la scala porta anche a guai nuovi, i topi, le liti per i campi, una grandinata che rovina tutto. Scriveteli di fianco, in rosso: è storia anche quella."
+  },
+  "3:stone-age": {
+   "title": "Paleolitico o Neolitico? Confronto",
+   "objective": "Confronta i due periodi con quattro indicatori e prepara un piccolo cartellone con la fonte.",
+   "note": {
+    "mistake": "Crede che i due periodi siano due popoli diversi. Oppure fa cominciare tutto lo stesso giorno, dappertutto.",
+    "words": "«Quale parola ti ha fatto decidere?» «Dove l’hai trovato scritto?»",
+    "watch": "Nella griglia stanno soltanto quattro voci, cibo, casa, strumenti, spostamenti: con di più si perde il confronto. Il cartellone si valuta per la chiarezza, non per la bella grafia. Il fuoco e la caccia ci sono in tutti e due, e non è un trabocchetto."
+   },
+   "routine": "Vietato dire «prima» e «dopo»: in questo quiz si indovina il periodo dai dettagli. Una voce dal fondo, la tua, descrive una mattina: «Ho smontato la tenda, il fiume è ghiacciato, oggi si cammina». In quale periodo è suonata questa sveglia? Dopo tre mattine tocca a loro scriverne una per i compagni. Nel secondo incontro le squadre preparano il cartellone che chiude l’argomento, con un titolo che faccia venire voglia di leggere, tre fatti, un disegno e, piccolo in basso, da dove vengono le notizie."
+  },
+  "3:otzi-and-first-metals": {
+   "title": "Ötzi, l’uomo venuto dal ghiaccio",
+   "objective": "Ricava notizie dagli oggetti di Ötzi e distingue ciò che sappiamo dalle ipotesi.",
+   "note": {
+    "mistake": "Passa dal «forse» al «sicuro» in una frase sola. La freccia diventa subito un nemico con un nome e una storia.",
+    "words": "«Questo l’oggetto lo dice o lo immagini?» «Di che cosa è fatto? E dove lo trovava?»",
+    "watch": "È un essere umano, e non un mostro da mummia: fotografie del corpo non servono, basta il disegno di com’era da vivo. Se un lutto recente pesa su qualcuno, fermati agli oggetti. Il museo è a Bolzano, e sul suo sito si possono guardare le cose una per una."
+   },
+   "routine": "Una borsa dimenticata sull’autobus. La svuoti lentamente sulla cattedra: un biglietto per Genova, una sciarpa pesante, un libro in spagnolo, mezza tavoletta di cioccolato. Chi è questa persona? Le frasi che cominciano con «sappiamo» vanno a sinistra, quelle con «forse» a destra, e a destra c’è sempre più gente. Adesso sapete lavorare come chi, nel 1991, ha aperto la borsa di un uomo morto fra i ghiacci più di cinquemila anni fa. La scheda vi dà i suoi oggetti, e voi avete già il metodo."
+  },
+  "3:finnish-rock-paintings": {
+   "title": "Le incisioni della Valcamonica",
+   "objective": "Legge alcune incisioni rupestri e dice che cosa raccontano di chi le ha fatte.",
+   "note": {
+    "mistake": "Vuole tradurre ogni segno, come in un alfabeto segreto. Certe figure sono soltanto figure, e di molte non si conosce il significato.",
+    "words": "«Che cosa vedi di sicuro?» «Da questo che cosa capiamo di loro?» «Chi poteva aver visto un oggetto così?»",
+    "watch": "Incidere una roccia o un muro vero rovina qualcosa che non si aggiusta, e oggi è vietato: dillo prima che qualcuno ci provi con le chiavi. Con una punta arrotondata premi qualche segno su un cartoncino, senza colore: una torcia tenuta bassa, di lato, mostra come la luce radente li fa comparire."
+   },
+   "routine": "Scrivi senza parole: «Domani gita, portate la merenda, torniamo tardi». Ogni coppia ha un cartoncino scuro, uno stecchino e cinque segni al massimo, grattati nella cera dei pastelli. Poi i messaggi si scambiano con una coppia che non sapeva niente. Che cosa ha capito? Chi ha capito tutt’altro ride per ultimo, perché con le rocce incise della Lombardia, migliaia di anni dopo, siamo noi la coppia che non sapeva niente. Alcune figure si leggono bene, altre aspettano ancora."
+  },
+  "3:hunebedden": {
+   "title": "I nuraghi: torri di pietra della Sardegna",
+   "objective": "Descrive un nuraghe e confronta più idee su che cosa serviva.",
+   "note": {
+    "mistake": "Vuole sapere qual è la risposta giusta, e si innervosisce. Che anche gli studiosi discutano, gli sembra un difetto.",
+    "words": "«Quale indizio ti porta lì?» «Chi la pensa in un altro modo, che cosa ha visto?»",
+    "watch": "Prova prima tu. Le zollette non si mangiano, dopo mezz’ora di mani. Se la tua classe è in Sardegna, lascia perdere i disegni e andate a vederne uno; altrove va bene qualunque costruzione antica di pietre senza malta, dai muretti a secco ai trulli. Le opinioni si valutano dal perché."
+   },
+   "routine": "Zollette, niente colla, e una torre vuota dentro. Le squadre hanno un quarto d’ora, e al decimo minuto quasi tutte scoprono la stessa cosa: per chiudere la torre in alto, ogni giro deve sporgere un poco verso l’interno, e basta esagerare di un dito perché crolli. Fotografa le rovine, vanno bene anche quelle. Chi costruiva i nuraghi, senza cemento e con massi da spostare in tanti, lo sapeva già più di tremila anni fa. Ma a che cosa servivano? Gli studiosi non sono d’accordo, e oggi tocca a voi scegliere l’ipotesi che vi convince di più, con un indizio in mano."
+  },
+  "3:solve-a-conflict": {
+   "title": "Risolvo un litigio in modo giusto",
+   "objective": "Segue i passi per risolvere un litigio e giudica se un’idea è giusta per tutti.",
+   "note": {
+    "mistake": "Cerca il colpevole e una punizione. Oppure propone di fare a metà sempre, anche quando a metà non serve a nessuno dei due.",
+    "words": "«Che cosa vorrebbe davvero, lei? E lui?» «Questa idea andrebbe bene anche a te, se fossi dall’altra parte?»",
+    "watch": "I litigi veri della mattina non entrano nella lezione: i protagonisti restano di stoffa. Chi fa da mediatore non giudica, aiuta a parlare. Se fra due bambini c’è qualcosa di più pesante di un litigio, questo metodo non basta e non va usato: se ne occupano gli adulti."
+   },
+   "routine": "Due marionette, una panchina sola. Le fai litigare tu, con le voci, finché la platea non ne può più; poi ti fermi e chiedi aiuto. Il primo consiglio è sempre «fate pace», e le marionette, testarde, domandano come si fa. Serve una strada. Chi ha caldo in faccia che cosa fa, per prima cosa? E poi chi parla? I passi proposti dalla classe si scrivono su impronte di carta posate a terra, e le marionette li percorrono. Se inciampano, l’impronta si riscrive."
+  },
+  "3:childrens-rights": {
+   "title": "La Convenzione sui diritti dell’infanzia",
+   "objective": "Conosce alcuni articoli della Convenzione e collega un diritto a un dovere.",
+   "note": {
+    "mistake": "Chiama diritto ogni desiderio, il cane, il trampolino, la cena a base di patatine. Un diritto vale per tutti, non soltanto per chi lo chiede.",
+    "words": "«Vale per ogni bambino del mondo?» «Chi deve fare qualcosa, perché succeda?» «E tu che cosa puoi non rovinare?»",
+    "watch": "Non chiedere a nessuno se i suoi diritti sono rispettati. Se un bambino racconta che qualcuno gli fa del male, ascoltalo con calma e credigli, senza domande insistenti e senza promettere il segreto; scrivi subito le sue parole esatte e lo stesso giorno avvisa per iscritto il dirigente: la scuola ha l’obbligo di segnalare. Non parlarne con la persona indicata e, se i fatti riguardano la famiglia, nemmeno con la famiglia."
+   },
+   "routine": "Costruite un’isola. Su un foglio grande vivranno solo bambini appena arrivati, e prima di disegnare le palme bisogna decidere che cosa non deve mancare a nessuno, nemmeno al più piccolo. Ogni gruppo propone tre cose e ne scrive il motivo. Quando i fogli sono pieni, tiri fuori il documento vero, firmato il 20 novembre 1989 da tante nazioni: quante delle vostre idee ci sono già? Quasi tutte. E quella che non avevate pensato, qual è? Alla fine l’isola si riempie anche di doveri, scritti con un altro colore."
+  },
+  "3:child-labour-law": {
+   "title": "Bambini al lavoro: le leggi di una volta",
+   "objective": "Racconta il lavoro dei bambini di una volta e mette in ordine le leggi che lo hanno limitato.",
+   "note": {
+    "mistake": "Pensa che i genitori di allora fossero cattivi. O che tutto questo sia finito per sempre, dappertutto.",
+    "words": "«Senza quella paga, che cosa succedeva in casa?» «Chi poteva cambiare la regola?»",
+    "watch": "Qualche bambino aiuta davvero i suoi, in negozio o nei campi, e non deve sentirsi sotto accusa: aiutare è un’altra cosa da lavorare al posto della scuola. Nel mondo il lavoro dei bambini esiste ancora, e c’è chi lo combatte. Basta una frase, senza immagini dure."
+   },
+   "routine": "La campanella suona alle cinque. Non per la scuola: per la filanda. Leggi tu, piano, la giornata di una bambina di centocinquanta anni fa, e a ogni ora che passa la classe abbassa un dito. Quando le dita sono finite, lei sta ancora lavorando. Silenzio, poi le domande. Perché i genitori la mandavano? Chi ha deciso che così non si poteva più? Sulla linea del tempo compaiono due leggi, a pochi anni di distanza, e ogni volta l’età minima sale un poco. Le leggi le fanno le persone."
+  },
+  "3:support-and-acceptance": {
+   "title": "C’è posto per tutti: cambio la regola del gioco",
+   "objective": "Cambia le regole di un gioco perché tutti possano partecipare davvero.",
+   "note": {
+    "mistake": "Trova un posto per chi fa fatica, ma è un posto da spettatore: «Tu conti i punti». È gentile, e non basta.",
+    "words": "«Sta giocando o sta guardando?» «Glielo avete chiesto?» «Con questa regola ci divertiamo tutti?»",
+    "watch": "Le situazioni sono inventate e non assomigliano a nessuno della classe. Se in classe c’è chi si muove con una carrozzina o porta un apparecchio, chiedi prima, in privato, che cosa gli va. La compassione non è lo scopo: lo scopo è una partita migliore."
+   },
+   "routine": "Strega comanda color, ma oggi può correre soltanto chi è nato in un mese con la lettera R. Dopo due minuti di confusione, che cosa è cambiato, e per chi? Le regole di un gioco non sono scritte nella pietra: se le ha inventate qualcuno, qualcun altro le può cambiare. Ogni squadra riceve un gioco e una situazione inventata, un ginocchio ingessato, una lingua ancora nuova, un fiato corto, e deve trovare la modifica che tiene dentro tutti. Nel secondo incontro si prova in cortile, e si corregge ancora. Chi si è annoiato ha sempre ragione."
+  },
+  "3:respond-to-bullying": {
+   "title": "Vittima, bullo, chi guarda: fermare il bullismo",
+   "objective": "Distingue un litigio dal bullismo e sa che cosa può fare chi vede.",
+   "note": {
+    "mistake": "Chiama bullismo ogni spinta, anche quella per un posto in fila. Oppure, al contrario, dice «scherzavano» quando a ridere è soltanto uno.",
+    "words": "«È successo una volta o succede sempre?» «Chi può fare un passo, e quale?»",
+    "watch": "Nessuno recita la parte di chi subisce, mai. Vittima e bullo sono ruoli di una storia, non etichette per qualcuno. Se un bambino racconta che qualcuno gli fa del male, ascoltalo con calma e credigli, senza domande insistenti e senza promettere il segreto; scrivi subito le sue parole esatte e lo stesso giorno avvisa per iscritto il dirigente: la scuola ha l’obbligo di segnalare. Non parlarne con la persona indicata e, se i fatti riguardano la famiglia, nemmeno con la famiglia. Il sette febbraio, nelle scuole, se ne parla in tutta Italia."
+   },
+   "routine": "Parti da chi guarda, perché quasi sempre sono i più. Disegna alla lavagna tre cerchi vuoti, e racconta con parole tue una storia di un’altra scuola e di un altro anno: un cappello che sparisce ogni giorno, sempre lo stesso. Chi c’era lì intorno? Che cosa ha fatto? E se avesse fatto un’altra cosa? La classe riscrive la storia dal momento in cui uno di quelli che guardavano si alza. Nel secondo incontro si confrontano i finali, e quelli che funzionano hanno in comune due cose, non essere soli e dirlo a un adulto."
+  },
+  "3:media-safety": {
+   "title": "I miei dati in rete e chi mi aiuta",
+   "objective": "Riconosce i dati personali e sa che cosa fare davanti a una richiesta sospetta.",
+   "note": {
+    "mistake": "Crede che la rete sia un posto dove non ti vede nessuno. Un nome vero, scritto in un gioco, gli sembra innocuo.",
+    "words": "«Un estraneo che cosa ci farebbe?» «A chi lo dici, per primo?» «Con quali parole?»",
+    "watch": "Non chiedere che cosa usano a casa e quanto. Nessuno scrive una sua password vera, nemmeno sul foglio. Chi ha già sbagliato non viene sgridato, e va detto forte, perché la paura della sgridata è il motivo per cui i bambini tacciono. Un segreto chiesto da un adulto in rete si racconta sempre. Se un bambino racconta che qualcuno gli fa del male, ascoltalo con calma e credigli, senza domande insistenti e senza promettere il segreto; scrivi subito le sue parole esatte e lo stesso giorno avvisa per iscritto il dirigente: la scuola ha l’obbligo di segnalare. Non parlarne con la persona indicata e, se i fatti riguardano la famiglia, nemmeno con la famiglia."
+   },
+   "routine": "Un signore gentile, fuori dal cancello, ti chiede nome, indirizzo e a che ora esci da scuola. Glielo diresti? No, in coro. E se lo chiede un gioco, con un coniglio che salta e la musichetta? Il silenzio che segue è l’inizio della lezione. Prepara tu un modulo da compilare, allegro e pieno di caselle, e la classe passa con il pennarello nero sopra tutto quello che un estraneo non deve sapere. Che cosa resta? Il colore preferito, e poco altro. Le parole d’ordine robuste si inventano poi per il computer di un pirata."
+  },
+  "3:kind-words-online": {
+   "title": "Parole gentili, dette e scritte",
+   "objective": "Riscrive un messaggio in modo che aiuti e scrive regole per una chat di classe.",
+   "note": {
+    "mistake": "Rende gentile il messaggio togliendo tutto, e rimane un «bello» che non aiuta. Gentile e utile possono stare insieme.",
+    "words": "«Se lo leggessi tu, che cosa faresti dopo?» «È vero? Serve?»",
+    "watch": "I messaggi storti sono tuoi e non vengono da una chat vera, neanche se la conosci. Alcuni bambini della classe non hanno un telefono, e le regole valgono anche per i biglietti di carta. Il maiuscolo, in rete, si legge come un urlo: in pochi lo sanno."
+   },
+   "routine": "«Bravo.» Dillo tu in quattro modi, sorridendo, sbuffando, ridendo, guardando altrove, e ogni volta chiedi che cosa è arrivato. La stessa parola, scritta su un biglietto e passata di mano, non porta con sé nessuna faccia: il banco accanto come fa a sapere quale delle quattro era? Da questo problema nasce la posta del pomeriggio. Ognuno riscrive un messaggio storto, che hai preparato tu, finché chi lo riceve sa che cosa migliorare e non gli passa la voglia. Le frasi più riuscite diventano il regolamento."
+  },
+  "3:why-people-write": {
+   "title": "Perché si scrive? La nascita della scrittura",
+   "objective": "Spiega da quale bisogno è nata la scrittura e in quale ordine sono comparsi i segni.",
+   "note": {
+    "mistake": "Pensa che la scrittura sia nata per le storie e le poesie, mentre all’inizio servivano i conti.",
+    "words": "«Come fai a ricordartelo fra un mese?» «E se lo deve sapere uno che non c’era?»",
+    "watch": "La prova di memoria resta un gioco: nessun voto, e nessuno è «smemorato». Quando la scrittura compare comincia, per convenzione, la storia; chi non scriveva aveva comunque una vita piena e racconti a voce. La pagina con la tavoletta è inventata, le tavolette vere stanno nei musei."
+   },
+   "routine": "Ricordati per domani: diciannove uova a Lia, sette anfore a Kemal, quattro capre al signore con il cappello. No, niente matita. La mattina dopo chiedi il conto, e la classe scopre che la memoria è un cesto bucato. Prima delle lettere, le persone dovevano pur arrangiarsi. Le soluzioni arrivano una dietro l’altra, sassolini, nodi, tacche, disegnini, e sono proprio quelle che hanno trovato le persone vere, quasi nello stesso ordine. Un pezzetto di plastilina e uno stecchino tagliato bastano per lasciare i primi segni."
+  },
+  "3:kinds-of-writing": {
+   "title": "Cuneiforme, geroglifici, alfabeto",
+   "objective": "Confronta tre scritture per materiale e numero di segni e spiega il vantaggio dell’alfabeto.",
+   "note": {
+    "mistake": "Crede che ogni geroglifico sia una parola disegnata e che basti indovinare la figura.",
+    "words": "«Quanti segni dovresti imparare?» «Questo si legge da quale parte?» «Che cosa manca, qui dentro?»",
+    "watch": "In classe può esserci chi legge una scrittura che va da destra a sinistra: se vuole, è il momento giusto per scrivere un nome alla lavagna. Nessuna scrittura è più intelligente di un’altra, e si può dire. L’argilla asciutta fa polvere, perciò si bagnano i banchi prima di pulire."
+   },
+   "routine": "FNSTR. Che parola è? E PRT? Appesi alla porta, questi due cartelli fanno discutere tutta la fila prima ancora di entrare. Porta, parte, aperta, prato: senza vocali le possibilità aumentano, eppure quasi sempre ci si capisce. Nel primo incontro si passa dall’argilla al papiro alla pietra, cambiando strumento a ogni tavolo. Nel secondo si conta: se ti servono centinaia di segni, quanti anni di scuola farai? E se ne basta una ventina? Ecco perché dei mercanti di fretta hanno cambiato il mondo."
+  },
+  "3:river-civilisations": {
+   "title": "Tra i fiumi e lungo il Nilo: Sumeri ed Egizi",
+   "objective": "Confronta Sumeri ed Egizi e spiega perché le prime città nascono vicino ai fiumi.",
+   "note": {
+    "mistake": "Mescola i due popoli, e mette il faraone in cima alla ziggurat, perché non tiene insieme fiume, re ed edificio.",
+    "words": "«Questo fiume che cosa regalava?» «Chi comandava?» «E fin dove arrivava il suo comando?»",
+    "watch": "Le piramidi non le ha costruite un re: dillo, e nomina chi trascinava le pietre, chi cuoceva il pane, chi non era libero. L’Iraq e l’Egitto sono Paesi di oggi, dove vivono milioni di persone: parlane al presente. Il vassoio si svuota in giardino. Mai nel lavandino."
+   },
+   "routine": "Dove costruiresti la tua città? Sul tavolo c’è un vassoio di sabbia con una striscia azzurra, qualche sasso per le montagne e niente altro; ogni gruppo ha tre casette da sistemare. Quasi tutti le mettono vicino all’acqua, e qualcuno troppo vicino. Poi versi un bicchiere d’acqua mescolata con un po’ di terra scura: la piena arriva, bagna tutto e lascia giù qualcosa. Una disgrazia, o un regalo? Nel secondo incontro si confrontano due popoli che hanno risposto in modi diversi, uno scavando canali per portare l’acqua ai campi, e l’altro aspettando la piena e trattenendone l’acqua, e la parola da usare è «invece»."
+  },
+  "3:peoples-of-the-sea": {
+   "title": "Popoli del mare: Cretesi, Fenici, Ebrei",
+   "objective": "Riconosce tre popoli del Mediterraneo e distingue un fatto da una leggenda.",
+   "note": {
+    "mistake": "Mette la leggenda fra i fatti, perché il palazzo esiste davvero e quindi, secondo lui, anche il mostro.",
+    "words": "«C’è un reperto che lo mostra?» «Che cosa avevano in troppo? Che cosa gli mancava?» «Dove li trovi, sulla carta?»",
+    "watch": "L’ebraismo è una religione viva, con persone che la praticano anche in Italia: parla al presente quando serve. Nessuno chiede ai bambini di che religione sono."
+   },
+   "routine": "Sbarco in porto. Da una cassa di cartone escono, uno alla volta, un pezzetto di legno profumato, un ritaglio viola, una biglia, una conchiglia, un rotolino di carta con una preghiera antica. Chi li ha caricati a bordo? A ogni oggetto la classe aggiunge una riga sulla carta del Mediterraneo e una domanda sulla lavagna. Il mercato si gioca davvero, con banchi che offrono e banchi che chiedono, e senza monete: quante pezze viola vale un sacco di grano? Nel secondo incontro arriva il mostro con la testa di toro, e si decide se appartiene alla storia o alle storie."
+  },
+  "3:inventions": {
+   "title": "Ruota, scrittura, stampa, treno: invenzioni in ordine",
+   "objective": "Ordina le invenzioni nel tempo e sceglie quella che ha cambiato di più la vita.",
+   "note": {
+    "mistake": "Mette per prima la cosa che usa meno e per ultima quella che conosce meglio, convinto che il frigorifero sia esistito da sempre.",
+    "words": "«Come si faceva, prima?» «Chi ci ha guadagnato?» «E chi ha perso il lavoro?»",
+    "watch": "Dietro ogni nome famoso c’è chi ci aveva provato prima, spesso in un altro continente: la carta, per dire, è nata in Cina, e le date più antiche sono indicative. Chi propone il pallone porta due motivi, come tutti."
+   },
+   "routine": "Sparisce qualcosa, e dovete accorgervene. Racconta una giornata qualunque togliendo una sola invenzione senza dire quale: il pane non arriva, i mattoni li porti in spalla, il medico abita lontanissimo. È la ruota? Il gioco continua a gruppi, ciascuno con la sua assenza segreta. Poi le invenzioni tornano, ma in fila, dalla più antica alla più recente, e a ogni posto si guarda prima la sigla, a.C. o d.C., e poi il numero. La discussione finale non ha un vincitore, ha dei motivi."
+  },
+  "3:history-in-media": {
+   "title": "La preistoria nei film: vero o inventato?",
+   "objective": "Trova gli errori di una scena sul passato e sa come controllare una notizia.",
+   "note": {
+    "mistake": "Per paura di sbagliare dichiara tutto inventato, anche la capanna, mentre un film con due errori non è tutto falso.",
+    "words": "«Come fai a saperlo?» «Chi ha fatto questa pagina, e quando?» «Questo lo può sapere qualcuno?»",
+    "watch": "Nessuno deve vergognarsi di aver creduto a un cartone animato, che è fatto apposta per essere creduto. Gli errori divertono più delle cose vere: lascia in fondo cinque minuti per riscrivere la scena giusta."
+   },
+   "routine": "Ciak! Il film è brutto, ed è colpa tua: «Interno capanna, sera. Uga accende la luce, versa il latte nella bottiglia di plastica e legge il giornale». Quanti errori? La troupe alza la paletta ogni volta che ne sente uno. Dopo le risate viene il difficile, perché non tutto si può giudicare: Uga cantava per far dormire i figli? Non lo sappiamo. Serve una terza paletta. E quando due di voi non sono d’accordo, da chi si va a controllare? Non da chi ha la voce più forte."
+  },
+  "3:map-types": {
+   "title": "Quale carta mi serve?",
+   "objective": "Riconosce cinque tipi di carte e sceglie quella adatta a una domanda.",
+   "note": {
+    "mistake": "Apre sempre la stessa, quella con i confini, perché è la più colorata. O legge il marrone come deserto.",
+    "words": "«Che cosa vuoi sapere?» «Dove guardi, per capire i colori?» «E se ci andassi a piedi?»",
+    "watch": "Cerca in segreteria o in biblioteca una carta dei sentieri vera e una pianta del paese: si aprono sul pavimento, e piegarle è già metà del divertimento. Anche il telefono mostra una carta, ma nasconde il resto del mondo."
+   },
+   "routine": "«Scusi, quanto è alto il Monte Rosa?» Chi fa la parte del turista ha un biglietto con una domanda, e chi lavora all’ufficio informazioni ha cinque carte diverse sul bancone. Se porge quella sbagliata, il turista ringrazia e si perde. Si gioca a file, cambiando ruolo, e dopo un po’ la classe capisce che non esiste una carta migliore delle altre: esiste una carta buona per quella domanda. Che cosa hanno tutte in comune? Il titolo, la legenda, il punto di vista di un uccello."
+  },
+  "3:map-scale": {
+   "title": "Dal modello alla carta: la scala",
+   "objective": "Usa una scala semplice per passare dai centimetri della carta ai metri veri.",
+   "note": {
+    "mistake": "Rimpicciolisce solo la lunghezza, e la cattedra viene stretta e storta. Oppure crede che il centimetro sulla carta sia lungo un metro per davvero.",
+    "words": "«Un quadretto quanto vale, qui?» «Con quale patto è disegnata questa?» «È più piccola la cosa o il disegno?»",
+    "watch": "Le misure tonde le prepari tu: un’aula di sette metri e quarantadue rovina la lezione. La stampante cambia un poco le grandezze, quindi si contano i quadretti e si lascia il righello nell’astuccio."
+   },
+   "routine": "Troppo grande per entrare nel quaderno: la tua cattedra. Come ci sta, allora, intera? Qualcuno la disegna piccola a caso, e il vicino la disegna piccola in un altro modo, e i due disegni non vanno d’accordo. Serve un patto. Un passo lungo un metro diventa un quadretto, per tutti, e con questo patto si misura l’aula e si disegna ogni cosa dove sta. Nel secondo incontro il patto cambia: un centimetro vale un chilometro, e dalla finestra della carta scompaiono i banchi, la scuola, quasi il paese. Che cosa ci abbiamo guadagnato?"
+  },
+  "3:grid-map": {
+   "title": "Il reticolo: lettera e numero",
+   "objective": "Trova un luogo con lettera e numero e segue un percorso fra le caselle.",
+   "note": {
+    "mistake": "Conta le righe del quadrato invece degli spazi, e arriva alla casella accanto, soprattutto quando è vicino al bordo.",
+    "words": "«Prima la lettera: mettici un dito. E adesso il numero?» «Di quante caselle ti sposti?» «Da che parte?»",
+    "watch": "Qui il numero dice una casella intera, non un punto preciso: le coordinate vere verranno in matematica a fine anno. Attacca il nastro la mattina presto e toglilo prima di chi pulisce. Chi confonde destra e sinistra tiene un elastico colorato al polso destro, senza commenti."
+   },
+   "routine": "Colpito. Affondato. Con una battaglia navale piccola, tre barche e un foglio a quadretti, la classe ha già imparato metà della lezione senza saperlo: prima la lettera, poi il numero, sempre così. E se uno dice il contrario? Finisce in mare. Adesso il pavimento si trasforma in una città, con le fughe delle piastrelle o con il nastro, lettere da un lato e numeri dall’altro, e il postino consegna una busta leggendo soltanto la casella. Il prossimo postino parte da dove è arrivato il primo."
+  },
+  "3:compass-and-sun": {
+   "title": "La bussola e il sole",
+   "objective": "Trova i punti cardinali con il sole e con la bussola.",
+   "note": {
+    "mistake": "Gira insieme alla bussola per far muovere l’ago, e pensa che «nord» sia davanti a lui, dovunque si volti.",
+    "words": "«Dove va la punta, se ti giri?» «Con il nord davanti, che cosa hai dietro?» «E la sera, da che parte arriva la luce?»",
+    "watch": "Verso il sole non si guarda mai, nemmeno per un attimo e nemmeno con gli occhiali scuri. Con l’ora legale il sole è a sud dopo l’una, non a mezzogiorno in punto. Se l’aula guarda a nord, scendete tutti insieme in cortile. Metalli e telefoni fanno impazzire l’ago."
+   },
+   "routine": "Venite a vedere il sole senza guardarlo. Alle nove la luce entra da una parte e disegna sul pavimento un quadrato luminoso: segnatelo con un pezzo di nastro e scriveteci l’ora. Rifatelo a mezzogiorno, e poi prima di andare a casa. Il quadrato ha camminato, ma chi si è mosso davvero? Nel secondo incontro la bussola passa di mano in mano, piatta come un vassoio pieno, e si dà un nome alle quattro pareti. Da quel giorno nessuno dice più «vicino all’armadio»: si dice «a est»."
+  },
+  "3:orienteering-schoolyard": {
+   "title": "Orienteering in cortile",
+   "objective": "Orienta una mappa e la usa per raggiungere dei punti in ordine.",
+   "note": {
+    "mistake": "Tiene la mappa dritta come un libro e si torce il collo. Oppure corre dietro a chi sembra sicuro.",
+    "words": "«Che cosa hai davanti a te? Sulla mappa è davanti?» «Quale punto è il più vicino, adesso?»",
+    "watch": "Coppie sempre in vista, un fischio per tornare, confini detti prima. In pieno inverno, se il terreno è ghiacciato o bagnato, si fa tutto in palestra o nel corridoio, e funziona. Chi si muove con difficoltà ha punti raggiungibili, scelti da te per tutti e non soltanto per la sua coppia."
+   },
+   "routine": "Girala. No, non tu: la mappa. È il gesto più importante, e si prova prima in classe, con una pianta dell’aula che ruota sul banco finché la porta disegnata guarda la porta vera. In cortile, poi, si parte a coppie, una ogni due minuti, e a ogni punto c’è una lettera da copiare. Chi corre senza guardare torna con una parola che non esiste. Nel secondo incontro le coppie preparano il percorso per un’altra classe, e scoprono che nascondere bene un punto è più difficile che trovarlo."
+  },
+  "3:continents-oceans": {
+   "title": "Continenti e oceani",
+   "objective": "Trova sulla carta i continenti e gli oceani e ne dice la posizione.",
+   "note": {
+    "mistake": "Chiama continente un Paese grande, la Russia o il Brasile. L’Africa, per qualcuno, è una nazione sola.",
+    "words": "«Quale oceano ha accanto?» «È un Paese o ne contiene tanti?» «Da qui, che direzione prendi?»",
+    "watch": "Sulle carte la parte alta sembra più grande di quanto sia: il mappamondo dice la verità meglio del poster. Quanti sono i continenti dipende da come si contano, e in altri Paesi la scuola insegna sette; qui si usano i nomi della scheda. Chi è arrivato da lontano mostra il suo viaggio solo se lo desidera."
+   },
+   "routine": "Gira, gira, gira, stop. Un dito si posa sul mappamondo a occhi chiusi: acqua o terra? Segnate venti giri con due colori, e guardate quale vince. Vince quasi sempre l’acqua, e allora chi ha chiamato «Terra» il nostro pianeta? Dopo i conti si passa ai nomi, con sei pezzi di cartone senza scritte da sistemare sul tappeto blu, e chi ne posa uno dice accanto a chi si trova. Un biglietto con il nome della classe va sull’Italia, che è piccola, e si fatica a farlo stare."
+  },
+  "3:italy-peninsula-and-islands": {
+   "title": "La penisola, i mari, le isole",
+   "objective": "Nomina i mari, le isole maggiori e i Paesi vicini e spiega che cos’è una penisola.",
+   "note": {
+    "mistake": "Chiama isola anche la Calabria, che sta in punta. Oppure crede che i quattro mari siano separati da qualcosa.",
+    "words": "«Ci arrivi a piedi, da qui?» «Su quanti lati c’è l’acqua?» «Che cosa ti ferma?»",
+    "watch": "I nomi dei mari sono etichette sullo stesso mare: una barca passa dall’uno all’altro. Nessun cartello la avvisa. San Marino e la Città del Vaticano stanno dentro l’Italia e non ne fanno parte. Chi ha attraversato il mare per arrivare qui decide da solo se parlarne."
+   },
+   "routine": "Lo stivale è di cartoncino, grande quanto un banco, e tutto intorno, sul pavimento, c’è un lenzuolo azzurro. Scarpe via. Due bambini camminano sulla riva da Trieste fino a Ventimiglia, sempre con un piede nell’acqua, e gli altri raccontano che cosa vedrebbero. Quanti lati erano bagnati? E dove hanno dovuto smettere? Da questa passeggiata viene fuori la parola penisola, e nessuno deve più impararla a memoria. Nel secondo incontro il lenzuolo riceve quattro nomi, uno per ogni pezzo di mare, e si posano le isole."
+  },
+  "3:landscape-types-of-sweden": {
+   "title": "Alpi, Appennini e pianure",
+   "objective": "Trova sulla carta monti e pianure e confronta le altezze.",
+   "note": {
+    "mistake": "È sicuro che in Italia vincano le montagne, perché sono quelle che si vedono da lontano, e la collina non gli viene in mente.",
+    "words": "«In quale parte sei più in alto?» «Che cosa ti dice il colore?» «Quale catena tocca gli altri Paesi?»",
+    "watch": "Le altezze si leggono e si mettono in fila, senza fare sottrazioni. Sono numeri che un poco cambiano secondo chi misura, soprattutto dove c’è ghiaccio. Parti sempre da quello che si vede intorno alla scuola, anche se è soltanto un cavalcavia."
+   },
+   "routine": "Accartocciate un foglio di giornale e riapritelo a metà. Ecco una catena di monti: creste, valli, e un punto in cui l’acqua non saprebbe da che parte scendere. Due di questi fogli, appoggiati sulla sagoma d’Italia che hai preparato, bastano per tutto il Paese, uno ad arco in alto, l’altro lungo come una schiena. Dove resta il cartone piatto? Lì si coltiva, si costruisce, passano i treni. Una manciata di cento fagioli di tre colori mostra poi quanto ce n’è, di ciascuno, e la risposta sorprende sempre."
+  },
+  "3:regional-traffic-routes": {
+   "title": "I grandi fiumi e i laghi",
+   "objective": "Segue un fiume sulla carta e confronta lunghezze e mari di arrivo.",
+   "note": {
+    "mistake": "Segue il fiume dal mare verso il monte e chiama «foce» l’inizio. Oppure pensa che tutti scendano verso sud, perché il sud sta in basso.",
+    "words": "«Da dove parte? Dove scende?» «Chi attraversa, strada facendo?» «Dove finisce?»",
+    "watch": "Il percorso del Po lo hanno già visto in seconda: qui interessano la lunghezza, le città, i laghi. Se il vostro fiume non è fra quelli della pagina, aggiungilo a mano. Con chi abita vicino a un fiume che è uscito dal letto, parla anche di argini e di chi li controlla."
+   },
+   "routine": "Un fiume ha fretta o no? Dipende da dove nasce. Fai scivolare un filo d’acqua su un vassoio inclinato di poco, poi di molto, e ascoltate la differenza. Dopo prendi due nastri azzurri, tagliati da te in proporzione, uno lungo per chi attraversa tutta la pianura e uno corto per chi scende dagli Appennini verso l’Adriatico. Perché uno è così corto? La carta ha già la risposta, e basta guardare quanto sono vicini i monti e il mare. Molte città, intanto, si fanno trovare proprio sulla riva: Torino, Verona, Firenze, Roma."
+  },
+  "3:twenty-regions-of-italy": {
+   "title": "Le venti regioni e i loro capoluoghi",
+   "objective": "Trova le regioni sulla carta e abbina alcune al loro capoluogo.",
+   "note": {
+    "mistake": "Dice una città quando gli chiedi una regione, e una regione quando gli chiedi un Paese. Uno dentro l’altro, i tre cerchi si confondono.",
+    "words": "«Chi sta dentro chi?» «Tocca il mare? Con chi confina?» «Da casa nostra, per arrivarci, quali attraversi?»",
+    "watch": "Non è una gara di memoria: alla fine della terza basta trovarle sulla carta, non recitarle. Una regione non è più importante di un’altra, e gli scherzi su nord e sud li fermi subito. Chi ha due regioni nel cuore ne colora due."
+   },
+   "routine": "Venti pezzi e nessuna scatola con la figura. La carta plastificata, ritagliata lungo i confini, passa di gruppo in gruppo, e il gruppo che trova la propria regione la difende dagli altri. Da che parte si comincia? Di solito dai bordi, cioè dal mare, e quelle cinque che il mare non ce l’hanno restano in mano a tutti. Nel secondo incontro si gioca ai capoluoghi con una filastrocca inventata, due regioni a testa, e ogni coppia insegna le sue alle altre. Venti in un giorno sono troppe. In dieci giorni, invece, entrano."
+  },
+  "3:five-biggest-cities-of-france": {
+   "title": "Le città più grandi d’Italia",
+   "objective": "Confronta gli abitanti di cinque città con un grafico a barre.",
+   "note": {
+    "mistake": "Crede che la capitale debba essere per forza la più grande, sempre e in ogni Paese. Qualcuno scrive il nome di quella che ha visitato.",
+    "words": "«Un quadretto quante persone sono?»",
+    "watch": "I numeri degli abitanti cambiano ogni anno, e accanto alla tabella c’è la data. Arrotondare è permesso, anzi è il senso del lavoro."
+   },
+   "routine": "Una città, un rumore. Fai sentire il clacson, il tram, le onde di un porto, il mercato, le campane, e chiedi dove siamo. Potremmo essere dappertutto? Allora servono altri indizi, e li porti tu, un monumento alla volta, coperto e scoperto piano. Quando le cinque città hanno un nome, si passa ai numeri, che sono enormi: ogni quadretto colorato vale una folla che riempirebbe tre stadi. Dove sta la vostra, su questo muro di quadretti? Spesso è meno di un quadretto intero, e va bene così."
+  },
+  "3:where-people-live": {
+   "title": "Dove vive la gente in Italia, e perché?",
+   "objective": "Legge una carta a colori e spiega perché in certi luoghi vivono molte persone.",
+   "note": {
+    "mistake": "Legge il colore scuro come «brutto» o «inquinato», invece di contarci le persone.",
+    "words": "«Che cosa cercano, le persone, in un posto?» «Che cosa manca, qui?» «La legenda che cosa dice?»",
+    "watch": "Nessun luogo è di serie B. Né il paesino né il quartiere affollato. Se la vostra scuola è una di quelle con pochi bambini, la parte sul paese che si svuota va trattata con delicatezza, e lasciando l’ultima parola alle idee."
+   },
+   "routine": "Cento bottoni, una carta d’Italia grande, e questa è tutta la gente. Dove li mettereste? Ogni gruppo ne distribuisce venti e dice il motivo a ogni manciata: qui c’è il porto, qui si sta caldi, qui non ci metto nessuno perché ci sono solo rocce. Poi si appoggia accanto la carta vera, quella con i colori più chiari e più scuri, e si spostano i bottoni sbagliati. Quali vi hanno sorpreso? Alla fine rimane una domanda senza bottoni: perché qualcuno sceglie di restare lassù, dove sono in pochi?"
+  },
+  "3:work-landscapes": {
+   "title": "Un paese di turisti: quando gli altri sono in vacanza",
+   "objective": "Spiega chi lavora quando arrivano i turisti e confronta vantaggi e problemi.",
+   "note": {
+    "mistake": "Dà ragione al primo che parla. O decide che i turisti sono un male, e dimentica chi senza di loro chiude bottega.",
+    "words": "«Che cosa ci guadagna, lui? E lei che cosa ci perde?» «D’inverno, chi lavora?»",
+    "watch": "Non si chiede a nessuno dove va in vacanza: molti restano a casa, qualcuno proprio in quei giorni vede i genitori soltanto la sera. Nessuno dei ruoli è quello del cattivo."
+   },
+   "routine": "Il cartello dice «Benvenuti», e sotto qualcuno ha scritto a penna «e fate piano». Chi l’ha scritto? La classe si divide in un paese inventato: chi affitta camere, chi pesca, chi vive sopra la piazza, chi deve raccogliere i rifiuti la mattina. È il quindici agosto. Ognuno dice una frase, sola, dalla propria finestra. Poi è il quindici gennaio, e si ricomincia. Le finestre non si trovano d’accordo, e non devono. Il compito vero è scrivere due regole che vadano bene per entrambe le date."
+  },
+  "3:landmarks-nature-and-technique": {
+   "title": "Tesori d’Italia: siti UNESCO",
+   "objective": "Riconosce alcuni siti UNESCO, li colloca nella regione e propone una regola per proteggerli.",
+   "note": {
+    "mistake": "Propone un luogo perché gli piace e basta, e non sa dire che cosa lo renda unico.",
+    "words": "«Ce n’è un altro uguale, da qualche parte?» «Chi l’ha fatto: le persone o il tempo?» «Che cosa lo può rovinare?»",
+    "watch": "Il numero dei siti italiani cresce quasi ogni estate: controllalo la sera prima. Anche una cosa che non si tocca, come un canto, può essere patrimonio, ma quella sta in un’altra lista. Una candidatura modesta, il lavatoio o il viale dei tigli, spesso è la più bella."
+   },
+   "routine": "Se domani si rompesse, si potrebbe rifare uguale? Con questa domanda passate in rassegna l’aula, il paese, l’Italia: la sedia sì, il campanile forse, le montagne rosa al tramonto no. Le cose che non si rifanno hanno bisogno di qualcuno che le curi, e un gruppo di Paesi tiene una lista. Nel primo incontro si conoscono sei luoghi attraverso sei cartoline senza nome, da mettere sulla carta. Nel secondo si scrive una candidatura per un posto vostro, con un titolo, una ragione e una regola, e si legge ad alta voce come davanti a una giuria."
+  },
+  "3:mayor-and-council": {
+   "title": "Il sindaco, la Giunta, il Consiglio comunale",
+   "objective": "Dice chi decide e chi mette in pratica nel Comune e segue la strada di una proposta.",
+   "note": {
+    "mistake": "Attribuisce tutto al sindaco, come se fosse il padrone del paese. Decide, paga, ripara e toglie la neve.",
+    "words": "«Chi lo ha deciso?» «E chi lo farà?» «Chi ha scelto loro?»",
+    "watch": "Le parole sono quelle della seconda, e vanno bene uguali: serve usarle, non aggiungerne. Niente partiti e niente simpatie, neanche per scherzo. Se il vostro Comune ha un Consiglio dei ragazzi, questo è il giorno per invitare qualcuno; se non c’è, un assessore spesso viene volentieri."
+   },
+   "routine": "Ordine del giorno: il campanello della ricreazione suona troppo forte. Non è uno scherzo, è la prima seduta del Consiglio comunale della vostra aula. Chi presenta la proposta ha un minuto, i consiglieri discutono, si vota per alzata di mano, e a quel punto tutti guardano chi fa il sindaco: e adesso chi lo abbassa, questo campanello? Ecco la Giunta. Decidere e fare sono due mestieri diversi, e la classe lo scopre perché, finita la votazione, il campanello suona ancora uguale."
+  },
+  "3:ways-to-decide": {
+   "title": "Eleggo un rappresentante: un voto vero",
+   "objective": "Mette in ordine i momenti di un’elezione, conta i voti e spiega perché il voto è segreto.",
+   "note": {
+    "mistake": "Vota per chi gli ha promesso una figurina, e lo racconta. Oppure pensa che chi ha vinto possa comandare.",
+    "words": "«Questa promessa si può mantenere?» «Che cosa deve fare, per chi non lo ha scelto?» «Perché la scheda è piegata?»",
+    "watch": "Decidi prima quale compito avrà chi è eletto, vero e con una scadenza, altrimenti il voto è finto. Candidarsi è libero, e non candidarsi pure. Lo spoglio davanti a tutti fa vedere anche chi prende un voto solo: dillo prima a chi si candida. Sul cartellone, alla fine, resta soltanto il nome di chi è eletto, e si ringraziano tutti gli altri."
+   },
+   "routine": "Silenzio elettorale: da adesso, e fino allo spoglio, non si dice per chi si vota. Il giorno prima chi vuole si è candidato, con una promessa che si possa mantenere dentro una scuola. Oggi c’è una cabina fatta con un grande scatolone, ci sono schede tutte uguali, e una scatola con la fessura. Tocca a uno alla volta. Nel secondo incontro si apre davanti a tutti: uno legge, uno segna, uno controlla chi segna. Chi perde che cosa fa? Ne avete parlato prima di votare, e per fortuna."
+  },
+  "3:riksdag-government-king": {
+   "title": "Chi governa l’Italia?",
+   "objective": "Distingue i compiti di Parlamento, Governo, giudici e Presidente della Repubblica.",
+   "note": {
+    "mistake": "Chiama «re» il Presidente della Repubblica. O crede che il Presidente del Consiglio possa fare una legge da solo, la mattina appena sveglio.",
+    "words": "«Questo cappello che cosa può fare?» «E che cosa non può?» «E se uno solo li avesse tutti?»",
+    "watch": "I nomi di chi oggi occupa quei posti cambiano. Se li chiedono, si dicono, senza giudizi e senza parteggiare. Le famiglie della classe votano in modi diversi, qualcuna non può ancora votare: nessuno racconta che cosa si dice a tavola del Governo."
+   },
+   "routine": "Nella tua mano ci sono quattro cappelli di carta, e nessuno se li può mettere tutti insieme. Chi prende il primo scrive una regola per il gioco in cortile; il secondo la fa rispettare; il terzo ascolta chi litiga e decide se qualcuno l’ha violata; il quarto non scrive e non punisce, ma ricorda a tutti che la squadra è una. Giocate cinque minuti. Poi un bambino solo si mette tre cappelli, e gli altri dicono che effetto fa. Di solito la parola «ingiusto» arriva prima di quanto pensi."
+  },
+  "3:taxes-services": {
+   "title": "Le tasse: paghiamo insieme",
+   "objective": "Spiega a che cosa servono le tasse e perché chi ha di più dà di più.",
+   "note": {
+    "mistake": "Dice che le tasse sono una multa. Anche i grandi, intorno a lui, ne parlano così.",
+    "words": "«Chi lo usa?» «Chi lo ha pagato?» «E se nessuno mettesse niente nel barattolo?»",
+    "watch": "Del lavoro, dello stipendio e delle bollette di casa non si parla, nemmeno come esempio. I sacchetti si distribuiscono a caso e si dice che è un gioco. Chi ha pochissimo non mette niente, ed è previsto dalla regola: dillo prima che qualcuno si senta in debito."
+   },
+   "routine": "Chi ha pagato questo termosifone? E il medico che viene a fare le visite, e la strada, e il lampione davanti al cancello? Lasciate che qualcuno dica «nessuno», e non smentite. Poi giocate alla città di Ponte Alto, con un barattolo in mezzo: a ognuno hai dato un sacchetto con fagioli in numero diverso, e dal barattolo bisogna comprare tutto quello che serve a tutti. Se ognuno ne mette tre, per qualcuno è niente e per qualcuno è tutto. Che regola scrivete? Provatela subito, e contate che cosa si riesce a pagare."
+  },
+  "3:symbols-homeland-community": {
+   "title": "Stemmi, bandiere e la parola Patria",
+   "objective": "Riconosce i simboli di Comune, Italia ed Europa e spiega con parole sue la parola Patria.",
+   "note": {
+    "mistake": "Pensa che voler bene al proprio Paese significhi che gli altri valgono meno. Oppure che se ne possa avere uno soltanto.",
+    "words": "«Che cosa ti fa sentire a casa?» «In quale cerchio sei, adesso?»",
+    "watch": "Molti bambini tengono a due Paesi, e non devono scegliere: la pagina lo dice, e dillo anche tu. Qui la Patria si cura con i gesti, il rispetto per i luoghi e per le persone, e non con le gare. Chi non vuole dire la sua frase la scrive e la tiene per sé."
+   },
+   "routine": "Tre cerchi di gesso in cortile, uno dentro l’altro. Nel più piccolo c’è il vostro paese, in quello di mezzo l’Italia, nel più grande l’Europa, e chi sta al centro sta contemporaneamente in tutti. Fate entrare i simboli, uno alla volta: dove va questo disegno con la torre, che avete visto sui cestini della spazzatura? Lo stemma comunale è il più vicino e il meno conosciuto. Poi, seduti, la parola difficile: se Patria vuol dire la terra a cui tieni, come si fa a dimostrarlo un martedì qualunque?"
+  },
+  "3:european-union-and-un": {
+   "title": "L’Unione europea e l’ONU",
+   "objective": "Distingue Unione europea e ONU e spiega perché gli Stati lavorano insieme.",
+   "note": {
+    "mistake": "Scambia i due nomi, perché tutte e due hanno una bandiera azzurra. E conta le stelle per sapere quanti Paesi ci sono.",
+    "words": "«Chi siede a questo tavolo?» «Da solo, uno Stato ce la farebbe?» «Le stelle che cosa vogliono dire?»",
+    "watch": "In classe può esserci chi è scappato da una guerra: avvisa prima la famiglia di che cosa parlerete, e prepara un’attività tranquilla per chi preferisce. «Lavorano per la pace» è vero, «hanno fatto finire tutte le guerre» no. I numeri dei Paesi vanno controllati sul sito ufficiale."
+   },
+   "routine": "Siamo tre classi, e il rubinetto del giardino è uno solo. La prima lo usa per l’orto, la seconda per i pennelli, e alla terza, in fondo al tubo, arriva acqua colorata. Chi ha ragione? Il gioco finisce male, finché qualcuno propone di sedersi a un tavolo. Gli Stati fanno la stessa cosa, dopo che per moltissimo tempo si erano fatti la guerra. Nel primo incontro si conoscono due di questi tavoli, uno europeo e uno di quasi tutto il mondo. Nel secondo li si mette alla prova con un problema che passa i confini."
+  },
+  "3:neighbours-and-europe": {
+   "title": "I vicini dell’Italia e l’Europa",
+   "objective": "Trova i Paesi confinanti, ne dice la capitale e la direzione.",
+   "note": {
+    "mistake": "Mette fra i confinanti la Germania o la Spagna, perché ne sente parlare spesso, anche se i loro confini non toccano i nostri.",
+    "words": "«Hanno un pezzo di confine in comune?» «Da Milano, da che parte vai?»",
+    "watch": "Le pronunce le chiedi a chi le sa: in certe classi c’è un esperto che non vede l’ora. La Svizzera non fa parte dell’Unione europea, e San Marino e il Vaticano sono vicini di un tipo speciale. E la Corsica? Ha lo stesso colore della Francia."
+   },
+   "routine": "Toc toc, chi è? Dietro la porta c’è un vicino, che saluta nella sua lingua, e la classe deve capire da quale parete è entrato. A ovest, a nord, a est: il pavimento è di nuovo la carta, e i quattro vicini restano dove sono arrivati. Chi non ha bussato? I Paesi che stanno al di là dell’acqua, e qualcuno comincia a elencarli. Fra un saluto e l’altro si prova il viaggio più corto per andare a trovare ciascuno, in treno, sulla carta vera, con un dito e con pazienza."
+  },
+  "3:craft-to-factory": {
+   "title": "Dall’artigiano alla fabbrica",
+   "objective": "Confronta il lavoro dell’artigiano e quello della fabbrica, con vantaggi e svantaggi.",
+   "note": {
+    "mistake": "Vuole stabilire un vincitore. Gli sembra strano che la stessa cosa sia un vantaggio per chi compra e un peso per chi la fa.",
+    "words": "«Per chi è comodo? Per chi è faticoso?» «Si può riparare? Chi lo sa fare?»",
+    "watch": "Nelle famiglie c’è chi lavora in fabbrica, di notte, a turni, e chi ha una bottega: tutti e due i lavori meritano lo stesso tono. Un artigiano vero, invitato per venti minuti, vale più di un filmato. Gli aeroplani si lanciano verso il muro, mai verso gli occhi."
+   },
+   "routine": "Cinque aeroplanini di carta, due modi di farli. In fondo all’aula c’è una persona che ne costruisce uno intero, con calma, e ci disegna anche il pilota; al centro, una fila di dieci, e ognuno fa una piega sola, la stessa, per cinque minuti. Via al cronometro. Chi ne ha fatti di più? Quale vola meglio? E soprattutto: chi si è annoiato? Le tre domande hanno tre risposte diverse, e con quelle si costruisce la tabella. Alla fine volano tutti, uno alla volta, dalla stessa riga."
+  },
+  "3:grain-to-bread": {
+   "title": "Dal grano alla pasta: mestieri in fila",
+   "objective": "Ordina i passaggi dal grano alla pasta e dice chi fa ogni lavoro.",
+   "note": {
+    "mistake": "Salta il mulino, e dal campo la pasta passa dritta nel piatto, oppure pensa che la forma dipenda dal tipo di grano.",
+    "words": "«E prima di lui, chi c’era?»",
+    "watch": "In classe può esserci chi è celiaco: il fusillo resta crudo, non si mangia, e niente farina sui banchi. Parlando di siccità e prezzi, resta al campo e al negozio, e lascia fuori la spesa di casa."
+   },
+   "routine": "Un fusillo crudo, sul palmo di ciascuno. Guardalo bene: chi lo ha tenuto in mano, prima di te? Nessuno sa rispondere subito, e allora si cammina all’indietro, una tappa alla volta, fino alla terra. Per ogni tappa si alza un bambino, dice che lavoro fa e passa il fusillo al precedente. Quanti si sono alzati? Poi spingi tu la plastilina in uno schiacciapatate: esce a fili tondi. Perché ha quella forma? Perché il buco era così."
+  },
+  "3:jobs-for-everyone": {
+   "title": "Mestieri per tutte e per tutti",
+   "objective": "Usa il nome dei mestieri al maschile e al femminile e racconta che cosa è cambiato.",
+   "note": {
+    "mistake": "Dice che certe parole «suonano male», la ministra, la rettrice. Suonano soltanto nuove, come una volta la direttrice.",
+    "words": "«Che cosa serve, per farlo bene?» «Com’è la parola, se lo fa lei?» «Chi lo aveva vietato?»",
+    "watch": "Non chiedere che lavoro fanno i genitori: c’è chi non lavora, chi cerca, chi non c’è. Ogni bambino può voler fare qualsiasi cosa, anche il mestiere che si aspettano tutti. Ricorda che certi divieti sono caduti da poco: in Italia le donne possono fare le giudici dal 1963 e le soldate dal 1999."
+   },
+   "routine": "Chiudete gli occhi e immaginate una persona che guida un treno. Aspetta qualche secondo. Adesso una persona che aiuta a nascere i bambini. Adesso una persona che dirige un cantiere. Aprite, e prendete il pennarello: com’erano? Le mani si alzano, e sulla lavagna vengono fuori due colonne un po’ storte. Ma chi l’ha deciso? Un’ingegnera e un ostetrico esistono, e molti li conoscono. Si prova a dire ogni mestiere nelle due forme, e le orecchie si abituano più in fretta di quanto credevate."
+  },
+  "3:made-in-italy-research": {
+   "title": "Fatto in Italia: una piccola ricerca",
+   "objective": "Fa una piccola ricerca su un prodotto italiano e scrive la fonte.",
+   "note": {
+    "mistake": "Ricopia tre righe difficili senza capirle. La fonte, poi, la chiama «internet».",
+    "words": "«Dimmelo con parole tue.» «Qual era la tua domanda?» «Chi l’ha scritto, quel libro?»",
+    "watch": "Prepara prima cinque o sei fonti corte, perché la ricerca libera in rete si perde in pubblicità. Il prodotto può venire dal vostro paese. «Fatto in Italia» non vuol dire migliore di tutto il resto: vuol dire fatto qui, da qualcuno che sa farlo."
+   },
+   "routine": "Girate la borraccia, la scarpa, l’astuccio: da dove viene? Le etichette minuscole raccontano un giro del mondo, e qualche volta si legge una parola che conoscete. Oggi però niente pubblicità. Si fa ricerca, e una ricerca comincia con una domanda precisa, che si possa scrivere in una riga. «Tutto sul vetro» non va. «Chi soffia il vetro a Murano, e come?» invece sì. Ogni coppia sceglie, cerca in un libro o in una pagina preparata da te, e scrive sei righe, l’ultima delle quali dice dove ha guardato."
+  },
+  "3:what-our-place-remembers": {
+   "title": "Statue, lapidi, vie: che cosa ricorda il mio paese?",
+   "objective": "Capisce che cosa ricorda il nome di una via e propone un nome con il motivo.",
+   "note": {
+    "mistake": "Pensa che le vie si chiamino così da sempre, come i fiumi, e non sospetta che qualcuno le abbia scelte e votate.",
+    "words": "«Chi era? Che cosa ha fatto?» «Perché ricordarlo proprio qui?»",
+    "watch": "Fai il giro prima, senza la classe, e cerca due nomi facili da raccontare. Senza uscita si lavora sulla pianta del paese. La proposta si può spedire davvero al Comune. C’è un ufficio per questo. Chi non vuole dire la propria via non la dica."
+   },
+   "routine": "Passeggiata con il naso in su. Sulle targhe agli angoli ci sono parole che tutti pronunciano ogni giorno, per dire dove abita qualcuno, e nessuno si chiede chi era. Oggi si chiede. Ne copiate dieci, in fila e sul marciapiede, e al ritorno le dividete: una persona, una data, un mestiere, un luogo. Quale mucchio è il più alto? E fra le persone, quante donne? Di solito c’è un silenzio, e poi qualcuno propone un nome per la stradina dietro la scuola, che non ne ha."
+  },
+  "3:research-customs-and-food": {
+   "title": "Una festa, una ricetta: ricerca",
+   "objective": "Distingue un monumento da una tradizione e prepara un’intervista.",
+   "note": {
+    "mistake": "Cerca la tradizione soltanto nel passato e nei costumi da festa. La domenica con gli gnocchi non gli pare abbastanza antica.",
+    "words": "«Chi te l’ha insegnato?» «Come si fa? Fammi vedere.» «E se nessuno lo facesse più?»",
+    "watch": "L’intervista si può fare a chiunque, a chi tiene pulita la scuola, a chi lavora in biblioteca, a una vicina, e non per forza a un nonno, che non tutti hanno. Nessuna festa è strana: ha un giorno, un cibo e dei gesti, come le altre. Della religione parla chi vuole, e solo della sua."
+   },
+   "routine": "Cantate il ritornello di una conta, una qualunque, e poi chiedete a voi stessi chi ve l’ha insegnata. Un bambino più grande. E a lui? Nessuno l’ha comprata, nessuno la custodisce in un museo, eppure è arrivata fino a qui, e se per vent’anni nessuno la canta sparisce. Di tesori così il mondo è pieno. Per raccoglierne qualcuno serve un’intervista, e prima si provano le domande in classe: quelle che si chiudono con un sì vanno cambiate, finché la risposta diventa un racconto."
+  },
+  "3:compare-transport": {
+   "title": "A piedi, in bici, in autobus, in auto",
+   "objective": "Confronta quattro modi di muoversi e propone un cambiamento che si può misurare.",
+   "note": {
+    "mistake": "Guarda un numero solo, quello più piccolo, e dimentica il parcheggio, perché di solito lo cerca qualcun altro.",
+    "words": "«Più veloce o più comodo? Più comodo per chi?» «Come faremo a contarlo, fra una settimana?»",
+    "watch": "Come si viene a scuola lo decidono gli adulti, spesso per motivi seri: il lavoro, la distanza, una gamba che fa male. Si propone. Non si rimprovera. Dove l’autobus passa due volte al giorno, la cosa da scrivere è proprio questa."
+   },
+   "routine": "Quaranta persone in quaranta automobili occupano una strada intera. Provateci con dieci sedie, lasciando intorno a ciascuna lo spazio di un’automobile, e poi sedetevi tutti vicini, come in un autobus. Quanto pavimento si è liberato? Chi ha fretta guarda soltanto i minuti, e allora mettete in gara anche quelli, compresi i giri per trovare parcheggio. La classifica cambia a seconda della domanda, e ogni gruppo difende una domanda diversa: il tempo, i soldi, l’aria, le gambe."
+  },
+  "3:community-problem": {
+   "title": "Un problema del nostro Comune: indagine e proposta",
+   "objective": "Osserva un luogo, separa fatto e opinione e scrive una proposta al Comune.",
+   "note": {
+    "mistake": "Scrive chi è stato, invece di che cosa c’è, perché cercare il colpevole è più divertente.",
+    "words": "«Questo lo posso contare o lo pensi tu?» «Chi può decidere?» «Noi, intanto, che cosa facciamo?»",
+    "watch": "I rifiuti si guardano e non si raccolgono a mani nude. Nessuna persona viene indicata, nemmeno chi dorme sulla panchina: non è il problema di cui parlate. Spedite davvero la lettera, e prepara la classe al fatto che una risposta può metterci settimane."
+   },
+   "routine": "Armati di blocchetto, senza dire niente a voce alta, sostate dieci minuti nello stesso punto: il parchetto, la fermata, il piazzale. Si scrive solo quello che si può contare. «Fa schifo» non si conta, «quattro cartacce sotto lo scivolo» sì. Nel rientro, i blocchetti si confrontano, e dove tre persone hanno scritto la stessa cosa c’è un problema vero. Nel secondo incontro lo si smonta in tre pezzi, che cosa succede, perché succede, che cosa si potrebbe fare, e lo si rimonta in una lettera breve, gentile, con un’idea dentro."
+  },
+  "3:class-environment-plan": {
+   "title": "Il nostro progetto per l’ambiente",
+   "objective": "Sceglie un obiettivo che si può misurare e controlla se è stato raggiunto.",
+   "note": {
+    "mistake": "Sceglie un obiettivo enorme, salvare il mare, o uno che dipende dagli altri. Alla prima settimana storta vuole smettere.",
+    "words": "«Che numero scriviamo?» «Chi lo controlla?» «In quale giorno?»",
+    "watch": "Mancano poche settimane alle vacanze: meglio un traguardo piccolo che si vede prima dell’ultimo giorno. Se non riesce, è un risultato lo stesso, e va raccontato."
+   },
+   "routine": "«Saremo più bravi!» Applausi, e tutto resta com’era. Scrivi questa promessa alla lavagna e chiedi come faremo, fra tre settimane, a sapere se l’abbiamo mantenuta. Nessuno lo sa. Allora la si cambia, parola dopo parola, finché contiene un numero, un giorno e qualcuno che controlla. Ogni gruppo ne prepara una per la propria idea, l’acqua del rubinetto, la luce accesa, i pennarelli secchi, e la classe ne sceglie una sola, perché cinque progetti insieme non finiscono mai. Da domani si comincia."
+  },
+  "3:changes-of-state": {
+   "title": "Ghiaccio, acqua, vapore: i passaggi di stato",
+   "objective": "Nomina i quattro passaggi di stato e dice se l’acqua prende o perde calore.",
+   "note": {
+    "mistake": "Chiama «vapore» la nuvoletta bianca che sale dalla tazza del tè, e «sciogliersi» ogni cambiamento, anche quello della nebbia che sparisce.",
+    "words": "«Da che stato parte? A quale arriva?» «Sta prendendo calore o lo sta lasciando?»",
+    "watch": "Le molecole non servono ancora: «particelle» basta, e solo se lo chiedono. Nella corsa del gas si cammina svelti, con le braccia lungo i fianchi. Aeriforme è una parola da libro: accetta anche gas."
+   },
+   "routine": "Mani strette a pugno, tutti in piedi e vicini: siete ghiaccio, e si trema sul posto senza spostarsi. Tu fai il termometro e alzi lentamente il braccio. A metà altezza il gruppo si scioglie e scorre fra i banchi; con il braccio in alto ognuno prende il largo, lontano da tutti. Poi il braccio scende. A ogni cambio la classe grida il nome del passaggio, che sta scritto su quattro strisce appese alla lavagna. Chi sbaglia nome non esce: fa da suggeritore al giro dopo."
+  },
+  "3:same-volume-new-shape": {
+   "title": "Stesso volume, forma diversa",
+   "objective": "Misura un liquido in millilitri e sa che travasandolo la quantità resta uguale.",
+   "note": {
+    "mistake": "Giudica dall’altezza: dove l’acqua arriva più in alto, secondo lui, ce n’è di più. Oppure legge la tacca stando in piedi, dall’alto, e sbaglia di una riga.",
+    "words": "«Ne abbiamo aggiunta? Ne abbiamo tolta?» «Metti gli occhi alla stessa altezza dell’acqua.»",
+    "watch": "Procura una caraffa con le tacche grandi e prova prima tu il giro dei travasi: qualche goccia resta sempre attaccata, e conviene dirlo prima. I numeri con mille sono ancora freschi: fermati al litro."
+   },
+   "routine": "Scommessa a voti segreti: nella teglia c’è acqua colorata con due gocce di inchiostro. Se la versiamo tutta nel vaso lungo e sottile, sarà di più, di meno o uguale? Ognuno infila nella scatola un biglietto con la previsione. Poi due bambini travasano davanti a tutti, goccia su goccia, e alla fine l’acqua torna nella caraffa graduata da cui era partita. Si legge insieme, con gli occhi all’altezza della riga. Soltanto adesso si apre la scatola dei biglietti e chi vuole cambia idea ad alta voce, dicendo che cosa l’ha convinto."
+  },
+  "3:water-rises-when-immersed": {
+   "title": "L’acqua sale: il volume di un sasso",
+   "objective": "Trova il volume di un oggetto con la differenza fra due letture e spiega perché l’acqua sale.",
+   "note": {
+    "mistake": "Crede che l’acqua salga per via del peso: davanti a due palline uguali di grandezza, una di vetro e una di ferro, aspetta un risultato diverso.",
+    "words": "«Dove stava, prima, quell’acqua?» «Che cosa ha preso il suo posto?»",
+    "watch": "Gli oggetti li scegli tu la sera prima, perché quelli piccoli spostano troppo poco e la tacca non si muove. Calare con il filo evita schizzi e vetri rotti. La pagina è intera per tutti: chi è svelto inventa una quarta misura, chi fatica ha accanto la coppia."
+   },
+   "routine": "Perché la vasca trabocca quando ci entri tu e non quando ci entra una spugnetta? Raccogli le ipotesi e lasciale lì. Ogni gruppo ha una caraffa a metà, un filo e tre oggetti che vanno a fondo; una persona cala, una legge, una scrive, una asciuga. Nel primo incontro si misura soltanto, e le due letture vanno su due righe del quaderno. Nel secondo si fa la differenza e si torna alla vasca: adesso la parola spazio la dicono loro. Resta un enigma da risolvere in coppia, cioè come trovare il volume di un tappo che non vuole stare sotto."
+  },
+  "3:mixing-substances": {
+   "title": "Mescolo: che cosa succede nel barattolo?",
+   "objective": "Prevede, prova e descrive che cosa succede mescolando due sostanze e riconosce quando ne nasce una nuova.",
+   "note": {
+    "mistake": "Dice che lo zucchero è sparito, oppure che le bolle sono aria rimasta chiusa nella polvere.",
+    "words": "«Che cosa c’era prima? Che cosa c’è adesso che prima non c’era?» «Come potremmo riaverlo?»",
+    "watch": "Nessuno assaggia e nessuno porta prodotti da casa: due detersivi insieme possono dare un gas che fa male. Prova prima tu le dosi e metti una bacinella sotto il bicchiere. Conserva uno dei barattoli: servirà quando si separa."
+   },
+   "routine": "Camice immaginario, maniche su, occhiali chi li ha: si apre il laboratorio dei barattoli. Ci sono quattro stazioni con acqua e, a turno, farina gialla, zucchero di canna, pepe, olio. Prima di girare il cucchiaino si disegna quello che ci si aspetta; dopo, accanto, quello che si vede. Nel secondo incontro fai tu l’esperimento più rumoroso, con una bustina di lievito istantaneo e succo di limone in un bicchiere alto, e la classe decide una cosa difficile: quei due si possono ancora separare, o è nato qualcosa che prima non c’era? Si chiude con tre frasi di relazione."
+  },
+  "3:separate-a-mixture": {
+   "title": "Separo un miscuglio",
+   "objective": "Sceglie lo strumento adatto per separare un miscuglio e mette i passi nell’ordine giusto.",
+   "note": {
+    "mistake": "Passa alla seconda azione senza finire la prima, oppure è convinto che il filtro di carta trattenga anche quello che si è sciolto.",
+    "words": "«In che cosa sono diversi?» «Quale parte vuoi salvare per prima?»",
+    "watch": "Le graffette le metti e le togli tu, contandole; prova prima che la calamita le prenda. Se il filtro si strappa, basta un fazzoletto doppio dentro un imbuto. Il piattino resta fuori dalla portata dei gomiti e porta un cartellino con la data."
+   },
+   "routine": "È successo un guaio in cucina, e per fortuna è finto: qualcuno ha rovesciato nella stessa ciotola fagioli secchi, semolino e graffette. Chi ha un piano? I gruppi lo scrivono prima di toccare, con un numero davanti a ogni passo, e lo leggono agli altri, che cercano il punto debole. Dopo arrivano i ferri del mestiere, colino, setaccio, carta da filtro e calamita. Nel secondo incontro si fa la prova vera con sabbia, sale e acqua: si filtra, e un piattino con l’acqua passata dal filtro va a riposare sul davanzale. Per vedere i granelli ci vorranno dei giorni, e qualcuno tiene il conto."
+  },
+  "3:investigation": {
+   "title": "La relazione del mio esperimento",
+   "objective": "Sceglie una domanda, fa una previsione, prova e racconta l’esperimento con ordine.",
+   "note": {
+    "mistake": "Cambia la previsione quando vede il risultato, per avere ragione. O racconta tutto, dai bicchieri presi nell’armadio al banco bagnato, e si perde il risultato.",
+    "words": "«Che cosa pensavi prima? Lascialo lì.» «Che cosa hai visto con gli occhi?»",
+    "watch": "Servono arance, plastilina e cubetti uguali per tutti. Prova prima tu: una barchetta con il bordo alto porta molto di più, e una buccia rovinata cambia le cose. Se in classe c’è un’allergia agli agrumi, quel gruppo lavora alla barchetta."
+   },
+   "routine": "Oggi decidono loro. Sulla pagina ci sono due domande fra cui scegliere, una sugli agrumi e una sulle barchette, e chi sceglie la stessa si siede vicino. Prima la previsione, a penna, perché una previsione cancellata non insegna niente. Poi un solo esperimento per gruppo e un cronista che detta quello che succede, non quello che sperava. Gli ultimi dieci minuti sono un congresso: ogni gruppo ha un minuto, e chi ascolta può fare una domanda sola, che comincia con «Come avete fatto a». Le pagine vanno nel raccoglitore delle relazioni, che resta aperto fino a giugno."
+  },
+  "3:water-cycle": {
+   "title": "Il ciclo dell’acqua",
+   "objective": "Descrive il giro dell’acqua fra mare, cielo e terra con le quattro parole giuste.",
+   "note": {
+    "mistake": "Pensa che il giro abbia un inizio e una fine, come una strada, e che le nuvole siano fatte di fumo o di ovatta.",
+    "words": "«E dopo, dove va?» «È la stessa acqua o è acqua nuova?»",
+    "watch": "Il barattolo va preparato il giorno prima: se l’aula è fredda le goccioline tardano. Raccolta, qui, vuol dire che l’acqua torna nei fiumi, nei laghi e nel mare, non che qualcuno la raccoglie: chiariscilo, perché in italiano la parola inganna."
+   },
+   "routine": "Sono una goccia e sto nel mare da un mese. Comincia tu il racconto, con una gocciolina di carta azzurra in mano, e fermati sul più bello: fa caldo, e adesso? Chi sa continuare prende la goccia, la sposta in un altro angolo dell’aula e aggiunge una frase. Gli angoli sono il mare, la nuvola, la montagna e il fiume. Dopo il primo giro si ricomincia, perché l’acqua non si ferma, ma questa volta ogni passaggio vuole la sua parola scientifica. Un barattolo chiuso con un dito d’acqua, messo al sole sul davanzale, fa lo stesso giro in piccolo."
+  },
+  "3:weather-data": {
+   "title": "I nostri dati del tempo",
+   "objective": "Legge e completa un grafico delle temperature e confronta due settimane.",
+   "note": {
+    "mistake": "Legge la colonna a occhio e scrive il numero stampato più vicino, senza contare le righe in mezzo. Oppure chiama «calda» una settimana per un giorno solo.",
+    "words": "«Da dove parte la colonna? Dove finisce?» «Rispetto a che cosa è più freddo?»",
+    "watch": "Il termometro a contatto con il muro segna il muro: appendilo lontano da vetri e griglie. Se un giorno manca, lo spazio resta vuoto e si scrive perché. I grafici a colonne tornano in matematica in primavera: qui bastano la lettura e il righello."
+   },
+   "routine": "Alle dodici in punto suona la sveglia della stazione meteo, che da questa settimana siete voi. Due bambini, insieme a te, escono sulla porta con il termometro, aspettano, leggono e riferiscono; un terzo segna il punto su un cartellone a quadretti. (Con una sola persona adulta: tutta la classe esce un momento insieme.) Sempre la stessa ora, sempre lo stesso angolo d’ombra: chiedi che cosa succederebbe se un giorno si misurasse alle nove. Il primo incontro serve a leggere, il secondo a costruire le colonne e a scrivere due frasi con «più» e «meno». Il cartellone continua da solo fino a novembre, e ogni lunedì si dà un titolo alla settimana passata."
+  },
+  "3:drinking-water": {
+   "title": "Dalla sorgente al rubinetto",
+   "objective": "Mette in ordine il viaggio dell’acqua e dice che lavoro fanno serbatoio, laboratorio e depuratore.",
+   "note": {
+    "mistake": "Crede che l’acqua sporca, passata dal depuratore, torni subito a uscire dal rubinetto di casa.",
+    "words": "«Perché lo hanno costruito in alto?» «Chi la controlla, prima che tu la beva?»",
+    "watch": "Il nome del vostro acquedotto sta sulla bolletta o sul sito del Comune: cercalo prima. Se dalla scuola il serbatoio non si vede, cercatelo su una fotografia: spesso è una torre o una vasca sulla collina. In certe scuole l’acqua si beve in bottiglia: nessun giudizio."
+   },
+   "routine": "Apri il rubinetto per tre secondi e chiudilo. Quell’acqua, un’ora fa, dov’era? Le risposte arrivano da sotto il lavandino, dal muro, dalla strada, e ogni volta tu chiedi «e prima ancora?», finché qualcuno è salito in montagna o sceso in un pozzo. A quel punto la classe diventa l’acquedotto: una fila di bambini tiene un tubo di cartone in discesa, una pallina blu ci corre dentro, e chi solleva l’estremità più in alto è il serbatoio. Perché proprio lassù? Prova ad abbassarlo fino a terra: la pallina, all’improvviso, non parte più."
+  },
+  "3:save-water": {
+   "title": "L’acqua è preziosa: conto i litri",
+   "objective": "Confronta litri, calcola un risparmio e scrive una promessa che si può misurare.",
+   "note": {
+    "mistake": "Somma i litri quando gli si chiede il risparmio, oppure promette cose che nessuno può controllare, per esempio «userò meno acqua».",
+    "words": "«Quanta prima? Quanta dopo?» «Come faremo a sapere se ci sei riuscito?»",
+    "watch": "I numeri della pagina sono di esempio, e a casa le cose stanno in modi diversi: c’è chi la vasca non ce l’ha e chi divide il bagno in sei. Le promesse vanno bene anche a scuola, al lavandino del corridoio."
+   },
+   "routine": "Quattro bottiglie da un litro e mezzo, piene, in fila sulla cattedra. Quante così ne servono per una doccia? Chi spara tre, chi cento. Scrivi tutte le stime e non correggere niente: la risposta la troveranno da soli nella tabella della scheda, e le facce valgono la lezione. Poi si passa dalla sorpresa ai conti, in coppia, con la domanda che conta davvero: quale cambiamento piccolo fa risparmiare tanto? A fine ora una promessa a testa, scritta in modo che fra una settimana si possa dire sì o no."
+  },
+  "3:water-pollution": {
+   "title": "Nel lavandino o all’isola ecologica?",
+   "objective": "Sa quali liquidi non vanno nel lavandino e dove si portano.",
+   "note": {
+    "mistake": "È sicuro che il depuratore fermi qualsiasi cosa, e quindi che nel lavandino si possa versare di tutto.",
+    "words": "«Chi c’è in fondo al tubo?» «Dove lo portiamo, allora?»",
+    "watch": "Cerca prima come si chiama da voi il posto dove si portano olio e vernici: isola ecologica, centro di raccolta, ecocentro. Pile, farmaci e solventi li maneggiano solo gli adulti, e qui restano scritti sui biglietti. La piuma è di un negozio, non del cortile."
+   },
+   "routine": "Un secchio pieno d’acqua è il fiume, e sulla riva c’è una famiglia di anatre di carta. Passano otto bigliettini, uno alla volta: acqua dei fiori, avanzo di tempera, brodo, fondo di una bottiglietta di inchiostro. Prima di decidere, chi ha il biglietto chiede il permesso alle anatre, cioè ai compagni seduti in prima fila, che possono rispondere solo «grazie» o «ahi». Per mostrare che cosa fa una goccia di olio usa il tuo bicchiere, non il secchio, e fai toccare a tutti la piuma unta e quella pulita."
+  },
+  "3:weather-forecast-online": {
+   "title": "Leggo le previsioni e scelgo",
+   "objective": "Legge una previsione, sceglie la fonte più affidabile e conosce i colori dell’allerta.",
+   "note": {
+    "mistake": "Pensa che una previsione sia una promessa: se poi non piove, dice che hanno mentito.",
+    "words": "«Chi lo dice? Quando l’ha scritto?» «Che cosa cambi, se alle tre arriva il temporale?»",
+    "watch": "Chi ha vissuto un’alluvione o un forte temporale può avere paura della parola allerta: dilla come si dice semaforo, un avviso che serve a organizzarsi. I colori sono quattro; per i soli temporali la scala ufficiale si ferma all’arancione."
+   },
+   "routine": "Gita finta, decisione vera: domani la classe vorrebbe andare al castello e tu hai due bollettini. Uno è di stamattina e porta una firma; l’altro l’ha raccontato un cugino, che l’ha sentito non si sa quando. Metà classe difende il primo, metà il secondo, e dopo tre minuti si cambia parte. Solo alla fine si guardano i simboli, ora per ora, e si decide con che cosa partire nello zaino. Le previsioni vere le apri tu sullo schermo, dal sito della Regione o dell’Aeronautica Militare, e si controllano il giorno dopo: avevano ragione?"
+  },
+  "3:climate-is-changing": {
+   "title": "La storia di un ghiacciaio",
+   "objective": "Distingue tempo e clima e spiega perché i ghiacciai si ritirano.",
+   "note": {
+    "mistake": "Dice che il clima è cambiato perché ieri faceva freddo, oppure che la colpa è del buco nell’ozono, sentito in giro.",
+    "words": "«È una cosa di oggi o di tanti anni?» «Chi se ne sta occupando?»",
+    "watch": "Niente frasi che fanno paura e niente colpe: con chi è più preoccupato resta su quello che le persone fanno già. I numeri della pagina vengono da chi misura quel ghiacciaio; altrove ne trovi di leggermente diversi. Auto e riscaldamento di casa non sono materia d’esame per nessuno."
+   },
+   "routine": "Un passo, dieci metri. Partendo dal cancello, la classe conta centoventi passi, avanti e indietro se il cortile è corto: tanto si è ritirata, da quando vivevano i nonni dei nonni, la fronte di un ghiacciaio delle Dolomiti. Poi ci si siede e si distinguono le due parole che la gente confonde. Il tempo decide se prendere l’ombrello oggi, il clima quali vestiti tenere nell’armadio. Nel secondo incontro si cercano le cause e, subito dopo, chi ci sta già lavorando: chi guida i treni, chi studia il ghiaccio, chi pianta alberi."
+  },
+  "3:life-in-the-soil": {
+   "title": "Chi vive sotto le foglie morte?",
+   "objective": "Osserva gli animali del suolo, li riconosce con una chiave e spiega che lavoro fanno.",
+   "note": {
+    "mistake": "Chiama «insetti» tutti gli animali piccoli, anche quelli con otto zampe o senza zampe.",
+    "words": "«Quante ne conti da un lato?» «Che cosa mangia, e che cosa lascia?»",
+    "watch": "Raccogli le foglie la mattina stessa da un angolo umido e riportale entro un’ora. I centopiedi possono pizzicare: se ne trovi uno, lo sposti tu con il pennello. Alla fine si lavano le mani con il sapone. Con il gelo nel vassoio si trova poco: lo dici prima."
+   },
+   "routine": "Silenzio, si entra in casa d’altri. Due vassoi bianchi, una manciata di foglie marce raccolte da te in giardino, un pennello morbido e cinque minuti di sola osservazione, con le mani dietro la schiena. Il primo che vede muoversi qualcosa alza un dito e non dice il nome: descrive. Contate le zampe a voce bassa e decidete insieme da quale domanda della chiave si parte. Prima di riportare tutti al loro posto, ogni bambino ringrazia un inquilino per il lavoro che fa. Sembra una sciocchezza, e poi nessuno li schiaccia più."
+  },
+  "3:uses-of-the-forest": {
+   "title": "Il viaggio del legno",
+   "objective": "Racconta il viaggio dal bosco al foglio e dice che cosa dà il bosco oltre al legno.",
+   "note": {
+    "mistake": "Racconta che per fare la carta si distrugge il bosco, oppure che il legno della sedia e quello dell’albero sono due cose diverse.",
+    "words": "«Chi ci ha lavorato, prima di te?» «E dopo il taglio, che cosa succede in quel posto?»",
+    "watch": "Il bosco curato ricresce, quello tagliato tutto insieme ci mette molte vite: tieni insieme le due cose. I banchi moderni sono spesso di plastica o laminato e mettono in crisi la caccia: lasciali discutere."
+   },
+   "routine": "Che cosa c’è in quest’aula che una volta aveva le foglie? Si parte in caccia, a coppie, con un minuto e mezzo di tempo, e i post-it finiscono su porte, matite, scaffali, libri e, se qualcuno è attento, sul sughero della bacheca. Togli la metà dei biglietti: mancano la carta, o i mobili, o l’ombra, e si prova a immaginare la giornata. Un foglio usato, strappato e bagnato, mostra le fibre in controluce con la lente, e da lì si torna indietro, passo per passo, fino al bosco."
+  },
+  "3:finnish-rocks": {
+   "title": "Granito, marmo, tufo: conosco le rocce",
+   "objective": "Osserva e prova una roccia, ne scrive la carta d’identità e spiega a che cosa serve bene.",
+   "note": {
+    "mistake": "Dà il nome guardando soltanto il colore, e chiama marmo ogni sasso chiaro.",
+    "words": "«Che cosa vedi da vicino, con la lente?» «Con quale prova ti convinci?»",
+    "watch": "La goccia di aceto la metti tu, con il contagocce e gli occhi lontani. Il chiodo è uno solo e passa di mano in mano sul banco. Nel Sud si chiama tufo anche una pietra chiara piena di conchiglie, che con l’aceto frizza: se un bambino lo racconta, ha ragione."
+   },
+   "routine": "Apre l’ufficio passaporti dei sassi. Ogni bambino si presenta allo sportello con il suo, raccolto in cortile o preso dalla tua scatola, e risponde a quattro domande: di che colore è, è liscio, si vedono i granelli, il chiodo lo segna? Le risposte diventano il documento. Nel secondo incontro gli sportelli si rovesciano: uno legge un passaporto e gli altri cercano il proprietario sul tavolo. Le rocce famose, che in cortile non si trovano, arrivano in fotografia, oppure da un negozio di piastrelle, che qualche scarto lo regala volentieri."
+  },
+  "3:fossils": {
+   "title": "I fossili: tracce di vita antichissima",
+   "objective": "Spiega come si forma un fossile e che cosa racconta a chi lo trova.",
+   "note": {
+    "mistake": "Mette insieme dinosauri e uomini delle caverne, perché nei cartoni giocano a pallone.",
+    "words": "«Questa traccia che cosa ti dice? Che cosa non ti può dire?» «Chi c’era già, e chi non ancora?»",
+    "watch": "Milioni di anni sono parole, non numeri da calcolare. Un bambino può dire che il mondo ha avuto un altro inizio: rispondi che a scuola si impara che cosa raccontano le rocce, e che delle altre storie si parla in famiglia. Il rotolo lo srotoli tu prima, per trovare il punto giusto."
+   },
+   "routine": "Premi una conchiglia nella plastilina davanti a tutti, toglila e fai girare l’impronta. Dov’è finito l’animale? Nessuno lo vede, eppure si capisce parecchio: la grandezza, le righe, la forma. Ogni coppia prepara la sua impronta con una foglia, una chiave, un tappo, e la consegna a un’altra coppia che deve ricostruire l’oggetto senza averlo visto. Ecco il mestiere di chi studia i fossili. Il tempo, invece, si immagina con il rotolo di carta igienica: uno strappo per i dinosauri, l’ultimo angolino per noi."
+  },
+  "3:slow-fast-earth-changes": {
+   "title": "La Terra cambia: piano o all’improvviso",
+   "objective": "Distingue i cambiamenti lenti da quelli improvvisi e sa come ci si protegge.",
+   "note": {
+    "mistake": "Crede che le montagne ci siano sempre state così, e che a cambiare la Terra siano soltanto i disastri.",
+    "words": "«Ci vuole un minuto o mille anni?» «Chi controlla, mentre noi dormiamo?»",
+    "watch": "Qualcuno può aver vissuto un terremoto o un’alluvione: chi vuole ascolta soltanto, e da questo momento niente scene né rumori. Finisci sempre con chi sorveglia e con quello che si sa già fare. Se abitate vicino a un vulcano, usate il vostro."
+   },
+   "routine": "Accarezza una zolletta di zucchero con una goccia, poi un’altra, poi un’altra: in cima si apre una valle minuscola. Dall’altra parte del tavolo una seconda montagna, fatta di farina umida dentro un coperchio, viene giù in un colpo solo appena inclini la mano. Quale delle due vi sembra più forte, l’acqua o la spinta? Discutetene, perché hanno ragione tutti e due. Alla lavagna restano due colonne vuote, lumaca e lampo, e i bambini le riempiono con quello che hanno visto al telegiornale, in gita o dal finestrino."
+  },
+  "3:skeleton-muscles": {
+   "title": "Ossa e muscoli: chi sostiene e chi tira",
+   "objective": "Nomina le ossa principali e spiega che i muscoli tirano e lavorano in coppia.",
+   "note": {
+    "mistake": "Pensa che le ossa siano bastoni secchi, morti come quelle del museo, e che sia il muscolo a spingere quando si dà un pugno al pallone.",
+    "words": "«Lo senti duro o molle?» «Chi sta tirando, adesso?»",
+    "watch": "Ognuno tocca soltanto sé stesso, e chi ha un gesso, un tutore o una carrozzina decide se e come partecipare. Gli scheletri dei cartoni fanno ridere: lascia ridere. Il numero delle ossa cambia crescendo, perciò non è una domanda da verifica."
+   },
+   "routine": "Mano sulla testa, e si bussa piano: toc toc. È dura. E la pancia? Si parte per un viaggio sotto la pelle, con i polpastrelli soltanto sul proprio corpo, a caccia dei punti duri e di quelli molli, e dove si sente duro si disegna un trattino bianco su una sagoma nera. Nel secondo incontro nasce un braccio di cartone: due strisce unite da un fermacampione e due spaghi, uno davanti e uno dietro. Tirando uno spago il braccio si chiude. Spingendolo, niente. Provino loro a farlo aprire, e la regola dei muscoli viene fuori senza che tu la dica."
+  },
+  "3:measure-pulse": {
+   "title": "Il mio battito: a riposo e dopo la corsa",
+   "objective": "Misura il proprio battito, raddoppia per trovare il minuto e spiega perché cambia.",
+   "note": {
+    "mistake": "Conta i battiti e scrive il numero dei trenta secondi come se fosse il minuto intero. Oppure usa il pollice e sente il proprio pollice.",
+    "words": "«Hai contato mezzo minuto: e l’altro mezzo?» «Che cosa chiedono i muscoli, mentre salti?»",
+    "watch": "Chi non può correre tiene il tempo, e non lo spieghi davanti agli altri: chiedi prima alla famiglia se c’è qualcosa da sapere. I valori sono di ciascuno, nessuno è campione di battito. Se il polso non si trova, basta una mano sul petto."
+   },
+   "routine": "Trova il tuo tamburo. Due dita sul polso, sotto il pollice, e silenzio assoluto finché ogni mano libera batte sul banco il ritmo che sente. È un concerto strano, perché nessuno va a tempo con il vicino. Tu guardi l’orologio e dai il via e lo stop dopo mezzo minuto; ognuno conta in silenzio i propri battiti. Poi si rifà: viene lo stesso numero? Parlatene. Nel secondo incontro si salta sul posto, si misura subito e poi dopo una pausa, e con i tre numeri si costruisce un grafico personale che non si confronta con quello di nessuno."
+  },
+  "3:lungs-and-breathing": {
+   "title": "Inspiro, espiro: il viaggio dell’aria",
+   "objective": "Segue il viaggio dell’aria e spiega che cosa fanno torace e diaframma.",
+   "note": {
+    "mistake": "Immagina che l’aria scenda nella pancia, perché la pancia si muove, oppure che siano i polmoni a muoversi da soli.",
+    "words": "«Dove senti muoversi qualcosa?» «Che cosa tira giù il palloncino?»",
+    "watch": "Nessuno trattiene il fiato per gara e nessuno gonfia palloncini: il modello lo prepari tu, e il lattice dà allergia a qualche bambino, quindi si guarda e basta. Chi ha l’asma spesso ne sa più di tutti: se vuole raccontare, ascoltate; se non vuole, non chiedere."
+   },
+   "routine": "Una striscia di carta velina tenuta davanti al naso, e la si guarda muoversi senza soffiare apposta. Poi entrambe le mani sulle costole: si allargano o si stringono, quando la striscia vola via? Molti rispondono al contrario, e allora si riprova più piano. Porta in classe il tuo modello, la mezza bottiglia con i due palloncini, e lascialo guardare per un minuto intero senza commenti; chi pensa di aver capito va alla lavagna e disegna che cosa, dentro di noi, corrisponde a ogni pezzo."
+  },
+  "3:way-of-the-food": {
+   "title": "Il viaggio di un boccone",
+   "objective": "Mette in ordine le tappe della digestione e dice che cosa succede in ciascuna.",
+   "note": {
+    "mistake": "Disegna due tubi, uno per il cibo e uno per l’acqua, oppure ferma tutto nello stomaco, come in un sacco senza uscita.",
+    "words": "«E da lì, dove passa?» «Che cosa si tiene il corpo?»",
+    "watch": "Le parole del bagno fanno ridere: comincia tu a dirle, con calma, e l’effetto finisce. Di quanto o che cosa mangia un bambino non si parla, e nessun corpo fa da esempio. La prova del pane da masticare si racconta: con celiachia e allergie in classe non si distribuisce niente."
+   },
+   "routine": "Un gomitolo di lana srotolato dalla cattedra alla porta, avanti e indietro, misura sei metri: è la parte più lunga del nostro tubo, e sta tutta ripiegata dietro l’ombelico. Come ci sta? Un bambino prova a farlo entrare in una scatola da scarpe senza schiacciarlo. Dopo, la classe diventa il percorso: ogni gruppo è una tappa, riceve un foglio di giornale che fa da panino e lo passa al gruppo seguente un po’ più piccolo, un po’ più bagnato, un po’ più povero. All’arrivo, che cosa è rimasto per strada, e a chi è servito?"
+  },
+  "3:outer-defence": {
+   "title": "Le difese del corpo",
+   "objective": "Riconosce le difese del corpo e sa che cosa si fa con un graffio.",
+   "note": {
+    "mistake": "Crede che tutti i microbi facciano ammalare, e che chi si ammala non si sia lavato bene.",
+    "words": "«Chi lo ferma, prima che entri?» «E se passa, chi c’è dentro?»",
+    "watch": "Ammalarsi non è una colpa: lo dici una volta, chiaramente, perché in classe c’è quasi sempre chi è stato in ospedale o ha un parente malato. Sul vaccino si resta a quello che fa; le scelte di famiglia non si discutono qui. I brillantini, lontani dagli occhi, li usi solo tu."
+   },
+   "routine": "Il castello è assediato, e il castello sei tu. Disegna alla lavagna un muro con il fossato, le sentinelle e, dentro, i soldati: poi chiedi chi fa il muro in un corpo, chi il fossato, chi le sentinelle. Ogni risposta cambia il disegno, che alla fine non è più un castello ma una persona. Una spruzzata di brillantini sulle tue mani, e una stretta di mano, mostra quanto è facile entrare; il sapone, e non l’acqua da sola, chiude la porta. Chiudete con una domanda scomoda: la febbre è un nemico o una guardia?"
+  },
+  "3:read-the-label": {
+   "title": "Leggo l’etichetta",
+   "objective": "Trova su un’etichetta data, peso, ingredienti e allergeni e confronta due prodotti.",
+   "note": {
+    "mistake": "Cerca la risposta nella figura sulla scatola invece che nelle parole piccole, e prende il peso per i grammi di zucchero.",
+    "words": "«Dove lo leggi? Metti il dito.» «Per chi è importante questa parola?»",
+    "watch": "Nessun cibo è buono o cattivo e nessuno racconta la propria dispensa: si confrontano due scatole, non due famiglie. Chi ha un’allergia non fa da esempio se non lo chiede. «Entro» e «preferibilmente entro» sono diversi: il primo protegge la salute."
+   },
+   "routine": "Detective del cartone, al lavoro: sul tavolo ci sono scatole e sacchetti vuoti e puliti, portati dalla cucina della mensa o da te. Prima missione, trovare la data, e si scopre che ogni fabbrica la nasconde in un posto diverso. Seconda missione, l’ingrediente che pesa di più. Terza, la più seria: un’amica allergica alle arachidi viene a merenda, e la squadra deve dire sì o no indicando la parola con il dito. Chi risponde a memoria, senza indicare, perde il turno. Le marche le copri tu con un pezzo di nastro."
+  },
+  "3:sleep-screens-play": {
+   "title": "Sonno, schermi, gioco: leggo una serata",
+   "objective": "Calcola ore di sonno e di schermo e propone un cambiamento con il suo perché.",
+   "note": {
+    "mistake": "Conta le ore segnando anche quella di partenza, e dalle nove alle sette gliene vengono undici.",
+    "words": "«Da mezzanotte in poi, quante?» «Che cosa cambieresti per primo, e perché?»",
+    "watch": "La vera serata dei bambini non si chiede: c’è chi divide la stanza con tre fratelli, chi aspetta un genitore che torna dal turno, chi non ha un tablet e chi ne ha due. Si lavora solo sui personaggi inventati. Il patto è una proposta, non un compito per casa."
+   },
+   "routine": "Giulia non esiste, e proprio per questo può raccontarci tutto. Attacca alla lavagna una striscia di dodici caselle, dalle sette di sera alle sette di mattina, e fai dettare dalla classe una serata possibile per lei, minuto più minuto meno; poi si colora di blu il sonno e di giallo il resto. La striscia seguente la inventano le coppie, con una serata in cui Giulia la mattina dopo si alza senza sbuffare. Che cosa avete spostato? Alla fine c’è un patto, scritto da bambini per adulti e bambini insieme, e vale per tutti quelli che lo firmano."
+  },
+  "3:what-magnets-pull": {
+   "title": "Che cosa attira la calamita?",
+   "objective": "Prova oggetti diversi e scopre che la calamita attira il ferro e l’acciaio, non tutti i metalli.",
+   "note": {
+    "mistake": "Ragiona così: luccica, quindi è metallo, quindi si attacca. E resta deluso da un cucchiaio che non si muove.",
+    "words": "«Di che cosa è fatto, secondo te?» «Il rame è un metallo? E allora?»",
+    "watch": "Prova tutti gli oggetti prima della lezione, perché certe posate di acciaio non si attaccano e certe monete sì. Le calamite piccolissime restano a casa: ingoiarne due è pericoloso. Tieni lontani telefono, tessere e apparecchi acustici; e chi porta un apparecchio medico lavora con il foglio."
+   },
+   "routine": "Scommetti? Una riga di nastro divide il banco in due territori, sì e no, e dieci oggetti aspettano in un sacchetto. Prima si mettono tutti dove la coppia pensa che debbano stare, anche litigando un po’; poi passa la calamita e fa giustizia. Ogni oggetto che cambia territorio si segna con una stellina, perché è da lui che si impara. Quali metalli sono rimasti fermi? Qui la frase «attira i metalli» va riscritta, e la riscrivono loro. Per finire, un giro dell’aula: che cosa, in questa stanza, contiene ferro e non lo diceva?"
+  },
+  "3:magnet-poles": {
+   "title": "I poli della calamita e la bussola",
+   "objective": "Prevede se due poli si attirano o si respingono e sa che l’ago della bussola cerca il nord.",
+   "note": {
+    "mistake": "Pensa che una delle due calamite sia scarica o rotta, quando si respingono.",
+    "words": "«Girala: che cosa è cambiato?» «Chi la fa girare, se nessuno la tocca?»",
+    "watch": "Lontano dalla calamita appesa devono stare termosifoni, armadi di ferro e computer, altrimenti indica quelli. Prova prima tu dove si ferma. La bussola si legge lontano dalla calamita appesa, ad almeno due o tre metri, altrimenti indica lei. Per la bussola da costruire, l’ago lo maneggi e lo strofini soltanto tu, e alla fine lo riconti."
+   },
+   "routine": "Magia da quattro soldi: una macchinina con una calamita sul tetto scappa da sola, e tu non la stai toccando. Chi scopre il trucco lo spiega, e dopo lo rifanno tutti, girando la calamita per ottenere la fuga o l’abbraccio. Intanto hai appeso al centro dell’aula una calamita a barretta legata a metà con un filo lungo. Dondola, gira, e piano piano si calma. Verso quale parete guarda? Domani guarderà ancora lì? Controllate più volte nella mattinata, con una bussola vera nella mano di un bambino e la pianta della scuola in quella di un altro."
+  },
+  "3:friction": {
+   "title": "L’attrito frena",
+   "objective": "Confronta superfici con una prova giusta e dice quando l’attrito aiuta e quando disturba.",
+   "note": {
+    "mistake": "Spinge più forte quando vuole che vinca la sua pista, oppure cambia insieme la pista e l’oggetto e poi non sa a chi dare il merito.",
+    "words": "«Che cosa è rimasto uguale? Che cosa avete cambiato?» «Qui l’attrito ti fa un favore o un dispetto?»",
+    "watch": "Prova prima tu quali oggetti scivolano: con una rampa troppo bassa non parte niente, e i numeri della scheda, presi da un’altra macchinina, saranno diversi dai vostri. In corridoio non si rifà la gara con i calzini, nemmeno per scienza."
+   },
+   "routine": "Con i calzini si scivola, con le scarpe da ginnastica no: chi lo ha scoperto correndo in corridoio? La parola attrito arriva dopo questa risata. Ogni gruppo ha un libro come rampa, una gomma da cancellare, un cappuccio di penna, e prepara tre piste con quello che c’è, dal quaderno di plastica alla sciarpa. Si lascia andare dall’alto della rampa, senza spingere, si misura con il righello, si rifà tre volte, perché una prova sola può essere fortuna. Nel secondo incontro i risultati diventano colonne, e si decide in quali momenti della giornata, senza attrito, finiremmo a terra."
+  },
+  "3:dynamometer": {
+   "title": "Il dinamometro: quanta forza serve?",
+   "objective": "Legge una scala in centimetri e confronta quanta forza serve per spostare un oggetto.",
+   "note": {
+    "mistake": "Legge dove sta la mano invece che dove arriva la freccia, e se l’elastico è lungo dice che l’oggetto è grande, non che ci vuole più forza.",
+    "words": "«Da quale tacca parti? Dove arriva?» «Che cosa ha fatto diminuire la fatica?»",
+    "watch": "L’elastico lo prepari, lo provi e lo reggi con loro tu: se scappa, fa male agli occhi, perciò nessuno tira verso la faccia. Con uno zaino troppo pesante si strappa. La pagina è la stessa per tutti; chi vuole di più inventa la prova numero quattro."
+   },
+   "routine": "Lo zaino sollevato con un dito, e poi lo stesso zaino trascinato: dove hai faticato di più? «Di più» però non è una misura, e ognuno giura il contrario. Ecco il tuo strumento fatto in casa, un elastico robusto con un gancio davanti a una striscia di carta quadrettata. Un bambino tira piano, un altro legge a voce alta, la classe scrive. Sollevare, trascinare sul pavimento, trascinare su un foglio di plastica. Quale tecnica consigliereste a chi fa traslochi? L’unità vera, il newton, la nomini tu alla fine, come si presenta un ospite importante."
+  },
+  "3:levers-spin-and-gears": {
+   "title": "Leve e ingranaggi",
+   "objective": "Distingue leva e ingranaggio, prevede il verso in cui gira una ruota e dice che cosa fa risparmiare fatica.",
+   "note": {
+    "mistake": "Dà a tutte le ruote lo stesso verso, perché «girano insieme», e chiama ingranaggio qualunque cosa rotonda, pure la ruota del passeggino.",
+    "words": "«Dove sta fermo, questo oggetto?» «Se la prima va di qua, la vicina che cosa è costretta a fare?»",
+    "watch": "Il coperchio lo fai saltare tu. Una bicicletta capovolta in cortile è il pezzo più bello da mostrare, ma le dita stanno lontane da catena e raggi, e la ruota la fai girare tu. Per i conti sui denti bastano multipli facili."
+   },
+   "routine": "Barattolo chiuso stretto, coperchio di latta, e soltanto le dita: impossibile. Infila sotto un cucchiaio, e il coperchio salta. Che cosa ha fatto il cucchiaio che le dita non potevano fare? Dopo la leva arrivano le ruote umane: tre bambini in piedi, vicini, con le braccia aperte che si sfiorano, e il primo gira lentissimo verso destra. Gli altri due come devono muoversi per non scontrarsi? Ridono, sbagliano, ripartono, e la regola dei versi opposti è già loro. Le stesse ruote si disegnano poi con le frecce."
+  },
+  "3:electric-circuit": {
+   "title": "Si accende o no? Il circuito",
+   "objective": "Costruisce un circuito chiuso con pila e lampadina e trova il guasto in uno aperto.",
+   "note": {
+    "mistake": "Collega un filo solo, come la spina di una lampada di casa, e aspetta che la corrente arrivi fin lì e basta.",
+    "words": "«Segui il giro con il dito: dove si interrompe?» «Da dove esce? Dove torna?»",
+    "watch": "Si usano soltanto pile da quattro volt e mezzo, mai la presa, nemmeno per gioco. Se un filo scalda si stacca subito. Controlla tutte le lampadine prima: una bruciata fa credere a un bambino di aver sbagliato. Le pilette a bottone non entrano in classe."
+   },
+   "routine": "Pila piatta, lampadina, due fili: nessuna istruzione. Hai cinque minuti e un solo divieto, quello di unire direttamente le due linguette. Il primo «si è accesa!» di solito arriva dal fondo, e quella coppia non spiega: disegna. I disegni riusciti e quelli falliti si appendono vicini, e guardandoli la classe trova che cosa hanno in comune tutti i primi. La parola giro la dicono loro, tu aggiungi circuito. Nel secondo incontro ogni coppia prepara un guasto segreto e lo passa a un’altra, che deve trovarlo senza smontare tutto."
+  },
+  "3:electricity-safety": {
+   "title": "Pericolo corrente: in casa e fuori",
+   "objective": "Riconosce i pericoli della corrente e sa che cosa fare e che cosa non fare.",
+   "note": {
+    "mistake": "Vuole aiutare di corsa e tira via per un braccio chi sta prendendo la scossa. Lo farebbe per affetto.",
+    "words": "«Prima di tutto, che cosa non tocchi?» «Chi può togliere la corrente, in quella casa?»",
+    "watch": "Con la presa non si prova niente, nemmeno con te. Ripeti la cosa difficile con parole semplici: non toccare la persona, far spegnere dal quadro, chiamare il 112. Se qualcuno racconta un incidente successo davvero, ringrazia e non cercare i particolari."
+   },
+   "routine": "Che cos’ha di speciale quel cartello giallo sul palo? Parti dal simbolo e chiedi dove l’hanno già visto, lungo la strada, su una cabina o su un cancello. Poi il gioco del fermo immagine: una coppia prepara una scena immobile, per esempio qualcuno con una canna da pesca sotto i fili di un traliccio, gli altri battono le mani quando hanno trovato il pericolo, e la scena riparte nel modo giusto. Gli oggetti sono tutti finti, di carta. Si finisce a occhi chiusi: pensate alla prima cosa da fare se un amico prende la scossa. Aprite. È la stessa per tutti?"
+  },
+  "3:how-a-device-works": {
+   "title": "Come funziona? Torcia e campanello",
+   "objective": "Nomina le parti di un oggetto elettrico, dice a che cosa servono e cerca un guasto con ordine.",
+   "note": {
+    "mistake": "Cambia subito le pile, oppure dichiara rotto l’oggetto, senza guardare se l’interruttore era acceso.",
+    "words": "«Qual è il controllo che costa meno?» «Se togliessi questo pezzo, che cosa mancherebbe?»",
+    "watch": "Apri e chiudi tu: le molle saltano e le pile piccole finiscono in bocca con facilità. Molte torce hanno il led, che non si cambia come una lampadina: dillo, se la vostra è così. Le pile scariche vanno nel loro contenitore, e una gita fino a lì conclude bene."
+   },
+   "routine": "«Dottore, non si accende più.» Sul lettino c’è una torcia, e i medici sono loro. Hai spento tu la paziente, girando una pila al contrario, e nessuno lo sa. Ogni équipe propone un esame, uno alla volta, dal più facile al più complicato; tu lo esegui e dici il risultato. Salta fuori che cominciare dalla fine fa perdere tempo. Nel secondo incontro si apre anche un vecchio campanello a pila o un giocattolo sonoro, si dà un nome a ogni pezzo e si scrive una frase con «premo», «passa», «suona»."
+  },
+  "3:energy-sources": {
+   "title": "Da dove viene la corrente?",
+   "objective": "Distingue fonti rinnovabili e non rinnovabili e ne sceglie due adatte a un luogo.",
+   "note": {
+    "mistake": "Prende rinnovabile per riciclabile, e mette la bottiglia di plastica fra le fonti di energia.",
+    "words": "«Quando l’abbiamo bruciato, torna?» «Qui da noi, che cosa c’è in abbondanza?»",
+    "watch": "Ogni fonte ha un difetto, anche quelle che ti piacciono: il vento si ferma, le dighe cambiano una valle. Lascia che lo trovino. Dove c’è una centrale vicina ci lavorano famiglie della classe, e si parla di macchine, non di buoni e cattivi."
+   },
+   "routine": "Segui il filo. Dalla lampada al muro, dal muro alla strada, dalla strada ai tralicci, e poi? La classe lo disegna su una striscia di carta lunga tutto il corridoio, e in fondo ognuno mette quello che secondo lui c’è: una ruota sotto una cascata, un campo di specchi blu, una ciminiera. Adesso la domanda che divide: quale di queste cose, usata oggi, domani c’è ancora? Con due colori si cerchiano le risposte. In certi posti della Toscana il calore esce dal terreno da solo, e questa non se l’aspetta quasi nessuno."
+  },
+  "3:controlled-by-a-program": {
+   "title": "Se… allora…: comandato da un programma",
+   "objective": "Scrive regole con «se… allora…» e spiega che una macchina fa soltanto quello che dice la regola.",
+   "note": {
+    "mistake": "Crede che la macchina capisca o voglia qualcosa: «il semaforo si è arrabbiato», «il robot se n’è accorto».",
+    "words": "«Dove sta scritto, nella regola?» «E se succede una cosa a cui nessuno ha pensato?»",
+    "watch": "Gli assistenti che parlano sembrano persone: di’ chiaramente che non lo sono, che sbagliano, e che le risposte si controllano con un adulto o su un libro. A loro non si raccontano nomi, indirizzi e fatti di casa. Il compagno-robot può dire basta in qualsiasi momento."
+   },
+   "routine": "Oggi il robot sei tu, e sei un robot testardo. La classe ti dà una regola sola: se senti un battito di mani, allora fai un passo. Batti contro il muro e continui a fare passi: chi ti salva? Serve una seconda regola, poi una terza, e ogni volta tu esegui alla lettera, anche le parti assurde. Quando il robot si comporta bene, le coppie ne programmano uno loro, con tre regole scritte su carta e un compagno che ubbidisce restando fra due banchi. Che cosa non sapeva fare, che un bambino di due anni avrebbe fatto?"
+  },
+  "3:type-correct-save": {
+   "title": "Scrivo, correggo, salvo un testo",
+   "objective": "Usa i tasti principali, corregge un testo e lo salva con un nome che si ritrova.",
+   "note": {
+    "mistake": "Va a capo con la barra dello spazio, tenuta giù finché la riga finisce, e salva tutto con il nome che propone la macchina.",
+    "words": "«Dov’è il cursore, adesso?» «Con questo nome, a giugno lo ritrovi?»",
+    "watch": "Senza laboratorio la lezione si fa lo stesso, con la tastiera di carta e il testo sul quaderno. Chi a casa non ha un computer non deve accorgersi di essere indietro: gli dai il primo turno. Per l’immagine va bene un disegno fatto da loro; quelle trovate in rete sono di qualcuno."
+   },
+   "routine": "Pianisti, in posizione: sulla tastiera di carta, ingrandita e fotocopiata per tutti, si suona il proprio nome senza guardare il vicino. Chi trova per primo il tasto che va a capo? E quello che cancella l’ultima lettera? La tastiera vera entra in scena dopo, uno schermo ogni due, uno scrive e uno detta e a metà si fa cambio. Nel secondo incontro si corregge il testo di un altro, perché gli errori degli altri si vedono meglio, e si battezza il file. Regola del battesimo: fra un anno, un estraneo deve capire che cosa c’è dentro."
+  },
+  "3:flower-parts": {
+   "title": "Le parti del fiore",
+   "objective": "Nomina le parti di un fiore e sa che cosa trova chi lo apre con cura.",
+   "note": {
+    "mistake": "Chiama «fiore» soltanto i petali. Il resto, per lui, è gambo.",
+    "words": "«Che cosa viene dopo, verso il centro?» «Questo chi lo protegge?» «Dove hai preso la polverina?»",
+    "watch": "Scegli un fiore semplice, con il calice ben visibile: quello del pesco o del ciliegio, che in marzo si trova, oppure una violacciocca. Il tulipano no, perché sepali e petali sono uguali; la margherita no, perché è fatta di tanti fiori piccoli. Provane uno tu, prima. Chi è allergico al polline disegna e fa da segretario. Le piante protette restano dove sono. La pagina è intera per tutti."
+   },
+   "routine": "Un fiore a testa, e una regola: niente si strappa, tutto si sfoglia. Dall’esterno verso l’interno, i bambini staccano un pezzo alla volta e lo incollano in fila su un cartoncino nero, in ordine di arrivo. Che cosa c’era proprio in mezzo, protetto da tutti gli altri? Passa con la lente di banco in banco. Sulle dita di qualcuno resta una polverina gialla, e quella macchia è il momento migliore della mattina. I nomi si scrivono solo alla fine, sotto i pezzi, quando c’è già qualcosa a cui darli."
+  },
+  "3:from-seed-to-fruit": {
+   "title": "Dal fiore al frutto e dal frutto al seme",
+   "objective": "Mette in ordine il passaggio dal fiore al frutto e riconosce un frutto dai semi.",
+   "note": {
+    "mistake": "Decide con il gusto: se è dolce è un frutto, se va nella minestra è una verdura. Nemmeno il seme trovato dentro gli fa cambiare idea subito.",
+    "words": "«Chi c’era, prima, al posto di questo?»",
+    "watch": "Il coltello lo usi tu. Tutti e due i modi di parlare vanno bene, quello della cucina e quello della scienza, e vale la pena dirlo, perché a tavola nessuno chiederà una macedonia di peperoni. Niente assaggi, per via delle allergie."
+   },
+   "routine": "Taglia a metà, davanti a tutti, un peperone. Dentro ci sono decine di semi, e fuori non sembra un frutto per niente: chi ha ragione, il cuoco o chi studia le piante? Aggiungi sul tavolo una mela, un finocchio e un baccello di piselli, e lascia che la classe interroghi ogni ospite con la stessa domanda. Chi ha i semi passa da una parte. Poi si fa il film all’indietro: dalla mela si torna al frutto acerbo, ai petali caduti, all’insetto, alla gemma, e alla lavagna il film si disegna nel verso giusto."
+  },
+  "3:graph-a-growing-plant": {
+   "title": "La crescita di un fagiolo, settimana per settimana",
+   "objective": "Misura una pianta, segna i punti su un grafico e racconta come è cresciuta.",
+   "note": {
+    "mistake": "Unisce i punti come gli capita, o parte dal bordo del foglio invece che dallo zero. A volte legge la settimana al posto dei centimetri.",
+    "words": "«In basso che cosa c’è? E di lato?» «Dove cresce di più? Da che cosa lo vedi?» «Racconta la linea con la voce.»",
+    "watch": "Semina qualche vaso in più, perché qualcuno non spunta mai. Nelle vacanze di Pasqua il collaboratore o la collaboratrice scolastica può bagnarli, se lasci un cartello gentile. I fagioli crudi non si mangiano: si contano prima e dopo."
+   },
+   "routine": "Gara fra piante che non sanno di gareggiare: è il giorno in cui si seminano i fagioli, due per vaso, e per una settimana non succederà niente. Scrivete lo stesso lo zero. Da qui in poi, ogni lunedì, tocca a una coppia diversa mettere il righello sulla terra, leggere e segnare. Nel secondo incontro si impara la lingua dei punti con una pianta inventata: dove la linea sale ripida, che cosa stava succedendo? E dove è quasi piatta? A maggio il vostro cartellone racconterà la sua storia, che sarà diversa dalla pagina."
+  },
+  "3:identify-meadow-plants": {
+   "title": "Una chiave per trovare il nome della pianta",
+   "objective": "Segue una chiave a domande sì o no e ne prepara una per tre foglie.",
+   "note": {
+    "mistake": "Fa domande di gusto o di grandezza, «è bella?», «è grande?», e si stupisce che ognuno risponda a modo suo.",
+    "words": "«Un altro bambino risponderebbe come te?» «Che cosa vedi, senza toccare?» «Questa domanda quante ne lascia fuori?»",
+    "watch": "Controlla il prato il giorno prima e recinta con una corda il pezzo dove andate. Nessuno assaggia, e al ritorno ci si lava le mani. Se piove, bastano le foto delle piante che avete visto voi. Il gioco su una persona si ferma al colore della maglia e dei lacci."
+   },
+   "routine": "Indovina che cosa, versione classe: pensa a un oggetto che tutti vedono, e loro possono chiederti soltanto cose a cui si risponde sì o no. «È bello?» non vale, e si capisce subito perché. Con lo stesso gioco, nel cortile, si cerca il nome di una pianta: la si guarda, non la si strappa, e a ogni risposta si gira da una parte o dall’altra. Nel secondo incontro ogni gruppo sceglie tre foglie cadute e scrive due domande che le separano; un altro gruppo prova se funzionano."
+  },
+  "3:living-thing-id-card": {
+   "title": "La carta d’identità di un animale",
+   "objective": "Cerca dati in un testo e completa la scheda di un animale, indicando la fonte.",
+   "note": {
+    "mistake": "Copia la frase intera dal libro, anche quando gli serviva una parola sola. O scrive quello che sa già, senza controllare.",
+    "words": "«Dove l’hai letto? Fammi vedere la riga.» «Che cosa chiedeva, la scheda?»",
+    "watch": "Servono libri della biblioteca con testi brevi: prenotali una settimana prima. «Classe», qui, vuol dire mammiferi, uccelli, rettili, anfibi, pesci, e con la terza A non c’entra: ridete, ma ditelo. Chi ha scelto il cane di casa ne cerca un secondo."
+   },
+   "routine": "Cognome, nome, statura, residenza. Mostra la tessera della biblioteca o un documento inventato, e chiedi come sarebbe quello del geco che d’estate sta sul muro. Residenza: muro. Professione: cacciatore di zanzare. Dopo il primo documento, fatto tutti insieme e un po’ per ridere, si diventa seri, perché ogni riga deve avere una prova e la prova sta in un libro. Nel secondo incontro ciascuno compila il suo, per un animale che si può incontrare vicino alla scuola, e in fondo scrive dove ha trovato le notizie. Le tessere, tutte insieme, diventano l’anagrafe del quartiere."
+  },
+  "3:life-cycles-compare": {
+   "title": "Farfalla e rana: due cicli a confronto",
+   "objective": "Confronta due cicli di vita e dice che cosa hanno in comune e che cosa no.",
+   "note": {
+    "mistake": "Confonde la crisalide con l’uovo. Oppure pensa che la farfalla, crescendo, diventi più grande, come fanno i gattini.",
+    "words": "«Vale per una sola o per tutte e due?» «E prima, com’era?»",
+    "watch": "Ripassate a voce i due cicli, che in seconda erano separati: uovo, bruco, crisalide, farfalla; uovo, girino, rana. Niente girini nel secchio: le rane sono protette, e quelli del fosso restano nel fosso. Se ne vedete, si fa una fotografia."
+   },
+   "routine": "Due cerchi di corda sul pavimento, che in mezzo si sovrappongono. In un cerchio abita la farfalla, nell’altro la rana, e la zona in comune è una stanza con due porte. Distribuisci striscioline con fatti scritti da te, diversi da quelli della pagina: «ha quattro ali», «respira con le branchie, da piccola», «cambia forma». Ogni bambino cammina fino al posto giusto e spiega perché non ne ha scelto un altro. I casi litigati restano sul bordo finché qualcuno non trova la prova in un libro."
+  },
+  "3:camouflage": {
+   "title": "Nascondersi per vivere: il mimetismo",
+   "objective": "Spiega come il colore e la forma aiutano un animale a non farsi vedere.",
+   "note": {
+    "mistake": "Racconta che l’animale decide di cambiare colore quando vede il nemico, come chi si mette la giacca.",
+    "words": "«Da lontano, che cosa vedi per primo?» «Se lo sfondo cambia, è ancora nascosto?» «Chi lo sta cercando?»",
+    "watch": "Conta le farfalle e segnati dove sono, o ne troverai una a settembre. Alcuni animali cambiano davvero colore, il polpo per esempio: chi lo racconta ha ragione, e fa un’eccezione interessante. Forbici con la punta rotonda."
+   },
+   "routine": "Prima che entrino, hai già nascosto in aula quindici farfalle di carta: alcune bianche sul muro bianco, alcune fucsia, una a righe proprio sopra il quaderno a righe. «In questa stanza ci sono degli animali. Seduti al vostro posto, con gli occhi, quanti ne contate?» Nei primi secondi vengono fuori le fucsia, sempre le stesse. Le altre ci mettono minuti, e una non la trova nessuno. Ecco tutta la lezione, già fatta. Poi ogni bambino colora una lucertola per un punto preciso dell’aula, e la nasconde lì."
+  },
+  "3:forest-food-web": {
+   "title": "La rete del bosco: catene che si incrociano",
+   "objective": "Costruisce una rete alimentare e prevede che cosa succede se un anello cambia.",
+   "note": {
+    "mistake": "Disegna la freccia al contrario, perché pensa «la martora mangia lo scoiattolo» e parte dalla martora. È il verso della frase, non quello del cibo.",
+    "words": "«Chi viene mangiato da chi?» «Se questo sparisce, chi resta senza cena?»",
+    "watch": "Nessun animale è cattivo perché caccia, e nemmeno inutile perché è piccolo: se qualcuno vuole salvare lo scoiattolo, chiedi che cosa mangerebbe la martora. Il filo si tiene in mano e mai intorno al corpo. Con un faggio o una quercia vicino a scuola, usate quelli."
+   },
+   "routine": "Serve un gomitolo grosso e serve un po’ di spazio. In cerchio, ogni bambino ha in mano un cartellino: faggio, scoiattolo, coleottero, gufo, fungo, picchio, martora. Il filo parte dal faggio e va da chi lo mangia, poi da chi mangia quello, e ogni passaggio si dice a voce alta. Dopo dieci passaggi non è più una catena, è una ragnatela. Adesso lo scoiattolo lascia andare il suo filo: chi sente cedere la mano? Nel secondo incontro la ragnatela si disegna, con le frecce che vanno verso chi mangia, e si cerca chi ricicla gli avanzi."
+  },
+  "3:migration-hibernation-dormancy": {
+   "title": "Come passano l’inverno?",
+   "objective": "Distingue chi migra, chi va in letargo e chi resta attivo e spiega perché.",
+   "note": {
+    "mistake": "Dice che in letargo si dorme e basta, come di notte. Oppure che gli uccelli partono perché hanno freddo alle zampe, e non perché il cibo è finito.",
+    "words": "«Che cosa gli manca, in gennaio?» «Come fa a non morire di fame?»",
+    "watch": "Se trovate un riccio magro in pieno giorno si chiama il centro di recupero animali selvatici della zona: cerca il numero adesso e appendilo. Latte e pane gli fanno male. Le rondini del paese si contano al ritorno, e il numero si confronta l’anno prossimo."
+   },
+   "routine": "È primavera, e qualcuno è appena tornato. Da dove? Racconta l’inverno come un problema da risolvere, senza cibo, con il freddo e con le giornate corte, e dai a ogni gruppo un animale che deve cavarsela: la cicogna, la marmotta, la cinciallegra, la chiocciola. Il gruppo prepara il piano e lo difende davanti al consiglio degli animali, cioè gli altri. «Io dormo» non basta: con quali scorte, e dove? Dopo i quattro piani si mettono i nomi giusti, e si scopre che la natura li aveva già inventati tutti."
+  },
+  "3:wolf-and-dog": {
+   "title": "Il lupo e il cane: parenti diversi",
+   "objective": "Confronta lupo e cane e distingue i fatti dalle paure.",
+   "note": {
+    "mistake": "Trasporta nel bosco il lupo delle favole. Altre volte fa il contrario e lo immagina come un cane grosso da accarezzare.",
+    "words": "«Questo lo sappiamo o ce l’hanno raccontato?» «In che cosa si somigliano ancora?»",
+    "watch": "Dove ci sono greggi il lupo è un problema vero, e qualche famiglia lo sa bene: parla anche di recinti e cani da guardia. Chi ha paura dei cani ascolta dal posto che preferisce. Sul comportamento, tre parole: fermo, calmo, indietro."
+   },
+   "routine": "Prima le storie, poi gli scienziati. Chiedi quali lupi conoscono, e arriveranno quello della nonna, quello dei porcellini, quello del cartone. Scrivili tutti su un foglio giallo con il titolo «Nelle favole». Su un foglio verde, «Nel bosco», per adesso non c’è niente: ogni frase va guadagnata con una prova, e le prove le dai tu, lette da una scheda del parco. Man mano il verde si riempie e il giallo resta com’era, perché le favole non hanno torto, parlano d’altro. Il cane dove va? Su un terzo foglio, che tocca gli altri due."
+  },
+  "3:life-by-the-sea": {
+   "title": "La costa rocciosa: chi vive tra le onde?",
+   "objective": "Mette gli animali della costa nella loro zona e spiega come si tengono agli scogli.",
+   "note": {
+    "mistake": "Mette tutti in fondo all’acqua, perché «sono animali del mare» e quindi, secondo lui, all’asciutto muoiono.",
+    "words": "«Quando l’onda se ne va, che cosa fa?» «Con che cosa si tiene?» «Lassù chi resisterebbe?»",
+    "watch": "Per chi il mare non l’ha mai visto, due fotografie e il rumore delle onde bastano. Le foglie secche di posidonia sulla spiaggia non sono sporcizia, proteggono la sabbia: è la notizia da portare a casa. Conchiglie vuote e sassi, in molte spiagge, non si possono raccogliere."
+   },
+   "routine": "Sciaff. Un’onda ogni sei secondi, tutto il giorno, tutta la notte: provate voi a restare fermi. In piedi dietro la sedia, chi riesce a non spostarsi quando tu fai il mare con le braccia? Chi si aggrappa, chi si abbassa, chi si infila dietro un banco: avete appena inventato le stesse tecniche di chi vive sullo scoglio. Poi un foglio lungo, appeso in verticale, diventa la costa, con una riga blu per l’acqua, e ogni animale disegnato va alla sua altezza. Troppo in alto si secca, troppo in basso qualcuno se lo mangia."
+  },
+  "3:planets": {
+   "title": "I pianeti del Sistema solare",
+   "objective": "Nomina gli otto pianeti in ordine dal Sole e distingue giganti e rocciosi.",
+   "note": {
+    "mistake": "Conta anche il Sole o la Luna fra i pianeti. Qualcuno aggiunge Plutone, che i nonni hanno studiato come nono.",
+    "words": "«Chi è il vicino di casa della Terra?» «Gigante o roccioso? Come lo sai?»",
+    "watch": "Plutone, dal 2006, si chiama pianeta nano: chi lo cita merita un complimento, non una correzione. Due pagine corte, una per l’ordine e una per i gruppi: se il tempo stringe, la seconda si fa a voce, e le sfere piccole si contano alla fine."
+   },
+   "routine": "Otto sfere molto diverse, dal grano di pepe al pompelmo, su un vassoio. Chi sono? Più o meno così, in proporzione, stanno fra loro i pianeti, e tenendo la Terra in mano, piccola come un cece, ci si sente strani. Mettetele in fila dal Sole, che sul vassoio non ci sta: in proporzione sarebbe una palla larga più di un metro. Per ricordare l’ordine la classe inventa una frase con le otto iniziali, la più sciocca che riesce a trovare, perché le frasi sciocche non si dimenticano. Vota l’assemblea, e la frase vincente resta appesa fino a giugno."
+  },
+  "3:models-sun-earth-moon": {
+   "title": "Un modello di Sole, Terra e Luna",
+   "objective": "Mostra con un modello i movimenti di Terra e Luna e dice che cosa il modello non mostra.",
+   "note": {
+    "mistake": "Crede che sia il Sole a spegnersi o a nascondersi dietro i monti, e che la Luna sia una lampadina che si accende la sera.",
+    "words": "«Per chi è notte, adesso?» «Quanto ci mette, questo giro?» «Nel modello, che cosa è troppo vicino?»",
+    "watch": "La lampada scotta e ha un filo: fissa tutto con il nastro. Chi soffre di capogiri fa il Sole, che sta fermo. Nessuno guarda mai il Sole vero, nemmeno con gli occhiali scuri, e va ripetuto ogni volta che si esce."
+   },
+   "routine": "Tre volontari e una lampada senza paralume, in un’aula in penombra. Chi fa la Terra gira piano su sé stesso: quando vede la lampada è mattina, quando le dà le spalle è notte, e la classe gli chiede ogni tanto che ora è. La Luna gli cammina intorno, sempre con la faccia verso di lui. È difficile, e fa ridere. E se adesso la Terra deve anche fare il giro del Sole? Provate fino al primo scontro. Dopo, seduti, la domanda da scienziati: che cosa, in questo spettacolo, non era vero?"
+  },
+  "3:why-the-seasons-change": {
+   "title": "Perché cambiano le stagioni?",
+   "objective": "Spiega le stagioni con l’inclinazione dell’asse e con i raggi più o meno diritti.",
+   "note": {
+    "mistake": "È convinto che d’estate faccia caldo perché la Terra si avvicina al Sole. È l’idea più naturale del mondo, e la pensano anche molti adulti.",
+    "words": "«Quale macchia scalda di più?» «E in Argentina, nello stesso momento?»",
+    "watch": "L’asse non dondola: la matita punta sempre verso la stessa parete dell’aula, e se la giri il modello non funziona più. Provalo la sera prima. Lo spillo lo metti tu. Se qualcuno ha passato un Natale al caldo e ha voglia di raccontarlo, ascoltate."
+   },
+   "routine": "Una torcia puntata dritta sul foglio fa un cerchio piccolo e forte. Inclinala: la macchia si allunga e si fa pallida, eppure la torcia è la stessa e la distanza anche. Fate il contorno delle due macchie con la matita, e tenetele d’occhio per tutta la lezione. Sono l’estate e l’inverno. Adesso tocca a un’arancia infilata su una matita, tenuta sempre storta dalla stessa parte mentre fa il giro della lampada: in quale punto l’Italia, segnata con uno spillo colorato, prende la luce più diritta?"
+  },
+  "3:people-in-space-timeline": {
+   "title": "Gli italiani nello spazio: linea del tempo",
+   "objective": "Mette in ordine i viaggi nello spazio e calcola quanti anni passano fra due fatti.",
+   "note": {
+    "mistake": "Mette per ultimo il fatto che gli piace di più. Nei conti fra due date si confonde quando passa dal Novecento al Duemila.",
+    "words": "«Quanti anni fino al prossimo zero? E poi?» «Chi c’era già stato, prima di lei?»",
+    "watch": "La corda sta all’altezza delle mani dei bambini e mai in mezzo al passaggio, e si toglie a fine lezione. Questo elenco cresce: controlla prima se un altro italiano è partito da poco. Chi sogna quel lavoro può chiederti che cosa si studia, e la risposta vera è: molte cose, per molti anni."
+   },
+   "routine": "Dieci, nove, otto: il conto alla rovescia lo sanno tutti, e per una volta si fa sul serio, con la schiena ben appoggiata e gli occhi chiusi. Appena «in orbita», chiedi che cosa non si può più fare: bere da un bicchiere, mettere giù la penna, stare in piedi. Le risposte aprono la curiosità per chi lassù c’è stato davvero. Una corda da bucato tesa lungo una parete diventa la linea del tempo, un passo per ogni decennio, e le mollette con i nomi si spostano finché tutta la classe è d’accordo."
+  },
+  "3:safe-bicycle": {
+   "title": "Una bici in regola",
+   "objective": "Nomina le parti che la bici deve avere e controlla se funzionano.",
+   "note": {
+    "mistake": "Dice che il campanello basta, perché «tanto mi sentono». E conta le luci fra gli ornamenti.",
+    "words": "«Se questo non funziona, che cosa succede?» «Chi deve vederti?»",
+    "watch": "Non chiedere chi ha una bici, né chiedere di portarla: ne basta una, controllata da te. Il casco protegge la testa: lo dici così, anche dove la legge non lo impone. Nelle prove si sta fermi: in sella, in questa lezione, non sale nessuno."
+   },
+   "routine": "Officina aperta. Al centro del cortile c’è una bicicletta sola, prestata, e intorno la classe in camice da meccanico, cioè con la maglia al contrario. Ogni squadra riceve un verbo, e non un nome: stringi, suona, accendi, schiaccia, guarda. Con il verbo bisogna trovare il pezzo e dire se ha passato l’esame. Che cosa manca, perché possa viaggiare di sera? L’ultima squadra, quella del casco, lo prova su un’altra testa con due dita fra la fibbia e il mento. Il verdetto si scrive su un cartellino legato al manubrio."
+  },
+  "3:cycling-signs-and-rules": {
+   "title": "Segnali e regole per chi va in bici",
+   "objective": "Legge i segnali per ciclisti e spiega che cosa fa davanti a ciascuno.",
+   "note": {
+    "mistake": "Alza il braccio mentre sta già girando, quando per chi viene dietro è tardi.",
+    "words": "«Chi deve saperlo, e quando?» «Comanda o avverte?» «Lo sai dal colore o dalla forma?»",
+    "watch": "In strada, alla loro età, si va con un adulto: ripetilo, perché un cartello imparato fa sentire grandi. Uscendo a guardare i segnali veri, si resta sul marciapiede e in fila. Il triangolo con la punta in giù fa eccezione: comanda di lasciar passare."
+   },
+   "routine": "Destra, sinistra, e già qualcuno ha alzato l’altra. Si comincia seduti, con le mani sul manubrio invisibile: tu racconti un percorso nel quartiere, loro segnalano con il braccio prima di ogni svolta e frenano quando serve. Dopo il percorso a voce arriva quello disegnato con il nastro sul pavimento, da fare camminando, e a ogni incrocio un bambino alza un cartello di cartone. I cartelli tondi comandano, quelli a triangolo avvertono: lo scoprono da soli, se glieli mescoli e chiedi di fare due mucchi."
+  },
+  "3:anticipate-traffic-dangers": {
+   "title": "Prevedo il pericolo",
+   "objective": "Riconosce un pericolo prima che succeda e dice che cosa fa per evitarlo.",
+   "note": {
+    "mistake": "Pensa che se lui vede il camion, allora anche il camion vede lui.",
+    "words": "«Che cosa non vedi, da qui?» «Forse… che cosa?» «Ti ha guardato negli occhi?»",
+    "watch": "Scegli immagini senza incidenti: il pericolo deve ancora succedere. Qualcuno può avere un parente investito, e allora si passa avanti con un gesto. Accanto a un camion non si sta mai, nemmeno fermi al semaforo: questa è la frase che devono portare a casa."
+   },
+   "routine": "Fermo immagine: una fotografia di strada presa da un giornale, coperta quasi tutta da un foglio. Scopri un angolo. Si vede una ruota. Che cosa potrebbe succedere fra tre secondi? Scopri ancora, c’è un portone aperto, e le previsioni cambiano. Le frasi cominciano tutte con «forse», perché chi va in bici bene è uno che sospetta. Poi, in cortile, un banco fa da camion: chi sta seduto dietro il banco, con due specchietti di carta, dice quali compagni vede e quali no, e quelli che non vede si siedono a terra. La macchia di seduti è la lezione."
+  },
+  "3:fire-escape-plan": {
+   "title": "Il piano di fuga",
+   "objective": "Trova due vie d’uscita su una pianta e mette in ordine che cosa si fa se c’è fumo.",
+   "note": {
+    "mistake": "Si nasconde sotto il letto o nell’armadio, perché lì si sente al sicuro. Oppure vuole tornare indietro a prendere qualcosa.",
+    "words": "«Prima uscire o prima telefonare?» «Dove vi trovate, fuori?»",
+    "watch": "Chi ha vissuto un incendio può fare altro, senza doverlo spiegare. Il piano della propria casa non si disegna a scuola e non si controlla: chi vuole lo fa con la famiglia. Da una stanza piena di fumo si esce bassi; se sono le scale a essere piene, si resta dentro con la porta chiusa e si chiama dalla finestra."
+   },
+   "routine": "Quante porte, per uscire da questa scuola? Nessuno le ha mai contate. Con la pianta appesa vicino alla porta si percorre la via segnata, lenti, in silenzio, e un bambino controlla che le frecce verdi dicano la stessa cosa della mappa. Il punto di raccolta si tocca con la mano. Nel secondo incontro si lavora sulla casa di carta di una famiglia inventata: due uscite, un luogo dove trovarsi, un numero da chiamare. E se sulle scale c’è fumo? Le frasi si mettono in fila, e si prova a dirle al telefono a te, che rispondi dal centralino."
+  },
+  "3:first-aid-small-injuries": {
+   "title": "Piccole ferite: che cosa faccio?",
+   "objective": "Sa che cosa fare con una piccola ferita e quando si chiama il 112.",
+   "note": {
+    "mistake": "Corre a cercare il ghiaccio e lascia da solo chi si è fatto male. Oppure copre la ferita prima di averla lavata.",
+    "words": "«Chi chiami per primo?» «Che cosa gli dici, mentre aspettate?» «Basta un adulto o serve il 112?»",
+    "watch": "Il sangue degli altri non si tocca: si passa un fazzoletto e si chiama. Il ghiaccio va avvolto in un panno. Per i farmaci c’è una regola sola: i bambini non ne danno e non ne prendono da soli. Una botta in testa si racconta sempre, anche quando è passata."
+   },
+   "routine": "Apri la cassetta della scuola e tira fuori una cosa alla volta: garza, cerotti, guanti, ghiaccio istantaneo. A che cosa serve, e a chi tocca usarla? Un pupazzo sfortunato, oggi, inciampa, si punge e batte la fronte, e la classe lo cura a turno parlando mentre fa: «Mi lavo le mani, ti dico che cosa faccio, chiamo qualcuno». Il pupazzo non risponde mai, e a un certo punto questo diventa importante: se non risponde, che cosa cambia? Si prova la telefonata, con luogo, fatto, nome, e senza chiudere per primi."
   }
  }
 }

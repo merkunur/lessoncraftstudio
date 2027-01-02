@@ -17187,14 +17187,14 @@
    "rows": [
     {
      "id": "STO25.A6",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "STO25.2.2",
      "rel": "prepares"
     }
    ],
-   "why": "Mayor and council; the page is German, Italy has sindaco, giunta and consiglio."
+   "why": "Sindaco, Giunta and Consiglio of the Comune and who decides what: the Italian page, asked in the check (it3-soc)."
   },
   "3:who-helps-in-society": {
    "rows": [
@@ -19447,6 +19447,51 @@
     }
    ],
    "why": "The child matches each people with its works, reads what a ship carries out and brings back, and draws its route on the map."
+  },
+  "2:constitution-for-children": {
+   "rows": [
+    {
+     "id": "STO25.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Four articles of the Costituzione in simple words, each with what it means in the class (it2-soc-costituzione)."
+  },
+  "2:birth-of-italy-1861": {
+   "rows": [
+    {
+     "id": "STO25.A7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Many States become one kingdom in 1861; Veneto follows in 1866 and Rome in 1870 (it2-soc-italia)."
+  },
+  "2:anthem-of-italy": {
+   "rows": [
+    {
+     "id": "STO25.A8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The anthem of Mameli and Novaro and the meaning of its words (it2-soc-italia)."
+  },
+  "2:tina-anselmi-25-april": {
+   "rows": [
+    {
+     "id": "STO25.A9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The story of Tina Anselmi and the 25 April: the Resistenza told through one life (it2-soc-italia)."
+  },
+  "2:five-days-of-milan-1848": {
+   "rows": [
+    {
+     "id": "STO25.A9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Cinque giornate di Milano, a story of the Risorgimento (it2-soc-italia)."
   }
  }
 }

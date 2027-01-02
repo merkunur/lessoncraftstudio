@@ -35,6 +35,9 @@
   "G1-028": {
    "family": "maps"
   },
+  "G1-029": {
+   "family": "maps"
+  },
   "G1-042": {
    "family": "science-sort"
   },
@@ -1751,6 +1754,9 @@
   "G2-033": {
    "family": "science-sort"
   },
+  "G2-034": {
+   "family": "maps"
+  },
   "G2-036": {
    "family": "science-match"
   },
@@ -1799,6 +1805,9 @@
   "G2-065": {
    "family": "human-body"
   },
+  "G2-066": {
+   "family": "science-sort"
+  },
   "G2-067": {
    "family": "science-match"
   },
@@ -1814,6 +1823,9 @@
   "G2-073": {
    "family": "science-sort"
   },
+  "G2-076": {
+   "family": "plants"
+  },
   "G2-077": {
    "family": "science-match"
   },
@@ -1822,6 +1834,9 @@
   },
   "G2-080": {
    "family": "healthy-habits"
+  },
+  "G2-081": {
+   "family": "science-match"
   },
   "G2-082": {
    "family": "feelings"
@@ -2260,6 +2275,10 @@
   "G2-300": {
    "family": "picture-writing"
   },
+  "G2-301": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-302": {
    "family": "grid-coordinates"
   },
@@ -2524,6 +2543,25 @@
   },
   "G2-416": {
    "family": "healthy-habits"
+  },
+  "G2-420": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G2-421": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G2-422": {
+   "family": "picture-writing"
+  },
+  "G2-423": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G2-424": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G2-472": {
    "family": "money"
@@ -3256,6 +3294,9 @@
   "G3-023": {
    "family": "healthy-habits"
   },
+  "G3-024": {
+   "family": "science-sort"
+  },
   "G3-025": {
    "family": "science-sequence"
   },
@@ -3556,6 +3597,9 @@
   "G3-148": {
    "family": "maps"
   },
+  "G3-150": {
+   "family": "maps"
+  },
   "G3-151": {
    "family": "singular-plural"
   },
@@ -3790,6 +3834,23 @@
   "G3-254": {
    "family": "column-arithmetic"
   },
+  "G3-255": {
+   "family": "measurement"
+  },
+  "G3-256": {
+   "family": "measurement"
+  },
+  "G3-257": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-258": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-259": {
+   "family": "maps"
+  },
   "G3-261": {
    "family": "verb-forms"
   },
@@ -3801,6 +3862,20 @@
   },
   "G3-269": {
    "family": "alphabetical-order"
+  },
+  "G3-270": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-271": {
+   "family": "maps"
+  },
+  "G3-272": {
+   "family": "maps"
+  },
+  "G3-273": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-283": {
    "family": "base-ten"
@@ -4910,6 +4985,9 @@
   },
   "G3-920": {
    "family": "science-sort"
+  },
+  "G3-922": {
+   "family": "earth-and-space"
   },
   "G3-924": {
    "family": "habitats"

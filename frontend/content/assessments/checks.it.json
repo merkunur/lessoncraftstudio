@@ -38086,6 +38086,3895 @@
      }
     ]
    }
+  },
+  {
+   "unit": "it3-sci-materia",
+   "slug": "materia-stati-miscugli-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ghiaccio, acqua, vapore: i passaggi di stato",
+     "type": "G3-719",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Stesso volume, forma diversa",
+     "type": "G3-124",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "L’acqua sale: il volume di un sasso",
+     "type": "G3-255",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Separo un miscuglio",
+     "type": "G3-025",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9f1ed666af3698e0",
+       "9daa9e479ac12c68"
+      ],
+      [
+       "1195d2fabfe5f788",
+       "c7a3fbe0cdc4eb85"
+      ],
+      [
+       "ab1b7d53e17ce9bb",
+       "86a30d33d84b8551"
+      ],
+      [
+       "7f128219875936ce",
+       "d26801cab7fc8484"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       0
+      ],
+      [
+       320,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "02dc0d4ddf7fcdf3",
+       "6d55fca338984ea8"
+      ],
+      [
+       "9606125ba6362707",
+       "1b41c7ed18b13ba3"
+      ],
+      [
+       "455c72c95ae2efc8",
+       "8a9e9085b10c9192"
+      ],
+      [
+       "60b4f0fa9a4569fe",
+       "527cf1391557fbb9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       400,
+       0
+      ],
+      [
+       380,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-acqua",
+   "slug": "acqua-clima-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "I nostri dati del tempo",
+     "type": "G3-864",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Dalla sorgente al rubinetto",
+     "type": "G3-067",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Nel lavandino o all’isola ecologica?",
+     "type": "G3-886",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "La storia di un ghiacciaio",
+     "type": "G3-166",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6a83dbeb05eaf6f7",
+       "62e720de9550e9e9"
+      ],
+      [
+       "c55d72bffd0541c5",
+       "a185e6173b06ccb4"
+      ],
+      [
+       "36cea1d147887546",
+       "5e7e2781622c5b6b"
+      ],
+      [
+       "5e242be2e5ededb2",
+       "af235dc63ff17cf2"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       17
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "be39b104214b9e7f",
+       "f3e7db6c617767f9"
+      ],
+      [
+       "2072780a88a39d13",
+       "33834125339cd585"
+      ],
+      [
+       "e6bd14bc5732e00b",
+       "55fda6f7e0c148b2"
+      ],
+      [
+       "fe27a307a527e441",
+       "d368d98f9182c9c1"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       16
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-385",
+    "level": 2,
+    "taskA": "goccia-a",
+    "taskB": "goccia-b",
+    "points": [
+     {
+      "id": "giro",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-sci-terra",
+   "slug": "rocce-fossili-suolo-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Chi vive sotto le foglie morte?",
+     "type": "G3-121",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Granito, marmo, tufo: conosco le rocce",
+     "type": "G3-164",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "I fossili: tracce di vita antichissima",
+     "type": "G3-600",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "La Terra cambia: piano o all’improvviso",
+     "type": "G3-922",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "79cc1399288a4ba7",
+       "3bd60ee6927b0579"
+      ],
+      [
+       "fdde84836f2f6242",
+       "36a587dc86b02573"
+      ],
+      [
+       "3f20f60a87f1aba6",
+       "e4b9064d1c5dc1b2"
+      ],
+      [
+       "ac470637a6c1c8f6",
+       "8040c95b05a30847"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "96232d1ef4ddfe76",
+       "48bbf4372588c938"
+      ],
+      [
+       "633b7b949c69c7ae",
+       "539de402d2810795"
+      ],
+      [
+       "f5eb760150833191",
+       "2aa2bd9adce26fc7"
+      ],
+      [
+       "d2a98c624665a108",
+       "ecb9d290e7b8f871"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-corpo",
+   "slug": "corpo-umano-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ossa e muscoli: chi sostiene e chi tira",
+     "type": "G3-215",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Il mio battito: a riposo e dopo la corsa",
+     "type": "G3-216",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Inspiro, espiro: il viaggio dell’aria",
+     "type": "G3-023",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Il viaggio di un boccone",
+     "type": "G3-217",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Leggo l’etichetta",
+     "type": "G3-419",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8d77efee5c80d607",
+       "542ecd60580b4657"
+      ],
+      [
+       "6a63282d6917cccc",
+       "0d14ad92918df8da"
+      ],
+      [
+       "c384a48bc16f0508",
+       "cc982d0d418b52c0"
+      ],
+      [
+       "703bedc7c1377f7a",
+       "35b5c3cea631f8fe"
+      ],
+      [
+       "112c67655761bff2",
+       "e26efde19999e073"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3f3ad4e2c2fd48d8",
+       "a769f37322ab25b7"
+      ],
+      [
+       "fb6189fc2a801c75",
+       "0b4a533327b94b1d"
+      ],
+      [
+       "aa6aa1d0596a6278",
+       "09a9f45d397f8bca"
+      ],
+      [
+       "896e45fef5497d5a",
+       "61d27cd4d5c5be83"
+      ],
+      [
+       "98f5d0f51dc44562",
+       "6960e4d15d5d2c91"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-forze",
+   "slug": "forze-calamite-macchine-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Che cosa attira la calamita?",
+     "type": "G3-585",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "I poli della calamita e la bussola",
+     "type": "G3-722",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Il dinamometro: quanta forza serve?",
+     "type": "G3-256",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Leve e ingranaggi",
+     "type": "G3-203",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "938136280d5ee703",
+       "96bc93e756b1b960"
+      ],
+      [
+       "14faffa7fa6ca6da",
+       "8a46db344b6be7b4"
+      ],
+      [
+       "e0f2889df2aadc12",
+       "422e100d230c3f64"
+      ],
+      [
+       "21a3b6a49269a7bc",
+       "a890e1f87504c3c2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "163fb6a7bb95b851",
+       "120eeb8afbad0162"
+      ],
+      [
+       "9a4aac81bd7b0343",
+       "1c13160ffa42db64"
+      ],
+      [
+       "07d2dbd80d09d36b",
+       "b8010ad60f5abddb"
+      ],
+      [
+       "5598a60654585641",
+       "9c2004d680894312"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       13,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-583",
+    "level": 2,
+    "taskA": "prova-a",
+    "taskB": "prova-b",
+    "points": [
+     {
+      "id": "uguale",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "risposta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: preparare una prova giusta. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-energia",
+   "slug": "elettricita-computer-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Pericolo corrente: in casa e fuori",
+     "type": "G3-724",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Come funziona? Torcia e campanello",
+     "type": "G3-428",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Da dove viene la corrente?",
+     "type": "G3-725",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Se… allora…: comandato da un programma",
+     "type": "G3-222",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "178828a110122fe7",
+       "a7a244fe347d7148"
+      ],
+      [
+       "0f8360acb0bfbfbe",
+       "a48f9c0aff2b0692"
+      ],
+      [
+       "ffc152a0ec1106a1",
+       "c63a1024bd4b0a82"
+      ],
+      [
+       "f815ca8818481723",
+       "6ba9808959416c5c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "99af74e80d3b4b93",
+       "4fef483d5350f9ec"
+      ],
+      [
+       "2b7f80ffdc848c8b",
+       "5b3279c56389b248"
+      ],
+      [
+       "7c7a007c4a440f1c",
+       "dd554132d1103ede"
+      ],
+      [
+       "39b7147e1032d25e",
+       "d0f67a2d4a3a53a7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-723",
+    "level": 2,
+    "taskA": "circuito-a",
+    "taskB": "circuito-b",
+    "points": [
+     {
+      "id": "circuito",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "spiega",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: accendere la lampadina, spiegare il circuito. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-piante",
+   "slug": "piante-fiore-frutto-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le parti del fiore",
+     "type": "G3-392",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dal fiore al frutto e dal frutto al seme",
+     "type": "G3-126",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "La crescita di un fagiolo, settimana per settimana",
+     "type": "G3-127",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4ffe581fca9f633a",
+       "e97d45bc54de7da8"
+      ],
+      [
+       "59c80dc7fb2a4e10",
+       "acac580816f3d65d"
+      ],
+      [
+       "a0272573ddcfbb63",
+       "07921ad9be6d5136"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0d695c2d1f00134c",
+       "9c446fcbdfcb3458"
+      ],
+      [
+       "fd201cfdbe1a93af",
+       "6acd61578a60fd3d"
+      ],
+      [
+       "5d7551b6e26f4e67",
+       "4e670c15461f26b1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-213",
+    "level": 2,
+    "taskA": "chiave-a",
+    "taskB": "chiave-b",
+    "points": [
+     {
+      "id": "domande",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "separa",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: fare le domande di una chiave. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-animali",
+   "slug": "animali-adattamenti-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Farfalla e rana: due cicli a confronto",
+     "type": "G3-393",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Nascondersi per vivere: il mimetismo",
+     "type": "G3-598",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La rete del bosco: catene che si incrociano",
+     "type": "G3-713",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Il lupo e il cane: parenti diversi",
+     "type": "G3-928",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Come passano l’inverno?",
+     "type": "G3-924",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2944dbb9fc1c4053",
+       "8d4812efeb06c795"
+      ],
+      [
+       "5c140c5dd4950018",
+       "a5dcfe32b237a1dd"
+      ],
+      [
+       "e97e4283379f1421",
+       "5d01d8a0ce6dc498"
+      ],
+      [
+       "fb1b97a5c7ee40ac",
+       "8c914885260f4b4f"
+      ],
+      [
+       "d5383a464a55d44e",
+       "b97448032b43f8fb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "71de06ec101ae96c",
+       "d717c1b3a02f74a0"
+      ],
+      [
+       "63188dfe67072daf",
+       "4380bd9d3dfbf0a1"
+      ],
+      [
+       "d48424d7eaae48a2",
+       "70024ef0e005e157"
+      ],
+      [
+       "7a9c4c0f3f4233c3",
+       "bdcf0d91f5e5adc1"
+      ],
+      [
+       "3e47863e02c2fdaf",
+       "3760ee04d1703b92"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-cielo",
+   "slug": "sistema-solare-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Un modello di Sole, Terra e Luna",
+     "type": "G3-916",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "I pianeti del Sistema solare",
+     "type": "G3-394",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Perché cambiano le stagioni?",
+     "type": "G3-082",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Gli italiani nello spazio: linea del tempo",
+     "type": "G3-220",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "799ae00251517e67",
+       "46e517aa47240756"
+      ],
+      [
+       "dca82120197145d4",
+       "3e679f9163ce1dd2"
+      ],
+      [
+       "dd0dd91a279a9181",
+       "7d1d83febbcd2922"
+      ],
+      [
+       "3f27440f6aeae1f7",
+       "b25e88a7773e4b20"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2019,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "293e2524277558e0",
+       "1fd9fff872d57c85"
+      ],
+      [
+       "1390b088fb68e129",
+       "8402a70e5a552410"
+      ],
+      [
+       "f33728e9f84249a5",
+       "58d691a70603b0db"
+      ],
+      [
+       "202b94b83138c28d",
+       "2f6a9331d0ea33a5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2017,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-sci-sicurezza",
+   "slug": "bici-emergenze-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Segnali e regole per chi va in bici",
+     "type": "G3-214",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Prevedo il pericolo",
+     "type": "G3-732",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Il piano di fuga",
+     "type": "G3-607",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Piccole ferite: che cosa faccio?",
+     "type": "G3-887",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "79fde4511fc31a4f",
+       "9511340ee4b71b94"
+      ],
+      [
+       "b578837449f9172f",
+       "e8eb0d43cfb877b0"
+      ],
+      [
+       "a52f0c1a74e6d5ef",
+       "2678f4416f9ba120"
+      ],
+      [
+       "69f1f5f0445005cd",
+       "c49daff35b7d7aa6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ede9f574ce2cd5fb",
+       "ed6ee8d3ee7e2b24"
+      ],
+      [
+       "34ecd04938256e3c",
+       "1973f813cd676809"
+      ],
+      [
+       "2154b9c7314a93b0",
+       "a68679625ab7428c"
+      ],
+      [
+       "df2c6c414899c57d",
+       "f8a24d7ac4661c84"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-fonti",
+   "slug": "fonti-storiche-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Fonti materiali, scritte, visive, orali",
+     "type": "G3-735",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Chi ha fatto questa fonte, e perché?",
+     "type": "G3-861",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Anno, decennio, secolo, millennio",
+     "type": "G3-733",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Avanti Cristo, dopo Cristo: leggo le date",
+     "type": "G3-232",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "08020967fc1cbf7e",
+       "c14a43d8cd3935f2"
+      ],
+      [
+       "4a9274fcc2683440",
+       "29317d2240fa47ec"
+      ],
+      [
+       "4b9968325dc1aa13",
+       "5314f8b6f1df6fa4"
+      ],
+      [
+       "538b9d62b30076b3",
+       "2cc6abb4bedb7e4d"
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       0,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       500,
+       0
+      ],
+      [
+       0,
+       700
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9c8e1469ee3b8ec0",
+       "0b6f96c84c737726"
+      ],
+      [
+       "b993c594a4aacb18",
+       "bed95ca034e6575b"
+      ],
+      [
+       "d73a1f36e384476e",
+       "e62858a2ba83dd10"
+      ],
+      [
+       "8be586c32866effb",
+       "663245d5b03299b4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       2,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       600,
+       0
+      ],
+      [
+       0,
+       800
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-preistoria",
+   "slug": "preistoria-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I primi uomini: il fuoco e la pietra",
+     "type": "G3-230",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "I primi contadini del Neolitico",
+     "type": "G3-131",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Ötzi, l’uomo venuto dal ghiaccio",
+     "type": "G3-132",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "I nuraghi: torri di pietra della Sardegna",
+     "type": "G3-068",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b68ce84900b90104",
+       "8c4568bb4dc1d2ee"
+      ],
+      [
+       "08a650b3e3cd57fa",
+       "8de636f3b53a3f23"
+      ],
+      [
+       "bf4f9c1884a9e2b3",
+       "83e93a4e149a2708"
+      ],
+      [
+       "681f43d35d5089f8",
+       "b38a3268b77d9fbc"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a4a3263955cba32b",
+       "ce5bfe2f7564d92e"
+      ],
+      [
+       "22ae7f93a47334f7",
+       "f871fc40cb1c1b23"
+      ],
+      [
+       "e1a57b24cf42ec38",
+       "bab6701024a230b5"
+      ],
+      [
+       "bbd5188e619b4373",
+       "6e8565570bc22055"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-734",
+    "level": 2,
+    "taskA": "confronto-a",
+    "taskB": "confronto-b",
+    "points": [
+     {
+      "id": "notizie",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "invece",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "it3-soc-diritti",
+   "slug": "diritti-rispetto-rete-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "La Convenzione sui diritti dell’infanzia",
+     "type": "G3-708",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Bambini al lavoro: le leggi di una volta",
+     "type": "G3-079",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Vittima, bullo, chi guarda: fermare il bullismo",
+     "type": "G3-969",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "I miei dati in rete e chi mi aiuta",
+     "type": "G3-882",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c8e8ec8c959cb3d8",
+       "3a8a82f050245374"
+      ],
+      [
+       "2f17fb5db1d265ec",
+       "e99a0662a7f9c438"
+      ],
+      [
+       "6903219763277b18",
+       "0dabd3fea07eeb12"
+      ],
+      [
+       "e2c33f05bb691a72",
+       "31b6933b53c4b4cc"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "af6473d9b2f4257d",
+       "7642991dd1a05fde"
+      ],
+      [
+       "50864432561540f1",
+       "89fe6ec51d5d5a52"
+      ],
+      [
+       "e000912b7d3b6e93",
+       "a27dad3c697b58dd"
+      ],
+      [
+       "dad88c341e0896be",
+       "0ad42375d5beccc3"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-civilta",
+   "slug": "scrittura-prime-civilta-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Perché si scrive? La nascita della scrittura",
+     "type": "G3-257",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Cuneiforme, geroglifici, alfabeto",
+     "type": "G3-258",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Tra i fiumi e lungo il Nilo: Sumeri ed Egizi",
+     "type": "G3-259",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Popoli del mare: Cretesi, Fenici, Ebrei",
+     "type": "G3-270",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ruota, scrittura, stampa, treno: invenzioni in ordine",
+     "type": "G3-736",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2ac3b27ff391e4b1",
+       "b2e880d84103187b"
+      ],
+      [
+       "3fbbb9cfc53d0e4c",
+       "cb0a0c25fd230b60"
+      ],
+      [
+       "8b4e7b85cea16de5",
+       "3d59d2ad51ba48cd"
+      ],
+      [
+       "8ad03c41c77efe30",
+       "de5b99eecf6f2cad"
+      ],
+      [
+       "70f997429c553238",
+       "558052e725163eb7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c7a33e9d0b29f4d3",
+       "f167a02c9adfdfb6"
+      ],
+      [
+       "60fbda76141dd6d0",
+       "b029624f2c6a4bed"
+      ],
+      [
+       "23790b6666bfecdc",
+       "0ee9715c2fbe0dcb"
+      ],
+      [
+       "2ea82be225bcc9fc",
+       "4dadab413305670a"
+      ],
+      [
+       "a723c3ba311e2ac4",
+       "4bd51d9058e47baa"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-carte",
+   "slug": "carte-scala-bussola-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Dal modello alla carta: la scala",
+     "type": "G3-729",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Il reticolo: lettera e numero",
+     "type": "G3-616",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La bussola e il sole",
+     "type": "G3-432",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Continenti e oceani",
+     "type": "G3-396",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7b4f843029b1b97e",
+       "fa2a7f8680e70f0c"
+      ],
+      [
+       "a87e16f132472120",
+       "2e57abdab09a76ac"
+      ],
+      [
+       "2c08472ba6363634",
+       "d799a3c14757d794"
+      ],
+      [
+       "a3ed38832b19abf9",
+       "cc8e085f4cff77ab"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1fbcfc3a9d3f3c71",
+       "dbbbb924f1ab984f"
+      ],
+      [
+       "760aaf60a4c0a5e4",
+       "dd87d08b6541f050"
+      ],
+      [
+       "d59b94979a74160e",
+       "82f3e030cb4497f1"
+      ],
+      [
+       "66b660e2215cb838",
+       "73499f3682401f2b"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-029",
+    "level": 2,
+    "taskA": "mappa-a",
+    "taskB": "mappa-b",
+    "points": [
+     {
+      "id": "orienta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "arriva",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: orientare la pianta e raggiungere due punti. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-italia",
+   "slug": "italia-regioni-fiumi-citta-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La penisola, i mari, le isole",
+     "type": "G3-271",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Alpi, Appennini e pianure",
+     "type": "G3-042",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "I grandi fiumi e i laghi",
+     "type": "G3-414",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Le venti regioni e i loro capoluoghi",
+     "type": "G3-272",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Tesori d’Italia: siti UNESCO",
+     "type": "G3-205",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cb81ef4f7cd12fa8",
+       "83b05a18763ba2a0"
+      ],
+      [
+       "c98bb35b023861a6",
+       "5a7e77c3115395a2"
+      ],
+      [
+       "ab80f4395c8fefeb",
+       "5f1590661b3e1358"
+      ],
+      [
+       "2715fe60fb1ffd99",
+       "2644dd99172e9030"
+      ],
+      [
+       "7736062512bc5fd6",
+       "b1136a1f50490ca3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0e4aaa29894e43ee",
+       "59652fe9b647eaec"
+      ],
+      [
+       "27745cc407ce8cc0",
+       "0f539a07bc5cd162"
+      ],
+      [
+       "7a8cc9c84e753c40",
+       "67763282bf0c1f72"
+      ],
+      [
+       "41cef1c1a0b531c1",
+       "ed241492999adb6d"
+      ],
+      [
+       "4f643f3f830f355d",
+       "5120796841cf58e6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-stato",
+   "slug": "stato-italiano-europa-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il sindaco, la Giunta, il Consiglio comunale",
+     "type": "G3-415",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Eleggo un rappresentante: un voto vero",
+     "type": "G3-709",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Chi governa l’Italia?",
+     "type": "G3-037",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Le tasse: paghiamo insieme",
+     "type": "G3-621",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "L’Unione europea e l’ONU",
+     "type": "G2-423",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f76888400dfdca77",
+       "3bbb6b1a5d1cdcec"
+      ],
+      [
+       "bfd1a3ca9c39bc15",
+       "60a0834be4eae998"
+      ],
+      [
+       "d48b0a26c6f7d302",
+       "28ce0e4f77ecac00"
+      ],
+      [
+       "118d89eb01d8147b",
+       "7720bf338b703f7a"
+      ],
+      [
+       "39a85a3682e09046",
+       "03750be873559c1e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c882864b14d95996",
+       "15c9798af1fc6e4c"
+      ],
+      [
+       "ad6e76e30247b466",
+       "f31a3f99e2f06337"
+      ],
+      [
+       "dfcc6068f148ee01",
+       "23c3b0d45f9fa123"
+      ],
+      [
+       "28bd1a5fc06f05e7",
+       "8eef375f83780753"
+      ],
+      [
+       "48231bc303241118",
+       "46a8834e487b8c33"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-lavoro",
+   "slug": "lavoro-economia-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Dall’artigiano alla fabbrica",
+     "type": "G3-427",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dal grano alla pasta: mestieri in fila",
+     "type": "G3-716",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mestieri per tutte e per tutti",
+     "type": "G3-429",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "e495768acef60bcf",
+       "33237ffd17695c77"
+      ],
+      [
+       "da989de58d29175e",
+       "238acad2880b0785"
+      ],
+      [
+       "4746bd1d6a184348",
+       "2ee96a0cf6d8b5a3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "b71317128063dfb4",
+       "c3542012c62b814e"
+      ],
+      [
+       "96925cca77f0775a",
+       "1c835476886ba479"
+      ],
+      [
+       "dab63c44427f178d",
+       "81b3b3b528dde294"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it3-soc-patrimonio",
+   "slug": "patrimonio-territorio-classe-terza",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Statue, lapidi, vie: che cosa ricorda il mio paese?",
+     "type": "G3-201",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Una festa, una ricetta: ricerca",
+     "type": "G3-207",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "A piedi, in bici, in autobus, in auto",
+     "type": "G3-430",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Il nostro progetto per l’ambiente",
+     "type": "G3-228",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d3df716cf5646390",
+       "aeebc252f966512b"
+      ],
+      [
+       "0eeac7e516f28e5f",
+       "a046832fbe35f747"
+      ],
+      [
+       "886c9d074abd899c",
+       "f0281109af4c7018"
+      ],
+      [
+       "e551aab62ba7d9ba",
+       "0b8dd2912ecbc542"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       18,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1f75dcd6893f6aad",
+       "bada57341c4105c0"
+      ],
+      [
+       "461f13c487a2ca33",
+       "8d0843964865a396"
+      ],
+      [
+       "b1587828f53f6425",
+       "b8f10f02ed96b413"
+      ],
+      [
+       "5720e7923d985567",
+       "79a01c6f3eb0b452"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       16,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-623",
+    "level": 2,
+    "taskA": "lettera-a",
+    "taskB": "lettera-b",
+    "points": [
+     {
+      "id": "problema",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forma",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
   }
  ]
 }

@@ -8934,5 +8934,450 @@
     }
    }
   ]
+ },
+ "it3-sci-acqua": {
+  "type": "G3-385",
+  "level": 2,
+  "taskA": "goccia-a",
+  "taskB": "goccia-b",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Racconta il viaggio della goccia.",
+  "childNote": "Scrivi quattro o cinque frasi. Ogni parola del riquadro va usata una volta.",
+  "teacherNote": "Scrivi alla lavagna le quattro parole, in ordine alfabetico: condensazione, evaporazione, precipitazione, raccolta. Verifica A: la goccia parte dal mare. Verifica B: parte da un lago. Il racconto può essere in prima persona. La goccia può cadere come pioggia o come neve. Non togliere punti per l’ortografia, se la frase si capisce. Chi scrive con fatica può disegnare il giro con le frecce e dettarti le frasi: vale lo stesso.",
+  "points": [
+   {
+    "id": "giro",
+    "name": "Racconta un giro completo e in ordine",
+    "kind": "content",
+    "label": "Giro",
+    "notYet": {
+     "shows": "Il viaggio si ferma, oppure i passaggi sono in disordine.",
+     "example": "«La goccia piove e poi è nel mare.»"
+    },
+    "nearly": {
+     "shows": "L’ordine è giusto, ma manca un passaggio o la goccia non torna al punto di partenza.",
+     "example": "«Il sole la scalda e va in cielo. Poi piove.»"
+    },
+    "secure": {
+     "shows": "La goccia sale, forma la nuvola, cade e torna dove era partita.",
+     "example": "«… la pioggia cade sul monte, il fiume la porta giù e la goccia è di nuovo nel mare.»"
+    },
+    "next": {
+     "notYet": "Rifate il giro con la goccia di carta nei quattro angoli dell’aula: lezione 1, «Il ciclo dell’acqua».",
+     "nearly": "Chiedi soltanto: «E adesso dov’è?» finché il cerchio si chiude.",
+     "secure": "Fagli raccontare lo stesso giro in gennaio, con la neve."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Usa le parole al posto giusto",
+    "kind": "conventions",
+    "label": "Parole",
+    "notYet": {
+     "shows": "Le parole mancano o sono messe a caso.",
+     "example": "«La condensazione cade sulla terra.»"
+    },
+    "nearly": {
+     "shows": "Due o tre parole stanno al posto giusto.",
+     "example": "«Con l’evaporazione la goccia sale. Poi c’è la raccolta e piove.»"
+    },
+    "secure": {
+     "shows": "Tutte e quattro le parole indicano il passaggio giusto.",
+     "example": "«Il vapore si raffredda: è la condensazione.»"
+    },
+    "next": {
+     "notYet": "Abbinate ogni parola a un gesto: mano che sale, mani che si chiudono, dita che cadono, braccia che raccolgono.",
+     "nearly": "Fagli scrivere accanto a ogni parola il suo verbo: sale, si raffredda, cade, si raccoglie.",
+     "secure": "Chiedigli quale passaggio vede in cucina quando bolle la pasta."
+    }
+   }
+  ]
+ },
+ "it3-sci-forze": {
+  "type": "G3-583",
+  "level": 2,
+  "taskA": "prova-a",
+  "taskB": "prova-b",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Prepara una prova giusta e racconta.",
+  "childNote": "Cambia una cosa sola. Tutto il resto resta uguale.",
+  "teacherNote": "Due alunni alla volta, cinque minuti. Servono un libro e un cartone per la rampa, una macchinina, un metro e del nastro di carta. Verifica A: due pezzi di stoffa, uno liscio e uno ruvido. Verifica B: due fogli, carta liscia e carta vetrata fine. Prova prima tu, con la stessa rampa. Di’ soltanto: «Voglio sapere quale frena di più.» Non dire da dove far partire la macchinina e non correggere durante la prova. Se l’alunno la spinge, non fermarlo: alla fine chiedi «La tua prova è giusta? Che cosa cambieresti?» Vale anche la prova corretta dopo la domanda.",
+  "ui": {
+   "observeLine": "Parte {part}: preparare una prova giusta. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno prepara la prova",
+   "tpObsPart": "Preparare una prova giusta",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno prepara la prova, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno prepara la prova, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "uguale",
+    "name": "Cambia una cosa sola",
+    "kind": "content",
+    "label": "Prova giusta",
+    "notYet": {
+     "shows": "Cambia più cose insieme e non se ne accorge.",
+     "example": "La prima volta la lascia andare, la seconda la spinge."
+    },
+    "nearly": {
+     "shows": "Tiene uguale quasi tutto; il resto lo sistema dopo la domanda.",
+     "example": "«Ah, sono partito da più in alto. La rifaccio.»"
+    },
+    "secure": {
+     "shows": "Stessa rampa, stessa partenza, stessa macchinina: cambia soltanto la superficie.",
+     "example": "Fa un segno con il nastro per la partenza."
+    },
+    "next": {
+     "notYet": "Ripetete insieme la gara delle superfici, con un arbitro che controlla la partenza: lezione 3, «L’attrito frena».",
+     "nearly": "Prima di ogni prova fagli dire ad alta voce: «Uguale… uguale… diverso.»",
+     "secure": "Chiedigli perché conviene rifare ogni prova tre volte."
+    }
+   },
+   {
+    "id": "risposta",
+    "name": "Misura e risponde",
+    "kind": "conventions",
+    "label": "Risposta",
+    "notYet": {
+     "shows": "Dice quale gli sembra meglio, senza misurare.",
+     "example": "«Questa, perché è più bella.»"
+    },
+    "nearly": {
+     "shows": "Misura, ma non collega il numero alla domanda.",
+     "example": "«Trenta e settanta.» «E quindi?» «Questa frena.»"
+    },
+    "secure": {
+     "shows": "Dice i due numeri e conclude.",
+     "example": "«Qui si ferma dopo 30 centimetri, lì dopo 70: la prima frena di più.»"
+    },
+    "next": {
+     "notYet": "Fagli segnare con il nastro il punto di arrivo, prima di prendere il metro.",
+     "nearly": "Dagli la frase da finire: «Frena di più… perché…».",
+     "secure": "Fagli prevedere che cosa succede su una terza superficie."
+    }
+   }
+  ]
+ },
+ "it3-sci-energia": {
+  "type": "G3-723",
+  "level": 2,
+  "taskA": "circuito-a",
+  "taskB": "circuito-b",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Accendi la lampadina e spiega.",
+  "childNote": "Segui la strada con il dito: dalla pila alla pila.",
+  "teacherNote": "Un alunno alla volta, tre minuti, con la pila da 4,5 volt, la lampadina nel suo portalampada e due fili. Mai la presa di casa. Verifica A: i pezzi sono staccati. Verifica B: gli stessi pezzi, staccati, messi in un altro ordine sul banco e con i fili di un altro colore. Prova prima tu che la lampadina sia buona. Nessuno unisce i due poli con un filo solo: se succede, stacca subito, perché il filo si scalda. Aspetta in silenzio. Se l’alunno non sa da dove cominciare, di’ una volta: «Da dove parte la corrente?»",
+  "ui": {
+   "observeLine": "Parte {part}: accendere la lampadina, spiegare il circuito. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno lavora al circuito",
+   "tpObsPart": "Accendere la lampadina, spiegare il circuito",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno lavora al circuito, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno lavora al circuito, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "circuito",
+    "name": "Chiude il circuito",
+    "kind": "content",
+    "label": "Circuito",
+    "notYet": {
+     "shows": "Collega un filo solo o mette i due fili sullo stesso polo.",
+     "example": "Guarda la lampadina e aspetta."
+    },
+    "nearly": {
+     "shows": "Ci riesce dopo più tentativi, oppure dopo la domanda.",
+     "example": "«Forse questo va di là…» e sposta il filo."
+    },
+    "secure": {
+     "shows": "Parte da un polo, passa dalla lampadina e torna all’altro polo.",
+     "example": "Con il dito segue il giro intero."
+    },
+    "next": {
+     "notYet": "Riguardate i disegni riusciti e quelli falliti e cercate il giro intero: lezione 1, «Si accende o no? Il circuito».",
+     "nearly": "Fagli seguire con una matita il giro disegnato e poi quello vero.",
+     "secure": "Dagli un interruttore e chiedigli dove metterlo."
+    }
+   },
+   {
+    "id": "spiega",
+    "name": "Spiega perché si accende",
+    "kind": "conventions",
+    "label": "Spiegazione",
+    "notYet": {
+     "shows": "Dice «perché c’è la pila» oppure «perché ho messo i fili».",
+     "example": "«L’ho attaccata.»"
+    },
+    "nearly": {
+     "shows": "Dice che la corrente passa, non che deve tornare.",
+     "example": "«La corrente va nella lampadina.»"
+    },
+    "secure": {
+     "shows": "Dice che il circuito è chiuso e che la corrente fa il giro.",
+     "example": "«Adesso la strada è intera e la corrente torna alla pila.»"
+    },
+    "next": {
+     "notYet": "Fagli togliere un filo e raccontare che cosa è cambiato.",
+     "nearly": "Dagli le parole chiuso e aperto e fagliele usare con la lampadina accesa e spenta.",
+     "secure": "Chiedigli che cosa fa l’interruttore sulla parete, senza toccare niente."
+    }
+   }
+  ]
+ },
+ "it3-sci-piante": {
+  "type": "G3-213",
+  "level": 2,
+  "taskA": "chiave-a",
+  "taskB": "chiave-b",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Fai due domande da sì o no che separano le tre foglie.",
+  "childNote": "Una domanda buona si controlla guardando.",
+  "teacherNote": "Un alunno alla volta, tre minuti. Verifica A: tre foglie di piante diverse. Verifica B: altre tre foglie, sempre diverse fra loro. Scegli foglie che conosci, senza lattice né spine: per esempio una a forma di mano, una lunga e una con il bordo a dentini. Non serve sapere il nome della pianta. Chi non tocca volentieri indica con la matita. Se la domanda è «È bella?», chiedi una volta: «Tutti risponderebbero uguale?»",
+  "ui": {
+   "observeLine": "Parte {part}: fare le domande di una chiave. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno fa le domande",
+   "tpObsPart": "Fare le domande di una chiave",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno fa le domande, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno fa le domande, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "domande",
+    "name": "Fa domande che si controllano",
+    "kind": "content",
+    "label": "Domande",
+    "notYet": {
+     "shows": "Le domande parlano di gusti o non hanno risposta sì o no.",
+     "example": "«Ti piace questa?»"
+    },
+    "nearly": {
+     "shows": "Una domanda va bene, l’altra no, oppure la corregge dopo.",
+     "example": "«È grande?» «Grande quanto?» «Più della mia mano.»"
+    },
+    "secure": {
+     "shows": "Due domande a cui tutti rispondono uguale, guardando.",
+     "example": "«Il bordo ha i dentini?» «È più lunga di un dito?»"
+    },
+    "next": {
+     "notYet": "Giocate a indovinare la foglia con cinque domande: lezione 4, «Una chiave per trovare il nome della pianta».",
+     "nearly": "Fagli controllare ogni domanda con due compagni: rispondono uguale?",
+     "secure": "Aggiungi una quarta foglia: le due domande bastano ancora?"
+    }
+   },
+   {
+    "id": "separa",
+    "name": "Le domande dividono le tre foglie",
+    "kind": "conventions",
+    "label": "Divisione",
+    "notYet": {
+     "shows": "Alla fine le foglie sono ancora insieme.",
+     "example": "A tutte e tre si risponde sì."
+    },
+    "nearly": {
+     "shows": "Ne separa una; le altre due restano insieme.",
+     "example": "«Questa no. Queste due… boh.»"
+    },
+    "secure": {
+     "shows": "Dopo due domande ogni foglia è da sola.",
+     "example": "Le sposta sul banco in tre posti diversi."
+    },
+    "next": {
+     "notYet": "Cominciate con due foglie e una domanda sola.",
+     "nearly": "Fagli muovere le foglie a ogni risposta: sì da una parte, no dall’altra.",
+     "secure": "Fagli scrivere la chiave perché la provi un’altra coppia."
+    }
+   }
+  ]
+ },
+ "it3-soc-preistoria": {
+  "type": "G3-734",
+  "level": 2,
+  "taskA": "confronto-a",
+  "taskB": "confronto-b",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Scrivi il confronto.",
+  "childNote": "Scrivi da tre a cinque frasi. Parla prima di una cosa e poi dell’altra.",
+  "teacherNote": "Leggi ad alta voce la richiesta e lasciala alla lavagna. Verifica A: il cibo e la casa. Verifica B: gli strumenti e gli spostamenti. Il cartellone della classe resta coperto. Sono giuste tutte le notizie studiate: pietra scheggiata e pietra levigata, caccia e raccolta, agricoltura e allevamento, tende e ripari, case, nomadi e sedentari. Gli errori di ortografia non contano, se la frase si capisce. Chi scrive con fatica può dettarti l’ultima frase.",
+  "points": [
+   {
+    "id": "notizie",
+    "name": "Dà notizie giuste sui due periodi",
+    "kind": "content",
+    "label": "Notizie",
+    "notYet": {
+     "shows": "Parla di un periodo solo o scambia i due.",
+     "example": "«Nel Paleolitico avevano le mucche.»"
+    },
+    "nearly": {
+     "shows": "Una delle due cose è confrontata bene, l’altra a metà.",
+     "example": "«Nel Paleolitico cacciavano. Nel Neolitico avevano la casa.»"
+    },
+    "secure": {
+     "shows": "Tutte e due le cose sono dette per tutti e due i periodi.",
+     "example": "Verifica A: «Prima dormivano in tende e ripari, poi in case di legno e argilla.» Verifica B: «Prima erano nomadi, poi sedentari.»"
+    },
+    "next": {
+     "notYet": "Rimettete in ordine le strisce del confronto: lezione 5, «Paleolitico o Neolitico? Confronto».",
+     "nearly": "Dagli una tabella con quattro caselle e fagli riempire quella vuota.",
+     "secure": "Fagli aggiungere una cosa rimasta uguale nei due periodi."
+    }
+   },
+   {
+    "id": "invece",
+    "name": "Mette a confronto con «invece»",
+    "kind": "conventions",
+    "label": "Confronto",
+    "notYet": {
+     "shows": "Scrive due elenchi staccati o parole sparse.",
+     "example": "«Caccia. Tende. Grano.»"
+    },
+    "nearly": {
+     "shows": "Usa «invece», ma la frase non dice fra che cosa.",
+     "example": "«Invece c’era il grano.»"
+    },
+    "secure": {
+     "shows": "Almeno una frase unisce i due periodi con «invece».",
+     "example": "«Nel Paleolitico raccoglievano i frutti, nel Neolitico invece seminavano.»"
+    },
+    "next": {
+     "notYet": "Fagli dire il confronto a voce, con una mano per ogni periodo.",
+     "nearly": "Dagli l’inizio: «Nel Paleolitico…, nel Neolitico invece…».",
+     "secure": "Fagli usare anche «mentre» in una seconda frase."
+    }
+   }
+  ]
+ },
+ "it3-soc-carte": {
+  "type": "G3-029",
+  "level": 2,
+  "taskA": "mappa-a",
+  "taskB": "mappa-b",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Gira la pianta nel verso giusto e vai ai due punti.",
+  "childNote": "Prima cerca la porta sulla pianta.",
+  "teacherNote": "Un alunno alla volta, due minuti, in classe. Prepara la pianta dell’aula con la porta, la cattedra e quattro punti colorati; nessun cartellino a terra. Verifica A: punto rosso e punto blu. Verifica B: punto verde e punto giallo. Consegna la pianta capovolta, da un lato dell’aula. Chi si muove con difficoltà indica il percorso e dice dove si ferma: vale lo stesso. Non dire «girala»: fa parte della prova. Alla fine chiedi: «Come hai capito che eri arrivato qui?»",
+  "ui": {
+   "observeLine": "Parte {part}: orientare la pianta e raggiungere due punti. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno usa la pianta",
+   "tpObsPart": "Orientare la pianta e raggiungere due punti",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno usa la pianta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno usa la pianta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "orienta",
+    "name": "Gira la pianta nel verso giusto",
+    "kind": "content",
+    "label": "Orientare",
+    "notYet": {
+     "shows": "Tiene la pianta come gli arriva.",
+     "example": "Cammina verso la parete opposta."
+    },
+    "nearly": {
+     "shows": "La gira dopo un primo errore.",
+     "example": "«Aspetta, la porta è di là.»"
+    },
+    "secure": {
+     "shows": "Prima di partire cerca la porta o la cattedra e gira il foglio.",
+     "example": "La porta disegnata guarda la porta vera."
+    },
+    "next": {
+     "notYet": "Girate insieme le piante sul banco, finché tutte guardano la porta: lezione 5, «Orienteering in cortile».",
+     "nearly": "Mettigli una freccia adesiva sulla porta del disegno.",
+     "secure": "Chiedigli di rifarlo partendo da un altro angolo."
+    }
+   },
+   {
+    "id": "arriva",
+    "name": "Raggiunge i punti e li spiega",
+    "kind": "conventions",
+    "label": "Punti",
+    "notYet": {
+     "shows": "Arriva a un punto a caso o segue lo sguardo degli altri.",
+     "example": "«È qui?»"
+    },
+    "nearly": {
+     "shows": "Un punto è giusto, l’altro è vicino.",
+     "example": "Si ferma un banco più in là."
+    },
+    "secure": {
+     "shows": "Raggiunge tutti e due i punti e dice accanto a che cosa si trova.",
+     "example": "«Sono fra la cattedra e l’armadio, come sul foglio.»"
+    },
+    "next": {
+     "notYet": "Fate un percorso con un punto solo, vicino a un mobile grande.",
+     "nearly": "A ogni fermata chiedi: «Che cosa hai a destra? E sul foglio?»",
+     "secure": "Fagli segnare un punto nuovo per un compagno."
+    }
+   }
+  ]
+ },
+ "it3-soc-patrimonio": {
+  "type": "G3-623",
+  "level": 2,
+  "taskA": "lettera-a",
+  "taskB": "lettera-b",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Scrivi la lettera al Comune.",
+  "childNote": "Chi legge non è mai stato lì. Digli che cosa succede, dove e che cosa proponi.",
+  "teacherNote": "La lettera non si spedisce: i luoghi sono inventati. Leggi ad alta voce il caso e lascialo alla lavagna. Il saluto all’inizio e alla fine fa parte della prova, perciò non suggerirlo. Vanno bene tutte le proposte possibili, anche diverse dalla panchina o dal cestino. Gli errori di ortografia non contano, se la lettera si capisce. Chi scrive con fatica può dettarti la proposta.",
+  "points": [
+   {
+    "id": "problema",
+    "name": "Scrive il fatto, il luogo, la proposta",
+    "kind": "content",
+    "label": "Contenuto",
+    "notYet": {
+     "shows": "C’è soltanto una lamentela.",
+     "example": "«È una vergogna!»"
+    },
+    "nearly": {
+     "shows": "Due cose su tre: manca il luogo o manca la proposta.",
+     "example": "«Le persone aspettano in piedi alla fermata di via Olmo.»"
+    },
+    "secure": {
+     "shows": "Ci sono il fatto, il luogo e una proposta che si può fare.",
+     "example": "Verifica A: «Proponiamo una panchina alla fermata di via Olmo.» Verifica B: «Proponiamo due cestini davanti alla biblioteca.»"
+    },
+    "next": {
+     "notYet": "Smontate la lettera in tre pezzi, che cosa, dove, che cosa proponiamo: lezione 4, «Un problema del nostro Comune: indagine e proposta».",
+     "nearly": "Fagli sottolineare con tre colori fatto, luogo, proposta: quale manca?",
+     "secure": "Fagli aggiungere che cosa può fare la classe, intanto."
+    }
+   },
+   {
+    "id": "forma",
+    "name": "Scrive una lettera gentile",
+    "kind": "conventions",
+    "label": "Forma",
+    "notYet": {
+     "shows": "Mancano i saluti e il tono è un ordine.",
+     "example": "«Metteteli subito!»"
+    },
+    "nearly": {
+     "shows": "C’è un saluto solo, oppure una parte resta scortese.",
+     "example": "«Gentile Comune, fate qualcosa.»"
+    },
+    "secure": {
+     "shows": "Saluta all’inizio e alla fine, dà del voi o del Lei e chiede con gentilezza.",
+     "example": "«Gentile sindaca, vi chiediamo una panchina. Grazie. La classe terza.»"
+    },
+    "next": {
+     "notYet": "Leggete due lettere, una gentile e una no: a quale rispondereste?",
+     "nearly": "Fagli aggiungere «per favore» o «vi chiediamo» al posto di un ordine.",
+     "secure": "Fagli scrivere la busta, con il nome dell’ufficio."
+    }
+   }
+  ]
  }
 }

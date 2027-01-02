@@ -863,6 +863,23 @@
     "uccello"
    ]
   },
+  "abbinamenti-di-scienze-g1957-5": {
+   "pictures": [
+    "robin"
+   ],
+   "words": [
+    "consegne",
+    "finestra",
+    "girasole",
+    "guanti",
+    "mani",
+    "mela",
+    "passero",
+    "pettirosso",
+    "uccelli",
+    "uccello"
+   ]
+  },
   "abbinamenti-di-scienze-g2017-3": {
    "pictures": [],
    "words": [
@@ -892,6 +909,22 @@
     "topo"
    ]
   },
+  "abbinamenti-di-scienze-g2017-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "ghianda",
+    "mani",
+    "mela",
+    "nido",
+    "penna",
+    "penne",
+    "pigna",
+    "scoiattolo",
+    "topo",
+    "uova"
+   ]
+  },
   "abbinamenti-di-scienze-g2067-3": {
    "pictures": [],
    "words": [
@@ -908,6 +941,75 @@
     "orecchie",
     "pipistrello",
     "profumo"
+   ]
+  },
+  "abbinamenti-di-scienze-g2067-4": {
+   "pictures": [],
+   "words": [
+    "cane",
+    "cielo",
+    "consegne",
+    "erba",
+    "gatto",
+    "gufo",
+    "lombrico",
+    "naso",
+    "occhi",
+    "orecchie",
+    "pipistrello"
+   ]
+  },
+  "abbinamenti-di-scienze-g2067-5": {
+   "pictures": [],
+   "words": [
+    "cane",
+    "cielo",
+    "consegne",
+    "erba",
+    "gatto",
+    "gufo",
+    "latte",
+    "lombrico",
+    "naso",
+    "occhi",
+    "orecchie",
+    "pipistrello"
+   ]
+  },
+  "abbinamenti-di-scienze-g2081-3": {
+   "pictures": [],
+   "words": [
+    "ape",
+    "cane",
+    "consegne",
+    "orecchie",
+    "pioggia",
+    "tocchi",
+    "tocco"
+   ]
+  },
+  "abbinamenti-di-scienze-g2081-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "finestra",
+    "nuvola",
+    "orecchie",
+    "pioggia",
+    "tocchi",
+    "tocco",
+    "trattore"
+   ]
+  },
+  "abbinamenti-di-scienze-g2283-3": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "consegne",
+    "mani",
+    "pioggia",
+    "pozzanghere",
+    "sabbia"
    ]
   },
   "abbinamenti-di-scienze-g2283-4": {
@@ -939,6 +1041,21 @@
     "cintura",
     "consegne",
     "nuoto"
+   ]
+  },
+  "abbinamenti-di-scienze-g2615-4": {
+   "pictures": [],
+   "words": [
+    "cintura",
+    "consegne",
+    "giudici"
+   ]
+  },
+  "abbinamenti-di-scienze-g2615-5": {
+   "pictures": [],
+   "words": [
+    "cintura",
+    "consegne"
    ]
   },
   "abbinamenti-di-scienze-g2689-3": {
@@ -995,6 +1112,156 @@
     "mano",
     "martello",
     "vite"
+   ]
+  },
+  "abbinamenti-di-scienze-g2757-3": {
+   "pictures": [],
+   "words": [
+    "biglietto",
+    "consegne",
+    "impiegati",
+    "ombrello",
+    "panino",
+    "porta",
+    "scuolabus"
+   ]
+  },
+  "abbinamenti-di-scienze-g3205-3": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "museo",
+    "scienza"
+   ]
+  },
+  "abbinamenti-di-scienze-g3215-4": {
+   "pictures": [
+    "brain",
+    "heart"
+   ],
+   "words": [
+    "bibite",
+    "cervello",
+    "denti",
+    "ginocchio",
+    "muscoli",
+    "ossa",
+    "osso",
+    "porta",
+    "scheletro"
+   ]
+  },
+  "abbinamenti-di-scienze-g3215-5": {
+   "pictures": [
+    "brain",
+    "heart"
+   ],
+   "words": [
+    "bibite",
+    "cervello",
+    "denti",
+    "gomito",
+    "muscoli",
+    "ossa",
+    "osso",
+    "porta",
+    "scheletro"
+   ]
+  },
+  "abbinamenti-di-scienze-g3230-3": {
+   "pictures": [],
+   "words": [
+    "mano",
+    "rami",
+    "scimmie"
+   ]
+  },
+  "abbinamenti-di-scienze-g3230-4": {
+   "pictures": [],
+   "words": [
+    "mano",
+    "rami",
+    "scimmie"
+   ]
+  },
+  "abbinamenti-di-scienze-g3233-3": {
+   "pictures": [],
+   "words": [
+    "cavalli",
+    "cervi",
+    "dita",
+    "mani",
+    "mano",
+    "tori"
+   ]
+  },
+  "abbinamenti-di-scienze-g3233-4": {
+   "pictures": [],
+   "words": [
+    "cavalli",
+    "cervi",
+    "cervo",
+    "dita",
+    "mani",
+    "mano",
+    "tori",
+    "toro"
+   ]
+  },
+  "abbinamenti-di-scienze-g3233-5": {
+   "pictures": [],
+   "words": [
+    "cavalli",
+    "cervi",
+    "dita",
+    "mani",
+    "mano",
+    "tori"
+   ]
+  },
+  "abbinamenti-di-scienze-g3708-3": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "ragazzi"
+   ]
+  },
+  "abbinamenti-di-scienze-g3708-4": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "ragazzi"
+   ]
+  },
+  "abbinamenti-di-scienze-g3719-4": {
+   "pictures": [],
+   "words": [
+    "burro",
+    "fontana",
+    "fornello",
+    "gocce",
+    "pentola"
+   ]
+  },
+  "abbinamenti-di-scienze-g3719-5": {
+   "pictures": [],
+   "words": [
+    "cioccolato",
+    "fornello",
+    "pentola"
+   ]
+  },
+  "abbinamenti-di-scienze-g3722-3": {
+   "pictures": [],
+   "words": [
+    "maglione",
+    "montagna"
+   ]
+  },
+  "abbinamenti-di-scienze-g3722-4": {
+   "pictures": [],
+   "words": [
+    "montagna"
    ]
   },
   "abbinamenti-di-scienze-k205-2": {
@@ -1666,6 +1933,24 @@
     "sailboat"
    ],
    "words": []
+  },
+  "abbinamento-g3188-3": {
+   "pictures": [],
+   "words": [
+    "dinosauri",
+    "pioggia",
+    "rocce",
+    "roccia",
+    "scudi"
+   ]
+  },
+  "abbinamento-g3188-4": {
+   "pictures": [],
+   "words": [
+    "rocce",
+    "roccia",
+    "scarpe"
+   ]
   },
   "abbinamento-k173-2": {
    "pictures": [
@@ -3920,6 +4205,21 @@
     "ost"
    ]
   },
+  "ambienti-degli-animali-g2380-4": {
+   "pictures": [
+    "camel",
+    "elephant",
+    "lion",
+    "squirrel",
+    "toucan",
+    "walrus",
+    "woodpecker"
+   ],
+   "words": [
+    "rami",
+    "ramo"
+   ]
+  },
   "ambienti-degli-animali-g2857-3": {
    "pictures": [
     "dog",
@@ -3943,6 +4243,86 @@
     "piatto",
     "righello",
     "schiaccianoci"
+   ]
+  },
+  "ambienti-degli-animali-g2857-4": {
+   "pictures": [
+    "cat",
+    "ruler",
+    "squirrel"
+   ],
+   "words": [
+    "airone",
+    "anatra",
+    "bocca",
+    "cannuccia",
+    "coniglio",
+    "consegne",
+    "denti",
+    "dita",
+    "farfalla",
+    "gatto",
+    "mela",
+    "passero",
+    "pesci",
+    "piatto",
+    "righello",
+    "schiaccianoci",
+    "scoiattolo"
+   ]
+  },
+  "ambienti-degli-animali-g2857-5": {
+   "pictures": [
+    "dog",
+    "rabbit",
+    "ruler"
+   ],
+   "words": [
+    "airone",
+    "anatra",
+    "bocca",
+    "cane",
+    "cannuccia",
+    "coniglio",
+    "consegne",
+    "denti",
+    "dita",
+    "farfalla",
+    "mela",
+    "passero",
+    "pesci",
+    "piatto",
+    "righello",
+    "schiaccianoci"
+   ]
+  },
+  "ambienti-degli-animali-g3713-3": {
+   "pictures": [],
+   "words": [
+    "bruco",
+    "formaggio",
+    "funghi",
+    "ghiande",
+    "pasta",
+    "pomodoro",
+    "quercia",
+    "topo",
+    "volpe"
+   ]
+  },
+  "ambienti-degli-animali-g3924-3": {
+   "pictures": [
+    "hedgehog",
+    "squirrel"
+   ],
+   "words": [
+    "farfalla",
+    "lucertola",
+    "ombrello",
+    "riccio",
+    "rondine",
+    "scoiattolo",
+    "tulipano"
    ]
   },
   "amici-del-10-dolci-e-dolciumi-k457-2": {
@@ -10577,6 +10957,41 @@
     "consegne"
    ]
   },
+  "classificare-categorie-g1958-3": {
+   "pictures": [
+    "book"
+   ],
+   "words": [
+    "consegne",
+    "libro",
+    "occhi"
+   ]
+  },
+  "classificare-categorie-g1958-4": {
+   "pictures": [
+    "book"
+   ],
+   "words": [
+    "consegne",
+    "libro",
+    "occhi"
+   ]
+  },
+  "classificare-categorie-g2139-3": {
+   "pictures": [
+    "refrigerator",
+    "stove"
+   ],
+   "words": [
+    "consegne",
+    "cucina",
+    "frigorifero",
+    "lampadina",
+    "lavatrice",
+    "mano",
+    "televisore"
+   ]
+  },
   "classificare-categorie-g2139-4": {
    "pictures": [
     "refrigerator",
@@ -10643,6 +11058,30 @@
     "sassofono",
     "tromba",
     "violino"
+   ]
+  },
+  "classificare-categorie-g3417-3": {
+   "pictures": [],
+   "words": [
+    "colla",
+    "dipingere",
+    "libri",
+    "pennello",
+    "porta",
+    "scatole",
+    "vasi"
+   ]
+  },
+  "classificare-categorie-g3417-4": {
+   "pictures": [],
+   "words": [
+    "colla",
+    "libri",
+    "libro",
+    "pennello",
+    "porta",
+    "scatole",
+    "vasi"
    ]
   },
   "classificare-categorie-k744-2": {
@@ -10747,6 +11186,20 @@
     "rana"
    ]
   },
+  "classifichiamo-le-scienze-g1072-5": {
+   "pictures": [
+    "frog"
+   ],
+   "words": [
+    "consegne",
+    "nido",
+    "nuvola",
+    "pesce",
+    "rana",
+    "sole",
+    "uovo"
+   ]
+  },
   "classifichiamo-le-scienze-g1074-3": {
    "pictures": [
     "rainy",
@@ -10811,6 +11264,21 @@
     "uccelli"
    ]
   },
+  "classifichiamo-le-scienze-g1201-4": {
+   "pictures": [
+    "chameleon",
+    "duck",
+    "fox",
+    "gecko",
+    "iguana",
+    "owl",
+    "seagull",
+    "zebra"
+   ],
+   "words": [
+    "uccelli"
+   ]
+  },
   "classifichiamo-le-scienze-g1202-3": {
    "pictures": [
     "elephant",
@@ -10819,6 +11287,18 @@
     "octopus",
     "rabbit",
     "shark",
+    "whale"
+   ],
+   "words": []
+  },
+  "classifichiamo-le-scienze-g1202-5": {
+   "pictures": [
+    "cat",
+    "elephant",
+    "fish",
+    "lion",
+    "octopus",
+    "rabbit",
     "whale"
    ],
    "words": []
@@ -10986,6 +11466,49 @@
     "tavolo"
    ]
   },
+  "classifichiamo-le-scienze-g1626-5": {
+   "pictures": [
+    "drum",
+    "guitar"
+   ],
+   "words": [
+    "armadio",
+    "bocca",
+    "chitarra",
+    "consegne",
+    "dita",
+    "mani",
+    "righello",
+    "riso",
+    "scatola",
+    "tamburo",
+    "tavolo"
+   ]
+  },
+  "classifichiamo-le-scienze-g1628-3": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "bicchieri",
+    "collo",
+    "consegne",
+    "orecchio",
+    "sedia",
+    "telefono"
+   ]
+  },
+  "classifichiamo-le-scienze-g1628-5": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "bicchieri",
+    "collo",
+    "consegne",
+    "orecchio",
+    "sedia",
+    "telefono"
+   ]
+  },
   "classifichiamo-le-scienze-g1629": {
    "pictures": [
     "mirror"
@@ -11103,6 +11626,17 @@
     "porta"
    ]
   },
+  "classifichiamo-le-scienze-g1768-4": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "cane",
+    "consegne",
+    "denti",
+    "gatto",
+    "orecchie"
+   ]
+  },
   "classifichiamo-le-scienze-g1898-3": {
    "pictures": [
     "glass",
@@ -11217,6 +11751,41 @@
     "penna"
    ]
   },
+  "classifichiamo-le-scienze-g2066-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mani"
+   ]
+  },
+  "classifichiamo-le-scienze-g2066-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mani"
+   ]
+  },
+  "classifichiamo-le-scienze-g2072-4": {
+   "pictures": [
+    "broom",
+    "fan",
+    "heater",
+    "whisk"
+   ],
+   "words": [
+    "aspirapolvere",
+    "candela",
+    "consegne",
+    "frusta",
+    "lampade",
+    "mano",
+    "prese",
+    "sbattitore",
+    "scopa",
+    "torcia",
+    "ventilatore"
+   ]
+  },
   "classifichiamo-le-scienze-g2073-3": {
    "pictures": [
     "clock",
@@ -11237,6 +11806,25 @@
     "torce",
     "torcia",
     "tostapane"
+   ]
+  },
+  "classifichiamo-le-scienze-g2073-4": {
+   "pictures": [
+    "fridge",
+    "iron"
+   ],
+   "words": [
+    "consegne",
+    "ferro da stiro",
+    "forno",
+    "frigorifero",
+    "orologi",
+    "orologio",
+    "polso",
+    "presa",
+    "tablet",
+    "telecomando",
+    "torce"
    ]
   },
   "classifichiamo-le-scienze-g2584-3": {
@@ -11266,10 +11854,53 @@
     "uovo sodo"
    ]
   },
+  "classifichiamo-le-scienze-g2596-4": {
+   "pictures": [],
+   "words": [
+    "cioccolato",
+    "consegne",
+    "gelato",
+    "ghiacciolo",
+    "lago",
+    "mano",
+    "pane",
+    "piatto",
+    "scienza",
+    "sole",
+    "succo",
+    "uovo sodo"
+   ]
+  },
+  "classifichiamo-le-scienze-g2596-5": {
+   "pictures": [],
+   "words": [
+    "candela",
+    "cioccolato",
+    "consegne",
+    "gelato",
+    "mano",
+    "pane",
+    "piatto",
+    "scienza",
+    "uovo sodo"
+   ]
+  },
   "classifichiamo-le-scienze-g2617-3": {
    "pictures": [],
    "words": [
     "cestini",
+    "consegne",
+    "fontana",
+    "libro",
+    "piedi",
+    "scuolabus"
+   ]
+  },
+  "classifichiamo-le-scienze-g2617-4": {
+   "pictures": [],
+   "words": [
+    "cestini",
+    "cestino",
     "consegne",
     "fontana",
     "libro",
@@ -11332,6 +11963,30 @@
     "succo"
    ]
   },
+  "classifichiamo-le-scienze-g2690-5": {
+   "pictures": [
+    "apple",
+    "book",
+    "key",
+    "pencil"
+   ],
+   "words": [
+    "bicchiere",
+    "consegne",
+    "dentifricio",
+    "dito",
+    "latte",
+    "libro",
+    "matita",
+    "mela",
+    "miele",
+    "olio",
+    "piatto",
+    "sabbia",
+    "scatola",
+    "succo"
+   ]
+  },
   "classifichiamo-le-scienze-g2691-3": {
    "pictures": [],
    "words": [
@@ -11342,6 +11997,18 @@
     "cucchiai",
     "olio",
     "sabbia"
+   ]
+  },
+  "classifichiamo-le-scienze-g2691-4": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "bicchieri",
+    "consegne",
+    "cucchiai",
+    "latte",
+    "olio",
+    "riso"
    ]
   },
   "classifichiamo-le-scienze-g2694-3": {
@@ -11368,6 +12035,22 @@
     "picchio"
    ]
   },
+  "classifichiamo-le-scienze-g2742-4": {
+   "pictures": [
+    "squirrel",
+    "woodpecker"
+   ],
+   "words": [
+    "consegne",
+    "fiori",
+    "ghiande",
+    "lombrico",
+    "mani",
+    "picchio",
+    "scoiattolo",
+    "tappeto"
+   ]
+  },
   "classifichiamo-le-scienze-g2743-3": {
    "pictures": [],
    "words": [
@@ -11380,6 +12063,36 @@
     "ragni",
     "ragno",
     "scarabeo",
+    "vespe"
+   ]
+  },
+  "classifichiamo-le-scienze-g2743-4": {
+   "pictures": [],
+   "words": [
+    "api",
+    "barattolo",
+    "cavalletta",
+    "centopiedi",
+    "coccinella",
+    "consegne",
+    "farfalla",
+    "lombrico",
+    "ragni",
+    "ragno",
+    "vespe"
+   ]
+  },
+  "classifichiamo-le-scienze-g2743-5": {
+   "pictures": [],
+   "words": [
+    "api",
+    "barattolo",
+    "centopiedi",
+    "consegne",
+    "formica",
+    "lombrico",
+    "ragni",
+    "ragno",
     "vespe"
    ]
   },
@@ -11396,6 +12109,21 @@
     "carrozzina",
     "consegne",
     "dita"
+   ]
+  },
+  "classifichiamo-le-scienze-g2746-4": {
+   "pictures": [
+    "bicycle",
+    "car",
+    "slide"
+   ],
+   "words": [
+    "altalena",
+    "bicicletta",
+    "carrozzina",
+    "consegne",
+    "dita",
+    "schiaccianoci"
    ]
   },
   "classifichiamo-le-scienze-g2753-3": {
@@ -11465,6 +12193,185 @@
     "piedi",
     "porta",
     "spray"
+   ]
+  },
+  "classifichiamo-le-scienze-g2900-5": {
+   "pictures": [
+    "bicycle",
+    "bus"
+   ],
+   "words": [
+    "autobus",
+    "bicicletta",
+    "camini",
+    "consegne",
+    "finestra",
+    "porta",
+    "spray"
+   ]
+  },
+  "classifichiamo-le-scienze-g3024-3": {
+   "pictures": [],
+   "words": [
+    "cucina",
+    "olio",
+    "orecchie",
+    "palloncino",
+    "riso",
+    "sabbia"
+   ]
+  },
+  "classifichiamo-le-scienze-g3024-4": {
+   "pictures": [],
+   "words": [
+    "barattolo",
+    "caramella",
+    "cucina",
+    "miele",
+    "palloncino"
+   ]
+  },
+  "classifichiamo-le-scienze-g3024-5": {
+   "pictures": [],
+   "words": [
+    "barattolo",
+    "cucina",
+    "miele",
+    "olio",
+    "palloncino",
+    "sabbia"
+   ]
+  },
+  "classifichiamo-le-scienze-g3121-3": {
+   "pictures": [
+    "snail"
+   ],
+   "words": [
+    "centopiedi",
+    "dito",
+    "formica",
+    "lombrico",
+    "mani",
+    "millepiedi",
+    "ragno"
+   ]
+  },
+  "classifichiamo-le-scienze-g3121-4": {
+   "pictures": [
+    "snail"
+   ],
+   "words": [
+    "centopiedi",
+    "dito",
+    "formica",
+    "lombrico",
+    "mani",
+    "millepiedi",
+    "ragno"
+   ]
+  },
+  "classifichiamo-le-scienze-g3131-3": {
+   "pictures": [],
+   "words": [
+    "agricoltori",
+    "capre",
+    "ceramica",
+    "latte",
+    "pecore",
+    "vasi"
+   ]
+  },
+  "classifichiamo-le-scienze-g3164-3": {
+   "pictures": [],
+   "words": [
+    "chiodo",
+    "goccia",
+    "isola",
+    "occhi",
+    "occhiali",
+    "rocce",
+    "roccia"
+   ]
+  },
+  "classifichiamo-le-scienze-g3164-4": {
+   "pictures": [],
+   "words": [
+    "chiodo",
+    "goccia",
+    "isola",
+    "occhi",
+    "occhiali",
+    "rocce",
+    "roccia"
+   ]
+  },
+  "classifichiamo-le-scienze-g3164-5": {
+   "pictures": [],
+   "words": [
+    "chiodo",
+    "goccia",
+    "isola",
+    "occhi",
+    "occhiali",
+    "rocce",
+    "roccia"
+   ]
+  },
+  "classifichiamo-le-scienze-g3225-3": {
+   "pictures": [
+    "starfish"
+   ],
+   "words": [
+    "onde",
+    "pomodoro",
+    "spiaggia",
+    "stella marina"
+   ]
+  },
+  "classifichiamo-le-scienze-g3583-3": {
+   "pictures": [],
+   "words": [
+    "asciugamano",
+    "righello",
+    "tappeto"
+   ]
+  },
+  "classifichiamo-le-scienze-g3725-4": {
+   "pictures": [],
+   "words": [
+    "fiumi",
+    "sole"
+   ]
+  },
+  "classifichiamo-le-scienze-g3734-4": {
+   "pictures": [],
+   "words": [
+    "ascia",
+    "tende"
+   ]
+  },
+  "classifichiamo-le-scienze-g3734-5": {
+   "pictures": [],
+   "words": [
+    "ascia",
+    "tende"
+   ]
+  },
+  "classifichiamo-le-scienze-g3735-4": {
+   "pictures": [],
+   "words": [
+    "fotografia",
+    "osso",
+    "pettine",
+    "porta",
+    "tocco"
+   ]
+  },
+  "classifichiamo-le-scienze-g3735-5": {
+   "pictures": [],
+   "words": [
+    "porta",
+    "tocco"
    ]
   },
   "classifichiamo-le-scienze-k041-2": {
@@ -13065,6 +13972,26 @@
     "navi"
    ]
   },
+  "comprensione-del-testo-g2089-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mappamondo",
+    "medicina",
+    "microscopio",
+    "navi"
+   ]
+  },
+  "comprensione-del-testo-g2089-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mappamondo",
+    "medicina",
+    "microscopio",
+    "navi"
+   ]
+  },
   "comprensione-del-testo-g2254-2": {
    "pictures": [],
    "words": [
@@ -13149,6 +14076,73 @@
     "sacchi a pelo",
     "tenda",
     "torcia"
+   ]
+  },
+  "comprensione-del-testo-g2301": {
+   "pictures": [],
+   "words": [
+    "casco",
+    "consegne",
+    "piedi",
+    "testa"
+   ]
+  },
+  "comprensione-del-testo-g2301-4": {
+   "pictures": [],
+   "words": [
+    "casco",
+    "consegne",
+    "piedi",
+    "testa"
+   ]
+  },
+  "comprensione-del-testo-g2301-5": {
+   "pictures": [],
+   "words": [
+    "casco",
+    "consegne",
+    "piedi",
+    "testa"
+   ]
+  },
+  "comprensione-del-testo-g2420-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "museo"
+   ]
+  },
+  "comprensione-del-testo-g2420-4": {
+   "pictures": [],
+   "words": [
+    "consegne"
+   ]
+  },
+  "comprensione-del-testo-g2421": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "corona",
+    "scatola",
+    "testa"
+   ]
+  },
+  "comprensione-del-testo-g2421-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "corona",
+    "scatola",
+    "testa"
+   ]
+  },
+  "comprensione-del-testo-g2421-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "corona",
+    "scatola",
+    "testa"
    ]
   },
   "comprensione-del-testo-g2624-3": {
@@ -13286,6 +14280,116 @@
     "testa"
    ]
   },
+  "comprensione-del-testo-g3068-3": {
+   "pictures": [],
+   "words": []
+  },
+  "comprensione-del-testo-g3079-3": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "fotografia"
+   ]
+  },
+  "comprensione-del-testo-g3079-4": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "fotografia"
+   ]
+  },
+  "comprensione-del-testo-g3132-3": {
+   "pictures": [],
+   "words": [
+    "ascia",
+    "betulla",
+    "cereali",
+    "cervo",
+    "detective",
+    "lama",
+    "montagna",
+    "scatola",
+    "spalla",
+    "zaino"
+   ]
+  },
+  "comprensione-del-testo-g3257-3": {
+   "pictures": [],
+   "words": [
+    "pecore"
+   ]
+  },
+  "comprensione-del-testo-g3258-3": {
+   "pictures": [],
+   "words": []
+  },
+  "comprensione-del-testo-g3258-4": {
+   "pictures": [],
+   "words": []
+  },
+  "comprensione-del-testo-g3270-3": {
+   "pictures": [],
+   "words": [
+    "agricoltori",
+    "cedro",
+    "nave"
+   ]
+  },
+  "comprensione-del-testo-g3270-4": {
+   "pictures": [],
+   "words": [
+    "agricoltori",
+    "cedro",
+    "nave"
+   ]
+  },
+  "comprensione-del-testo-g3273-3": {
+   "pictures": [
+    "lion"
+   ],
+   "words": [
+    "consegna",
+    "fiore",
+    "giglio",
+    "leone",
+    "lingua",
+    "scuolabus",
+    "toro"
+   ]
+  },
+  "comprensione-del-testo-g3418-3": {
+   "pictures": [],
+   "words": [
+    "dinosauri",
+    "dinosauro",
+    "libro",
+    "mais",
+    "museo",
+    "telefono",
+    "vestiti"
+   ]
+  },
+  "comprensione-del-testo-g3418-4": {
+   "pictures": [],
+   "words": [
+    "dinosauri",
+    "libro",
+    "mais",
+    "museo"
+   ]
+  },
+  "comprensione-del-testo-g3429-3": {
+   "pictures": [],
+   "words": [
+    "agricoltore",
+    "consegna",
+    "cuoco",
+    "denti",
+    "giudici",
+    "infermiere",
+    "sarta"
+   ]
+  },
   "comprensione-del-testo-g3501-3": {
    "pictures": [],
    "words": [
@@ -13356,6 +14460,27 @@
    "pictures": [],
    "words": [
     "righello"
+   ]
+  },
+  "comprensione-del-testo-g3861-3": {
+   "pictures": [],
+   "words": [
+    "autore",
+    "fotografia"
+   ]
+  },
+  "comprensione-del-testo-g3861-4": {
+   "pictures": [],
+   "words": [
+    "autore",
+    "fotografia"
+   ]
+  },
+  "comprensione-del-testo-g3861-5": {
+   "pictures": [],
+   "words": [
+    "autore",
+    "fotografia"
    ]
   },
   "comprensione-del-testo-g3970-3": {
@@ -15374,6 +16499,26 @@
     "quaderno",
     "sedia",
     "taxi"
+   ]
+  },
+  "contare-le-monete-g2835-5": {
+   "pictures": [
+    "barber",
+    "chair",
+    "mechanic",
+    "taxi"
+   ],
+   "words": [
+    "consegne",
+    "matita",
+    "nuoto",
+    "pane",
+    "pantaloni",
+    "pomodori",
+    "quaderno",
+    "sedia",
+    "taxi",
+    "tennis"
    ]
   },
   "contare-le-monete-g3181-3": {
@@ -25066,6 +26211,12 @@
     "puppe",
     "schmetterling"
    ]
+  },
+  "esperimento-galleggia-o-affonda-g2382": {
+   "pictures": [
+    "metal-nail"
+   ],
+   "words": []
   },
   "etsi-esineet-k955-3": {
    "pictures": [],
@@ -36404,6 +37555,13 @@
     "sole"
    ]
   },
+  "grafici-e-dati-g2747-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "teatro"
+   ]
+  },
   "grafici-e-dati-g2747-4": {
    "pictures": [],
    "words": [
@@ -36417,6 +37575,45 @@
    "words": [
     "consegne",
     "teatro"
+   ]
+  },
+  "grafici-e-dati-g3127-3": {
+   "pictures": [],
+   "words": [
+    "righello"
+   ]
+  },
+  "grafici-e-dati-g3166-3": {
+   "pictures": [],
+   "words": [
+    "montagna"
+   ]
+  },
+  "grafici-e-dati-g3166-4": {
+   "pictures": [],
+   "words": [
+    "montagna"
+   ]
+  },
+  "grafici-e-dati-g3864-3": {
+   "pictures": [],
+   "words": [
+    "righello",
+    "sole"
+   ]
+  },
+  "grafici-e-dati-g3864-4": {
+   "pictures": [],
+   "words": [
+    "righello",
+    "sole"
+   ]
+  },
+  "grafici-e-dati-g3864-5": {
+   "pictures": [],
+   "words": [
+    "righello",
+    "sole"
    ]
   },
   "grafici-e-dati-giocattoli-g1144-3": {
@@ -44425,6 +45622,41 @@
     "bog"
    ]
   },
+  "i-cinque-sensi-g1357-3": {
+   "pictures": [
+    "cake",
+    "ear",
+    "eye",
+    "feather",
+    "flashlight",
+    "hand",
+    "lights",
+    "lollipop",
+    "nose",
+    "rose",
+    "sand",
+    "saxophone",
+    "tongue",
+    "whistle"
+   ],
+   "words": []
+  },
+  "i-cinque-sensi-g1357-4": {
+   "pictures": [
+    "ear",
+    "eye",
+    "flower",
+    "hand",
+    "lollipop",
+    "nose",
+    "piano",
+    "sand",
+    "star",
+    "tongue",
+    "violin"
+   ],
+   "words": []
+  },
   "i-cinque-sensi-g1358-2": {
    "pictures": [
     "chocolate",
@@ -44774,6 +46006,26 @@
     "dito",
     "latte",
     "spazzolino"
+   ]
+  },
+  "igiene-e-buone-abitudini-g3023-3": {
+   "pictures": [],
+   "words": [
+    "bottiglia",
+    "candela",
+    "cannuccia",
+    "naso",
+    "palloncino"
+   ]
+  },
+  "igiene-e-buone-abitudini-g3023-4": {
+   "pictures": [],
+   "words": [
+    "bottiglia",
+    "cannuccia",
+    "fiore",
+    "naso",
+    "palloncino"
    ]
   },
   "igiene-e-buone-abitudini-k380-3": {
@@ -45163,6 +46415,10 @@
    "words": []
   },
   "il-corpo-umano-g1356-5": {
+   "pictures": [],
+   "words": []
+  },
+  "il-corpo-umano-g1356-6": {
    "pictures": [],
    "words": []
   },
@@ -45562,6 +46818,37 @@
     "satelliti",
     "sole",
     "uccelli"
+   ]
+  },
+  "il-tempo-atmosferico-g2136-5": {
+   "pictures": [],
+   "words": [
+    "cielo",
+    "consegne",
+    "nuvole",
+    "pecore",
+    "pioggia",
+    "piume",
+    "satelliti",
+    "sole",
+    "uccelli"
+   ]
+  },
+  "il-tempo-atmosferico-g3904-3": {
+   "pictures": [],
+   "words": [
+    "sole",
+    "temporale",
+    "temporali"
+   ]
+  },
+  "il-tempo-atmosferico-g3904-4": {
+   "pictures": [],
+   "words": [
+    "lago",
+    "sole",
+    "temporale",
+    "temporali"
    ]
   },
   "il-tempo-atmosferico-k101": {
@@ -66467,6 +67754,18 @@
    ],
    "words": []
   },
+  "le-parti-della-pianta-g1376": {
+   "pictures": [],
+   "words": [
+    "fiore"
+   ]
+  },
+  "le-parti-della-pianta-g1376-2": {
+   "pictures": [],
+   "words": [
+    "fiore"
+   ]
+  },
   "le-parti-della-pianta-g1376-3": {
    "pictures": [],
    "words": [
@@ -66586,6 +67885,17 @@
     "tarassaco"
    ]
   },
+  "le-parti-della-pianta-g1765-5": {
+   "pictures": [],
+   "words": [
+    "api",
+    "consegne",
+    "fiore",
+    "fiori",
+    "porta",
+    "tarassaco"
+   ]
+  },
   "le-parti-della-pianta-g1955-4": {
    "pictures": [],
    "words": [
@@ -66596,6 +67906,26 @@
     "ravanelli",
     "ravanello",
     "vaso"
+   ]
+  },
+  "le-parti-della-pianta-g2076-4": {
+   "pictures": [],
+   "words": [
+    "consegne"
+   ]
+  },
+  "le-parti-della-pianta-g2364-2": {
+   "pictures": [],
+   "words": [
+    "api",
+    "sole"
+   ]
+  },
+  "le-parti-della-pianta-g2364-3": {
+   "pictures": [],
+   "words": [
+    "api",
+    "sole"
    ]
   },
   "le-parti-della-pianta-g2600-3": {
@@ -66636,6 +67966,26 @@
     "volano"
    ]
   },
+  "le-parti-della-pianta-g2600-5": {
+   "pictures": [
+    "blackberry",
+    "coconut"
+   ],
+   "words": [
+    "acero",
+    "autunno",
+    "betulla",
+    "ciliegia",
+    "cocco",
+    "consegne",
+    "ghiande",
+    "noce",
+    "scoiattolo",
+    "tarassaco",
+    "uccelli",
+    "volano"
+   ]
+  },
   "le-parti-della-pianta-g2601-3": {
    "pictures": [],
    "words": [
@@ -66659,6 +68009,49 @@
     "trifoglio"
    ]
   },
+  "le-parti-della-pianta-g2601-4": {
+   "pictures": [],
+   "words": [
+    "ape",
+    "api",
+    "ciliegio",
+    "consegne",
+    "farfalle",
+    "fiore",
+    "fiori",
+    "lavanda",
+    "mani",
+    "mela",
+    "melo",
+    "pini",
+    "pino",
+    "porta",
+    "profumo",
+    "querce",
+    "quercia"
+   ]
+  },
+  "le-parti-della-pianta-g2601-5": {
+   "pictures": [],
+   "words": [
+    "ape",
+    "api",
+    "ciliegio",
+    "consegne",
+    "farfalle",
+    "fiore",
+    "fiori",
+    "lavanda",
+    "mani",
+    "mela",
+    "melo",
+    "pini",
+    "porta",
+    "profumo",
+    "querce",
+    "quercia"
+   ]
+  },
   "le-parti-della-pianta-g2696-3": {
    "pictures": [],
    "words": [
@@ -66673,6 +68066,33 @@
     "trifoglio"
    ]
   },
+  "le-parti-della-pianta-g2696-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "dente",
+    "fiore",
+    "fiori",
+    "leone",
+    "sentieri",
+    "tarassaco",
+    "trifoglio"
+   ]
+  },
+  "le-parti-della-pianta-g2696-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "dente",
+    "fiore",
+    "fiori",
+    "leone",
+    "sentieri",
+    "tarassaco",
+    "tocchi",
+    "trifoglio"
+   ]
+  },
   "le-parti-della-pianta-g2903-3": {
    "pictures": [],
    "words": [
@@ -66683,6 +68103,53 @@
     "mani",
     "vasi",
     "vaso"
+   ]
+  },
+  "le-parti-della-pianta-g2903-4": {
+   "pictures": [],
+   "words": [
+    "armadio",
+    "consegne",
+    "finestra",
+    "goccia",
+    "mani",
+    "vasi",
+    "vaso"
+   ]
+  },
+  "le-parti-della-pianta-g2903-5": {
+   "pictures": [],
+   "words": [
+    "armadio",
+    "consegne",
+    "finestra",
+    "goccia",
+    "mani",
+    "vasi",
+    "vaso"
+   ]
+  },
+  "le-parti-della-pianta-g3126-3": {
+   "pictures": [],
+   "words": [
+    "ciliegia",
+    "cucina",
+    "fiore",
+    "pomodoro",
+    "porta"
+   ]
+  },
+  "le-parti-della-pianta-g3213-3": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "fiore",
+    "fiori",
+    "mani",
+    "occhi",
+    "ranuncolo",
+    "tarassaco",
+    "trifoglio"
    ]
   },
   "le-stagioni-g1089": {
@@ -66784,6 +68251,24 @@
     "ramo",
     "sole",
     "valigia"
+   ]
+  },
+  "le-stagioni-g3082-3": {
+   "pictures": [],
+   "words": [
+    "cielo",
+    "lampada",
+    "mappamondo",
+    "sole"
+   ]
+  },
+  "le-stagioni-g3082-4": {
+   "pictures": [],
+   "words": [
+    "cielo",
+    "lampada",
+    "mappamondo",
+    "sole"
    ]
   },
   "le-stagioni-k322-2": {
@@ -84127,11 +85612,33 @@
     "isole"
    ]
   },
+  "mappe-e-punti-cardinali-g1196-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "fotografia",
+    "isola",
+    "isole"
+   ]
+  },
   "mappe-e-punti-cardinali-g1379-3": {
    "pictures": [],
    "words": [
     "mappa",
     "tenda"
+   ]
+  },
+  "mappe-e-punti-cardinali-g1379-4": {
+   "pictures": [],
+   "words": [
+    "mappa"
+   ]
+  },
+  "mappe-e-punti-cardinali-g1379-5": {
+   "pictures": [],
+   "words": [
+    "mappa",
+    "ponte"
    ]
   },
   "mappe-e-punti-cardinali-g1660-3": {
@@ -84156,6 +85663,25 @@
   "mappe-e-punti-cardinali-g1660-4": {
    "pictures": [
     "cow",
+    "lifeguard",
+    "skiing"
+   ],
+   "words": [
+    "barca",
+    "consegne",
+    "formaggio",
+    "montagna",
+    "mucche",
+    "onde",
+    "piatti",
+    "porta",
+    "riso",
+    "sciare",
+    "uva"
+   ]
+  },
+  "mappe-e-punti-cardinali-g1660-5": {
+   "pictures": [
     "lifeguard",
     "skiing"
    ],
@@ -84341,6 +85867,27 @@
     "profumo"
    ]
   },
+  "mappe-e-punti-cardinali-g2034-4": {
+   "pictures": [],
+   "words": [
+    "cancello",
+    "consegne",
+    "fontana",
+    "mano",
+    "mappa",
+    "testa"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2096-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "dito",
+    "fiume",
+    "roccia",
+    "sabbia"
+   ]
+  },
   "mappe-e-punti-cardinali-g2096-4": {
    "pictures": [],
    "words": [
@@ -84370,6 +85917,17 @@
     "onde"
    ]
   },
+  "mappe-e-punti-cardinali-g2284-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "finestra",
+    "montagna",
+    "montagne",
+    "ombrelloni",
+    "onde"
+   ]
+  },
   "mappe-e-punti-cardinali-g2369-3": {
    "pictures": [],
    "words": [
@@ -84377,6 +85935,12 @@
    ]
   },
   "mappe-e-punti-cardinali-g2369-4": {
+   "pictures": [],
+   "words": [
+    "cardinali"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2369-5": {
    "pictures": [],
    "words": [
     "cardinali"
@@ -84391,6 +85955,10 @@
    "words": []
   },
   "mappe-e-punti-cardinali-g2370-4": {
+   "pictures": [],
+   "words": []
+  },
+  "mappe-e-punti-cardinali-g2505-3": {
    "pictures": [],
    "words": []
   },
@@ -84411,10 +85979,27 @@
     "olmo"
    ]
   },
+  "mappe-e-punti-cardinali-g2618-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "fotografia",
+    "musei",
+    "olmo"
+   ]
+  },
   "mappe-e-punti-cardinali-g2679-3": {
    "pictures": [
     "cow"
    ],
+   "words": [
+    "consegne",
+    "metropolitana",
+    "montagna"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2679-4": {
+   "pictures": [],
    "words": [
     "consegne",
     "metropolitana",
@@ -84443,6 +86028,33 @@
     "calcio",
     "consegne",
     "porta"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2695-4": {
+   "pictures": [],
+   "words": [
+    "calcio",
+    "consegne",
+    "porta"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2695-5": {
+   "pictures": [],
+   "words": [
+    "calcio",
+    "consegne",
+    "porta"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2833-3": {
+   "pictures": [],
+   "words": [
+    "blocchi",
+    "carrozzina",
+    "consegne",
+    "dito",
+    "mappa",
+    "olmo"
    ]
   },
   "mappe-e-punti-cardinali-g2833-4": {
@@ -84493,6 +86105,85 @@
     "uccelli"
    ]
   },
+  "mappe-e-punti-cardinali-g2886-5": {
+   "pictures": [
+    "robin"
+   ],
+   "words": [
+    "consegne",
+    "pipistrelli",
+    "ponte",
+    "ricci",
+    "rospi",
+    "uccelli"
+   ]
+  },
+  "mappe-e-punti-cardinali-g2901-4": {
+   "pictures": [
+    "lighthouse"
+   ],
+   "words": [
+    "consegne",
+    "faro",
+    "musei",
+    "navi"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3073-3": {
+   "pictures": [],
+   "words": [
+    "cardinali",
+    "consegna",
+    "lingua",
+    "lingue"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3271-4": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "dito",
+    "isola",
+    "isole",
+    "pasta"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3271-5": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "dito",
+    "isola",
+    "isole",
+    "pasta"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3272-3": {
+   "pictures": [],
+   "words": [
+    "consegna"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3396-3": {
+   "pictures": [],
+   "words": []
+  },
+  "mappe-e-punti-cardinali-g3616-3": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "piscina",
+    "ponte"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3729-3": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "righello",
+    "tavolo"
+   ]
+  },
   "mappe-e-punti-cardinali-g3775-3": {
    "pictures": [
     "pool"
@@ -84503,6 +86194,24 @@
     "piscina",
     "porta",
     "teatro"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3888-4": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "montagna",
+    "sentieri",
+    "telefono"
+   ]
+  },
+  "mappe-e-punti-cardinali-g3888-5": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "montagna",
+    "sentieri",
+    "telefono"
    ]
   },
   "mappe-e-punti-cardinali-k183": {
@@ -86613,11 +88322,46 @@
     "torcia"
    ]
   },
+  "membri-della-famiglia-g2362": {
+   "pictures": [],
+   "words": []
+  },
+  "membri-della-famiglia-g2362-2": {
+   "pictures": [],
+   "words": []
+  },
+  "membri-della-famiglia-g2625-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "fiocchi",
+    "fotografia",
+    "grembiuli",
+    "occhi"
+   ]
+  },
   "membri-della-famiglia-g2822-3": {
    "pictures": [],
    "words": [
     "consegne",
     "metropolitane",
+    "scuolabus"
+   ]
+  },
+  "membri-della-famiglia-g2822-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "giardini",
+    "metropolitane"
+   ]
+  },
+  "membri-della-famiglia-g2822-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "metropolitane",
+    "museo",
     "scuolabus"
    ]
   },
@@ -86644,6 +88388,18 @@
     "museo",
     "porta",
     "tablet",
+    "telefono",
+    "televisore"
+   ]
+  },
+  "membri-della-famiglia-g2830-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "cucchiaio",
+    "forchetta",
+    "museo",
+    "porta",
     "telefono",
     "televisore"
    ]
@@ -87502,6 +89258,24 @@
     "ramo"
    ]
   },
+  "mi-presento-g2083-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "nastro",
+    "quercia",
+    "ramo"
+   ]
+  },
+  "mi-presento-g2083-5": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "nastro",
+    "quercia",
+    "ramo"
+   ]
+  },
   "mi-presento-g2614-3": {
    "pictures": [],
    "words": [
@@ -88230,6 +90004,13 @@
     "zucca"
    ]
   },
+  "misurazione-g2902-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mercurio"
+   ]
+  },
   "misurazione-g2902-4": {
    "pictures": [],
    "words": [
@@ -88244,9 +90025,58 @@
     "mercurio"
    ]
   },
+  "misurazione-g3124-3": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "caraffa",
+    "ciotola",
+    "goccia"
+   ]
+  },
+  "misurazione-g3124-4": {
+   "pictures": [],
+   "words": [
+    "bicchiere",
+    "caraffa",
+    "goccia"
+   ]
+  },
   "misurazione-g3176-3": {
    "pictures": [],
    "words": []
+  },
+  "misurazione-g3255-3": {
+   "pictures": [],
+   "words": [
+    "caraffa"
+   ]
+  },
+  "misurazione-g3255-4": {
+   "pictures": [],
+   "words": [
+    "caraffa"
+   ]
+  },
+  "misurazione-g3256-3": {
+   "pictures": [],
+   "words": [
+    "libri",
+    "matite",
+    "scatola",
+    "tappeto",
+    "tavolo"
+   ]
+  },
+  "misurazione-g3256-4": {
+   "pictures": [],
+   "words": [
+    "libri",
+    "matite",
+    "scatola",
+    "tappeto",
+    "tavolo"
+   ]
   },
   "misurazione-g3639-3": {
    "pictures": [],
@@ -105812,6 +107642,22 @@
     "recinto"
    ]
   },
+  "produzione-scritta-g2422-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "tablet",
+    "telefono"
+   ]
+  },
+  "produzione-scritta-g2422-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "tablet",
+    "telefono"
+   ]
+  },
   "produzione-scritta-g3704-3": {
    "pictures": [],
    "words": []
@@ -106480,6 +108326,43 @@
    ],
    "words": []
   },
+  "raccolta-differenziata-g2348-5": {
+   "pictures": [
+    "bolt",
+    "can",
+    "cereal",
+    "comb",
+    "glue",
+    "jam",
+    "lettuce",
+    "saucepan",
+    "shampoo",
+    "spoon",
+    "sunscreen",
+    "toothbrush",
+    "water"
+   ],
+   "words": []
+  },
+  "raccolta-differenziata-g2348-6": {
+   "pictures": [
+    "bolt",
+    "can",
+    "cereal",
+    "comb",
+    "glue",
+    "leaf",
+    "notebook",
+    "pepper",
+    "saucepan",
+    "shampoo",
+    "spoon",
+    "sunscreen",
+    "toothbrush",
+    "water"
+   ],
+   "words": []
+  },
   "raccolta-differenziata-g2693-3": {
    "pictures": [
     "banana"
@@ -106491,6 +108374,57 @@
     "panino",
     "succo",
     "yogurt"
+   ]
+  },
+  "raccolta-differenziata-g2693-4": {
+   "pictures": [
+    "apple",
+    "banana"
+   ],
+   "words": [
+    "banana",
+    "biscotti",
+    "consegne",
+    "mela",
+    "panino",
+    "succo",
+    "yogurt"
+   ]
+  },
+  "raccolta-differenziata-g3886-3": {
+   "pictures": [],
+   "words": [
+    "bottiglia",
+    "colla",
+    "fiori",
+    "fiumi",
+    "giardino",
+    "insalata",
+    "isola",
+    "lavandino",
+    "medicine",
+    "olio",
+    "pasta",
+    "pennelli",
+    "porta",
+    "vaso"
+   ]
+  },
+  "raccolta-differenziata-g3886-4": {
+   "pictures": [],
+   "words": [
+    "bottiglia",
+    "fiori",
+    "fiumi",
+    "isola",
+    "lavandino",
+    "mani",
+    "medicine",
+    "olio",
+    "pane",
+    "raccolto",
+    "unghie",
+    "vaso"
    ]
   },
   "raekkefoelge-og-livscyklusser-g2115-3": {
@@ -120701,6 +122635,30 @@
     "volpe"
    ]
   },
+  "sequenze-e-cicli-di-vita-g2698-5": {
+   "pictures": [
+    "cow",
+    "fox",
+    "frog",
+    "rabbit"
+   ],
+   "words": [
+    "bruchi",
+    "bruco",
+    "cavalletta",
+    "coniglio",
+    "consegne",
+    "erba",
+    "ghianda",
+    "leone",
+    "mucca",
+    "passero",
+    "rana",
+    "sole",
+    "topo",
+    "volpe"
+   ]
+  },
   "sequenze-e-cicli-di-vita-g2744-4": {
    "pictures": [],
    "words": [
@@ -120748,6 +122706,202 @@
     "scarpe",
     "telefono"
    ]
+  },
+  "sequenze-e-cicli-di-vita-g2754-5": {
+   "pictures": [],
+   "words": [
+    "cappotto",
+    "consegne",
+    "cucire",
+    "gelato",
+    "pane",
+    "panettiere",
+    "pani",
+    "scarpe",
+    "telefono"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3025-3": {
+   "pictures": [],
+   "words": [
+    "barattolo",
+    "bicchiere",
+    "cucina",
+    "sabbia",
+    "sole"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3025-4": {
+   "pictures": [],
+   "words": [
+    "barattolo",
+    "bicchiere",
+    "cucina",
+    "sabbia",
+    "sole"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3025-5": {
+   "pictures": [],
+   "words": [
+    "barattolo",
+    "bicchiere",
+    "cucina",
+    "sabbia",
+    "sole"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3049-3": {
+   "pictures": [],
+   "words": [
+    "abete",
+    "abete rosso",
+    "cartella",
+    "castagno",
+    "pioppo",
+    "violini"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3067-3": {
+   "pictures": [],
+   "words": [
+    "fiume",
+    "mani",
+    "porta",
+    "rubinetto",
+    "tubi",
+    "tubo"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3067-4": {
+   "pictures": [],
+   "words": [
+    "fiume",
+    "porta",
+    "rubinetto",
+    "tubi"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3217-3": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "caramelle",
+    "denti",
+    "muscoli",
+    "naso",
+    "pane",
+    "succhi"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3217-4": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "denti",
+    "muscoli",
+    "naso",
+    "pane",
+    "succhi"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3220-3": {
+   "pictures": [],
+   "words": [
+    "luna"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3231-3": {
+   "pictures": [],
+   "words": [
+    "cavallo",
+    "cervi",
+    "fiume",
+    "mappa",
+    "pesci",
+    "piedi",
+    "porta",
+    "raccoglitori",
+    "ragazzi"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3231-4": {
+   "pictures": [],
+   "words": [
+    "cavallo",
+    "cervi",
+    "fiume",
+    "mappa",
+    "pesci",
+    "piedi",
+    "raccoglitori",
+    "ragazzi"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3232-3": {
+   "pictures": [],
+   "words": [
+    "calendari"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3232-4": {
+   "pictures": [],
+   "words": [
+    "calendari"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3232-5": {
+   "pictures": [],
+   "words": [
+    "calendari"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3428-4": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "interruttore",
+    "lampadina",
+    "porta",
+    "presa",
+    "torce",
+    "torcia"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3709-3": {
+   "pictures": [],
+   "words": [
+    "cabina",
+    "consegna"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3733-3": {
+   "pictures": [],
+   "words": [
+    "cielo"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3733-4": {
+   "pictures": [],
+   "words": [
+    "cielo"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3733-5": {
+   "pictures": [],
+   "words": [
+    "cielo"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3736-3": {
+   "pictures": [],
+   "words": [
+    "libri"
+   ]
+  },
+  "sequenze-e-cicli-di-vita-g3736-4": {
+   "pictures": [],
+   "words": []
   },
   "sequenze-e-cicli-di-vita-k749": {
    "pictures": [],
@@ -123933,6 +126087,76 @@
    "pictures": [],
    "words": [
     "sole"
+   ]
+  },
+  "sole-luna-e-pianeti-g2368-6": {
+   "pictures": [],
+   "words": [
+    "sole"
+   ]
+  },
+  "sole-luna-e-pianeti-g3600-3": {
+   "pictures": [],
+   "words": [
+    "dinosauro",
+    "mani",
+    "montagna",
+    "palme",
+    "pesce",
+    "pesci",
+    "roccia"
+   ]
+  },
+  "sole-luna-e-pianeti-g3600-4": {
+   "pictures": [],
+   "words": [
+    "dinosauro",
+    "mani",
+    "montagna",
+    "palme",
+    "pesce",
+    "pesci",
+    "roccia"
+   ]
+  },
+  "sole-luna-e-pianeti-g3600-5": {
+   "pictures": [],
+   "words": [
+    "dinosauro",
+    "mani",
+    "montagna",
+    "palme",
+    "pesce",
+    "pesci",
+    "roccia"
+   ]
+  },
+  "sole-luna-e-pianeti-g3922-3": {
+   "pictures": [],
+   "words": [
+    "fiume",
+    "fiumi",
+    "garage",
+    "letto",
+    "nuvola",
+    "porta",
+    "roccia",
+    "sabbia"
+   ]
+  },
+  "sole-luna-e-pianeti-g3922-4": {
+   "pictures": [],
+   "words": [
+    "fiume",
+    "fiumi",
+    "garage",
+    "montagna",
+    "montagne",
+    "nuvola",
+    "pioggia",
+    "porta",
+    "sabbia",
+    "spiaggia"
    ]
   },
   "sole-luna-e-pianeti-k097-2": {
@@ -133358,7 +135582,40 @@
     "porta"
    ]
   },
+  "storie-in-sequenza-g2123-5": {
+   "pictures": [],
+   "words": [
+    "camion",
+    "capra",
+    "consegne",
+    "formaggio",
+    "latte",
+    "miele",
+    "mucca",
+    "olio",
+    "pecora",
+    "porta"
+   ]
+  },
   "storie-in-sequenza-g2288-3": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mano",
+    "nave",
+    "spalle"
+   ]
+  },
+  "storie-in-sequenza-g2288-4": {
+   "pictures": [],
+   "words": [
+    "consegne",
+    "mano",
+    "nave",
+    "spalle"
+   ]
+  },
+  "storie-in-sequenza-g2288-5": {
    "pictures": [],
    "words": [
     "consegne",
@@ -133370,6 +135627,19 @@
   "storie-in-sequenza-g2378-3": {
    "pictures": [],
    "words": []
+  },
+  "storie-in-sequenza-g3427-3": {
+   "pictures": [],
+   "words": [
+    "camion",
+    "consegna",
+    "falegname",
+    "sarta",
+    "scarpa",
+    "scarpe",
+    "scatola",
+    "scatole"
+   ]
   },
   "storie-in-sequenza-k095": {
    "pictures": [],

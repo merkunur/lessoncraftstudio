@@ -23058,6 +23058,3256 @@
      "together": "Il mappamondo che gira: un dito nell’aria fa girare una palla invisibile e si ferma. «Sono arrivato in…» e si dice un posto, vicino o lontanissimo, e che cosa si farebbe lì per prima cosa quest’estate."
     }
    ]
+  },
+  {
+   "id": "itsci3-early",
+   "slug": "supplenza-scienze-classe-terza-autunno",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: autunno",
+   "metaTitle": "Supplenza di scienze, classe terza, autunno",
+   "metaDescription": "Supplenza di scienze, classe terza, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "spare": true,
+     "together": "Dove va a finire? Scegli un animale e di’ che ha sete. Da che cosa beve, lì dove vive? Ogni fila propone un posto diverso: un tronco cavo, una foglia, un abbeveratoio. L’animale successivo lo sceglie chi ha dato l’ultima risposta."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:materials",
+     "type": "G2-348",
+     "pause": "Scrollate le mani come se fossero bagnate, prima in basso, poi in alto. Sono asciutte? Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:food-chains",
+     "type": "G2-698"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "spare": true,
+     "together": "Nove parole: la classe racconta la lezione con nove parole esatte, non una di più. Ogni alunno ne offre una, e tu le scrivi. Poi si tolgono le meno utili finché il conto torna."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-middle",
+   "slug": "supplenza-scienze-classe-terza-inverno",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: inverno",
+   "metaTitle": "Supplenza di scienze, classe terza, inverno",
+   "metaDescription": "Supplenza di scienze, classe terza, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:draw-what-you-observe",
+     "type": "G2-076",
+     "spare": true,
+     "together": "Numeri della natura: scrivi alla lavagna 2, 4, 6, 8 e 0. Per ogni numero la classe cerca un essere vivente che abbia proprio tante zampe. E lo zero? Ce ne sono più di quanti si pensi."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:changes-of-state",
+     "type": "G3-719",
+     "pause": "In piedi! Camminate sul posto nella neve alta: ginocchia su, dodici passi lenti. Battete gli stivali e sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:skeleton-muscles",
+     "type": "G3-215"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:cup-telephone",
+     "type": "G1-628",
+     "spare": true,
+     "together": "Il titolo sbagliato: inventa per oggi un titolo assurdo, per esempio «Il giorno in cui studiammo le ciabatte». La classe lo corregge una parola per volta, finché dice la verità."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-late",
+   "slug": "supplenza-scienze-classe-terza-primavera",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: primavera",
+   "metaTitle": "Supplenza di scienze, classe terza, primavera",
+   "metaDescription": "Supplenza di scienze, classe terza, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:with-or-without-electricity",
+     "type": "G2-072",
+     "spare": true,
+     "together": "L’inventore pigro: «Vorrei bere senza alzarmi». La classe progetta una macchina con cinque pezzi al massimo, e tu la disegni come te la dettano, anche se viene storta. Alla fine si collauda a gesti."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:energy-sources",
+     "type": "G3-725",
+     "pause": "Siete girasoli: il viso segue un sole che va piano da una parte all’altra dell’aula. Tramonto, seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:how-a-device-works",
+     "type": "G3-428"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:light-through-materials",
+     "type": "G1-630",
+     "spare": true,
+     "together": "L’inventario dei gesti: quali tre movimenti ha fatto di più la mano, oggi? Si ripetono piano, in fila, come una danza cortissima. Poi la mano si posa sul banco, e anche il resto."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-1",
+   "slug": "supplenza-scienze-classe-terza-settimana-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 1",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 1",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:draw-what-you-observe",
+     "type": "G2-076",
+     "spare": true,
+     "together": "Lo scienziato scettico: di’ con aria sicura «Le cose grandi pesano sempre di più». Chi trova un esempio che ti smentisce? Un palloncino e un sasso bastano a farti cambiare idea. Poi provi con un’altra frase sbagliata."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:forest-species-hunt",
+     "type": "G2-742",
+     "pause": "Girate una manovella enorme, cinque giri avanti e cinque indietro. La pompa si è riempita. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:body-parts",
+     "type": "G1-356",
+     "spare": true,
+     "together": "Che cosa resta nel colino? Ripetete in fretta quello che avete fatto. Poi chiudete gli occhi: quale parola è rimasta? Tre alunni la dicono ad alta voce. Spesso sono tre parole diverse."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-2",
+   "slug": "supplenza-scienze-classe-terza-settimana-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 2",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 2",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:three-soils-and-water",
+     "type": "G2-283",
+     "spare": true,
+     "together": "L’identikit del materiale: un alunno sceglie in segreto un oggetto che vede e ne dice tre qualità, senza la forma e senza il colore. La classe indica. Dopo quattro giri si vota la qualità che ha aiutato di più."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:water-is-liquid",
+     "type": "G2-690",
+     "pause": "Allungatevi come una pianta che cerca la luce: prima a destra, poi a sinistra, poi dritti. Tornate piccoli."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:meadow-plants",
+     "type": "G2-696"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364",
+     "spare": true,
+     "together": "Fragile, attenzione: il quaderno è di cristallo. Si chiude con due dita, si mette via senza un rumore. Poi il banco, le matite, la sedia. L’ultimo oggetto fragile è il silenzio, e dura dieci secondi."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-3",
+   "slug": "supplenza-scienze-classe-terza-settimana-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 3",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 3",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:animal-signs-in-the-forest",
+     "type": "G2-017",
+     "spare": true,
+     "together": "Il contrario esatto: tu dici «si piega», la classe dice «si spezza»; tu dici «lascia passare la luce»… Quando il contrario non esiste, qualcuno lo inventa. Le parole nuove restano alla lavagna fino a mezzogiorno."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:dissolving",
+     "type": "G2-691",
+     "pause": "Tirate un elastico gigante fra le mani, piano, sempre più largo. Adesso lasciatelo tornare senza farlo schioccare."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:seeds-on-the-move",
+     "type": "G2-600"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:animal-parents",
+     "type": "G1-638",
+     "spare": true,
+     "together": "L’etichetta della mattina: su un foglietto scrivete di che cosa era fatta questa lezione, come su un’etichetta: metà domande, un quarto disegni… Due o tre si leggono. Le quantità tornano?"
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-4",
+   "slug": "supplenza-scienze-classe-terza-settimana-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 4",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 4",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:melt-freeze-back",
+     "type": "G2-596",
+     "spare": true,
+     "together": "Un pizzico di confusione: metti insieme alla lavagna tre parole mescolate, per esempio SALE, SABBIA, ACQUA, con le lettere intrecciate. Chi le separa? Poi ogni coppia prepara il suo miscuglio di parole per i vicini."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698",
+     "pause": "Passi pesanti come sulla sabbia, poi leggeri come sul ghiaccio. Dieci in tutto, sul posto. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:body-parts-food-water-air",
+     "type": "G2-857"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376",
+     "spare": true,
+     "together": "Si scioglie: la classe è una zolletta intera, tutti seduti stretti nelle spalle. Arriva l’acqua: si allentano prima le mani, poi le braccia, poi il collo. Dopo un minuto non c’è più nessuno spigolo."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-5",
+   "slug": "supplenza-scienze-classe-terza-settimana-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 5",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 5",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:organs-in-my-body",
+     "type": "G2-018",
+     "spare": true,
+     "together": "Vapore, acqua, ghiaccio: tre modi di stare seduti. Larghi e leggeri, morbidi che ondeggiano, stretti e immobili. Racconta una giornata, dal congelatore alla pentola, e la classe cambia quando serve. Nessuno avverte gli altri."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:mixing-substances",
+     "type": "G3-024",
+     "pause": "Siete vulcani: giù sulle ginocchia, su piano, mani in alto senza rumore. La lava scende, e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:avoid-waste",
+     "type": "G2-693"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754",
+     "spare": true,
+     "together": "Il livello dell’acqua: con una mano di piatto mostrate a che altezza era la voce della classe stamattina. Alta? Bassa? Adesso fatela scendere piano fino al banco, e la voce scende insieme."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-6",
+   "slug": "supplenza-scienze-classe-terza-settimana-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 6",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 6",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:weather-signs",
+     "type": "G2-136",
+     "spare": true,
+     "together": "La gara delle gocce lente: ognuno poggia un dito in cima al quaderno aperto e lo fa scendere più piano che può. Chi arriva in fondo alza la mano. Non vince nessuno: si racconta che cosa è stato difficile."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:separate-a-mixture",
+     "type": "G3-025",
+     "pause": "Una turbina eolica ha tre pale, le vostre braccia sono due. Giratele lente, veloci, lente. Il vento cala."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:simple-machines",
+     "type": "G2-746"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378",
+     "spare": true,
+     "together": "Domanda da portare in tasca: ognuno pensa a una cosa sull’acqua che ancora non sa. La scrive piccolissima, piega il foglietto e lo tiene nell’astuccio fino alla prossima lezione di scienze."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-7",
+   "slug": "supplenza-scienze-classe-terza-settimana-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 7",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 7",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:clean-air",
+     "type": "G2-900",
+     "spare": true,
+     "together": "Quanta acqua c’è qui dentro? Di’ «un’anguria», «un biscotto», «un foglio», «una persona». La classe mostra con le mani: tanta, poca, niente. Di quale non siete sicuri? Segnala con un punto di domanda."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:be-a-pollinator",
+     "type": "G2-601",
+     "pause": "Saltellate sul posto come gocce sull’olio, leggerissimi, dieci volte. L’ultima goccia si ferma."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:animal-senses",
+     "type": "G2-067"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-357",
+     "spare": true,
+     "together": "Il fiume arriva al mare: la prima fila fa un suono leggerissimo con le dita, poi si aggiunge la seconda, poi la terza. Quando arrivano tutti, tu alzi la mano: il mare si calma da solo."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-8",
+   "slug": "supplenza-scienze-classe-terza-settimana-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 8",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 8",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:thermometer-celsius",
+     "type": "G2-902",
+     "spare": true,
+     "together": "Il tubo parlante: la prima fila sussurra una parola sull’acqua alla seconda, e così fino in fondo. Se la parola arriva cambiata, c’è stata una perdita nel tubo. In quale punto? Si ripara e si riprova."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:battery-or-socket",
+     "type": "G2-073",
+     "pause": "Una mano è la Terra, l’altra la Luna: fatele girare una intorno all’altra, tre giri, senza scontri."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:changes-of-state",
+     "type": "G3-719"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:body-parts",
+     "type": "G1-356",
+     "spare": true,
+     "together": "Goccia su goccia: uno dice una parola della lezione, il vicino ne aggiunge una, e si torna sempre a ripetere dall’inizio. A quante gocce trabocca il bicchiere? Quando trabocca si ride e si ricomincia una volta sola."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-9",
+   "slug": "supplenza-scienze-classe-terza-settimana-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 9",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 9",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:small-animals-in-the-grass",
+     "type": "G2-743",
+     "spare": true,
+     "together": "Il rubinetto delle idee: «Un minuto senza acqua in tutta la scuola». Che cosa si ferma? Ogni alunno aggiunge una cosa, e tu conti in silenzio. A che numero siete arrivati quando il minuto finisce?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:weather-data",
+     "type": "G3-864",
+     "pause": "In piedi, zampa di airone: una gamba su, contate fino a cinque, cambiate. Chi vacilla si appoggia al banco."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:drinking-water",
+     "type": "G3-067"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364",
+     "spare": true,
+     "together": "Un grado in meno: la classe è in agitazione, trenta gradi. A ogni respiro lungo la temperatura scende di due. Contate insieme, sottovoce, fino a dieci gradi. Adesso ci si può salutare."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-10",
+   "slug": "supplenza-scienze-classe-terza-settimana-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 10",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 10",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:with-or-without-electricity",
+     "type": "G2-072",
+     "spare": true,
+     "together": "Strati di parole: scrivi in basso alla lavagna la parola più vecchia che conosci. Sopra, la classe mette parole sempre più nuove. Che cosa direbbe chi scava fra mille anni, quando arriva in fondo?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:water-pollution",
+     "type": "G3-886",
+     "pause": "Inspirate alzando le braccia, espirate abbassandole. Quattro volte. Sentite le costole? Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:weather-forecast-online",
+     "type": "G3-904"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:animal-parents",
+     "type": "G1-638",
+     "spare": true,
+     "together": "Sotto il prato: occhi chiusi, e tu racconti chi cammina sotto i vostri piedi, se sotto i piedi ci fosse la terra. Un lombrico, una larva, una radice che si allunga. Alla fine si aprono gli occhi, piano."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-11",
+   "slug": "supplenza-scienze-classe-terza-settimana-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 11",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 11",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:day-and-night",
+     "type": "G2-368",
+     "spare": true,
+     "together": "Il sasso viaggiatore: tu sei un masso in cima a un monte. La classe decide che cosa ti succede: gelo, torrente, mare. A ogni incontro diventi più piccolo, e lo fai vedere con le mani, finché resti un granello."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:climate-is-changing",
+     "type": "G3-166",
+     "pause": "In piedi! Siete particelle: strette e ferme, poi più larghe, poi in giro con le sole braccia. Torna il freddo: seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:same-volume-new-shape",
+     "type": "G3-124"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:cup-telephone",
+     "type": "G1-628",
+     "spare": true,
+     "together": "Il museo del giorno: scegliete una cosa piccola che oggi è stata usata in classe e mettetela sulla cattedra come in una teca. Chi fa da guida? Una frase sola, con il nome dell’oggetto e la data di oggi."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-12",
+   "slug": "supplenza-scienze-classe-terza-settimana-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 12",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 12",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:plants-light-water",
+     "type": "G2-903",
+     "spare": true,
+     "together": "La mano sotto il banco: prendi un oggetto senza mostrarlo e descrivi soltanto quello che senti con le dita. La classe disegna. Poi si confrontano i disegni con la cosa vera: quale parola ha fatto sbagliare?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:life-in-the-soil",
+     "type": "G3-121",
+     "pause": "Girate una manovella enorme, cinque giri avanti e cinque indietro. La pompa si è riempita. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:fossils",
+     "type": "G3-600"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:winter-birds",
+     "type": "G1-957",
+     "spare": true,
+     "together": "Passa la lente: fate una lente con le dita e guardate per mezzo minuto il dorso della vostra mano. Quante righe, quanti colori? Uno solo racconta una cosa che non aveva mai notato."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-13",
+   "slug": "supplenza-scienze-classe-terza-settimana-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 13",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 13",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "spare": true,
+     "together": "Marionette senza fili: tu tiri un filo invisibile dal tuo gomito e la classe alza il suo. Ora il polso, ora il ginocchio, ora un dito solo. Che cosa succede, se il filo si spezza all’improvviso?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:finnish-rocks",
+     "type": "G3-164",
+     "pause": "Allungatevi come una pianta che cerca la luce: prima a destra, poi a sinistra, poi dritti. Tornate piccoli."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:slow-fast-earth-changes",
+     "type": "G3-922"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348",
+     "spare": true,
+     "together": "Tutti i muscoli a riposo: stringete forte i pugni, lasciate andare. Stringete le spalle, lasciate. Il viso, lasciate. Ogni volta il respiro si fa più lungo. Chi è più morbido di un maglione?"
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-14",
+   "slug": "supplenza-scienze-classe-terza-settimana-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 14",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 14",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:three-soils-and-water",
+     "type": "G2-283",
+     "spare": true,
+     "together": "Il pasto del robot: un robot vuole mangiare, ma non sa come si fa. La classe gli dà gli ordini uno per uno: apri, mordi, mastica. Tu esegui alla lettera. Quanti ordini servono per un solo boccone finto?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:fossils",
+     "type": "G3-600",
+     "pause": "Tirate un elastico gigante fra le mani, piano, sempre più largo. Adesso lasciatelo tornare senza farlo schioccare."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:meadow-plants",
+     "type": "G2-696"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:vibrations-make-sound",
+     "type": "G1-626",
+     "spare": true,
+     "together": "Il dubbio del professore: «Oggi abbiamo imparato che le ossa servono a… fischiare?» Tu sbagli, loro correggono. Dopo quattro errori il professore finalmente ne dice una giusta, e si applaude con due dita."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-15",
+   "slug": "supplenza-scienze-classe-terza-settimana-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 15",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 15",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:animal-signs-in-the-forest",
+     "type": "G2-017",
+     "spare": true,
+     "together": "Ossa di parole: «spalla», «ginocchio», «caviglia». Chi ascolta indica quella parte su di sé, ma quando la parola non è una parte del corpo resta fermo. Attenzione: fra le tue parole c’è anche «tibia», e poi c’è «libia»."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:water-rises-when-immersed",
+     "type": "G3-255",
+     "pause": "Passi pesanti come sulla sabbia, poi leggeri come sul ghiaccio. Dieci in tutto, sul posto. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:seeds-on-the-move",
+     "type": "G2-600"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:light-through-materials",
+     "type": "G1-630",
+     "spare": true,
+     "together": "La palla di parole: fai finta di lanciare una palla e di’ una parola della lezione. Chi la prende la spiega in tre parole e la rilancia. La palla pesa sempre di meno, e l’ultimo la lascia volare via."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-16",
+   "slug": "supplenza-scienze-classe-terza-settimana-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 16",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 16",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:melt-freeze-back",
+     "type": "G2-596",
+     "spare": true,
+     "together": "Che cosa si muove per primo? «Il vento e la bandiera», «il pedale e la ruota», «il dito e il tasto». La classe risponde e poi inventa coppie nuove. Ce n’è una in cui si muovono proprio insieme?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:lungs-and-breathing",
+     "type": "G3-023",
+     "pause": "Siete vulcani: giù sulle ginocchia, su piano, mani in alto senza rumore. La lava scende, e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:skeleton-muscles",
+     "type": "G3-215"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376",
+     "spare": true,
+     "together": "Piano, si parcheggia: ogni mano è un’automobile. Un giro lento sul banco, freccia, retromarcia, motore spento. Nel parcheggio silenzioso si raccoglie quello che è rimasto per terra."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-17",
+   "slug": "supplenza-scienze-classe-terza-settimana-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 17",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 17",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:organs-in-my-body",
+     "type": "G2-018",
+     "spare": true,
+     "together": "Il tiro alla fune invisibile: a coppie, seduti, ognuno tiene un capo di una corda che non c’è. Uno tira, l’altro cede, senza mai toccarsi. Se la corda si allunga come un elastico, qualcosa non va."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:way-of-the-food",
+     "type": "G3-217",
+     "pause": "Una turbina eolica ha tre pale, le vostre braccia sono due. Giratele lente, veloci, lente. Il vento cala."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:mixing-substances",
+     "type": "G3-024"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:body-parts-food-water-air",
+     "type": "G2-857",
+     "spare": true,
+     "together": "Meno fatica: come si mette in ordine l’aula con il minor numero di passi? La classe fa un piano in un minuto: chi sta vicino a che cosa? Poi si esegue, e si contano i passi."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-18",
+   "slug": "supplenza-scienze-classe-terza-settimana-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 18",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 18",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:weather-signs",
+     "type": "G2-136",
+     "spare": true,
+     "together": "Il freno e la spinta: due parole alla lavagna. Di’ «ghiaccio», «tappeto», «olio», «suola di gomma»: la classe mostra quale delle due. E la sabbia? Qui non sono tutti d’accordo, ed è il momento migliore."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698",
+     "pause": "Saltellate sul posto come gocce sull’olio, leggerissimi, dieci volte. L’ultima goccia si ferma."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:be-a-pollinator",
+     "type": "G2-601"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:living-nonliving-or-made-by-living",
+     "type": "G1-072",
+     "spare": true,
+     "together": "Il pendolo stanco: tu muovi un dito da destra a sinistra, e tutti lo seguono solo con gli occhi. Il movimento diventa ogni volta più corto. Quando è fermo, nessuno parla finché non hai detto una parola gentile."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-19",
+   "slug": "supplenza-scienze-classe-terza-settimana-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 19",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 19",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:clean-air",
+     "type": "G2-900",
+     "spare": true,
+     "together": "Calamite in cerca: ognuno pensa a un oggetto. Tu passi con la mano tesa e dici «Calamita!» Chi pensa a una cosa di ferro si alza in piedi, gli altri restano. Chi ha pensato a una moneta, che cosa fa?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:magnet-poles",
+     "type": "G3-722",
+     "pause": "Una mano è la Terra, l’altra la Luna: fatele girare una intorno all’altra, tre giri, senza scontri."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:separate-a-mixture",
+     "type": "G3-025"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754",
+     "spare": true,
+     "together": "Attira la parola: scrivi alla lavagna una parola della lezione. Chi ne trova una che le sta attaccata la dice, e tu la scrivi vicina. Alla fine si guarda la forma: una ragnatela, un grappolo, una coda?"
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-20",
+   "slug": "supplenza-scienze-classe-terza-settimana-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 20",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 20",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dynamometer",
+     "type": "G3-256",
+     "spare": true,
+     "together": "Tutto senza spina: nomina una giornata intera di cent’anni fa, dal risveglio alla notte. A ogni gesto la classe dice chi faceva la fatica: le gambe, un cavallo, il vento, il fuoco. Di che cosa vi stupite?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:friction",
+     "type": "G3-583",
+     "pause": "In piedi, zampa di airone: una gamba su, contate fino a cinque, cambiate. Chi vacilla si appoggia al banco."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:changes-of-state",
+     "type": "G3-719"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378",
+     "spare": true,
+     "together": "Batteria scarica: la classe è un telefono al cinque per cento. Si spengono una alla volta le cose che consumano: il suono, le gambe, le mani. Resta accesa soltanto una lucina, il respiro."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-21",
+   "slug": "supplenza-scienze-classe-terza-settimana-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 21",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 21",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:small-animals-in-the-grass",
+     "type": "G2-743",
+     "spare": true,
+     "together": "Il percorso dell’energia: «Il Sole scalda il prato». Un alunno aggiunge chi mangia l’erba, un altro chi corre grazie a quell’erba. Fin dove arriva un solo raggio? Alla lavagna tu fai una freccia per ogni passo."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:uses-of-the-forest",
+     "type": "G3-049",
+     "pause": "Inspirate alzando le braccia, espirate abbassandole. Quattro volte. Sentite le costole? Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:weather-data",
+     "type": "G3-864"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-357",
+     "spare": true,
+     "together": "Chi spegne per ultimo? Pensate a tutte le cose accese in quest’aula. Uno alla volta, dal posto, si dice che cosa si può spegnere adesso e che cosa no. Tu fai quello che si può."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-22",
+   "slug": "supplenza-scienze-classe-terza-settimana-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 22",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 22",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:day-and-night",
+     "type": "G2-368",
+     "spare": true,
+     "together": "Interruttori umani: la prima persona della fila è la pila, l’ultima la lampadina. Le mani si alzano una dopo l’altra, e la lampadina fa «din». Se uno solo abbassa la mano, la luce si spegne. Perché?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:drinking-water",
+     "type": "G3-067",
+     "pause": "In piedi! Siete particelle: strette e ferme, poi più larghe, poi in giro con le sole braccia. Torna il freddo: seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:water-pollution",
+     "type": "G3-886"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "spare": true,
+     "together": "Risparmio di parole: «La luce accesa e nessuno in aula». La classe ne fa un consiglio di tre parole. Il migliore si scrive in piccolo nell’angolo della lavagna e ci resta fino a domani."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-23",
+   "slug": "supplenza-scienze-classe-terza-settimana-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 23",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 23",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:plants-light-water",
+     "type": "G2-903",
+     "spare": true,
+     "together": "Centrale a pieno ritmo: un quarto della classe fa il vento, uno il Sole, uno l’acqua, e l’ultimo la città che si illumina. Tu racconti il tempo: nuvole, bonaccia, pioggia. Chi lavora adesso? La città resta accesa?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:energy-sources",
+     "type": "G3-725",
+     "pause": "Girate una manovella enorme, cinque giri avanti e cinque indietro. La pompa si è riempita. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:how-a-device-works",
+     "type": "G3-428"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364",
+     "spare": true,
+     "together": "Il sole tramonta sul banco: le mani si aprono in alto e scendono in un minuto intero, senza mai fermarsi. Chi arriva prima riparte da metà. Quando tutte sono giù, la giornata di scienze è finita."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-24",
+   "slug": "supplenza-scienze-classe-terza-settimana-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 24",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 24",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:finnish-rocks",
+     "type": "G3-164",
+     "spare": true,
+     "together": "Dal seme al tavolo, alla rovescia: «pane». Da che cosa viene? E prima? Si va indietro fino alla pianta. Poi prova con «camicia di cotone» e con «matita». Quale strada è la più lunga?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:weather-forecast-online",
+     "type": "G3-904",
+     "pause": "Allungatevi come una pianta che cerca la luce: prima a destra, poi a sinistra, poi dritti. Tornate piccoli."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:same-volume-new-shape",
+     "type": "G3-124"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spring-flowers",
+     "type": "G1-765",
+     "spare": true,
+     "together": "Annaffiatura: ognuno pensa a una cosa imparata che è ancora piccola, come un germoglio. Il compagno la annaffia con una domanda. Poi ci si scambia. Le domande più utili sono cortissime."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-25",
+   "slug": "supplenza-scienze-classe-terza-settimana-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 25",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 25",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:fossils",
+     "type": "G3-600",
+     "spare": true,
+     "together": "La foglia avvocata: «Sono inutile, d’autunno cado e sporco». La classe difende la foglia con una ragione vera alla volta. Dopo cinque ragioni tu, che eri il giudice, ti arrendi e leggi la sentenza."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:climate-is-changing",
+     "type": "G3-166",
+     "pause": "Tirate un elastico gigante fra le mani, piano, sempre più largo. Adesso lasciatelo tornare senza farlo schioccare."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:life-in-the-soil",
+     "type": "G3-121"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:body-parts",
+     "type": "G1-356",
+     "spare": true,
+     "together": "La pianta di classe: disegna un fusto alla lavagna. Ogni fila aggiunge una foglia con una parola di queste settimane. Dove sono le radici? Lì si scrive la cosa che si sapeva già."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-26",
+   "slug": "supplenza-scienze-classe-terza-settimana-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 26",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 26",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:feel-nature",
+     "type": "G2-081",
+     "spare": true,
+     "together": "Botanici in affanno: disegna una pianta con tre errori, per esempio le radici in aria. La classe li trova e li spiega. Poi un alunno ne disegna una con un errore solo, e fa di tutto per nasconderlo."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:from-seed-to-fruit",
+     "type": "G3-126",
+     "pause": "Passi pesanti come sulla sabbia, poi leggeri come sul ghiaccio. Dieci in tutto, sul posto. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:slow-fast-earth-changes",
+     "type": "G3-922"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201",
+     "spare": true,
+     "together": "Il polline cade: un foglietto strappato scende dalla tua mano, e finché non tocca la cattedra tutti trattengono le parole. Un altro. Un altro ancora, più in alto. Chi ascolta il momento in cui atterra?"
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-27",
+   "slug": "supplenza-scienze-classe-terza-settimana-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 27",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 27",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:plant-parts",
+     "type": "G2-364",
+     "spare": true,
+     "together": "Chi sono i miei simili? Di’ «pipistrello» e chiedi se sta meglio con il passero o con il gatto. Poi «balena», poi «ragno». Ogni scelta vuole un motivo, e cambiare idea a metà è permesso."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:graph-a-growing-plant",
+     "type": "G3-127",
+     "pause": "Siete vulcani: giù sulle ginocchia, su piano, mani in alto senza rumore. La lava scende, e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:water-rises-when-immersed",
+     "type": "G3-255"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:dog-cat-body-language",
+     "type": "G1-768",
+     "spare": true,
+     "together": "Ritorno al nido: ogni astuccio è un nido, e le cose tornano a casa una per una. Si controlla: mancano piccoli? Chi ne trova uno che non è suo lo riporta al nido giusto, in volo."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-28",
+   "slug": "supplenza-scienze-classe-terza-settimana-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 28",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 28",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:woodlouse-choice",
+     "type": "G2-066",
+     "spare": true,
+     "together": "Vicini di tana: due animali che non si sono mai incontrati si parlano da un banco all’altro. «Io dormo di giorno, e tu?» Gli altri capiscono chi sono. Alla terza frase ci si presenta."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:identify-meadow-plants",
+     "type": "G3-213",
+     "pause": "Una turbina eolica ha tre pale, le vostre braccia sono due. Giratele lente, veloci, lente. Il vento cala."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:skeleton-muscles",
+     "type": "G3-215"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:animal-parents",
+     "type": "G1-638",
+     "spare": true,
+     "together": "Il verso del silenzio: quali animali non fanno nessun rumore? La farfalla, la chiocciola, il pesce. La classe ne trova cinque e li imita uno dopo l’altro. Il risultato è un concerto perfetto."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-29",
+   "slug": "supplenza-scienze-classe-terza-settimana-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 29",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 29",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sink-float",
+     "type": "G2-382",
+     "spare": true,
+     "together": "L’anello che manca: scrivi alla lavagna «erba → … → volpe». Chi ci può stare in mezzo? Trovatene tre. Poi togli l’erba: chi se ne accorge per primo, e chi per ultimo?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:lungs-and-breathing",
+     "type": "G3-023",
+     "pause": "Saltellate sul posto come gocce sull’olio, leggerissimi, dieci volte. L’ultima goccia si ferma."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:mixing-substances",
+     "type": "G3-024"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:animal-senses",
+     "type": "G2-067",
+     "spare": true,
+     "together": "Notizia dal bosco: una frase vera e una domanda, come in un telegiornale di dieci secondi. «La volpe ha mangiato bacche. Perché?» Lo fanno tre giornalisti, e la sigla la canta la classe a bocca chiusa."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-30",
+   "slug": "supplenza-scienze-classe-terza-settimana-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 30",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 30",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dynamometer",
+     "type": "G3-256",
+     "spare": true,
+     "together": "Animale di stagione: nomina un mese e un animale. La classe mima che cosa sta facendo proprio allora: cova, dorme, parte, mette il pelo folto. Quando i gesti non vanno d’accordo, sentiamo le ragioni."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:migration-hibernation-dormancy",
+     "type": "G3-924",
+     "pause": "Una mano è la Terra, l’altra la Luna: fatele girare una intorno all’altra, tre giri, senza scontri."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:way-of-the-food",
+     "type": "G3-217"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:sort-by-property",
+     "type": "G1-898",
+     "spare": true,
+     "together": "In letargo per un minuto: i ghiri abbassano la testa sul banco, il respiro si allunga. Tu cammini piano e racconti la neve che cade. Poi arriva marzo, e ci si sveglia una fila per volta."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-31",
+   "slug": "supplenza-scienze-classe-terza-settimana-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 31",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 31",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:finnish-rocks",
+     "type": "G3-164",
+     "spare": true,
+     "together": "Passeggeri della Terra: seduti, facciamo un giro lentissimo solo con la testa, da una spalla all’altra. Dove compare il Sole? Dove scompare? Chi sta dall’altra parte del mondo, che cosa farebbe adesso?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:forest-food-web",
+     "type": "G3-713",
+     "pause": "In piedi, zampa di airone: una gamba su, contate fino a cinque, cambiate. Chi vacilla si appoggia al banco."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:separate-a-mixture",
+     "type": "G3-025"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376",
+     "spare": true,
+     "together": "Cento anni di viaggio: guardate in alto e immaginate una stella. La sua luce è partita molto tempo fa. Che cosa le fareste sapere, di questa mattina? Due alunni mandano un messaggio di cinque parole."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-32",
+   "slug": "supplenza-scienze-classe-terza-settimana-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 32",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 32",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:feel-nature",
+     "type": "G2-081",
+     "spare": true,
+     "together": "Distanze impossibili: una pallina di carta sulla cattedra è la Luna. Un’altra, più grande, è la Terra. A che distanza le mettereste? Tre alunni propongono, ma in mezzo ci starebbero trenta Terre in fila, e questo sorprende tutti."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:life-by-the-sea",
+     "type": "G3-225",
+     "pause": "Inspirate alzando le braccia, espirate abbassandole. Quattro volte. Sentite le costole? Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:why-the-seasons-change",
+     "type": "G3-082"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:be-a-pollinator",
+     "type": "G2-601",
+     "spare": true,
+     "together": "L’ultimo satellite: una matita gira intorno alla cattedra, portata da un alunno con passi leggerissimi. Mentre passa davanti a una fila, quella fila si prepara. Un’orbita, e siamo pronti tutti."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-33",
+   "slug": "supplenza-scienze-classe-terza-settimana-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 33",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 33",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:plant-parts",
+     "type": "G2-364",
+     "spare": true,
+     "together": "Che cosa farei io? «Sul pavimento c’è dell’acqua vicino a una presa». La classe cerca la prima cosa giusta da fare, non la più coraggiosa: avvertire un adulto è quasi sempre fra le prime."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:people-in-space-timeline",
+     "type": "G3-220",
+     "pause": "In piedi! Siete particelle: strette e ferme, poi più larghe, poi in giro con le sole braccia. Torna il freddo: seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:magnet-poles",
+     "type": "G3-722"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:cup-telephone",
+     "type": "G1-628",
+     "spare": true,
+     "together": "Catena di sicurezza: «Prima di uscire controllo…» Ognuno aggiunge una cosa vera di quest’aula: la sedia dentro, il pavimento libero, la luce. Chi è vicino alla cosa la controlla davvero."
+    }
+   ]
+  },
+  {
+   "id": "itsci3-settimana-34",
+   "slug": "supplenza-scienze-classe-terza-settimana-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe terza: settimana 34",
+   "metaTitle": "Supplenza di scienze, classe terza, settimana 34",
+   "metaDescription": "Supplenza di scienze, classe terza, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:woodlouse-choice",
+     "type": "G2-066",
+     "spare": true,
+     "together": "L’esperimento che rifarei: ognuno ripensa all’anno e mostra a gesti una prova fatta in classe. Gli altri la riconoscono. Tu, che non c’eri, fai le domande: che cosa volevate sapere? E che cosa è successo?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:why-the-seasons-change",
+     "type": "G3-082",
+     "pause": "Girate una manovella enorme, cinque giri avanti e cinque indietro. La pompa si è riempita. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:weather-data",
+     "type": "G3-864"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754",
+     "spare": true,
+     "together": "Le tre domande che restano: l’anno finisce, le domande no. La classe ne sceglie tre da lasciare a chi studierà qui a settembre. Si scrivono in bella calligrafia, senza le risposte."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-early",
+   "slug": "supplenza-storia-e-geografia-classe-terza-autunno",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: autunno",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, autunno",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:old-photo-questions",
+     "type": "G2-625",
+     "spare": true,
+     "together": "Il presentatore sbadato: «Benvenuti, oggi siamo a…» e dimentica il nome del posto. La classe glielo fa capire soltanto con indizi: che cosa si vede, che cosa si sente. Dopo tre posti, presenta un alunno."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:landscapes-of-italy",
+     "type": "G2-284",
+     "pause": "Aprite una vecchia cassapanca: il coperchio è pesante, su… Guardate dentro, richiudete piano e sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:from-milk-to-cheese",
+     "type": "G2-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "spare": true,
+     "together": "Il verbale: «Oggi, primo gennaio…» Aggiusta la data, poi la classe detta tre righe su quello che è successo. Chi le leggesse fra un anno, capirebbe? Si aggiunge quello che manca."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-middle",
+   "slug": "supplenza-storia-e-geografia-classe-terza-inverno",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: inverno",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, inverno",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:my-mental-map",
+     "type": "G2-034",
+     "spare": true,
+     "together": "Prima di noi, dopo di noi: scegli un banco. Chi ci si sarà seduto, dieci anni fa? E chi ci si siederà fra dieci? La classe inventa due persone e le fa salutare fra loro."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:primary-secondary",
+     "type": "G3-735",
+     "pause": "Fate un pupazzo di neve: una palla grande, una media, una piccola. Mettetegli il cappello. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:stone-age",
+     "type": "G3-734"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:anthem-of-italy",
+     "type": "G2-301",
+     "spare": true,
+     "together": "Un anno in quattro colpi: batti una nocca sulla cattedra, ed è autunno; un altro colpo, ed è inverno. A ogni stagione un alunno dice una cosa che la classe ha studiato. Dopo il quarto colpo comincia il silenzio."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-late",
+   "slug": "supplenza-storia-e-geografia-classe-terza-primavera",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: primavera",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, primavera",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:famous-buildings",
+     "type": "G2-901",
+     "spare": true,
+     "together": "Il mondo in una lista: la classe prova a nominare un posto per ogni lettera di ROMA, poi di EUROPA. Fiumi, città, monti, paesi: vale tutto quello che si può trovare su una carta."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:map-types",
+     "type": "G3-888",
+     "pause": "Issate una bandiera con la corda: otto tirate, una mano dopo l’altra. Ecco, sventola. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:italy-peninsula-and-islands",
+     "type": "G3-271"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:republic-day-2-june",
+     "type": "G2-421",
+     "spare": true,
+     "together": "Le scuse del righello: ogni oggetto del banco dice, prima di essere messo via, che cosa ha fatto oggi. Il righello si lamenta, la gomma si vanta. Chi non ha lavorato promette per domani."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-1",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 1",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 1",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G2-505",
+     "spare": true,
+     "together": "Testimoni per un minuto: posa tre cose sulla cattedra, spostane una, toglila, poi copri tutto. Che cosa è successo, esattamente? Le versioni non sono tutte uguali, eppure nessuno ha mentito: come si fa a decidere?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:community-laws",
+     "type": "G2-615",
+     "pause": "Dieci passi sul posto in salita, piegati in avanti; dieci in discesa, piegati indietro. Ecco la valle."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:technology-then-now",
+     "type": "G2-830"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:anthem-of-italy",
+     "type": "G2-301",
+     "spare": true,
+     "together": "Prova numero uno: che cosa resterà, qui, di questa mattina? Un segno di gesso, una briciola di gomma, un foglio. La classe raccoglie tre prove sulla cattedra e decide quale conservare. Le altre vanno nel cestino."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-2",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 2",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 2",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:caring-for-places",
+     "type": "G2-695",
+     "spare": true,
+     "together": "Voce o carta? Di’ una notizia all’orecchio di un alunno e scrivine un’altra su un foglio. Tutte e due fanno il giro di una fila. Quale arriva intatta? Poi ci si chiede a che cosa serve, allora, l’altra."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:make-a-timeline",
+     "type": "G2-912",
+     "pause": "Setacciate la terra: mani avanti e indietro, piano. Un coccio! Sollevatelo con due dita e sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:money-then-now",
+     "type": "G2-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:republic-day-2-june",
+     "type": "G2-421",
+     "spare": true,
+     "together": "Firmato e datato: ognuno controlla che sul foglio di oggi ci siano nome e data. Fra dieci anni, senza, di chi sarebbe? Poi si mette nella cartellina, come fanno gli archivisti, per ordine."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-3",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 3",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 3",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:city-suburb-town",
+     "type": "G2-679",
+     "spare": true,
+     "together": "L’oggetto bugiardo: mostra il righello e di’ che era la spada di una formica. La classe trova tre prove contro di te. Poi un alunno mente su un altro oggetto, e le prove le cercate voi."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:birth-of-italy-1861",
+     "type": "G2-288",
+     "pause": "Girate il timone a destra, a sinistra, dritto. Mano sulla fronte: terra! Si sbarca e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:mayor-governor-president",
+     "type": "G2-822"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:dig-layer-by-layer",
+     "type": "G2-092",
+     "spare": true,
+     "together": "L’ultima domanda al testimone: la classe può fare tre domande a te, che oggi hai visto tutto. Che cosa avete imparato da me, che nessun foglio può dire? Poi il testimone ringrazia e riposa."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-4",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 4",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 4",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:map-key-route",
+     "type": "G2-833",
+     "spare": true,
+     "together": "Prima o dopo di che cosa? Disegna una linea con OGGI in fondo. La classe propone un fatto qualunque e tu sbagli di proposito a metterlo. «Più indietro!» «Ancora!» Chi decide, quando nessuno è sicuro?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:timeline-decades",
+     "type": "G3-733",
+     "pause": "Macinate il grano fra due pietre: otto giri in un senso, otto nell’altro. Soffiate via la farina."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:figures-of-history",
+     "type": "G2-089"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "spare": true,
+     "together": "A passi di secoli: dalla porta alla cattedra ci sono venti passi, e sono venti secoli. Tu torni indietro lentamente, e a ogni passo la classe toglie una cosa dall’aula: la lampada, la plastica, la carta…"
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-5",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 5",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 5",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747",
+     "spare": true,
+     "together": "La giornata senza nomi: un giorno nella preistoria, ma nessuno può parlare. A coppie ci si fa capire: ho trovato dell’acqua, attento, vieni qui. Quali gesti hanno capito tutti al primo colpo?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:who-made-a-source",
+     "type": "G3-861",
+     "pause": "Con il braccio teso indicate nord, sud, est, ovest. Di nuovo, più in fretta. Adesso al contrario, e seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:landscapes-of-italy",
+     "type": "G2-284"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021",
+     "spare": true,
+     "together": "Braci: il fuoco si abbassa. Le dita scintillano in alto, poi a mezz’aria, poi appena sul banco. Chi soffia le riaccende per un momento. Alla fine scende la cenere, grigia e silenziosa, e il campo dorme."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-6",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 6",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 6",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:my-mental-map",
+     "type": "G2-034",
+     "spare": true,
+     "together": "La scheggia giusta: servono attrezzi per quattro lavori: tagliare, bucare, raschiare, picchiare. La classe disegna in aria la forma adatta a ciascuno, e tu la copi alla lavagna. Il manico c’è o non c’è?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:timeline-thousands-of-years",
+     "type": "G3-232",
+     "pause": "Suonate una grande campana tirando la corda: su, giù, su, giù. L’ultimo rintocco lo fate in silenzio."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:flag-and-national-symbols",
+     "type": "G2-083"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:constitution-for-children",
+     "type": "G2-420",
+     "spare": true,
+     "together": "Il gruppo si sposta: domani il campo sarà altrove, e qui non deve restare traccia. Ognuno guarda sotto il proprio banco e raccoglie. Un’archeologa che passasse di qui, che cosa troverebbe ancora?"
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-7",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 7",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 7",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:river-or-tributary",
+     "type": "G2-096",
+     "spare": true,
+     "together": "Il fuoco racconta: metti tre penne incrociate sulla cattedra. Ora è sera, e ogni alunno aggiunge alla storia una sola frase cominciando con «Quando è arrivato il freddo…». L’ultima frase deve far sorridere."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:producers-consumers",
+     "type": "G2-835",
+     "pause": "Siete colonne: dritti, fermi, leggeri. Il tetto pesa un po’ di più… Scivolate lentamente sulla sedia."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:from-milk-to-cheese",
+     "type": "G2-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756",
+     "spare": true,
+     "together": "Un colore solo: se la mattina fosse dipinta su una roccia con un colore e un solo segno, quale sarebbe? Si disegna in piccolo sull’angolo del foglio. Tre si mostrano senza spiegare."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-8",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 8",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 8",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:natural-cultural-landscape",
+     "type": "G2-753",
+     "spare": true,
+     "together": "Il villaggio cresce: una capanna disegnata alla lavagna. Che cosa serve adesso? La classe decide, un disegno alla volta: un recinto, un forno, un pozzo. Dopo dieci disegni, qualcuno deve mettere una regola. Quale?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cardinal-directions",
+     "type": "G2-369",
+     "pause": "Tessete: una mano passa a destra, una a sinistra, e un colpo di pettine in mezzo. Sei file, e la tela è pronta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:who-does-what-in-town",
+     "type": "G2-757"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:media-in-my-day",
+     "type": "G1-958",
+     "spare": true,
+     "together": "Il granaio: si mette al sicuro il raccolto di oggi. Ogni fila porta un chicco, cioè una cosa da non dimenticare. Tu li scrivi dentro un grande vaso alla lavagna, e chiudi il coperchio."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-9",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 9",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 9",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:past-present-future",
+     "type": "G2-911",
+     "spare": true,
+     "together": "Con l’argilla che non c’è: ognuno modella in aria un recipiente, e il compagno dice a che cosa può servire. Se non indovina, il vasaio aggiunge un manico, un becco, un coperchio. Poi si cambia."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:bronze-age-rock-carvings",
+     "type": "G3-233",
+     "pause": "Portate un’anfora sulla spalla per dieci passi sul posto. Cambiate spalla, altri dieci. Posatela senza romperla."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:places-change",
+     "type": "G2-618"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:anthem-of-italy",
+     "type": "G2-301",
+     "spare": true,
+     "together": "La promessa del vasaio: che cosa, oggi, è venuto storto e ha funzionato lo stesso? Anche i vasi più belli hanno un’impronta di dita. Chi vuole mostra la sua riga storta con orgoglio."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-10",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 10",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 10",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:old-photo-questions",
+     "type": "G2-625",
+     "spare": true,
+     "together": "Una parola per tutti: scegli cinque parole belle, per esempio «insieme», «scuola», «voce». La classe ne fa una frase che valga per ogni bambino del mondo. Serve una parola in più? Si aggiunge, ma una sola."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:stone-age",
+     "type": "G3-734",
+     "pause": "In piedi! Salutate una piazza piena: un giro di braccio largo, lentissimo, e un piccolo inchino."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:people-change-the-land",
+     "type": "G2-886"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:republic-day-2-june",
+     "type": "G2-421",
+     "spare": true,
+     "together": "Il diritto al silenzio: trenta secondi in cui nessuno chiede niente a nessuno. Chi vuole guarda il soffitto, chi vuole chiude gli occhi. Poi si dice se trenta secondi erano tanti o pochi."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-11",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 11",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 11",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139",
+     "spare": true,
+     "together": "Il sì e il no con il motivo: «I grandi devono sempre ascoltare i bambini?» Chi risponde deve finire la frase con «perché». Dopo cinque motivi, chi ha cambiato idea lo racconta, e nessuno ride."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:finnish-rock-paintings",
+     "type": "G3-188",
+     "pause": "In piedi! Spingete un blocco di pietra: una spinta, pausa, una spinta, pausa. È arrivato in cima. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:government-services",
+     "type": "G2-617"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:work-fits-land",
+     "type": "G1-660",
+     "spare": true,
+     "together": "Un posto per ciascuno: guardate l’aula. C’è spazio per passare con uno zaino grande, con una stampella, con una sedia a rotelle? La classe sposta quello che ingombra, senza trascinare."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-12",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 12",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 12",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:class-agreement",
+     "type": "G2-614",
+     "spare": true,
+     "together": "La fila ingiusta: distribuisci tre fogli immaginari solo a chi ha una penna blu. Che cosa succede in classe? Poi la classe trova un modo che vada bene a tutti. Ce n’è più di uno."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:primary-secondary",
+     "type": "G3-735",
+     "pause": "Dieci passi sul posto in salita, piegati in avanti; dieci in discesa, piegati indietro. Ecco la valle."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:community-laws",
+     "type": "G2-615"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:my-way-to-school-map",
+     "type": "G1-777",
+     "spare": true,
+     "together": "Lo dico per un altro: ognuno ripete una cosa buona che ha sentito dire oggi da un compagno, e dice chi l’ha detta. Le idee, quando girano, hanno bisogno di portare con sé il loro autore."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-13",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 13",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 13",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:famous-buildings",
+     "type": "G2-901",
+     "spare": true,
+     "together": "Il magazziniere smemorato: detti alla classe un elenco di cinque merci senza farlo scrivere. Dopo un minuto chi se le ricorda? Adesso provate con un segno per ogni merce. Quante ne restano?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:child-labour-law",
+     "type": "G3-079",
+     "pause": "Setacciate la terra: mani avanti e indietro, piano. Un coccio! Sollevatelo con due dita e sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:birth-of-italy-1861",
+     "type": "G2-288"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:dig-layer-by-layer",
+     "type": "G2-092",
+     "spare": true,
+     "together": "L’enigma prima dell’uscita: «Nasce piccolo in montagna, corre senza gambe e finisce salato». Dopo la soluzione, un alunno ne inventa uno su una cosa vista oggi. Chi indovina prepara il prossimo."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-14",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 14",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 14",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G2-505",
+     "spare": true,
+     "together": "Un nome per la città: una città nuova nasce vicino a un fiume. La classe le trova un nome, un mercato, un ponte, una porta. Tu fai la pianta alla lavagna mentre loro discutono."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:museum-and-archive",
+     "type": "G3-417",
+     "pause": "Girate il timone a destra, a sinistra, dritto. Mano sulla fronte: terra! Si sbarca e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:mayor-governor-president",
+     "type": "G2-822"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "spare": true,
+     "together": "Cala la piena: il fiume torna nel suo letto. I quaderni scivolano nella cartella, gli astucci li seguono, e il banco riappare pulito come un campo pronto da seminare. Si passa la mano sopra: è vero?"
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-15",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 15",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 15",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:caring-for-places",
+     "type": "G2-695",
+     "spare": true,
+     "together": "La piramide di parole: in cima una parola di una lettera, sotto una di due, poi di tre, di quattro. Tutte devono stare bene in una storia antica. A quale piano si resta bloccati?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:first-humans",
+     "type": "G3-230",
+     "pause": "Macinate il grano fra due pietre: otto giri in un senso, otto nell’altro. Soffiate via la farina."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:timeline-decades",
+     "type": "G3-733"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:figures-of-history",
+     "type": "G2-089",
+     "spare": true,
+     "together": "La tavoletta: la mano sinistra è l’argilla, un dito della destra è la canna. Incidete un segno che ricordi la lezione. Poi chiudete il pugno: l’argilla si asciuga, e il segno resta fino a domani."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-16",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 16",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 16",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:city-suburb-town",
+     "type": "G2-679",
+     "spare": true,
+     "together": "Il mercante non parla la nostra lingua: uno offre, a gesti, una cosa che ha nell’astuccio. L’altro offre la sua. Quando lo scambio va bene a tutti e due, si inchinano. Le cose poi tornano al proprietario."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:ice-melts-first-people-north",
+     "type": "G3-231",
+     "pause": "Con il braccio teso indicate nord, sud, est, ovest. Di nuovo, più in fretta. Adesso al contrario, e seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:who-made-a-source",
+     "type": "G3-861"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021",
+     "spare": true,
+     "together": "Carico e scarico: la nave è in porto. Di mano in mano, lungo la fila, tornano al loro posto le cose prestate: forbici, colori, fogli. Il capitano dice «Stiva vuota», e si butta l’ancora."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-17",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 17",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 17",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:map-key-route",
+     "type": "G2-833",
+     "spare": true,
+     "together": "Il navigatore che si perde: un alunno guida la tua matita attraverso l’aula con «a nord», «a est», dopo aver deciso insieme dove sta il nord. La matita esegue alla lettera e finisce contro il cestino."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:kinds-of-writing",
+     "type": "G3-258",
+     "pause": "Suonate una grande campana tirando la corda: su, giù, su, giù. L’ultimo rintocco lo fate in silenzio."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:inventions",
+     "type": "G3-736"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:flag-and-national-symbols",
+     "type": "G2-083",
+     "spare": true,
+     "together": "Chiudere la carta: una carta geografica si piega sempre nello stesso modo. Anche noi: mani sul banco, gomiti dentro, spalle giù. Quattro pieghe, lente, e siamo pronti per la tasca."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-18",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 18",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 18",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747",
+     "spare": true,
+     "together": "Simboli di oggi: bisogna segnare sulla pianta della classe il posto più tranquillo, il più rumoroso e il più luminoso. Che segno mettereste? Semplice, chiaro, uguale per tutti: tre proposte e si sceglie."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:peoples-of-the-sea",
+     "type": "G3-270",
+     "pause": "Siete colonne: dritti, fermi, leggeri. Il tetto pesa un po’ di più… Scivolate lentamente sulla sedia."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:timeline-thousands-of-years",
+     "type": "G3-232"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:explore-the-neighbourhood",
+     "type": "G1-778",
+     "spare": true,
+     "together": "Tu sei qui: disegna alla lavagna un punto. Siamo in quest’aula. Un cerchio: la scuola. Un altro: il comune. La classe continua a dire il nome dei cerchi, finché la lavagna finisce."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-19",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 19",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 19",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:river-or-tributary",
+     "type": "G2-096",
+     "spare": true,
+     "together": "Formica, gatto, falco: la stessa aula vista da tre altezze. Tu dici chi guarda, la classe dice che cosa vede. Il falco, che cosa non vede più? Ecco perché una carta non ha le briciole."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:history-in-media",
+     "type": "G3-418",
+     "pause": "Tessete: una mano passa a destra, una a sinistra, e un colpo di pettine in mezzo. Sei file, e la tela è pronta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:bronze-age-rock-carvings",
+     "type": "G3-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756",
+     "spare": true,
+     "together": "Coordinate del buonumore: in quale punto dell’aula è successa la cosa più divertente di oggi? Lo si indica a distanza, tutti insieme, al tre. Se le dita vanno in posti diversi, va benissimo così."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-20",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 20",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 20",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:natural-cultural-landscape",
+     "type": "G2-753",
+     "spare": true,
+     "together": "Quanti passi fino a…? Un passo vale un chilometro. Con due passi dove si arriva? Con dieci? Tu cammini davanti alla lavagna, e la classe nomina un posto vero, vicino o lontano, che ci starebbe."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:otzi-and-first-metals",
+     "type": "G3-132",
+     "pause": "Portate un’anfora sulla spalla per dieci passi sul posto. Cambiate spalla, altri dieci. Posatela senza romperla."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:childrens-rights",
+     "type": "G3-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "spare": true,
+     "together": "Un centimetro di grazie: sulla carta tutto è più piccolo. Anche il saluto: un applauso fatto con due unghie, un inchino di un dito, un «ciao» che sente solo il vicino."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-21",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 21",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 21",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:past-present-future",
+     "type": "G2-911",
+     "spare": true,
+     "together": "Il viaggio a occhi chiusi: «Sento odore di sale, sotto i piedi la sabbia, lontano un traghetto». Dove sono? Tu cominci con il mare, poi un alunno racconta una montagna e un altro una pianura."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:map-scale",
+     "type": "G3-729",
+     "pause": "In piedi! Salutate una piazza piena: un giro di braccio largo, lentissimo, e un piccolo inchino."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:stone-age",
+     "type": "G3-734"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:constitution-for-children",
+     "type": "G2-420",
+     "spare": true,
+     "together": "Dal monte al mare: le mani partono sopra la testa, scendono lungo le colline, si allargano in pianura e arrivano piatte sul banco. Lo si rifà tre volte, ogni volta più piano, con un suono di onde."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-22",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 22",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 22",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:map-types",
+     "type": "G3-888",
+     "spare": true,
+     "together": "Indovina la regione: fai soltanto domande con una risposta corta. «Tocca il mare?» «È un’isola?» La classe ha scelto in segreto, e tu devi arrivarci in otto domande. Poi si scambiano le parti."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:first-farmers",
+     "type": "G3-131",
+     "pause": "In piedi! Spingete un blocco di pietra: una spinta, pausa, una spinta, pausa. È arrivato in cima. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:finnish-rock-paintings",
+     "type": "G3-188"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:media-in-my-day",
+     "type": "G1-958",
+     "spare": true,
+     "together": "Valigie chiuse: partiamo da qui con una sola cosa imparata in valigia. Ognuno la sceglie, la piega per bene e chiude. Prima di partire, il compagno chiede: «Che cosa porti?»"
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-23",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 23",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 23",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139",
+     "spare": true,
+     "together": "La treccia dei fiumi: tre alunni, dal posto, sono tre fiumi e dicono che cosa incontrano: un ponte, un mulino, un campo di riso. Quando due fiumi nominano la stessa cosa, le loro acque si uniscono."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:continents-oceans",
+     "type": "G3-396",
+     "pause": "Dieci passi sul posto in salita, piegati in avanti; dieci in discesa, piegati indietro. Ecco la valle."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:primary-secondary",
+     "type": "G3-735"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:anthem-of-italy",
+     "type": "G2-301",
+     "spare": true,
+     "together": "Arrivederci in tante voci: in quante lingue sa salutare questa classe? Tu conti sulle dita. Ogni saluto viene ripetuto da tutti, con rispetto, anche se la prima volta esce un po’ storto."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-24",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 24",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 24",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:class-agreement",
+     "type": "G2-614",
+     "spare": true,
+     "together": "Il conduttore del treno: «Prossima fermata, una città sul mare!» Chi ne sa una la annuncia con la voce degli altoparlanti. Poi una città con un fiume, poi una con una torre. Si parte sempre in orario."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:hunebedden",
+     "type": "G3-068",
+     "pause": "Setacciate la terra: mani avanti e indietro, piano. Un coccio! Sollevatelo con due dita e sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:museum-and-archive",
+     "type": "G3-417"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:italy-first-map",
+     "type": "G1-196",
+     "spare": true,
+     "together": "L’ultima fermata: «Si prega di controllare di non aver dimenticato nulla». Con voce da altoparlante, un alunno nomina tre cose da controllare. I passeggeri controllano davvero e rispondono «Tutto a bordo»."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-25",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 25",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 25",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379",
+     "spare": true,
+     "together": "Mille dialetti, una tavola: scrivi PANE. In quanti modi lo avete sentito chiamare, in giro per l’Italia o nel mondo? Ogni parola nuova è benvenuta, e chi la dice la insegna a pronunciare."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:why-people-write",
+     "type": "G3-257",
+     "pause": "Girate il timone a destra, a sinistra, dritto. Mano sulla fronte: terra! Si sbarca e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:timeline-decades",
+     "type": "G3-733"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:producers-consumers",
+     "type": "G2-835",
+     "spare": true,
+     "together": "Il piatto di oggi: se la lezione fosse una ricetta, quali sarebbero gli ingredienti? Un pizzico di…, una manciata di… La classe mescola in aria, assaggia per finta e dice che cosa manca."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-26",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 26",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 26",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:family-relationships",
+     "type": "G2-362",
+     "spare": true,
+     "together": "Il paesaggio nel piatto: nomina un alimento, per esempio riso, castagne, olive, sale. La classe dice dove nasce: pianura, montagna, collina o costa? Poi una fila inventa un prodotto tipico che cresce soltanto in quest’aula."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:twenty-regions-of-italy",
+     "type": "G3-272",
+     "pause": "Macinate il grano fra due pietre: otto giri in un senso, otto nell’altro. Soffiate via la farina."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:child-labour-law",
+     "type": "G3-079"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:dig-layer-by-layer",
+     "type": "G2-092",
+     "spare": true,
+     "together": "La stretta degli articoli: la mano destra saluta la sinistra, perché dentro di noi si va d’accordo. Poi un cenno al vicino di destra, uno a quello di sinistra. Nessuno resta senza cenno."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-27",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 27",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 27",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:italy-peninsula-and-islands",
+     "type": "G3-271",
+     "spare": true,
+     "together": "La legge dei palloni: «Da oggi ogni pallone appartiene a chi è seduto in prima fila». Chi è d’accordo? Chi la cambia, e come? La classe la corregge una parola per volta. Alla terza correzione si rilegge: adesso è giusta?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:landmarks-nature-and-technique",
+     "type": "G3-205",
+     "pause": "Con il braccio teso indicate nord, sud, est, ovest. Di nuovo, più in fretta. Adesso al contrario, e seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:who-made-a-source",
+     "type": "G3-861"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:birth-of-italy-1861",
+     "type": "G2-288",
+     "spare": true,
+     "together": "La seduta è tolta: si chiude come in Parlamento. «Chi approva la mattina di oggi?» Mani alzate. «Chi si astiene?» Il presidente di turno ringrazia, batte due nocche sulla cattedra, e si va."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-28",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 28",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 28",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:choose-the-medium",
+     "type": "G2-422",
+     "spare": true,
+     "together": "Chi risponde al telefono? «Pronto, c’è un albero caduto in strada». La classe decide chi deve saperlo: il sindaco, i vigili del fuoco, il museo? Poi tu chiami con una richiesta assurda, e loro ti consigliano gentilmente."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:first-humans",
+     "type": "G3-230",
+     "pause": "Suonate una grande campana tirando la corda: su, giù, su, giù. L’ultimo rintocco lo fate in silenzio."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:ice-melts-first-people-north",
+     "type": "G3-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:republic-day-2-june",
+     "type": "G2-421",
+     "spare": true,
+     "together": "L’ordine del giorno di domani: che cosa resta da fare? La classe lo detta a te in tre punti, così chi torna sa da dove riprendere. Si rilegge: c’è qualche punto che nessuno ha capito?"
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-29",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 29",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 29",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:grid-map",
+     "type": "G3-616",
+     "spare": true,
+     "together": "Maggioranza per scherzo: si vota il colore del cielo di domani. Si propone, si conta, si proclama il risultato. E se il cielo non obbedisce? Ci sono cose che si votano e altre che no: trovatene due."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:kinds-of-writing",
+     "type": "G3-258",
+     "pause": "Siete colonne: dritti, fermi, leggeri. Il tetto pesa un po’ di più… Scivolate lentamente sulla sedia."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:inventions",
+     "type": "G3-736"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "spare": true,
+     "together": "Lo spoglio dei sorrisi: un foglietto a testa, con una faccina che dice com’è stata la lezione. Nessun nome. Si mettono sulla cattedra piegati, e tu li apri uno per uno senza commentare."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-30",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 30",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 30",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:map-types",
+     "type": "G3-888",
+     "spare": true,
+     "together": "Il programma in un minuto: un alunno si presenta come custode dell’armadio dei colori. Che cosa promette? Le promesse devono potersi controllare. Gli altri gli fanno una domanda, educata e difficile."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:ways-to-decide",
+     "type": "G3-709",
+     "pause": "Tessete: una mano passa a destra, una a sinistra, e un colpo di pettine in mezzo. Sei file, e la tela è pronta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:peoples-of-the-sea",
+     "type": "G3-270"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021",
+     "spare": true,
+     "together": "Fine del turno: gli operai posano gli attrezzi, uno spegne la macchina, uno spazza, uno firma. La classe si divide le parti e lo fa per davvero. L’ultimo dice: «Passo il turno a voi»."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-31",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 31",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 31",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379",
+     "spare": true,
+     "together": "Il mestiere a metà: uno fa la prima parte di un gesto di lavoro, il compagno la finisce. Impastare e infornare, misurare e tagliare. Gli altri dicono che cosa è uscito dalla bottega."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:symbols-homeland-community",
+     "type": "G3-273",
+     "pause": "Portate un’anfora sulla spalla per dieci passi sul posto. Cambiate spalla, altri dieci. Posatela senza romperla."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:timeline-thousands-of-years",
+     "type": "G3-232"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:flag-and-national-symbols",
+     "type": "G2-083",
+     "spare": true,
+     "together": "Ricevuta: su un pezzetto di carta scrivi «Ho ricevuto oggi dalla classe…» e chiedi che cosa devi mettere. Attenzione, idee, una risata? La classe ti detta, tu firmi e lasci la ricevuta sulla cattedra."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-32",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 32",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 32",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:family-relationships",
+     "type": "G2-362",
+     "spare": true,
+     "together": "Dal chicco alla vetrina: una cosa semplice, per esempio un paio di calze. Quanti lavori ci sono voluti? Ognuno ne dice uno e alza un dito. Quando le dita della classe finiscono, guardatele: sono tutte dentro una calza."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:neighbours-and-europe",
+     "type": "G3-073",
+     "pause": "In piedi! Salutate una piazza piena: un giro di braccio largo, lentissimo, e un piccolo inchino."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:bronze-age-rock-carvings",
+     "type": "G3-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:figures-of-history",
+     "type": "G2-089",
+     "spare": true,
+     "together": "Il restauro: una cosa di quest’aula è un po’ rovinata: un libro dalla copertina molle, un cartellone che si stacca. Chi sa come si aggiusta? Si fa quello che si può in cinque minuti, con pazienza."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-33",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 33",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 33",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:italy-peninsula-and-islands",
+     "type": "G3-271",
+     "spare": true,
+     "together": "Il custode del tesoro: la cosa più antica della scuola, secondo voi, qual è? Un gradino, una campanella, un albero? La classe sceglie e inventa il cartellino: nome, età, perché va trattata bene."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:craft-to-factory",
+     "type": "G3-427",
+     "pause": "In piedi! Spingete un blocco di pietra: una spinta, pausa, una spinta, pausa. È arrivato in cima. Seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:history-in-media",
+     "type": "G3-418"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756",
+     "spare": true,
+     "together": "Guardiani di turno: ognuno sceglie una cosa di tutti, qui dentro, e decide come la tratterà fino all’ultimo giorno. Lo dice sottovoce alla cosa stessa. Le cose, di solito, non rispondono."
+    }
+   ]
+  },
+  {
+   "id": "itsto3-settimana-34",
+   "slug": "supplenza-storia-e-geografia-classe-terza-settimana-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe terza: settimana 34",
+   "metaTitle": "Supplenza di storia e geografia, classe terza, settimana 34",
+   "metaDescription": "Supplenza di storia e geografia, classe terza, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:choose-the-medium",
+     "type": "G2-422",
+     "spare": true,
+     "together": "Se questa scuola fosse un museo: ogni banco è una sala. Che cosa si mostrerebbe della terza? Le file scelgono un tema e un oggetto che hanno davanti, e il biglietto d’ingresso è un sorriso."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:jobs-for-everyone",
+     "type": "G3-429",
+     "pause": "Dieci passi sul posto in salita, piegati in avanti; dieci in discesa, piegati indietro. Ecco la valle."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "3:childrens-rights",
+     "type": "G3-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:work-fits-land",
+     "type": "G1-660",
+     "spare": true,
+     "together": "Il filo dell’anno: dalla prima fonte fino all’ultimo monumento, la classe nomina un argomento per mese. Tu unisci i nomi con un’unica linea alla lavagna. Che forma ha preso, questo terzo anno?"
+    }
+   ]
   }
  ]
 }

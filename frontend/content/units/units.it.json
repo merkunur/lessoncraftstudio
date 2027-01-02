@@ -3301,6 +3301,273 @@
    ]
   },
   {
+   "id": "itk-ita-parlare",
+   "slug": "parlare-ascoltare-conversazione-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Parlo, ascolto, dico la mia",
+   "metaTitle": "Conversazione nella scuola dell’infanzia, 5 anni",
+   "metaDescription": "Conversare a 5 anni: 6 attività in 2 settimane per restare sull’argomento, fare domande, dire che cosa si pensa di una storia e raccontare una notizia.",
+   "days": 10,
+   "weeks": 2,
+   "endDays": 1,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "K:why-we-talk",
+     "title": "A che cosa serve parlare? Chiedo, spiego, faccio pace",
+     "objective": "Il bambino si accorge che si parla per motivi diversi e trova le parole per chiedere, spiegare, far ridere o fare pace.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Dalla scuola dell’infanzia alla scuola primaria"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "I discorsi e le parole"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-196",
+       "title": "Perché parliamo? Chiedo, spiego, faccio pace",
+       "core": "classificare-categorie-k196",
+       "easy": "classificare-categorie-facile-k196-6",
+       "hard": "classificare-categorie-difficile-k196-11"
+      }
+     ],
+     "routine": "Muovi le labbra senza voce e indica l’armadio. Nessuno capisce. Allora a che cosa ci servono le parole? Raccogli le risposte e dai un gesto a quattro di loro: la mano sulla pancia per far ridere, il dito in su per spiegare, il palmo aperto per chiedere, due mani che si stringono per fare pace. Adesso di’ frasi di tutti i giorni, «Mi fai posto sulla panca?», «Il riso cuoce nell’acqua che bolle», e la sezione risponde con il gesto. Il secondo giorno due pupazzi litigano per la stessa coperta. Che cosa può dire uno dei due? I bambini provano le loro frasi con i pupazzi in mano, finché una funziona.",
+     "exit": {
+      "slug": "classificare-categorie-k196-2",
+      "title": "Perché parliamo? Chiedo, spiego, faccio pace"
+     },
+     "note": {
+      "mistake": "Sente «scusa» e apre il palmo della mano, perché noi diciamo «chiedere scusa». La parola l’ha ascoltata bene; a che cosa serve, non ancora.",
+      "words": "«Che cosa succede dopo questa frase?» «E se la dico ridendo?» «Adesso siete di nuovo amici?»",
+      "watch": "C’è chi sceglie il segno alla prima parola: di’ la frase fino in fondo e solo dopo dai il via. Fare pace non vuol dire cedere sempre; anche «Così non mi va» aiuta, se è detto senza gridare. Quando le parole non bastano si chiama un adulto, e va detto chiaramente. Il foglio con la lite da risolvere è per chi ha già recitato una scena."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "K:stay-on-topic",
+     "title": "Resto sul mio racconto: che cosa c’entra?",
+     "objective": "Raccontare una cosa sola per almeno tre frasi e accorgersi di quando il racconto prende un’altra strada.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Dalla scuola dell’infanzia alla scuola primaria"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Dalla scuola dell’infanzia alla scuola primaria"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-194",
+       "title": "Resto sul mio racconto: che cosa non c’entra?",
+       "core": "classificare-categorie-k194",
+       "easy": "classificare-categorie-facile-k194-6",
+       "hard": "classificare-categorie-difficile-k194-11"
+      }
+     ],
+     "routine": "Oggi racconti tu, e i bambini fanno la guardia. «Stamattina cercavo le chiavi. Ho guardato nella borsa, sotto il giornale… ah, il mio vicino ha un pappagallo!» Chi si accorge che il racconto è uscito di strada alza un cartoncino con una freccia che torna indietro. Tu ringrazi e riprendi il filo. Dopo qualche giro tocca a loro, con in mano una cosa che c’entra: il pennello, la pigna trovata in giardino. Il secondo giorno, a gruppetti, metti cinque oggetti sul tappeto e di’ una frase d’inizio: «Abbiamo fatto il bagnetto alla bambola». Quali entrano nel racconto? Il resto aspetta nella scatola dei racconti per dopo.",
+     "exit": {
+      "slug": "classificare-categorie-k194-2",
+      "title": "Resto sul mio racconto: che cosa non c’entra?"
+     },
+     "note": {
+      "mistake": "«Il tamburo c’entra: la bambola canta nella vasca!» Per ogni cosa trova un posto. Non è distratto, la sua testa cuce tutto insieme.",
+      "words": "«Bella idea. E quale c’entra di meno?» «Questo ce lo racconti dopo?» «Eravamo rimasti alla vasca.»",
+      "watch": "Se dici «dopo», il dopo deve arrivare: apri la scatola prima di andare a casa. Le prime volte il cartoncino si alza soltanto verso di te. Bastano racconti di cose successe a scuola. Se un bambino racconta che qualcuno gli fa del male, ascoltalo con calma e credigli, senza domande insistenti e senza promettere il segreto; scrivi subito le sue parole esatte e lo stesso giorno avvisa per iscritto il dirigente: la scuola ha l’obbligo di segnalare. Non parlarne con la persona indicata e, se i fatti riguardano la famiglia, nemmeno con la famiglia."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "K:keep-a-conversation-going",
+     "title": "E poi? Faccio una domanda e continuo",
+     "objective": "Il bambino fa a un compagno una domanda che c’entra con quello che ha appena sentito e ascolta la risposta.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Dalla scuola dell’infanzia alla scuola primaria"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Il sé e l’altro"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-929",
+       "title": "E poi? Faccio una domanda e continuo a parlare",
+       "core": "le-domande-della-frase-k929",
+       "easy": "le-domande-della-frase-facile-k929-6",
+       "hard": "le-domande-della-frase-difficile-k929-11"
+      }
+     ],
+     "routine": "Una palla morbida, tutti seduti in cerchio. Di’ «Ieri in sezione è entrata una farfalla» e falla rotolare. Chi la riceve non racconta la sua: chiede. Da quale finestra? Di che colore era? Rispondi, la palla riparte, e dopo tre domande si cambia narratore. Contate i passaggi: con tre è già una conversazione. In piccolo gruppo, più tardi, leggi le parole del foglio, che trovi nella pagina per l’insegnante: un amico racconta, le domande sono tre e una sola porta avanti il suo discorso. Chi ne ha ancora voglia continua a coppie, passeggiando in giardino.",
+     "exit": {
+      "slug": "le-domande-della-frase-k929-2",
+      "title": "E poi? Faccio una domanda e continuo a parlare"
+     },
+     "note": {
+      "mistake": "«Anch’io ho visto un trattore!» Un racconto ne chiama un altro, e nessuno dei due arriva in fondo. Il bambino è sicuro di avere risposto.",
+      "words": "«Che cosa vuoi sapere ancora?» «Chiedilo a lui, non a me.» «Hai sentito che cosa ti ha risposto?»",
+      "watch": "I bambini copiano le domande di chi li ascolta: fanne anche tu, e solo di vere. «È bello?» chiude il discorso in un attimo, «Com’è?» lo riapre. A chi sta imparando l’italiano basta una parola, «Dove?», e la conversazione va avanti. Per chi fatica c’è il foglio con una domanda e due figure."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "K:opinions-i-hear",
+     "title": "A me piace, e a te? Ascolto che cosa ne pensi",
+     "objective": "Dire se una storia piace e perché, e ricordare che cosa ne pensa un compagno.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Il sé e l’altro"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Linee guida educazione civica 2024",
+       "code": null,
+       "title": "L’educazione civica per la scuola dell’infanzia"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-197",
+       "title": "Mi piace, e a te? Dico che cosa penso di una storia",
+       "core": "comprensione-del-testo-k197",
+       "easy": "comprensione-del-testo-facile-k197-6",
+       "hard": "comprensione-del-testo-difficile-k197-11"
+      }
+     ],
+     "routine": "Pollici dietro la schiena! Avete appena finito un libro che la sezione conosce bene, e al tre tutti li tirano fuori insieme: in su, di lato, in giù. Così nessuno copia dal migliore amico. Guardatevi intorno: la pensiamo tutti allo stesso modo? Chiedi un perché a un pollice in su e uno a un pollice in giù. Un terzo bambino ripete quello che ha sentito. Per il foglio leggi a voce alta, due volte, la storia breve che trovi nella pagina per l’insegnante: ognuno colora il suo cerchio, poi va a chiedere a due compagni e colora anche i loro.",
+     "exit": {
+      "slug": "comprensione-del-testo-k197-2",
+      "title": "Mi piace, e a te? Dico che cosa penso di una storia"
+     },
+     "note": {
+      "mistake": "«Ma è bellissima, hai sbagliato!» Quello che piace a me piace a tutti: l’amico che scuote la testa, secondo lui, non ha capito la storia.",
+      "words": "«Che cosa ti fa dire così?» «Hai sentito il perché di Mei?» «Si può essere amici lo stesso.»",
+      "watch": "Il tuo parere per ultimo, altrimenti diventa quello di tutti. «Perché è bella» non dice ancora niente: chiedi quale momento. Un «non mi piace» vale quanto un applauso. Il foglio con tre compagni è lungo, tienilo per chi vuole riprovare un altro giorno."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "K:story-reminds-me-of",
+     "title": "Questa storia mi fa venire in mente…",
+     "objective": "Il bambino collega una storia a una cosa che ha vissuto o a un’altra storia e dice che cosa si assomiglia.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "I discorsi e le parole"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Dalla scuola dell’infanzia alla scuola primaria"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Il sé e l’altro"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-832",
+       "title": "Questa storia mi fa venire in mente…",
+       "core": "comprensione-del-testo-k832",
+       "easy": "comprensione-del-testo-facile-k832-6",
+       "hard": "comprensione-del-testo-difficile-k832-11"
+      }
+     ],
+     "routine": "Racconta di una tartaruga che nell’orto perde la strada e la ritrova seguendo il profumo delle fragole. Alla fine resta in silenzio, con un dito sulla fronte: «Mi fa venire in mente quella volta che…» Sul tappeto ci sono un libro aperto e una fotografia della vostra sezione. I ricordi arrivano uno alla volta e ognuno trova il suo posto: è successo a noi, o viene da un libro? Ogni volta chiedi che cosa c’è di simile. Con il foglio si fa lo stesso gioco: la storia sta nella pagina per l’insegnante e la leggi due volte, prima che qualcuno prenda la matita.",
+     "exit": {
+      "slug": "comprensione-del-testo-k832-2",
+      "title": "Questa storia mi fa venire in mente…"
+     },
+     "note": {
+      "mistake": "Gli basta una parola uguale. Nella storia ci sono le fragole? «Anche il mio yogurt è alla fragola!» Quello che succede alla tartaruga è rimasto fuori.",
+      "words": "«Che cosa succede nella storia?» «È successo qualcosa così anche a te?» «Questo lo tengo per me.»",
+      "watch": "Nessuno deve raccontare. Chi non trova un ricordo può scegliere un altro libro. A un ricordo triste non serve il pubblico: «Me lo racconti dopo, con calma?» Se un bambino racconta che qualcuno gli fa del male, ascoltalo con calma e credigli, senza domande insistenti e senza promettere il segreto; scrivi subito le sue parole esatte e lo stesso giorno avvisa per iscritto il dirigente: la scuola ha l’obbligo di segnalare. Non parlarne con la persona indicata e, se i fatti riguardano la famiglia, nemmeno con la famiglia."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 6,
+     "point": "K:news-of-the-week",
+     "title": "La notizia della settimana",
+     "objective": "Scegliere con il gruppo una notizia vera e vicina e raccontarla dicendo che cosa è successo e dove.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "Dalla scuola dell’infanzia alla scuola primaria"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Indicazioni nazionali 2025",
+       "code": null,
+       "title": "I discorsi e le parole"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-174",
+       "title": "La notizia della settimana: che cosa succede qui?",
+       "core": "produzione-scritta-k174",
+       "easy": "produzione-scritta-facile-k174-6",
+       "hard": "produzione-scritta-difficile-k174-11"
+      }
+     ],
+     "routine": "Giornalisti al lavoro! Il primo giorno fate un giro della scuola e del giardino, di mattina, con un taccuino. Che cosa c’è di nuovo? Una maniglia che brilla, un vaso fiorito, le lumache dopo la pioggia. I bambini controllano con i loro occhi, tu annoti. Il secondo giorno tre notizie stanno sul tappeto, ognuna con il suo disegnino, e si sceglie mettendo un tappo accanto alla preferita. Ognuno disegna quella scelta e ti detta due righe. Chi vuole va in onda: una cornice di cartone fa da televisione, uno dice che cosa è successo e l’altro dice dove.",
+     "exit": {
+      "slug": "produzione-scritta-k174-2",
+      "title": "La notizia della settimana: che cosa succede qui?"
+     },
+     "note": {
+      "mistake": "«In palestra è arrivato un dinosauro!» La notizia, per lui, è la cosa più strana che riesce a dire. Che debba essere successa davvero è una scoperta.",
+      "words": "«L’hai visto tu?» «Chi ce l’ha detto?» «E dove, di preciso?»",
+      "watch": "Solo notizie belle e vicine: niente incidenti, niente che riguardi una sola famiglia o un bambino solo. Se usi il giornale locale, scegli tu la pagina, il giorno prima. Appendete la notizia vicino alla porta con la data. E se ne nasce un’idea, anche piccola, fatela davvero prima che la settimana finisca."
+     },
+     "planDays": 2,
+     "days": 2
+    }
+   ]
+  },
+  {
    "id": "itk-ita-lingue",
    "slug": "tante-lingue-e-verso-la-prima-infanzia",
    "status": "live",
@@ -69555,7 +69822,7 @@
        "title": "Sviluppo economico e sostenibilità"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Linee guida educazione civica 2024",
        "code": null,
        "title": "Costituzione"
@@ -70262,10 +70529,10 @@
    "status": "live",
    "grade": "K",
    "subject": "literacy",
-   "title": "I discorsi e le parole, 5 anni: programmazione annuale di 34 settimane",
+   "title": "I discorsi e le parole, 5 anni: programmazione annuale di 36 settimane",
    "metaTitle": "Programmazione annuale infanzia 5 anni: linguaggio",
-   "metaDescription": "I discorsi e le parole, 5 anni: programmazione annuale di 34 settimane con 13 unità, dalle rime e dalle sillabe al pregrafismo, al nome e alle storie.",
-   "weeks": 34,
+   "metaDescription": "I discorsi e le parole, 5 anni: programmazione annuale di 36 settimane con 14 unità, dalle rime e dalle sillabe al pregrafismo, al nome e alle storie.",
+   "weeks": 36,
    "framework": null,
    "units": [
     {
@@ -70469,12 +70736,29 @@
      "standards": []
     },
     {
+     "id": "itk-ita-parlare",
+     "slug": "parlare-ascoltare-conversazione-infanzia",
+     "title": "Parlo, ascolto, dico la mia",
+     "weeks": 2,
+     "from": 33,
+     "to": 34,
+     "lessons": [
+      "A che cosa serve parlare? Chiedo, spiego, faccio pace",
+      "Resto sul mio racconto: che cosa c’entra?",
+      "E poi? Faccio una domanda e continuo",
+      "A me piace, e a te? Ascolto che cosa ne pensi",
+      "Questa storia mi fa venire in mente…",
+      "La notizia della settimana"
+     ],
+     "standards": []
+    },
+    {
      "id": "itk-ita-lingue",
      "slug": "tante-lingue-e-verso-la-prima-infanzia",
      "title": "Tante lingue, un anno insieme",
      "weeks": 2,
-     "from": 33,
-     "to": 34,
+     "from": 35,
+     "to": 36,
      "lessons": [
       "Una cosa, tante lingue",
       "Fra Martino in due lingue: la stessa canzone",

@@ -43,6 +43,8 @@ const morning = {
   32: 'Vero o inventato? Di’ una frase: «Le rane saltano.» «Le rane guidano l’autobus.» Per il vero ci si siede, per l’inventato ci si alza. Poi le frasi le dicono i bambini.',
   33: 'Insegnami come si fa: un bambino ti spiega passo per passo come ci si lava le mani o come si mette in ordine l’angolo delle costruzioni. Tu fai soltanto quello che dice, neanche una cosa in più.',
   34: 'Ti ricordi quando…? Comincia tu con qualcosa di questa mattina: «Ti ricordi quando la palla è finita sotto l’armadio?» Ogni bambino ricorda una cosa successa a scuola, grande o piccola.',
+  35: 'Il cuoco distratto: «Oggi preparo un’insalata: ci metto il pomodoro, il cetriolo, un calzino…» I bambini gridano «Fermo!» quando una cosa non si mangia. Dopo due insalate il cuoco distratto lo fa uno di loro.',
+  36: 'Il viaggio sulle ginocchia: seduti in cerchio, battete piano le mani sulle gambe, un passo dopo l’altro. «Dove siamo arrivati?» Un bambino dice un posto e tutti fanno un gesto: si nuota, si sale una scala, si annusa il pane. Dopo cinque posti si torna a casa al contrario.',
 };
 const closing = {
   early: 'Il libro del cerchio: fai scegliere tra due libri con le figure e leggine uno. Fermati due volte: «Che cosa vedete?» Alla fine ognuno indica la pagina che gli è piaciuta.',
@@ -82,6 +84,8 @@ const closing = {
   32: 'Consigli di lettura: tre bambini mostrano un libro che piace a loro e dicono una sola frase. Leggete la prima pagina di quello più votato.',
   33: 'La ricetta della mattina: che cosa ci abbiamo messo oggi? «Due risate, una corsa, un pizzico di silenzio.» Ognuno aggiunge un ingrediente e tu mescoli.',
   34: 'Che cosa porto con me? Ognuno pensa a un gioco o a una parola di quest’anno che vuole ricordare e la dice, la mostra o la fa. Poi un grande applauso per tutti.',
+  35: 'L’intervista: il pugno chiuso è il microfono. I bambini fanno le domande a te: «Qual è il tuo gelato preferito?» Rispondi a quelle che ti fanno piacere; per le altre di’: «Questo lo tengo per me». Alla fine una domanda la fai tu.',
+  36: 'Il telegramma: ognuno dice con tre parole che cosa gli è piaciuto oggi: «Gioco, pioggia, minestra». Comincia tu. Poi leggi due pagine di un libro scelto da loro.',
 };
 const pause = ['In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano.', 'Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.', 'Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?', 'Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete.', 'Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare.', 'Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia.', 'Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme.'];
 const thirds = { early: 'Tutti in piedi: camminate piano per la stanza senza toccare nessuno. Quando batti le mani, statue. Tre volte, poi si torna al tavolo.', middle: 'Fate finta di salire una scala alta: ginocchia su, braccia che tirano. In cima guardate il panorama e scendete piano.', late: 'Fate i semi: accucciati, piccoli. Poi spunta un braccio, l’altro, e crescete fino in punta di piedi. Un respiro lungo e ci si siede.' };

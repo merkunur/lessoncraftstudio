@@ -7,6 +7,14 @@ const fs = require('fs'), path = require('path');
 const T = {}, add = (point, type, say, first, stuck) => { if (T[type]) throw new Error('twice ' + type); T[type] = [point, { say, first, stuck }]; };
 
 // --- ascoltare e parlare
+add('K:keep-a-conversation-going', 'K-929',
+  '«Un amico vi racconta una cosa. Poi leggo tre domande, tutte con la stessa voce. Una sola parla di quello che ha raccontato lui: fatemi vedere il numero con le dita.»',
+  'Racconta tu qualcosa di piccolo che hai visto venendo a scuola. Che cosa vorrebbero sapere i bambini? Raccogli due o tre domande e rispondi. Le parole della prima riga sono nella pagina per l’insegnante: leggi il racconto e poi le tre domande.',
+  'Rileggi il racconto e una domanda sola: «Parla della stessa cosa?» Il bambino risponde con il pollice. Fate così anche con le altre due, poi sceglie.');
+add('K:stay-on-topic', 'K-194',
+  '«Vi leggo come comincia un racconto. Quattro figure fanno parte del racconto, due sono capitate qui per sbaglio. Prima cerchiate le quattro giuste, poi le ridisegnate in piccolo.»',
+  'Dite insieme i nomi delle sei figure. La prima frase del racconto è nella pagina per l’insegnante: leggila due volte. Chi vuole dice una figura che c’entra e spiega perché.',
+  'Una figura alla volta: «Ti serve per raccontare questa storia?» Se il bambino trova una sua ragione, ascoltala e chiedi quali due c’entrano di meno. I disegnini possono essere fatti di poche linee.');
 add('K:talk-rules', 'K-923',
   '«È una buona regola per parlare insieme? Prima risponde il pollice, in su o in giù, e poi la matita. Dite sempre anche perché.»',
   'Di’ una regola inventata: «Quando parla un altro, io canto». I pollici rispondono. Che cosa succederebbe nel cerchio, se facessimo tutti così? Poi leggi la prima riga.',

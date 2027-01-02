@@ -159,7 +159,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | literacy 172, math 172, science 172, social 172 | ✅ |
-| Checklist / curriculum pages | 7 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-historie, da/faelles-maal-uddannelse-og-job) | ✅ |
+| Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
@@ -167,20 +167,20 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Italian (it)
 
-**Not complete. Open: Breadth like English · Placement checks · Checklist / curriculum pages · Year coverage**
+**Complete.**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 73, math 57, thinking 4, science 36, social 36, theme 41 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 247 of 203 units, 1489 of 1327 lessons; short (lessons, band subject): K literacy 72/96 | ❌ |
+| Units (live, by subject) | literacy 74, math 57, thinking 4, science 36, social 36, theme 41 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 248 of 203 units, 1495 of 1327 lessons | ✅ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 343 of 343 objectives taught or ruled out in 21 frameworks | ✅ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 206 of 206 | ✅ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 207 of 207 | ✅ |
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
-| Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | math 148, literacy 148, science 148, social 148 | ✅ |
-| Checklist / curriculum pages | 1 live; owed by the taught subjects: it/indicazioni-2012-italiano, it/indicazioni-2012-storia, it/indicazioni-2012-matematica, it/indicazioni-2012-scienze, it/indicazioni-2025-italiano, it/indicazioni-2025-storia, it/indicazioni-2025-geografia, it/indicazioni-2025-matematica, it/indicazioni-2025-scienze, it/indicazioni-2025-tecnologia, it/linee-guida-2024-educazione-civica, it/indicazioni-2012-scienze-traguardi (too few taught for a page: it/indicazioni-2012-geografia, it/indicazioni-2012-tecnologia, it/indicazioni-2012-italiano-traguardi, it/indicazioni-2012-storia-traguardi, it/indicazioni-2012-geografia-traguardi, it/indicazioni-2012-matematica-traguardi, it/indicazioni-2012-tecnologia-traguardi) | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.it.md) | ❌ |
+| Placement checks | 9 | ✅ |
+| Sub plans (Vertretung etc.) | math 148, literacy 150, science 148, social 148 | ✅ |
+| Checklist / curriculum pages | 6 live; owed by the taught subjects: none | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -257,7 +257,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Part 9 legal (read only for Part 9):** `DECISION-2026-11-14.md`, `FACTS.md`, `parent-note.en.md`, `privacy-policy-section.en.md`, `school-data-processing-agreement.en.md`
 
-**Unit coverage and gaps per language:** `COVERAGE.da.md`, `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fi.md`, `COVERAGE.fr.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
+**Unit coverage and gaps per language:** `COVERAGE.da.md`, `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fi.md`, `COVERAGE.fr.md`, `COVERAGE.it.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
 
 **Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.kita-themen.md`, `ADAPT-BRIEF.de.literacy-vorschule.md`, `ADAPT-BRIEF.de.sachunterricht.md`, `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 

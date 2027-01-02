@@ -1,0 +1,1125 @@
+{
+ "$comment": "The blueprint of the placement checks (it). DRAFTED by scripts/assessments/placement/draft.js from its STEPS, the units (units.it.json) and the live unit checks (checks.it.json); read by build-checks.js --placement. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop, with a reason).",
+ "locale": "it",
+ "rules": {
+  "order": "steps in teaching order: grade, the unit's place in its plan, the lesson",
+  "alternates": "the other lessons of the step's unit that teach the same skill (the same point before \"#\")",
+  "stop": "stop after the first step in which the child misses two tasks, or the only task of a one-task step"
+ },
+ "checks": [
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "prova-di-livello-lettere-e-suoni",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:letter-sound-intro#s-e-n-sole-nave",
+     "n": 3,
+     "title": "S e N: sole, nave",
+     "type": "G1-716",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-ita-m-l-s-n",
+      "unitSlug": "sillabe-m-l-s-n-classe-prima",
+      "unitTitle": "Le lettere M, L, S, N e le prime sillabe",
+      "lesson": "1:letter-sound-intro#m-e-l-mela-luna",
+      "n": 1,
+      "title": "M e L: mela, luna",
+      "grade": "1",
+      "reason": "M and L are lesson 1 and have no step. A child who stops at the first step starts with them."
+     }
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:letter-sound-intro#r-e-v-rana-vaso",
+     "n": 1,
+     "title": "R e V: rana, vaso",
+     "type": "G1-719",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:letter-sound-intro#p-e-t-pane-topo",
+     "n": 2,
+     "title": "P e T: pane, topo",
+     "type": "G1-720",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:letter-sound-intro#f-e-d-foglia-dado",
+     "n": 1,
+     "title": "F e D: foglia, dado",
+     "type": "G1-724",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:letter-sound-intro#b-e-z-barca-zaino",
+     "n": 2,
+     "title": "B e Z: barca, zaino",
+     "type": "G1-725",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "K:letter-identification",
+     "n": 3,
+     "title": "b, d, p: non le confondo più",
+     "type": "G1-726",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+     "n": 1,
+     "title": "CA, CO, CU, CHI, CHE: casa, chiave",
+     "type": "G1-051",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lesson": "1:letter-sound-intro#leggo-con-gn-gli-e-sc",
+     "n": 5,
+     "title": "Leggo con GN, GLI e SC",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+       "n": 1,
+       "title": "GN: gnomo, ragno, cigno",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "it1-ita-gn-gli-sc",
+      "unitSlug": "gn-gli-sc-classe-prima",
+      "unitTitle": "GN, GLI, SC: suoni difficili",
+      "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+      "n": 1,
+      "title": "GN: gnomo, ragno, cigno",
+      "grade": "1",
+      "reason": "The step reads GN, GLI and SC together, the sounds of the whole unit. A child who misses two begins the unit with GN."
+     }
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lesson": "1:letter-sound-intro#qu-quadro-aquila-cinque",
+     "n": 1,
+     "title": "QU: quadro, aquila, cinque",
+     "type": "G1-051",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#leggo-una-storia-il-cuoco-e",
+       "n": 3,
+       "title": "Leggo una storia: Il cuoco e i cinque pesci",
+       "type": "G1-052"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "prova-di-livello-sillabe-e-parole",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 2,
+     "title": "Dai suoni alla sillaba: MMM…A, MA",
+     "type": "G1-683",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "K:word-picture-match",
+     "n": 6,
+     "title": "Leggo le mie prime parole",
+     "type": "G1-713",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-minuscolo",
+     "lesson": "1:letter-sound-intro#sillabe-che-si-chiudono-al-on",
+     "n": 4,
+     "title": "Sillabe che si chiudono: al, on, or, vol",
+     "type": "G1-051",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-doppie",
+     "lesson": "1:tuli-tuuli-tulli",
+     "n": 2,
+     "title": "Pala o palla? Una lettera cambia tutto",
+     "type": "G1-005",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-gruppi",
+     "lesson": "1:word-families-syllable-reading#leggi-a-pezzi-e-trova-il",
+     "n": 4,
+     "title": "Leggi a pezzi e trova il disegno",
+     "type": "G1-334",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:word-families-syllable-reading#unisci-le-sillabe-e-scrivi-la",
+       "n": 2,
+       "title": "Unisci le sillabe e scrivi la parola",
+       "type": "G1-331"
+      }
+     ],
+     "startAt": {
+      "unit": "it1-ita-gruppi",
+      "unitSlug": "gruppi-consonantici-classe-prima",
+      "unitTitle": "Due e tre consonanti insieme",
+      "lesson": "1:blends-start",
+      "n": 1,
+      "title": "TR, BR, ST, STR: sento tutte le consonanti",
+      "grade": "1",
+      "reason": "Words that begin with two or three consonants are lesson 1 of this unit and have no step. A child who cannot read such words in pieces starts there."
+     }
+    },
+    {
+     "unit": "it1-ita-leggere-storie",
+     "lesson": "1:story-key-details",
+     "n": 2,
+     "title": "Leggo dieci righe e trovo la risposta",
+     "type": "G1-739",
+     "grade": "1"
+    },
+    {
+     "unit": "it2-ita-ripartiamo",
+     "lesson": "2:word-monsters",
+     "n": 5,
+     "title": "Parole mostro: le leggo a pezzi",
+     "type": "G2-004",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-ita-racconti",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 4,
+     "title": "La risposta è nel testo o tra le righe?",
+     "type": "G2-714",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-ita-racconto",
+     "lesson": "3:story-evidence",
+     "n": 1,
+     "title": "È scritto o lo capisco da solo?",
+     "type": "G3-738",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "prova-di-livello-parole-frequenti",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-ita-m-l-s-n",
+     "lesson": "1:tricky-words-said-was-of-could",
+     "n": 5,
+     "title": "Parole da riconoscere: È, IL, UN, NON",
+     "type": "G1-712",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-r-v-p-t",
+     "lesson": "1:tricky-words-said-was-of-could#parole-da-riconoscere-in-si-con",
+     "n": 4,
+     "title": "Parole da riconoscere: IN, SÌ, CON, PAPÀ",
+     "type": "G1-717",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lesson": "1:accents",
+     "n": 1,
+     "title": "È con l’accento, e senza accento",
+     "type": "G1-059",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-h-accento-apostrofo",
+     "lesson": "3:homophones",
+     "n": 3,
+     "title": "Ho o o? Ha o a? Hanno o anno?",
+     "type": "G3-062",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-ita-h-accento-apostrofo",
+      "unitSlug": "h-accento-apostrofo-classe-prima",
+      "unitTitle": "H, accento, apostrofo",
+      "lesson": "1:to-be-and-to-have",
+      "n": 2,
+      "title": "Io ho, tu hai, lui ha: il verbo avere",
+      "grade": "1",
+      "reason": "Io ho, tu hai, lui ha (lesson 2) comes right before telling HO from O and has no step. A child who stops here starts with the verb."
+     }
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "3:homophones#hai-o-ai-hanno-o-anno",
+     "n": 1,
+     "title": "Hai o ai? Hanno o anno?",
+     "type": "G3-062",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "3:spell-common-words",
+     "n": 1,
+     "title": "Parole frequenti che ingannano",
+     "type": "G3-770",
+     "grade": "3"
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "3:homophones#ce-n-e-l-ha-gliel",
+     "n": 4,
+     "title": "Ce n’è, l’ha, gliel’ho: piccole parole difficili",
+     "type": "G3-062",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "prova-di-livello-ortografia",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-ita-f-d-b-z",
+     "lesson": "1:spell-picture-words",
+     "n": 4,
+     "title": "Dettato di parole in stampato maiuscolo",
+     "type": "G1-723",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-c-g",
+     "lesson": "1:dictation",
+     "n": 8,
+     "title": "Dettato: parole con C e G",
+     "type": "G1-053",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-ita-c-g",
+      "unitSlug": "suoni-c-e-g-classe-prima",
+      "unitTitle": "C e G: suoni duri e suoni dolci",
+      "lesson": "1:letter-sound-intro#ca-co-cu-chi-che-casa",
+      "n": 1,
+      "title": "CA, CO, CU, CHI, CHE: casa, chiave",
+      "grade": "1",
+      "reason": "The dictation asks the hard and the soft sounds of the whole unit. A child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "it1-ita-gn-gli-sc",
+     "lesson": "1:dictation#dettato-parole-con-gn-gli-sc",
+     "n": 6,
+     "title": "Dettato: parole con GN, GLI, SC",
+     "type": "G1-053",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-ita-gn-gli-sc",
+      "unitSlug": "gn-gli-sc-classe-prima",
+      "unitTitle": "GN, GLI, SC: suoni difficili",
+      "lesson": "1:letter-sound-intro#gn-gnomo-ragno-cigno",
+      "n": 1,
+      "title": "GN: gnomo, ragno, cigno",
+      "grade": "1",
+      "reason": "The dictation asks the sounds of the whole unit. A child who misses two begins the unit with GN."
+     }
+    },
+    {
+     "unit": "it1-ita-qu-cu",
+     "lesson": "1:dictation#dettato-parole-con-qu-cu-cqu",
+     "n": 4,
+     "title": "Dettato: parole con QU, CU, CQU",
+     "type": "G1-053",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-ita-qu-cu",
+      "unitSlug": "qu-cu-cqu-classe-prima",
+      "unitTitle": "QU, CU, CQU: parole da ricordare",
+      "lesson": "1:letter-sound-intro#qu-quadro-aquila-cinque",
+      "n": 1,
+      "title": "QU: quadro, aquila, cinque",
+      "grade": "1",
+      "reason": "The dictation asks QU, CU and CQU, which lessons 1 and 2 teach. A child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "it1-ita-doppie",
+     "lesson": "1:dictation#dettato-parole-con-le-doppie",
+     "n": 4,
+     "title": "Dettato: parole con le doppie",
+     "type": "G1-053",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-ita-doppie",
+      "unitSlug": "doppie-classe-prima",
+      "unitTitle": "Le doppie: palla, gatto, pizza",
+      "lesson": "1:first-double-consonants",
+      "n": 1,
+      "title": "Sento la doppia: gatto, palla, pizza",
+      "grade": "1",
+      "reason": "A child who writes palla with one L does not hear the double consonant yet. That is lesson 1 of the unit."
+     }
+    },
+    {
+     "unit": "it2-ita-c-g",
+     "lesson": "2:spelling-rules#il-plurale-con-l-h-lago",
+     "n": 6,
+     "title": "Il plurale con l’H: lago, laghi",
+     "type": "G2-328",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules",
+       "n": 1,
+       "title": "C o CH? Scrivi e metti in ordine",
+       "type": "G2-315"
+      }
+     ]
+    },
+    {
+     "unit": "it2-ita-h-apostrofo",
+     "lesson": "2:elision-apostrophe",
+     "n": 4,
+     "title": "Un amico, un’amica: quando metto l’apostrofo",
+     "type": "G2-204",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "2:one-sound-several-spellings#zione-e-gione-cie-e-gie",
+     "n": 2,
+     "title": "Z o ZZ, G o GG, CE o CIE?",
+     "type": "G2-051",
+     "grade": "3"
+    },
+    {
+     "unit": "it3-ita-ortografia",
+     "lesson": "3:plural-nouns",
+     "n": 3,
+     "title": "I plurali in -cia e -gia",
+     "type": "G3-057",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "prova-di-livello-scrivere-frasi",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-ita-frasi",
+     "lesson": "K:capital-letter",
+     "n": 2,
+     "title": "Leggo la frase: maiuscola e punto",
+     "type": "G1-718",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-frasi",
+     "lesson": "1:unscramble-sentence#riordina-la-frase",
+     "n": 4,
+     "title": "Riordina la frase",
+     "type": "G1-249",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-ita-scrivo",
+     "lesson": "1:joining-words",
+     "n": 3,
+     "title": "E, ma, perché: unisco due frasi",
+     "type": "G1-594",
+     "grade": "1"
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Maiuscola, punto: dove finisce la frase?",
+     "type": "G2-307",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:sentence-types",
+     "n": 2,
+     "title": "Punto, punto interrogativo o esclamativo?",
+     "type": "G2-725",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-ita-frase",
+     "lesson": "2:expansion-test",
+     "n": 5,
+     "title": "Allungo la frase: dove, quando, come",
+     "type": "G2-892",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-ita-frase",
+     "lesson": "3:joining-words",
+     "n": 4,
+     "title": "Unisco due frasi: perché, quindi, ma, quando",
+     "type": "G3-971",
+     "grade": "3"
+    },
+    {
+     "unit": "it3-ita-punteggiatura",
+     "lesson": "3:commas-in-lists",
+     "n": 2,
+     "title": "La virgola: elenchi, pause, nomi chiamati",
+     "type": "G3-768",
+     "grade": "3"
+    },
+    {
+     "unit": "it3-ita-punteggiatura",
+     "lesson": "3:dialogue-and-description",
+     "n": 4,
+     "title": "Le virgolette: chi parla?",
+     "type": "G3-663",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:dialogue-and-description#dal-discorso-diretto-all-indiretto",
+       "n": 5,
+       "title": "Dal discorso diretto all’indiretto",
+       "type": "G3-747"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "prova-di-livello-numeri-e-conteggio",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:number-line-placement",
+     "n": 4,
+     "title": "La linea dei numeri da 0 a 10",
+     "type": "G1-274",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "n": 5,
+     "title": "Maggiore, minore, uguale: i segni > < =",
+     "type": "G1-114",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:hundreds-chart",
+     "n": 1,
+     "title": "La tavola del cento",
+     "type": "G1-129",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:skip-counting",
+     "n": 6,
+     "title": "Conto a salti di 2 e di 5",
+     "type": "G1-125",
+     "grade": "1"
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:compare-order-two-digit#qual-e-il-numero-maggiore",
+     "n": 7,
+     "title": "Qual è il numero maggiore?",
+     "type": "G1-137",
+     "grade": "1"
+    },
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "2:number-line-not-from-zero",
+     "n": 7,
+     "title": "Linee dei numeri che non partono da zero",
+     "type": "G2-305",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:compare-order-3-digit",
+     "n": 5,
+     "title": "Confronto e metto in ordine",
+     "type": "G2-219",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:hundred-more-less",
+     "n": 6,
+     "title": "100 in più, 100 in meno",
+     "type": "G2-226",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-mat-migliaia",
+     "lesson": "3:compare-order-to-10000",
+     "n": 3,
+     "title": "Compreso tra, precedente, successivo",
+     "type": "G3-172",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "prova-di-livello-addizioni-e-sottrazioni",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lesson": "1:make-10",
+     "n": 4,
+     "title": "Gli amici del 10",
+     "type": "G1-106",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-mat-amici-del-10",
+      "unitSlug": "amici-del-10-classe-prima",
+      "unitTitle": "Amici del 10 e altre coppie",
+      "lesson": "K:number-bonds-k#scompongo-il-5-e-il-6",
+      "n": 1,
+      "title": "Scompongo il 5 e il 6",
+      "grade": "1",
+      "reason": "The pairs that make 5 to 9 are lessons 1 to 3 and have no step. A child who does not know the pairs of 10 starts with 5 and 6."
+     }
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lesson": "1:fluency-within-20",
+     "n": 8,
+     "title": "Calcolo a mente entro il 10",
+     "type": "G1-214",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-mat-piu-meno-10",
+      "unitSlug": "addizioni-e-sottrazioni-entro-il-10-classe-prima",
+      "unitTitle": "Addizioni e sottrazioni entro il 10",
+      "lesson": "1:add-within-10-models",
+      "n": 1,
+      "title": "Aggiungo e metto insieme: il segno +",
+      "grade": "1",
+      "reason": "The step asks every sum and difference up to 10, the work of the whole unit. A child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "it1-mat-addizioni-20",
+     "lesson": "1:fluency-within-20#prima-arrivo-a-10-poi-vado",
+     "n": 3,
+     "title": "Prima arrivo a 10, poi vado avanti",
+     "type": "G1-439",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#mi-alleno-addizioni-entro-il-20",
+       "n": 7,
+       "title": "Mi alleno: addizioni entro il 20",
+       "type": "G1-216"
+      }
+     ]
+    },
+    {
+     "unit": "it1-mat-sottrazioni-20",
+     "lesson": "1:fluency-within-20#tolgo-passando-dal-10",
+     "n": 1,
+     "title": "Tolgo passando dal 10",
+     "type": "G1-556",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+       "n": 8,
+       "title": "Mi alleno: sottrazioni entro il 20",
+       "type": "G1-217"
+      }
+     ]
+    },
+    {
+     "unit": "it1-mat-calcolo-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Aggiungo e tolgo decine",
+     "type": "G1-558",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#aggiungo-e-tolgo-unita",
+       "n": 2,
+       "title": "Aggiungo e tolgo unità",
+       "type": "G1-559"
+      },
+      {
+       "lesson": "1:mental-math-to-100#aggiungo-9-piu-10-meno-1",
+       "n": 4,
+       "title": "Aggiungo 9: più 10, meno 1",
+       "type": "G1-906"
+      },
+      {
+       "lesson": "1:mental-math-to-100#tolgo-da-una-decina-intera-50",
+       "n": 5,
+       "title": "Tolgo da una decina intera: 50 − 6",
+       "type": "G1-907"
+      }
+     ]
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lesson": "1:mental-math-to-100#passo-la-decina-38-5",
+     "n": 3,
+     "title": "Passo la decina: 38 + 5",
+     "type": "G1-557",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#decine-con-decine-unita-con-unita",
+       "n": 6,
+       "title": "Decine con decine, unità con unità",
+       "type": "G2-504"
+      }
+     ]
+    },
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#addizioni-in-colonna-con-il-riporto",
+     "n": 4,
+     "title": "Addizioni in colonna con il riporto",
+     "type": "G3-359",
+     "grade": "2",
+     "startAt": {
+      "unit": "it2-mat-colonna",
+      "unitSlug": "operazioni-in-colonna-classe-seconda",
+      "unitTitle": "Addizioni e sottrazioni in colonna",
+      "lesson": "2:add-with-blocks",
+      "n": 2,
+      "title": "Addizioni con i blocchi: cambio 10 unità",
+      "grade": "2",
+      "reason": "Trading ten ones with blocks is lesson 2 and has no step. A child who cannot carry starts there, before the written form."
+     }
+    },
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "n": 6,
+     "title": "Sottrazioni in colonna con il prestito",
+     "type": "G3-360",
+     "grade": "2",
+     "startAt": {
+      "unit": "it2-mat-colonna",
+      "unitSlug": "operazioni-in-colonna-classe-seconda",
+      "unitTitle": "Addizioni e sottrazioni in colonna",
+      "lesson": "2:subtract-with-blocks",
+      "n": 5,
+      "title": "Sottrazioni con i blocchi: apro una decina",
+      "grade": "2",
+      "reason": "Opening a ten with blocks is lesson 5, right before this one, and has no step."
+     }
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#addizioni-in-colonna-fino-a-1-000",
+     "n": 1,
+     "title": "Addizioni in colonna con il riporto fino a 1.000",
+     "type": "G3-361",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping#sottrazioni-in-colonna-con-il-prestito",
+       "n": 3,
+       "title": "Sottrazioni in colonna con il prestito: due cifre, poi tre",
+       "type": "G3-360"
+      }
+     ]
+    },
+    {
+     "unit": "it3-mat-colonna-1000",
+     "lesson": "3:column-regrouping#sottrazioni-con-lo-zero-500-236",
+     "n": 4,
+     "title": "Sottrazioni con lo zero: 500 − 236",
+     "type": "G3-362",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping#sottrazioni-in-colonna-con-il-prestito",
+       "n": 3,
+       "title": "Sottrazioni in colonna con il prestito: due cifre, poi tre",
+       "type": "G3-360"
+      }
+     ],
+     "startAt": {
+      "unit": "it3-mat-colonna-1000",
+      "unitSlug": "addizioni-sottrazioni-in-colonna-classe-terza",
+      "unitTitle": "Addizioni e sottrazioni in colonna fino a 1.000",
+      "lesson": "3:column-regrouping#sottrazioni-in-colonna-con-il-prestito",
+      "n": 3,
+      "title": "Sottrazioni in colonna con il prestito: due cifre, poi tre",
+      "grade": "3",
+      "reason": "Borrowing with three digits is lesson 3, right before this one, and has no step. A child who cannot subtract across a zero starts there."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "prova-di-livello-decine-e-unita",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "it1-mat-decina-20",
+     "lesson": "1:tens-and-ones",
+     "n": 3,
+     "title": "Da 11 a 19: una decina e unità",
+     "type": "G1-564",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-mat-decina-20",
+      "unitSlug": "la-decina-e-i-numeri-fino-a-20-classe-prima",
+      "unitTitle": "La decina e i numeri fino a 20",
+      "lesson": "2:bundle-ten-ones#dieci-unita-fanno-una-decina",
+      "n": 1,
+      "title": "Dieci unità fanno una decina",
+      "grade": "1",
+      "reason": "Ten ones make a ten is lesson 1 and has no step. A child who does not see the ten starts there."
+     }
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:tens-and-ones#decine-e-unita",
+     "n": 3,
+     "title": "Decine e unità",
+     "type": "G1-120",
+     "grade": "1",
+     "startAt": {
+      "unit": "it1-mat-numeri-100",
+      "unitSlug": "numeri-fino-a-100-classe-prima",
+      "unitTitle": "I numeri fino a 100",
+      "lesson": "1:tens-and-ones#conto-per-decine-10-20-30",
+      "n": 2,
+      "title": "Conto per decine: 10, 20, 30",
+      "grade": "1",
+      "reason": "Counting in tens is lesson 2, right before this one, and has no step."
+     }
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 5,
+     "title": "1 in più, 10 in più",
+     "type": "G1-131",
+     "grade": "1"
+    },
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "2:bundle-ten-ones",
+     "n": 3,
+     "title": "Raggruppo per dieci: decine e unità",
+     "type": "G1-560",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:read-build-3-digit",
+     "n": 2,
+     "title": "Leggo i blocchi: h, da, u",
+     "type": "G2-222",
+     "grade": "2",
+     "startAt": {
+      "unit": "it2-mat-oltre-100",
+      "unitSlug": "numeri-oltre-il-100-classe-seconda",
+      "unitTitle": "Oltre il 100: centinaia, decine, unità",
+      "lesson": "2:abacus-hundreds",
+      "n": 1,
+      "title": "L’abaco con tre aste: h, da, u",
+      "grade": "2",
+      "reason": "The abacus with hundreds, tens and ones is lesson 1 and has no step. A child who cannot read the blocks starts there."
+     }
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 3,
+     "title": "Scompongo: 347 = 300 + 40 + 7",
+     "type": "G2-401",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-mat-numeri-1000",
+     "lesson": "3:thousand-bundled",
+     "n": 1,
+     "title": "Mille: 10 centinaia, 100 decine, 1.000 unità",
+     "type": "G3-282",
+     "grade": "3"
+    },
+    {
+     "unit": "it3-mat-numeri-1000",
+     "lesson": "3:rounding",
+     "n": 6,
+     "title": "Arrotondo al centinaio",
+     "type": "G3-388",
+     "grade": "3",
+     "startAt": {
+      "unit": "it3-mat-numeri-1000",
+      "unitSlug": "numeri-fino-a-1000-classe-terza",
+      "unitTitle": "I numeri fino a 1.000",
+      "lesson": "2:round-to-ten",
+      "n": 5,
+      "title": "Arrotondo alla decina",
+      "grade": "3",
+      "reason": "Rounding to the nearest ten is lesson 5, right before this one, and has no step. A child who cannot round to a hundred starts with the ten."
+     }
+    },
+    {
+     "unit": "it3-mat-migliaia",
+     "lesson": "3:thousand-bundled#migliaia-centinaia-decine-unita",
+     "n": 1,
+     "title": "Migliaia, centinaia, decine, unità",
+     "type": "G3-170",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "prova-di-livello-tabelline",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "it2-mat-moltiplicazione",
+     "lesson": "2:equal-groups-times#dall-addizione-alla-moltiplicazione-il-segno",
+     "n": 2,
+     "title": "Dall’addizione alla moltiplicazione: il segno ×",
+     "type": "G2-210",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:equal-groups-times",
+       "n": 1,
+       "title": "Gruppi uguali: aggiungo sempre lo stesso",
+       "type": "G2-209"
+      }
+     ],
+     "startAt": {
+      "unit": "it2-mat-moltiplicazione",
+      "unitSlug": "la-moltiplicazione-classe-seconda",
+      "unitTitle": "La moltiplicazione: tante volte lo stesso numero",
+      "lesson": "2:equal-groups-times",
+      "n": 1,
+      "title": "Gruppi uguali: aggiungo sempre lo stesso",
+      "grade": "2",
+      "reason": "A child who does not see that 3 × 4 is 4 + 4 + 4 starts with equal groups, the first lesson of the unit."
+     }
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-2",
+     "n": 2,
+     "title": "La tabellina del 2",
+     "type": "G3-364",
+     "grade": "2",
+     "startAt": {
+      "unit": "it2-mat-tabelline",
+      "unitSlug": "tabelline-del-2-3-4-5-10-classe-seconda",
+      "unitTitle": "Le tabelline del 2, 3, 4, 5 e 10",
+      "lesson": "3:mult-number-line",
+      "n": 1,
+      "title": "La tabellina è una fila di salti",
+      "grade": "2",
+      "reason": "The step is the first one that asks a table. A child who does not know it starts with the jumps of lesson 1."
+     }
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-10-e-quella",
+     "n": 3,
+     "title": "La tabellina del 10 e quella del 5",
+     "type": "G3-365",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-3",
+     "n": 5,
+     "title": "La tabellina del 3",
+     "type": "G3-367",
+     "grade": "2"
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-4",
+     "n": 6,
+     "title": "La tabellina del 4",
+     "type": "G3-368",
+     "grade": "2"
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-6-e-quella",
+     "n": 2,
+     "title": "La tabellina del 6 e quella del 7 con i trucchi",
+     "type": "G3-402",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#mi-alleno-con-la-tabellina-del",
+       "n": 3,
+       "title": "Mi alleno con la tabellina del 7",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#scompongo-7-8-e-completo-la",
+       "n": 7,
+       "title": "Scompongo 7 × 8 e completo la tavola pitagorica",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-dell-8",
+     "n": 4,
+     "title": "La tabellina dell’8",
+     "type": "G3-404",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#mi-alleno-con-la-tabellina-del",
+       "n": 3,
+       "title": "Mi alleno con la tabellina del 7",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#scompongo-7-8-e-completo-la",
+       "n": 7,
+       "title": "Scompongo 7 × 8 e completo la tavola pitagorica",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "it3-mat-tabelline",
+     "lesson": "3:times-tables#la-tabellina-del-9",
+     "n": 5,
+     "title": "La tabellina del 9",
+     "type": "G3-405",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#mi-alleno-con-la-tabellina-del",
+       "n": 3,
+       "title": "Mi alleno con la tabellina del 7",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#scompongo-7-8-e-completo-la",
+       "n": 7,
+       "title": "Scompongo 7 × 8 e completo la tavola pitagorica",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "it3-mat-divisione",
+     "lesson": "3:mult-div-relationship",
+     "n": 2,
+     "title": "Il fattore mancante e la famiglia di × e :",
+     "type": "G3-312",
+     "grade": "3",
+     "startAt": {
+      "unit": "it3-mat-divisione",
+      "unitSlug": "divisione-e-resto-classe-terza",
+      "unitTitle": "La divisione e il resto",
+      "lesson": "3:division-repeated-subtraction",
+      "n": 1,
+      "title": "Quante volte posso togliere?",
+      "grade": "3",
+      "reason": "Division as taking away again and again is lesson 1 and has no step. A child who knows the tables but not the missing factor starts there."
+     }
+    }
+   ]
+  }
+ ],
+ "rulings": {}
+}

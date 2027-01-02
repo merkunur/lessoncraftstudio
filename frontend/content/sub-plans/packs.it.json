@@ -5986,6 +5986,168 @@
    ]
   },
   {
+   "id": "ititak-settimana-35",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 35",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 35",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 35: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un ippopotamo partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-12",
+     "spare": true,
+     "together": "Il cuoco distratto: «Oggi preparo un’insalata: ci metto il pomodoro, il cetriolo, un calzino…» I bambini gridano «Fermo!» quando una cosa non si mangia. Dopo due insalate il cuoco distratto lo fa uno di loro.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:keep-a-conversation-going",
+     "type": "K-929",
+     "title": "E poi? Faccio una domanda e continuo a parlare",
+     "instruction": "Un amico racconta. Quale domanda continua il discorso? Cerchia il numero.",
+     "core": "le-domande-della-frase-k929-3",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano.",
+     "hard": "le-domande-della-frase-difficile-k929-12",
+     "easy": "le-domande-della-frase-facile-k929-7",
+     "script": {
+      "say": "«Un amico vi racconta una cosa. Poi leggo tre domande, tutte con la stessa voce. Una sola parla di quello che ha raccontato lui: fatemi vedere il numero con le dita.»",
+      "first": "Racconta tu qualcosa di piccolo che hai visto venendo a scuola. Che cosa vorrebbero sapere i bambini? Raccogli due o tre domande e rispondi. Le parole della prima riga sono nella pagina per l’insegnante: leggi il racconto e poi le tre domande.",
+      "stuck": "Rileggi il racconto e una domanda sola: «Parla della stessa cosa?» Il bambino risponde con il pollice. Fate così anche con le altre due, poi sceglie."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "title": "Unisco e cambio una sillaba",
+     "instruction": "Cambia la prima sillaba. Che parola diventa? Cerchia la figura.",
+     "core": "divisione-in-sillabe-k912-5",
+     "hard": "divisione-in-sillabe-difficile-k912-14",
+     "easy": "divisione-in-sillabe-facile-k912-9",
+     "script": {
+      "say": "«Facciamo una magia: togliamo il primo pezzetto a una parola e ne mettiamo un altro. Che parola nasce?»",
+      "first": "Di’ «ca-ro», batti i due pezzetti, poi cambia: via «ca», arriva «mu». La dicono tutti insieme. Dopo passate alla prima figura.",
+      "stuck": "Il bambino tiene un mattoncino per ogni pezzetto. Quando cambia il primo pezzetto, cambia anche il mattoncino, poi li dice uno dopo l’altro."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:print-around-us",
+     "type": "K-905",
+     "title": "Le scritte intorno a me: insegne e cartelli",
+     "instruction": "Che cosa trovi dove c’è questo cartello? Cerchia la figura.",
+     "core": "conoscenza-delle-lettere-k905-4",
+     "spare": true,
+     "together": "L’intervista: il pugno chiuso è il microfono. I bambini fanno le domande a te: «Qual è il tuo gelato preferito?» Rispondi a quelle che ti fanno piacere; per le altre di’: «Questo lo tengo per me». Alla fine una domanda la fai tu.",
+     "script": {
+      "say": "«I cartelli ci parlano, anche se non sappiamo ancora leggere. Io leggo il cartello e la frase, voi trovate la figura che la finisce.»",
+      "first": "Guardatevi intorno: dove c’è un segno o una scritta nella nostra sezione? Che cosa si trova lì? Poi guardate il primo cartello.",
+      "stuck": "Fai guardare il disegnino e la forma del cartello. Il bambino dice la frase intera con ogni figura e sente quale è vera."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-36",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 36",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 36",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 36: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Classifica per categoria",
+     "instruction": "Unisci con una linea ogni immagine al gruppo a cui appartiene.",
+     "core": "vocabolario-illustrato-k235-4",
+     "spare": true,
+     "together": "Il viaggio sulle ginocchia: seduti in cerchio, battete piano le mani sulle gambe, un passo dopo l’altro. «Dove siamo arrivati?» Un bambino dice un posto e tutti fanno un gesto: si nuota, si sale una scala, si annusa il pane. Dopo cinque posti si torna a casa al contrario.",
+     "script": {
+      "say": "«Qui ci sono dei gruppi e tante figure che cercano casa. Dove va questa? Dite sempre anche perché.»",
+      "first": "Metti sul tavolo una matita, un pennello e una tazza. Quali stanno insieme? Poi guardate i gruppi del foglio e collegate la prima figura.",
+      "stuck": "Il bambino dice a che cosa serve o dove vive. Se le linee si incrociano, segue la strada con il dito."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:stay-on-topic",
+     "type": "K-194",
+     "title": "Resto sul mio racconto: che cosa non c’entra?",
+     "instruction": "Cerchia le quattro figure del racconto. Poi disegnale in piccolo e racconta.",
+     "core": "classificare-categorie-k194-3",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.",
+     "hard": "classificare-categorie-difficile-k194-12",
+     "easy": "classificare-categorie-facile-k194-7",
+     "script": {
+      "say": "«Vi leggo come comincia un racconto. Quattro figure fanno parte del racconto, due sono capitate qui per sbaglio. Prima cerchiate le quattro giuste, poi le ridisegnate in piccolo.»",
+      "first": "Dite insieme i nomi delle sei figure. La prima frase del racconto è nella pagina per l’insegnante: leggila due volte. Chi vuole dice una figura che c’entra e spiega perché.",
+      "stuck": "Una figura alla volta: «Ti serve per raccontare questa storia?» Se il bambino trova una sua ragione, ascoltala e chiedi quali due c’entrano di meno. I disegnini possono essere fatti di poche linee."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "title": "Pregrafismo: occhielli, otto e spirali",
+     "instruction": "Ripassa ogni linea con la matita. Parti dal punto arancione e segui la freccia.",
+     "core": "pregrafismo-dolce-b-n-k246-4",
+     "hard": "pregrafismo-difficile-attivita-k246-3",
+     "easy": "pregrafismo-facile-verdure-bn-k246-2",
+     "script": {
+      "say": "«Queste linee fanno le capriole. Partono, girano e continuano il viaggio senza staccarsi dal foglio.»",
+      "first": "Disegnate un ricciolo grande nell’aria con un nastro o con il dito. Poi seguite la prima linea e guardate dove si incrocia.",
+      "stuck": "Nel punto in cui la linea incrocia sé stessa il bambino si ferma, guarda la freccia e poi va avanti."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "title": "Che rumore è? Ascolto con gli occhi chiusi",
+     "instruction": "Ascolta il rumore. Che cosa lo fa? Cerchia la figura.",
+     "core": "i-cinque-sensi-k903-4",
+     "spare": true,
+     "together": "Il telegramma: ognuno dice con tre parole che cosa gli è piaciuto oggi: «Gioco, pioggia, minestra». Comincia tu. Poi leggi due pagine di un libro scelto da loro.",
+     "script": {
+      "say": "«Chiudete gli occhi: adesso lavorano solo le orecchie. Io faccio il rumore, voi aspettate. Quando dico “via” aprite gli occhi e cercate nella riga.»",
+      "first": "Un giro senza foglio: apri e chiudi un cassetto dietro la schiena. Che cos’era? Da che cosa l’hanno capito?",
+      "stuck": "Rifai il rumore più piano e più lento. Il bambino lo ripete con la sua bocca e poi guarda le figure."
+     }
+    }
+   ]
+  },
+  {
    "id": "itita1-early",
    "slug": "supplenza-italiano-classe-prima-autunno",
    "status": "live",

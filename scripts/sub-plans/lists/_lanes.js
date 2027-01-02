@@ -85,7 +85,7 @@ function language(words) {
   const late = ([, g, s]) => Number(at(g, s).lessons.late || 0);
   return {
     locale: loc, SUBJECTS: words.SUBJECTS, GRADES: words.GRADES, POSITIONS: words.POSITIONS, weekSlug: words.weekSlug, slug: words.slug,
-    schoolWeeks: LANGUAGES[loc].year.weeks,
+    schoolWeeks: LANGUAGES[loc].year.weeks, weeksFor: hook('schoolWeeks'),   // (2027-01-02) a lane's own number of weeks: the scuola dell'infanzia ends later than the primaria
     week: (S, G, w, n) => said(texts(S, G, words.when(G, w), n, w), S, G),
     fixed: (S, G, P, n) => said(texts(S, G, P.word, n), S, G),
     SLOTS: require('./_lesson-slots.js'), EXCLUDED: { ...require('./_lesson-excluded.js') },

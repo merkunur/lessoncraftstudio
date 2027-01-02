@@ -19,5 +19,9 @@ module.exports = {
  "vocabolario-illustrato-k909-4": "Ascolta la frase. Di quale figura si parla? Cerchiala.",
  "vocabolario-illustrato-k926-4": "Che cosa vuol dire la parola? Cerchia il numero giusto.",
  "conoscenza-delle-lettere-k905-3": "Che cosa trovi dove c’è questo cartello? Cerchia la figura.",
- "nomi-alterati-k915-4": "Ascolta la parola lunga. Quale parola senti in fondo? Cerchiala."
+ "nomi-alterati-k915-4": "Ascolta la parola lunga. Quale parola senti in fondo? Cerchiala.",
+ "le-domande-della-frase-k929-3": "Un amico racconta. Quale domanda continua il discorso? Cerchia il numero.",
+ "classificare-categorie-k194-3": "Cerchia le quattro figure del racconto. Poi disegnale in piccolo e racconta.",
+ "conoscenza-delle-lettere-k905-4": "Che cosa trovi dove c’è questo cartello? Cerchia la figura.",
+ "i-cinque-sensi-k903-4": "Ascolta il rumore. Che cosa lo fa? Cerchia la figura."
 };

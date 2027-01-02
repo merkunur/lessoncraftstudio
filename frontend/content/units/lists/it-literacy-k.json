@@ -713,6 +713,66 @@
    ]
   },
   {
+   "id": "itk-ita-parlare",
+   "slug": "parlare-ascoltare-conversazione-infanzia",
+   "title": "Parlo, ascolto, dico la mia",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Conversazione nella scuola dell’infanzia, 5 anni",
+   "metaDescription": "Conversare a 5 anni: {L} attività in {W} settimane per restare sull’argomento, fare domande, dire che cosa si pensa di una storia e raccontare una notizia.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:why-we-talk",
+     "types": [
+      "K-196"
+     ],
+     "title": "A che cosa serve parlare? Chiedo, spiego, faccio pace",
+     "line": "INF25.F14 INF25.4.O1 INF25.4.C1"
+    },
+    {
+     "point": "K:stay-on-topic",
+     "types": [
+      "K-194"
+     ],
+     "title": "Resto sul mio racconto: che cosa c’entra?",
+     "line": "INF25.F14"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "E poi? Faccio una domanda e continuo",
+     "line": "INF25.F14 INF25.1.C3"
+    },
+    {
+     "point": "K:opinions-i-hear",
+     "types": [
+      "K-197"
+     ],
+     "title": "A me piace, e a te? Ascolto che cosa ne pensi",
+     "line": "INF25.1.C3"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "title": "Questa storia mi fa venire in mente…",
+     "line": "INF25.4.O3 INF25.F14"
+    },
+    {
+     "point": "K:news-of-the-week",
+     "types": [
+      "K-174"
+     ],
+     "title": "La notizia della settimana",
+     "line": "INF25.F14 INF25.4.O3"
+    }
+   ]
+  },
+  {
    "id": "itk-ita-lingue",
    "slug": "tante-lingue-e-verso-la-prima-infanzia",
    "title": "Tante lingue, un anno insieme",
@@ -771,6 +831,7 @@
    "itk-ita-suoni",
    "itk-ita-libri",
    "itk-ita-racconto",
+   "itk-ita-parlare",
    "itk-ita-lingue"
   ]
  }

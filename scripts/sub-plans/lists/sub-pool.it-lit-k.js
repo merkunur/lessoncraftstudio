@@ -40,9 +40,11 @@ const T = `1 K-923 K-406
 31 K-908 K-928
 32 K-915 K-430
 33 K-535 K-927
-34 K-083 K-431`.split('\n').map((l) => l.trim().split(' '));
+34 K-083 K-431
+35 K-929 K-912
+36 K-194 K-246`.split('\n').map((l) => l.trim().split(' '));
 /** the spare sheet of the circle and of the end, week by week: drawing step by step and looking closely; a labyrinth, a shape, a sheet of a unit that is over */
-const SPARE = `K-396 K-044; K-397 K-069; K-401 K-039; K-399 K-057; K-402 K-405; K-398 K-044; K-403 K-069; K-397 K-242; K-396 K-039; K-399 K-057; K-401 K-405; K-398 K-044; K-402 K-069; K-397 K-242; K-403 K-039; K-399 K-068; K-396 K-405; K-400 K-044; K-401 K-068; K-397 K-407; K-402 K-039; K-399 K-057; K-403 K-405; K-398 K-286; K-396 K-068; K-397 K-242; K-401 K-039; K-399 K-057; K-402 K-405; K-398 K-286; K-403 K-068; K-397 K-413; K-396 K-057; K-399 K-407`.split('; ').map((x) => x.split(' '));
+const SPARE = `K-396 K-044; K-397 K-069; K-401 K-039; K-399 K-057; K-402 K-405; K-398 K-044; K-403 K-069; K-397 K-242; K-396 K-039; K-399 K-057; K-401 K-405; K-398 K-044; K-402 K-069; K-397 K-242; K-403 K-039; K-399 K-068; K-396 K-405; K-400 K-044; K-401 K-068; K-397 K-407; K-402 K-039; K-399 K-057; K-403 K-405; K-398 K-286; K-396 K-068; K-397 K-242; K-401 K-039; K-399 K-057; K-402 K-405; K-398 K-286; K-403 K-068; K-397 K-413; K-396 K-057; K-399 K-407; K-401 K-905; K-235 K-903`.split('; ').map((x) => x.split(' '));
 // these types have a page for every picture and a title with its name: the pages in turn, one a week
 const PAGES = { 'K-396': [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25], 'K-401': [8, 9, 10, 11, 12], 'K-402': [8, 9, 10, 11, 12], 'K-403': [8, 9, 10, 11, 12], 'K-397': [11, 12, 13, 14, 16, 17, 18, 19] }, turn = {};
 const pin = (t) => { if (!PAGES[t]) return ''; const n = (turn[t] = (turn[t] || 0) + 1) - 1, L = PAGES[t]; return ' pg:-' + t.toLowerCase().replace('-', '') + '-' + L[n % L.length]; };

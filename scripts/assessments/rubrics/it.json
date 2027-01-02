@@ -9379,5 +9379,93 @@
     }
    }
   ]
+ },
+ "itk-ita-parlare": {
+  "type": "K-929",
+  "level": 2,
+  "taskA": "sezione",
+  "taskB": "giardino",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Racconta. Un amico ti fa una domanda, poi vi scambiate.",
+  "childNote": "Qui racconti, chiedi e dici la tua.",
+  "teacherNote": "Due bambini alla volta, seduti vicini, in un angolo tranquillo della sezione. Osservazione A: un gioco fatto in sezione. Osservazione B: un gioco fatto in giardino. Sono sempre cose successe a scuola: così nessuno deve raccontare di casa. Il primo racconta, l’altro fa una domanda; poi si scambiano, così ognuno fa tutte e due le parti. Alla fine chiedi a ciascuno: «Che cosa ti è piaciuto di più?» Non aggiungere subito «perché»: aspetta un momento, qualcuno lo dice senza aiuto. Chi sta imparando l’italiano può usare anche gesti e parole di un’altra lingua. Se dal racconto di un bambino capisci che qualcuno gli fa del male, lascia l’osservazione: ascoltalo con calma, credigli, senza domande insistenti, senza promettere il segreto; scrivi subito le sue parole esatte e lo stesso giorno avvisa per iscritto il dirigente: la scuola ha l’obbligo di segnalare. Non parlarne con la persona indicata e, se i fatti riguardano la famiglia, nemmeno con la famiglia.",
+  "ui": {
+   "observeLine": "Parte {part}: raccontare e fare una domanda. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa ascolti mentre i bambini parlano tra loro",
+   "tpObsPart": "Raccontare e fare una domanda"
+  },
+  "points": [
+   {
+    "id": "filo",
+    "name": "Resta sul suo racconto",
+    "kind": "conventions",
+    "label": "Il filo",
+    "notYet": {
+     "shows": "Dice una cosa del gioco e passa ad altro.",
+     "example": "«Ho fatto il negozio. Le mie scarpe si illuminano!»"
+    },
+    "nearly": {
+     "shows": "Torna al gioco quando glielo ricordi.",
+     "example": "«Eravamo al negozio…» «Ah sì, vendevo le foglie.»"
+    },
+    "secure": {
+     "shows": "Dice tre frasi sulla stessa cosa.",
+     "example": "«Vendevo le foglie. Omar pagava con i sassi. Alla fine le foglie erano finite.»"
+    },
+    "next": {
+     "notYet": "Mentre racconta tiene in mano una cosa di quel gioco.",
+     "nearly": "Riprendete il cartoncino con la freccia: attività 2, «Resto sul mio racconto: che cosa c’entra?».",
+     "secure": "Racconta lo stesso gioco a chi non c’era."
+    }
+   },
+   {
+    "id": "domanda",
+    "name": "Fa una domanda che c’entra",
+    "kind": "content",
+    "label": "La domanda",
+    "notYet": {
+     "shows": "Ascolta in silenzio o racconta una cosa sua.",
+     "example": "«Anch’io so fare il negozio!»"
+    },
+    "nearly": {
+     "shows": "Fa una domanda se gli dai la prima parola.",
+     "example": "«Chiedigli: chi…» «Chi comprava?»"
+    },
+    "secure": {
+     "shows": "Chiede qualcosa su quello che ha sentito e aspetta la risposta.",
+     "example": "«Quanto costava una foglia grande?»"
+    },
+    "next": {
+     "notYet": "Giocate con la parola «dove»: una domanda a testa, a tavola o in giardino.",
+     "nearly": "Fate rotolare la palla delle domande: attività 3, «E poi? Faccio una domanda e continuo».",
+     "secure": "Dopo la risposta fa una seconda domanda."
+    }
+   },
+   {
+    "id": "parere",
+    "name": "Dice che cosa ne pensa",
+    "kind": "content",
+    "label": "Il parere",
+    "notYet": {
+     "shows": "Dice soltanto che cosa gli è piaciuto, o lo indica.",
+     "example": "«I sassi.»"
+    },
+    "nearly": {
+     "shows": "Aggiunge il perché quando lo chiedi.",
+     "example": "«Perché?» «Perché facevano rumore.»"
+    },
+    "secure": {
+     "shows": "Dice il perché senza la tua domanda.",
+     "example": "«Vendere, perché tutti venivano da me.»"
+    },
+    "next": {
+     "notYet": "Comincia tu la frase e lascia che la finisca: «Mi piace perché…»",
+     "nearly": "Tirate fuori i pollici dopo un libro: attività 4, «A me piace, e a te? Ascolto che cosa ne pensi».",
+     "secure": "Racconta al gruppo il parere di un amico e il suo perché."
+    }
+   }
+  ]
  }
 }

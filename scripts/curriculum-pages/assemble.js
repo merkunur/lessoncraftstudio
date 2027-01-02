@@ -170,7 +170,7 @@ function assemble(loc, opts = {}) {
     const ascii = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae');
     const made = (n) => {
       // `domainOf` (fr-units-world-k): an objective the document prints under a heading about something else (safety under « états de la matière ») stands under its part’s own title
-      if (d.partBy === 'domain' && (n.domain || (d.domainOf || {})[n.id])) { const [a, b] = ((d.domainOf || {})[n.id] || n.domain).split(' › '); return { id: ascii(a + (b ? '-' + b : '')), kind: 'subarea', f: n.f, text: b || a, group: b ? a : null }; }
+      if (d.partBy === 'domain' && (n.domain || (d.domainOf || {})[n.id])) { const [a, b] = ((d.domainOf || {})[n.id] || n.domain).split(' › '); return { id: ascii(a + (b ? '-' + b : '')), kind: d.ownNames ? 'numbered' : 'subarea', f: n.f, text: b || a, group: b ? a : null }; }   // (it) `ownNames`: the document numbers its goals and gives them no heading; the names are ours
       // (fr-units-world-k, 2026-12-22) objectives that stand under no competence of their own (French programme 2026, « Se repérer dans le temps ») take the name of their part
       if (d.partBy === 'domain') { const h = headOf(n); return h ? { id: ascii(h.text), kind: 'subarea', f: n.f, text: h.text, group: null } : null; }
       if (d.partBy === 'label') { let g = n; while (!g.label && up(g)) g = up(g); if (!g.label) return null; const name = (d.names || {})[g.id]; if (!name) { bad(where + ': no short name (names) for ' + g.id); return null; } return { id: g.id, kind: 'numbered', f: g.f, label: g.label[0].toUpperCase() + g.label.slice(1), text: name, group: g.domain ? g.domain[0].toUpperCase() + g.domain.slice(1) : null, own: g }; }
@@ -204,7 +204,9 @@ function assemble(loc, opts = {}) {
     const groups = [], byKey = new Map();
     let objectives = 0, taught = 0, nTaught = 0, nNear = 0, nOpen = 0;
     const lessonKeys = new Set();
-    for (const part of [...parts.values()].sort((a, b) => order.get(a.node.id) - order.get(b.node.id))) {
+    // (it, 2 Jan 2027) `order: 'frameworks'`: two documents in force side by side stand in the order the page names them, not in the order of the registry
+    const frameNo = (p) => (d.order === 'frameworks' ? [d.framework, ...(d.frameworks || [])].indexOf(p.node.f) : 0);
+    for (const part of [...parts.values()].sort((a, b) => frameNo(a) - frameNo(b) || order.get(a.node.id) - order.get(b.node.id))) {
       // groupBy 'domain' (2026-12-23): the parts stand under their own subject heading (French histoire-géographie: Histoire, Géographie, each with its Thème 1)
       const top = d.partBy ? { id: part.group, text: part.group } : d.groupBy === 'domain' && part.node.domain ? { id: 'domain ' + part.node.domain, text: part.node.domain } : topOf(part.node);
       const gKey = (d.partBy ? !part.group : top.id === part.node.id) ? '_own' : top.id;
@@ -250,7 +252,7 @@ function assemble(loc, opts = {}) {
       const dropped = (k) => { const r = rulings[rKey + ' / ' + k]; if (r) usedRulings.add(rKey + ' / ' + k); return !!r && r.verdict === 'drop'; };
       for (const k of [...found.teaches.keys()]) if (dropped(k)) found.teaches.delete(k);
       for (const k of [...found.near.keys()]) if (dropped(k) || found.teaches.has(k)) found.near.delete(k);
-      const label = { code: s.code || '', title: part.node.text, key: partKey(part.node.id) };
+      const label = { code: s.code || '', title: part.node.text, key: partKey(part.node.id), ...(d.frameworkShort ? { frame: (R.fw.frameworks.find((f) => f.key === part.node.f) || meta).short } : {}) };
       const state = ruling && ruling.verdict === 'drop' ? null : found.teaches.size || papers.length ? 'taught' : found.near.size ? 'near' : null;
       if (!state) { g.open.push(label); nOpen++; continue; }
       const use = state === 'taught' ? found.teaches : found.near;
@@ -274,8 +276,11 @@ function assemble(loc, opts = {}) {
     const measured = d.fewGoals ? 'label' : d.partBy;
     if (thinParts(measured, { taught, objectives, lessons: lessonKeys.size })) bad(where + ': ' + taught + ' taught objectives with ' + lessonKeys.size + ' lessons (a page needs ' + (measured === 'label' ? MIN_NUMBERED + ' and ' + MIN_LESSONS + ' lessons' : MIN_TAUGHT) + ')');
     for (const k of ['gradeLabel']) if (!d[k]) bad(where + ': no ' + k);
+    // the other documents of a page that joins two (`frameworkShort` names both): each gets its own link
+    const moreDocuments = [];
+    if (d.frameworkShort) for (const k of d.frameworks || []) { const f = R.fw.frameworks.find((x) => x.key === k); if (f && ![meta, ...moreDocuments].some((x) => x.officialDocument === f.officialDocument)) moreDocuments.push({ title: f.title, year: f.year, officialDocument: f.officialDocument }); }
     return {
-      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), ...(d.fewGoals ? { fewGoals: true } : {}), ...(d.byGrade ? { byGrade: true } : {}), registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
+      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), ...(d.fewGoals ? { fewGoals: true } : {}), ...(d.byGrade ? { byGrade: true } : {}), registry: d.registry, framework: d.framework, frameworkShort: d.frameworkShort || meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0], ...(moreDocuments.length ? { moreDocuments } : {}),
       grade: grades.join(','), gradeLabel: d.gradeLabel, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
       counts: { objectives, taught, near: nNear, open: nOpen, lessons: lessonKeys.size, parts: nTaught + nNear + nOpen, partsTaught: nTaught }, groups: kept,
     };

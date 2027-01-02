@@ -115,7 +115,7 @@ for (const [what, grade, subject] of ORDER) {
     continue;
   }
   // (2026-12-22) cfg.schoolWeeks: a lesson has no week beyond the school year of the country, also where the plan of the year is longer
-  const N = Math.min(planOf(grade, subject).weeks, cfg.schoolWeeks || 99);
+  const N = Math.min(planOf(grade, subject).weeks, (cfg.weeksFor && cfg.weeksFor(grade, subject)) || cfg.schoolWeeks || 99);
   // a group nobody has filled yet is left out and named, so a team can work school year by school year (its pages come from the
   // same store as the other subjects of that school year: fill the groups in the order of ORDER)
   if (!POOLS[grade] || !POOLS[grade][subject]) { console.log('note  ' + grade + ' ' + subject + ': the plan exists and has no pool in lists/' + loc + '-weeks-pools.js, skipped'); continue; }

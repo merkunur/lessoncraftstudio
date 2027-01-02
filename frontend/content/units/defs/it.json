@@ -849,6 +849,74 @@
    "weeks": 3
   },
   {
+   "id": "itk-ita-parlare",
+   "slug": "parlare-ascoltare-conversazione-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Parlo, ascolto, dico la mia",
+   "metaTitle": "Conversazione nella scuola dell’infanzia, 5 anni",
+   "metaDescription": "Conversare a 5 anni: {L} attività in {W} settimane per restare sull’argomento, fare domande, dire che cosa si pensa di una storia e raccontare una notizia.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:why-we-talk",
+     "types": [
+      "K-196"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:stay-on-topic",
+     "types": [
+      "K-194"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:opinions-i-hear",
+     "types": [
+      "K-197"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:news-of-the-week",
+     "types": [
+      "K-174"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
    "id": "itk-ita-lingue",
    "slug": "tante-lingue-e-verso-la-prima-infanzia",
    "status": "live",
@@ -20074,6 +20142,7 @@
     "itk-ita-suoni",
     "itk-ita-libri",
     "itk-ita-racconto",
+    "itk-ita-parlare",
     "itk-ita-lingue"
    ]
   },

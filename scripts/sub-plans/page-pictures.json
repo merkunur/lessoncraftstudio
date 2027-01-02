@@ -11084,6 +11084,20 @@
     "vasi"
    ]
   },
+  "classificare-categorie-k194-3": {
+   "pictures": [
+    "sun",
+    "sunflower"
+   ],
+   "words": [
+    "cuscino",
+    "dito",
+    "girasole",
+    "girasoli",
+    "paletta",
+    "sole"
+   ]
+  },
   "classificare-categorie-k744-2": {
    "pictures": [
     "bat",
@@ -15708,6 +15722,37 @@
     "scopa",
     "sedia",
     "tazza"
+   ]
+  },
+  "conoscenza-delle-lettere-k905-4": {
+   "pictures": [
+    "backpack",
+    "bed",
+    "boat",
+    "carrot",
+    "cow",
+    "faucet",
+    "piano",
+    "thermometer",
+    "tractor"
+   ],
+   "words": [
+    "barca",
+    "busta",
+    "carota",
+    "gallina",
+    "gelato",
+    "letto",
+    "libro",
+    "lingua",
+    "medicine",
+    "mucca",
+    "nave",
+    "ottagono",
+    "pianoforte",
+    "rubinetto",
+    "trattore",
+    "zaino"
    ]
   },
   "consapevolezza-fonologica-g1715-2": {
@@ -22691,6 +22736,27 @@
     "sole",
     "topo",
     "vaso"
+   ]
+  },
+  "divisione-in-sillabe-k912-5": {
+   "pictures": [
+    "bed",
+    "cat",
+    "dog",
+    "moon",
+    "pear",
+    "rose",
+    "snowflake"
+   ],
+   "words": [
+    "cane",
+    "gatto",
+    "letto",
+    "luna",
+    "nave",
+    "pane",
+    "pera",
+    "topo"
    ]
   },
   "divisioni-con-il-resto-g3381-2": {
@@ -45853,6 +45919,41 @@
     "tromba"
    ]
   },
+  "i-cinque-sensi-k903-4": {
+   "pictures": [
+    "apple",
+    "book",
+    "clock",
+    "drum",
+    "faucet",
+    "glove",
+    "guitar",
+    "key",
+    "rug",
+    "trumpet"
+   ],
+   "words": [
+    "bocca",
+    "cane",
+    "chitarra",
+    "fungo",
+    "gallo",
+    "guanto",
+    "libro",
+    "lingua",
+    "luna",
+    "mela",
+    "nuvola",
+    "occhi",
+    "orologio",
+    "pane",
+    "porta",
+    "rubinetto",
+    "tamburo",
+    "tappeto",
+    "tromba"
+   ]
+  },
   "i-cinque-sensi-k924-3": {
    "pictures": [],
    "words": [
@@ -67331,6 +67432,24 @@
     "pollice",
     "sole",
     "spiaggia"
+   ]
+  },
+  "le-domande-della-frase-k929-3": {
+   "pictures": [
+    "blocks",
+    "snail"
+   ],
+   "words": [
+    "frigorifero",
+    "giacca",
+    "giardino",
+    "latte",
+    "lumaca",
+    "mucche",
+    "rondini",
+    "stare in piedi",
+    "tappeto",
+    "testa"
    ]
   },
   "le-emozioni-g1021": {
@@ -106475,6 +106594,17 @@
     "porcupine",
     "rhinoceros",
     "snake"
+   ],
+   "words": [
+    "matita"
+   ]
+  },
+  "pregrafismo-dolce-b-n-k246-4": {
+   "pictures": [
+    "biscuit",
+    "cupcake",
+    "pudding",
+    "waffle"
    ],
    "words": [
     "matita"
@@ -151042,6 +151172,19 @@
     "avocado",
     "bicycle",
     "blackberry",
+    "camel"
+   ],
+   "words": []
+  },
+  "vocabolario-illustrato-k235-4": {
+   "pictures": [
+    "airplane",
+    "apple",
+    "avocado",
+    "bat",
+    "bicycle",
+    "blackberry",
+    "bus",
     "camel"
    ],
    "words": []

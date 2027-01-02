@@ -1,3 +1,481 @@
 {
- "$comment": "The ladders of the Italian placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check."
+ "$comment": "The ladders of the Italian placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check.",
+ "letters-sounds": [
+  [
+   "it1-ita-m-l-s-n",
+   "1:letter-sound-intro#s-e-n-sole-nave",
+   {
+    "startAt": [
+     "it1-ita-m-l-s-n",
+     "1:letter-sound-intro#m-e-l-mela-luna"
+    ],
+    "reason": "M and L are lesson 1 and have no step. A child who stops at the first step starts with them."
+   }
+  ],
+  [
+   "it1-ita-r-v-p-t",
+   "1:letter-sound-intro#r-e-v-rana-vaso"
+  ],
+  [
+   "it1-ita-r-v-p-t",
+   "1:letter-sound-intro#p-e-t-pane-topo"
+  ],
+  [
+   "it1-ita-f-d-b-z",
+   "1:letter-sound-intro#f-e-d-foglia-dado"
+  ],
+  [
+   "it1-ita-f-d-b-z",
+   "1:letter-sound-intro#b-e-z-barca-zaino"
+  ],
+  [
+   "it1-ita-minuscolo",
+   "K:letter-identification"
+  ],
+  [
+   "it1-ita-c-g",
+   "1:letter-sound-intro#ca-co-cu-chi-che-casa"
+  ],
+  [
+   "it1-ita-gn-gli-sc",
+   "1:letter-sound-intro#leggo-con-gn-gli-e-sc",
+   {
+    "startAt": [
+     "it1-ita-gn-gli-sc",
+     "1:letter-sound-intro#gn-gnomo-ragno-cigno"
+    ],
+    "reason": "The step reads GN, GLI and SC together, the sounds of the whole unit. A child who misses two begins the unit with GN."
+   }
+  ],
+  [
+   "it1-ita-qu-cu",
+   "1:letter-sound-intro#qu-quadro-aquila-cinque"
+  ]
+ ],
+ "blending-decoding": [
+  [
+   "it1-ita-m-l-s-n",
+   "1:word-families-syllable-reading"
+  ],
+  [
+   "it1-ita-m-l-s-n",
+   "K:word-picture-match"
+  ],
+  [
+   "it1-ita-minuscolo",
+   "1:letter-sound-intro#sillabe-che-si-chiudono-al-on"
+  ],
+  [
+   "it1-ita-doppie",
+   "1:tuli-tuuli-tulli"
+  ],
+  [
+   "it1-ita-gruppi",
+   "1:word-families-syllable-reading#leggi-a-pezzi-e-trova-il",
+   {
+    "startAt": [
+     "it1-ita-gruppi",
+     "1:blends-start"
+    ],
+    "reason": "Words that begin with two or three consonants are lesson 1 of this unit and have no step. A child who cannot read such words in pieces starts there."
+   }
+  ],
+  [
+   "it1-ita-leggere-storie",
+   "1:story-key-details"
+  ],
+  [
+   "it2-ita-ripartiamo",
+   "2:word-monsters"
+  ],
+  [
+   "it2-ita-racconti",
+   "2:questions-on-and-between-lines"
+  ],
+  [
+   "it3-ita-racconto",
+   "3:story-evidence"
+  ]
+ ],
+ "sight-words": [
+  [
+   "it1-ita-m-l-s-n",
+   "1:tricky-words-said-was-of-could"
+  ],
+  [
+   "it1-ita-r-v-p-t",
+   "1:tricky-words-said-was-of-could#parole-da-riconoscere-in-si-con"
+  ],
+  [
+   "it1-ita-h-accento-apostrofo",
+   "1:accents"
+  ],
+  [
+   "it1-ita-h-accento-apostrofo",
+   "3:homophones",
+   {
+    "startAt": [
+     "it1-ita-h-accento-apostrofo",
+     "1:to-be-and-to-have"
+    ],
+    "reason": "Io ho, tu hai, lui ha (lesson 2) comes right before telling HO from O and has no step. A child who stops here starts with the verb."
+   }
+  ],
+  [
+   "it2-ita-h-apostrofo",
+   "3:homophones#hai-o-ai-hanno-o-anno"
+  ],
+  [
+   "it3-ita-ortografia",
+   "3:spell-common-words"
+  ],
+  [
+   "it3-ita-ortografia",
+   "3:homophones#ce-n-e-l-ha-gliel"
+  ]
+ ],
+ "spelling-patterns": [
+  [
+   "it1-ita-f-d-b-z",
+   "1:spell-picture-words"
+  ],
+  [
+   "it1-ita-c-g",
+   "1:dictation",
+   {
+    "startAt": [
+     "it1-ita-c-g",
+     "1:letter-sound-intro#ca-co-cu-chi-che-casa"
+    ],
+    "reason": "The dictation asks the hard and the soft sounds of the whole unit. A child who misses two begins the unit."
+   }
+  ],
+  [
+   "it1-ita-gn-gli-sc",
+   "1:dictation#dettato-parole-con-gn-gli-sc",
+   {
+    "startAt": [
+     "it1-ita-gn-gli-sc",
+     "1:letter-sound-intro#gn-gnomo-ragno-cigno"
+    ],
+    "reason": "The dictation asks the sounds of the whole unit. A child who misses two begins the unit with GN."
+   }
+  ],
+  [
+   "it1-ita-qu-cu",
+   "1:dictation#dettato-parole-con-qu-cu-cqu",
+   {
+    "startAt": [
+     "it1-ita-qu-cu",
+     "1:letter-sound-intro#qu-quadro-aquila-cinque"
+    ],
+    "reason": "The dictation asks QU, CU and CQU, which lessons 1 and 2 teach. A child who misses two begins the unit."
+   }
+  ],
+  [
+   "it1-ita-doppie",
+   "1:dictation#dettato-parole-con-le-doppie",
+   {
+    "startAt": [
+     "it1-ita-doppie",
+     "1:first-double-consonants"
+    ],
+    "reason": "A child who writes palla with one L does not hear the double consonant yet. That is lesson 1 of the unit."
+   }
+  ],
+  [
+   "it2-ita-c-g",
+   "2:spelling-rules#il-plurale-con-l-h-lago"
+  ],
+  [
+   "it2-ita-h-apostrofo",
+   "2:elision-apostrophe"
+  ],
+  [
+   "it3-ita-ortografia",
+   "2:one-sound-several-spellings#zione-e-gione-cie-e-gie"
+  ],
+  [
+   "it3-ita-ortografia",
+   "3:plural-nouns"
+  ]
+ ],
+ "sentence-writing": [
+  [
+   "it1-ita-frasi",
+   "K:capital-letter"
+  ],
+  [
+   "it1-ita-frasi",
+   "1:unscramble-sentence#riordina-la-frase"
+  ],
+  [
+   "it1-ita-scrivo",
+   "1:joining-words"
+  ],
+  [
+   "it2-ita-frase",
+   "2:sentence-boundaries"
+  ],
+  [
+   "it2-ita-frase",
+   "2:sentence-types"
+  ],
+  [
+   "it2-ita-frase",
+   "2:expansion-test"
+  ],
+  [
+   "it3-ita-frase",
+   "3:joining-words"
+  ],
+  [
+   "it3-ita-punteggiatura",
+   "3:commas-in-lists"
+  ],
+  [
+   "it3-ita-punteggiatura",
+   "3:dialogue-and-description"
+  ]
+ ],
+ "counting-number-sense": [
+  [
+   "it1-mat-numeri-0-10",
+   "1:number-line-placement"
+  ],
+  [
+   "it1-mat-numeri-0-10",
+   "1:compare-order-two-digit"
+  ],
+  [
+   "it1-mat-numeri-100",
+   "1:hundreds-chart"
+  ],
+  [
+   "it1-mat-numeri-100",
+   "1:skip-counting"
+  ],
+  [
+   "it1-mat-numeri-100",
+   "1:compare-order-two-digit#qual-e-il-numero-maggiore"
+  ],
+  [
+   "it2-mat-ripartiamo",
+   "2:number-line-not-from-zero"
+  ],
+  [
+   "it2-mat-oltre-100",
+   "2:compare-order-3-digit"
+  ],
+  [
+   "it2-mat-oltre-100",
+   "2:hundred-more-less"
+  ],
+  [
+   "it3-mat-migliaia",
+   "3:compare-order-to-10000"
+  ]
+ ],
+ "addition-subtraction-facts": [
+  [
+   "it1-mat-amici-del-10",
+   "1:make-10",
+   {
+    "startAt": [
+     "it1-mat-amici-del-10",
+     "K:number-bonds-k#scompongo-il-5-e-il-6"
+    ],
+    "reason": "The pairs that make 5 to 9 are lessons 1 to 3 and have no step. A child who does not know the pairs of 10 starts with 5 and 6."
+   }
+  ],
+  [
+   "it1-mat-piu-meno-10",
+   "1:fluency-within-20",
+   {
+    "startAt": [
+     "it1-mat-piu-meno-10",
+     "1:add-within-10-models"
+    ],
+    "reason": "The step asks every sum and difference up to 10, the work of the whole unit. A child who misses two begins the unit."
+   }
+  ],
+  [
+   "it1-mat-addizioni-20",
+   "1:fluency-within-20#prima-arrivo-a-10-poi-vado"
+  ],
+  [
+   "it1-mat-sottrazioni-20",
+   "1:fluency-within-20#tolgo-passando-dal-10"
+  ],
+  [
+   "it1-mat-calcolo-100",
+   "1:mental-math-to-100"
+  ],
+  [
+   "it2-mat-calcolo-mentale",
+   "1:mental-math-to-100#passo-la-decina-38-5"
+  ],
+  [
+   "it2-mat-colonna",
+   "3:column-regrouping#addizioni-in-colonna-con-il-riporto",
+   {
+    "startAt": [
+     "it2-mat-colonna",
+     "2:add-with-blocks"
+    ],
+    "reason": "Trading ten ones with blocks is lesson 2 and has no step. A child who cannot carry starts there, before the written form."
+   }
+  ],
+  [
+   "it2-mat-colonna",
+   "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+   {
+    "startAt": [
+     "it2-mat-colonna",
+     "2:subtract-with-blocks"
+    ],
+    "reason": "Opening a ten with blocks is lesson 5, right before this one, and has no step."
+   }
+  ],
+  [
+   "it3-mat-colonna-1000",
+   "3:column-regrouping#addizioni-in-colonna-fino-a-1-000"
+  ],
+  [
+   "it3-mat-colonna-1000",
+   "3:column-regrouping#sottrazioni-con-lo-zero-500-236",
+   {
+    "startAt": [
+     "it3-mat-colonna-1000",
+     "3:column-regrouping#sottrazioni-in-colonna-con-il-prestito"
+    ],
+    "reason": "Borrowing with three digits is lesson 3, right before this one, and has no step. A child who cannot subtract across a zero starts there."
+   }
+  ]
+ ],
+ "place-value": [
+  [
+   "it1-mat-decina-20",
+   "1:tens-and-ones",
+   {
+    "startAt": [
+     "it1-mat-decina-20",
+     "2:bundle-ten-ones#dieci-unita-fanno-una-decina"
+    ],
+    "reason": "Ten ones make a ten is lesson 1 and has no step. A child who does not see the ten starts there."
+   }
+  ],
+  [
+   "it1-mat-numeri-100",
+   "1:tens-and-ones#decine-e-unita",
+   {
+    "startAt": [
+     "it1-mat-numeri-100",
+     "1:tens-and-ones#conto-per-decine-10-20-30"
+    ],
+    "reason": "Counting in tens is lesson 2, right before this one, and has no step."
+   }
+  ],
+  [
+   "it1-mat-numeri-100",
+   "1:one-ten-more-less"
+  ],
+  [
+   "it2-mat-ripartiamo",
+   "2:bundle-ten-ones"
+  ],
+  [
+   "it2-mat-oltre-100",
+   "2:read-build-3-digit",
+   {
+    "startAt": [
+     "it2-mat-oltre-100",
+     "2:abacus-hundreds"
+    ],
+    "reason": "The abacus with hundreds, tens and ones is lesson 1 and has no step. A child who cannot read the blocks starts there."
+   }
+  ],
+  [
+   "it2-mat-oltre-100",
+   "2:expanded-form-digit-value"
+  ],
+  [
+   "it3-mat-numeri-1000",
+   "3:thousand-bundled"
+  ],
+  [
+   "it3-mat-numeri-1000",
+   "3:rounding",
+   {
+    "startAt": [
+     "it3-mat-numeri-1000",
+     "2:round-to-ten"
+    ],
+    "reason": "Rounding to the nearest ten is lesson 5, right before this one, and has no step. A child who cannot round to a hundred starts with the ten."
+   }
+  ],
+  [
+   "it3-mat-migliaia",
+   "3:thousand-bundled#migliaia-centinaia-decine-unita"
+  ]
+ ],
+ "multiplication-facts": [
+  [
+   "it2-mat-moltiplicazione",
+   "2:equal-groups-times#dall-addizione-alla-moltiplicazione-il-segno",
+   {
+    "startAt": [
+     "it2-mat-moltiplicazione",
+     "2:equal-groups-times"
+    ],
+    "reason": "A child who does not see that 3 × 4 is 4 + 4 + 4 starts with equal groups, the first lesson of the unit."
+   }
+  ],
+  [
+   "it2-mat-tabelline",
+   "3:times-tables#la-tabellina-del-2",
+   {
+    "startAt": [
+     "it2-mat-tabelline",
+     "3:mult-number-line"
+    ],
+    "reason": "The step is the first one that asks a table. A child who does not know it starts with the jumps of lesson 1."
+   }
+  ],
+  [
+   "it2-mat-tabelline",
+   "3:times-tables#la-tabellina-del-10-e-quella"
+  ],
+  [
+   "it2-mat-tabelline",
+   "3:times-tables#la-tabellina-del-3"
+  ],
+  [
+   "it2-mat-tabelline",
+   "3:times-tables#la-tabellina-del-4"
+  ],
+  [
+   "it3-mat-tabelline",
+   "3:times-tables#la-tabellina-del-6-e-quella"
+  ],
+  [
+   "it3-mat-tabelline",
+   "3:times-tables#la-tabellina-dell-8"
+  ],
+  [
+   "it3-mat-tabelline",
+   "3:times-tables#la-tabellina-del-9"
+  ],
+  [
+   "it3-mat-divisione",
+   "3:mult-div-relationship",
+   {
+    "startAt": [
+     "it3-mat-divisione",
+     "3:division-repeated-subtraction"
+    ],
+    "reason": "Division as taking away again and again is lesson 1 and has no step. A child who knows the tables but not the missing factor starts there."
+   }
+  ]
+ ]
 }

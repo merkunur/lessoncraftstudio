@@ -356,6 +356,11 @@
      "reason": "At most six very short parts: this is looked at in the observation of its own unit."
     },
     {
+     "unit": "itk-ita-parlare",
+     "lesson": "K:why-we-talk",
+     "reason": "Talking together is heard in the circle and in play: the observation of the unit, two weeks earlier, holds it."
+    },
+    {
      "unit": "itk-ita-lingue",
      "lesson": "K:bilingual-cards",
      "reason": "Languages are met with joy and never measured."
@@ -427,8 +432,8 @@
     }
    ],
    "taughtBy": {
-    "half": 89.5,
-    "of": 179,
+    "half": 95.5,
+    "of": 191,
     "units": [
      {
       "unit": "itk-ita-accoglienza",
@@ -5748,6 +5753,11 @@
      "unit": "itk-ita-teatro",
      "lesson": "K:tale-characters",
      "reason": "At most six very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "itk-ita-parlare",
+     "lesson": "K:why-we-talk",
+     "reason": "Talking together is heard in the circle and in play: the observation of the unit, two weeks earlier, holds it."
     },
     {
      "unit": "itk-ita-lingue",

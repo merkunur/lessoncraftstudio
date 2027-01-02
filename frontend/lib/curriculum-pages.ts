@@ -24,6 +24,8 @@ export interface CurriculumItem {
   /** a page of parts: the part's own title, its anchor, the objectives it holds and how many have a lesson */
   title?: string;
   key?: string;
+  /** the short name of the document of this part, on a page that joins two */
+  frame?: string;
   counts?: { objectives: number; taught: number };
   units?: CurriculumUnitLessons[];
 }
@@ -44,6 +46,8 @@ export interface CurriculumPageData {
   publisher: string;
   year: string;
   officialDocument: string;
+  /** a page that joins two documents in force side by side (Italy 2012 and 2025): the others, each with its link */
+  moreDocuments?: { title: string; year: string; officialDocument: string }[];
   grade: string;
   subject: string;
   title: string;
@@ -118,8 +122,8 @@ export async function curriculumCodeLinks(locale: string, grade?: string): Promi
       // a page of parts is found by the title a unit page shows ("Bildungsstandards (KMK) · Zahlen und Operationen"),
       // or by the whole path of the heading ("Grandeurs et mesures › Les longueurs")
       if (!it.title || !it.key) continue;
-      put(`${p.frameworkShort} · ${it.title}`, it.key);
-      put(`${p.frameworkShort} · ${g.title} › ${it.title}`, it.key);
+      put(`${it.frame || p.frameworkShort} · ${it.title}`, it.key);
+      put(`${it.frame || p.frameworkShort} · ${g.title} › ${it.title}`, it.key);
     }
     // a unit page may name a whole area of the document: it links to the area's place on the page
     if (p.mode === 'parts') for (const g of p.groups) put(`${p.frameworkShort} · ${g.title}`, groupAnchor(g.title));

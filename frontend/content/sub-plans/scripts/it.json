@@ -1365,6 +1365,11 @@
      "say": "«Facciamo una magia: togliamo il primo pezzetto a una parola e ne mettiamo un altro. Che parola nasce?»",
      "first": "Di’ «ca-ro», batti i due pezzetti, poi cambia: via «ca», arriva «mu». La dicono tutti insieme. Dopo passate alla prima figura.",
      "stuck": "Il bambino tiene un mattoncino per ogni pezzetto. Quando cambia il primo pezzetto, cambia anche il mattoncino, poi li dice uno dopo l’altro."
+    },
+    "ititak-settimana-35": {
+     "say": "«Facciamo una magia: togliamo il primo pezzetto a una parola e ne mettiamo un altro. Che parola nasce?»",
+     "first": "Di’ «ca-ro», batti i due pezzetti, poi cambia: via «ca», arriva «mu». La dicono tutti insieme. Dopo passate alla prima figura.",
+     "stuck": "Il bambino tiene un mattoncino per ogni pezzetto. Quando cambia il primo pezzetto, cambia anche il mattoncino, poi li dice uno dopo l’altro."
     }
    }
   },
@@ -1547,6 +1552,11 @@
      "stuck": "Chiedi a che cosa serve la cosa, o dove vive l’animale. Se le linee si incrociano, si segue la strada con il dito."
     },
     "ititak-settimana-20": {
+     "say": "«Qui ci sono dei gruppi e tante figure che cercano casa. Dove va questa? Dite sempre anche perché.»",
+     "first": "Metti sul tavolo una matita, un pennello e una tazza. Quali stanno insieme? Poi guardate i gruppi del foglio e collegate la prima figura.",
+     "stuck": "Il bambino dice a che cosa serve o dove vive. Se le linee si incrociano, segue la strada con il dito."
+    },
+    "ititak-settimana-36": {
      "say": "«Qui ci sono dei gruppi e tante figure che cercano casa. Dove va questa? Dite sempre anche perché.»",
      "first": "Metti sul tavolo una matita, un pennello e una tazza. Quali stanno insieme? Poi guardate i gruppi del foglio e collegate la prima figura.",
      "stuck": "Il bambino dice a che cosa serve o dove vive. Se le linee si incrociano, segue la strada con il dito."
@@ -7203,6 +7213,24 @@
      "say": "«I nomi dei mestieri cambiano quando a farli è una donna o un uomo. Scrivete l’altra forma. Alcuni nomi, invece, restano uguali.»",
      "first": "Di’ «il giardiniere» e la classe risponde con l’altra forma. Poi «il panettiere», poi «la scrittrice». Dove le voci si confondono, fermati: è lì che la lingua sta cambiando.",
      "stuck": "Si mette davanti «una donna che…» oppure «un uomo che…» e si prova ad alta voce. Spesso la fine della parola è la stessa di altre già conosciute."
+    }
+   }
+  },
+  "K:keep-a-conversation-going": {
+   "byType": {
+    "K-929": {
+     "say": "«Un amico vi racconta una cosa. Poi leggo tre domande, tutte con la stessa voce. Una sola parla di quello che ha raccontato lui: fatemi vedere il numero con le dita.»",
+     "first": "Racconta tu qualcosa di piccolo che hai visto venendo a scuola. Che cosa vorrebbero sapere i bambini? Raccogli due o tre domande e rispondi. Le parole della prima riga sono nella pagina per l’insegnante: leggi il racconto e poi le tre domande.",
+     "stuck": "Rileggi il racconto e una domanda sola: «Parla della stessa cosa?» Il bambino risponde con il pollice. Fate così anche con le altre due, poi sceglie."
+    }
+   }
+  },
+  "K:stay-on-topic": {
+   "byType": {
+    "K-194": {
+     "say": "«Vi leggo come comincia un racconto. Quattro figure fanno parte del racconto, due sono capitate qui per sbaglio. Prima cerchiate le quattro giuste, poi le ridisegnate in piccolo.»",
+     "first": "Dite insieme i nomi delle sei figure. La prima frase del racconto è nella pagina per l’insegnante: leggila due volte. Chi vuole dice una figura che c’entra e spiega perché.",
+     "stuck": "Una figura alla volta: «Ti serve per raccontare questa storia?» Se il bambino trova una sua ragione, ascoltala e chiedi quali due c’entrano di meno. I disegnini possono essere fatti di poche linee."
     }
    }
   }

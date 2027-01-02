@@ -97,3 +97,5 @@ One line per defect: language · page or picture · what is wrong · the correct
 - it · 16 or more older sheets (K-057, K-236, K-402, K-405 …) print "Made with" instead of «Creato con»: same repair as the credit line of it, es, pt above.
 - all · printed checks where a picture box touches the edge of its card (layout only, everything readable; found 1 January with `stage-p/publish/m/edge.py`): nlk-patronen A, nl1-kleine-speurneuzen A B, year-k-literacy-beginning B (sv), nok-sam-mange-folk A B, placement-multiplication-facts A B and year-2-math-end A B (de), fr1-enquetes-logiques A B, no1-sma-detektiver A B. Italian checks online: none.
 - it · G1-196 copies 3 and 5 asked about towns that were not on their map (Torino, Roma): corrected and renewed live 1 January. DONE.
+- it · two nearly equal labels in lesson guides: «L’uomo, i viventi e l’ambiente» and «L’uomo i viventi e l’ambiente» (science 2012, traguardi and goals). Found 2 January.
+- it · units of technology (2025) link to the part «Informatica» of the mathematics page, because the first part with that name wins. Found 2 January.

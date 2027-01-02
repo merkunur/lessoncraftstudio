@@ -3323,6 +3323,96 @@
    ]
   },
   {
+   "id": "ititak-settimana-35",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 35",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 35",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 35: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-12",
+     "title": "Disegna un ippopotamo partendo da forme semplici",
+     "spare": true,
+     "together": "Il cuoco distratto: «Oggi preparo un’insalata: ci metto il pomodoro, il cetriolo, un calzino…» I bambini gridano «Fermo!» quando una cosa non si mangia. Dopo due insalate il cuoco distratto lo fa uno di loro."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:keep-a-conversation-going",
+     "type": "K-929",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:print-around-us",
+     "type": "K-905",
+     "spare": true,
+     "together": "L’intervista: il pugno chiuso è il microfono. I bambini fanno le domande a te: «Qual è il tuo gelato preferito?» Rispondi a quelle che ti fanno piacere; per le altre di’: «Questo lo tengo per me». Alla fine una domanda la fai tu."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-36",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 36",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 36",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 36: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "spare": true,
+     "together": "Il viaggio sulle ginocchia: seduti in cerchio, battete piano le mani sulle gambe, un passo dopo l’altro. «Dove siamo arrivati?» Un bambino dice un posto e tutti fanno un gesto: si nuota, si sale una scala, si annusa il pane. Dopo cinque posti si torna a casa al contrario."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:stay-on-topic",
+     "type": "K-194",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "spare": true,
+     "together": "Il telegramma: ognuno dice con tre parole che cosa gli è piaciuto oggi: «Gioco, pioggia, minestra». Comincia tu. Poi leggi due pagine di un libro scelto da loro."
+    }
+   ]
+  },
+  {
    "id": "itita1-early",
    "slug": "supplenza-italiano-classe-prima-autunno",
    "status": "live",

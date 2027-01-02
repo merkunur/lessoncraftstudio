@@ -103,14 +103,14 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
     url,
     inLanguage: getHreflangCode(locale),
     educationalLevel: grade,
-    about: { '@type': 'Thing', name: page.frameworkTitle },
+    about: page.moreDocuments ? [page.frameworkTitle, ...page.moreDocuments.map((d) => d.title)].map((name) => ({ '@type': 'Thing', name })) : { '@type': 'Thing', name: page.frameworkTitle },
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: taughtItems.length,
       itemListElement: taughtItems.map((it, i) => ({
         '@type': 'ListItem',
         position: i + 1,
-        name: isParts ? `${page.frameworkShort}: ${it.title}` : standardName(page.frameworkShort, it.code),
+        name: isParts ? `${it.frame || page.frameworkShort}: ${it.title}` : standardName(page.frameworkShort, it.code),
         ...(it.lessons && it.lessons[0] ? { url: canonicalUrl(localePath(locale, 'units', it.lessons[0].unit)) + `#lesson-${it.lessons[0].n}` } : {}),
         ...(it.units && it.units[0] ? { url: canonicalUrl(localePath(locale, 'units', it.units[0].unit)) } : {}),
       })),
@@ -150,7 +150,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
         <section className="cu-how" aria-labelledby="cu-how-title">
           <h2 id="cu-how-title">{ui.howTitle}</h2>
           <p>{s('howText')}</p>
-          <p>{s('officialLead')} <a href={page.officialDocument} rel="noopener">{fill(ui.officialLink, { title: page.frameworkTitle, year: page.year })}</a></p>
+          <p>{s('officialLead')} <a href={page.officialDocument} rel="noopener">{fill(ui.officialLink, { title: page.frameworkTitle, year: page.year })}</a>{(page.moreDocuments || []).map((d) => <span key={d.officialDocument}> · <a href={d.officialDocument} rel="noopener">{fill(ui.officialLink, { title: d.title, year: d.year })}</a></span>)}</p>
         </section>
 
         <section aria-labelledby="cu-groups-title">

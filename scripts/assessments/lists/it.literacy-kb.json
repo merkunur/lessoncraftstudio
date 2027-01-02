@@ -1,0 +1,69 @@
+{
+ "$comment": "What the observation of itk-ita-parlare (i discorsi e le parole, 5 anni) takes (UI5, 2027-01-02). The other 13 units and the observations of the year: it.literacy-k.json. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^itk-ita-parlare$",
+ "pickCards": {
+  "itk-ita-parlare|K-196": {
+   "A": [
+    "^(?=.*«Mi\\s*fai\\s*vedere\\s*come\\s*si\\s*allaccia\\?»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*chiedere$",
+    "^(?=.*«Oggi\\s*mi\\s*chiamo\\s*signora\\s*Polpetta\\s*e\\s*dormo\\s*nel\\s*piatto!»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*far\\s*ridere$",
+    "^(?=.*«D’autunno\\s*le\\s*foglie\\s*cadono\\s*e\\s*l’albero\\s*si\\s*riposa\\.»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*spiegare$",
+    "^(?=.*«Ti\\s*ho\\s*spinto\\.\\s*Mi\\s*dispiace\\s*tanto\\.»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*fare\\s*pace$"
+   ],
+   "B": [
+    "^(?=.*«Il\\s*mio\\s*naso\\s*è\\s*un\\s*campanello:\\s*din\\s*don,\\s*chi\\s*è\\?»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*far\\s*ridere$",
+    "^(?=.*«A\\s*che\\s*ora\\s*arriva\\s*il\\s*pulmino\\?»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*chiedere$",
+    "^(?=.*«Il\\s*tuo\\s*castello\\s*è\\s*caduto\\s*per\\s*colpa\\s*mia\\.\\s*Lo\\s*rifaccio\\s*con\\s*te\\.»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*fare\\s*pace$",
+    "^(?=.*«La\\s*colla\\s*va\\s*dietro\\s*la\\s*figura,\\s*così\\s*resta\\s*attaccata\\s*al\\s*foglio\\.»\\s*Serve\\s*a\\s*far\\s*ridere,\\s*spiegare,\\s*chiedere\\s*o\\s*fare\\s*pace\\?).*→\\s*spiegare$"
+   ]
+  },
+  "itk-ita-parlare|K-194": {
+   "A": [
+    "^(?=.*«Abbiamo\\s*apparecchiato\\s*la\\s*tavola\\.»\\s*Che\\s*cosa\\s*non\\s*c’entra:\\s*piatto,\\s*chitarra\\s*o\\s*forchetta\\?).*→\\s*chitarra$",
+    "^(?=.*«Abbiamo\\s*aggiustato\\s*una\\s*sedia\\.»\\s*Che\\s*cosa\\s*non\\s*c’entra:\\s*martello,\\s*chiodo\\s*o\\s*torta\\?).*→\\s*torta$",
+    "^(?=.*«Nel\\s*prato\\s*abbiamo\\s*visto\\s*tanti\\s*insetti\\.»\\s*Che\\s*cosa\\s*non\\s*c’entra:\\s*nave,\\s*ape\\s*o\\s*farfalla\\?).*→\\s*nave$"
+   ],
+   "B": [
+    "^(?=.*«Abbiamo\\s*pulito\\s*la\\s*sezione\\.»\\s*Che\\s*cosa\\s*non\\s*c’entra:\\s*scopa,\\s*spugna\\s*o\\s*gelato\\?).*→\\s*gelato$",
+    "^(?=.*«Abbiamo\\s*fatto\\s*una\\s*passeggiata\\s*nel\\s*bosco\\.»\\s*Che\\s*cosa\\s*non\\s*c’entra:\\s*forno,\\s*albero\\s*o\\s*fungo\\?).*→\\s*forno$",
+    "^(?=.*«Ci\\s*siamo\\s*vestiti\\s*per\\s*uscire\\.»\\s*Che\\s*cosa\\s*non\\s*c’entra:\\s*giacca,\\s*pesce\\s*o\\s*scarpe\\?).*→\\s*pesce$"
+   ]
+  }
+ },
+ "units": {
+  "itk-ita-parlare": {
+   "instruction": {
+    "K-196": "Perché lo dice? Cerchia il segno.",
+    "K-194": "Ascolta il racconto. Cerchia la figura che non c’entra."
+   },
+   "take": {
+    "K-196": 4,
+    "K-194": 3
+   },
+   "seeds": {
+    "K-196": 3,
+    "K-194": 3
+   },
+   "kindOnly": {
+    "K-196": "fk",
+    "K-194": "fk"
+   },
+   "keyAttr": {
+    "K-196": "mk",
+    "K-194": "mk"
+   },
+   "shapesOk": [
+    "K-196",
+    "K-194"
+   ],
+   "dropType": {}
+  }
+ },
+ "drop": {
+  "itk-ita-parlare": {
+   "K:keep-a-conversation-going": "[unit] Seen in the part the teacher watches at the end of this check.",
+   "K:opinions-i-hear": "[unit] What a child thinks of a story has no right answer; the reason is heard in the last part.",
+   "K:story-reminds-me-of": "[unit] What a story brings to mind is told and talked over; a card with yes and no is guessed every second time.",
+   "K:news-of-the-week": "[unit] A piece of news is true in one place and one week: it has no key."
+  }
+ }
+}

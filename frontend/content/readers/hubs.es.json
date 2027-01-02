@@ -6706,6 +6706,1412 @@
       "theme": "animals",
       "noun": "whale"
      }
+    },
+    {
+     "id": "a-donde-fue-el-charco",
+     "title": "¿A dónde fue el charco?",
+     "pictureWords": [
+      "charco",
+      "sol",
+      "nube",
+      "mar",
+      "río",
+      "lluvia"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-adondefueelcharco",
+      "color": null,
+      "talk": "minilibros-k631-adondefueelcharco"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "puddle"
+     }
+    },
+    {
+     "id": "la-isla-que-salio-del-mar",
+     "title": "La isla que salió del mar",
+     "pictureWords": [
+      "olas",
+      "pez",
+      "volcán",
+      "roca",
+      "gaviota",
+      "palmera",
+      "isla"
+     ],
+     "newWords": [
+      "lava"
+     ],
+     "pages": {
+      "book": "minilibros-k629-laislaquesaliodelmar",
+      "color": null,
+      "talk": "minilibros-k631-laislaquesaliodelmar"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "island"
+     }
+    },
+    {
+     "id": "la-noche-de-mediodia",
+     "title": "La noche de mediodía",
+     "pictureWords": [
+      "sol",
+      "papel",
+      "luna",
+      "estrellas",
+      "gallo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lanochedemediodia",
+      "color": null,
+      "talk": "minilibros-k631-lanochedemediodia"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "las-manchas-del-jaguar",
+     "title": "Las manchas del jaguar",
+     "pictureWords": [
+      "jaguar",
+      "cámara",
+      "venado",
+      "luna",
+      "cuaderno",
+      "río"
+     ],
+     "newWords": [
+      "bióloga"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lasmanchasdeljaguar",
+      "color": null,
+      "talk": "minilibros-k631-lasmanchasdeljaguar"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "jaguar"
+     }
+    },
+    {
+     "id": "el-murcielago-jardinero",
+     "title": "El murciélago jardinero",
+     "pictureWords": [
+      "luna",
+      "murciélago",
+      "higo",
+      "semilla",
+      "hoja",
+      "bosque"
+     ],
+     "newWords": [
+      "abono"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elmurcielagojardinero",
+      "color": null,
+      "talk": "minilibros-k631-elmurcielagojardinero"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "las-hormigas-agricultoras",
+     "title": "Las hormigas agricultoras",
+     "pictureWords": [
+      "hoja",
+      "hormiga",
+      "árbol",
+      "hongo",
+      "escoba"
+     ],
+     "newWords": [
+      "agricultoras"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lashormigasagricultoras",
+      "color": null,
+      "talk": "minilibros-k631-lashormigasagricultoras"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "ant"
+     }
+    },
+    {
+     "id": "el-pico-del-tucan",
+     "title": "El pico del tucán",
+     "pictureWords": [
+      "tucán",
+      "papaya",
+      "loro",
+      "sol",
+      "palmera",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elpicodeltucan",
+      "color": null,
+      "talk": "minilibros-k631-elpicodeltucan"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "toucan"
+     }
+    },
+    {
+     "id": "con-los-ojos-cerrados",
+     "title": "Con los ojos cerrados",
+     "pictureWords": [
+      "ojos",
+      "oído",
+      "nariz",
+      "mano",
+      "piña",
+      "rosas",
+      "abuela"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-conlosojoscerrados",
+      "color": null,
+      "talk": "minilibros-k631-conlosojoscerrados"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "ear"
+     }
+    },
+    {
+     "id": "cuantos-huesos-tienes",
+     "title": "¿Cuántos huesos tienes?",
+     "pictureWords": [
+      "esqueleto",
+      "mano",
+      "pie",
+      "radiografía",
+      "bebé",
+      "cabeza",
+      "perro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-cuantoshuesostienes",
+      "color": null,
+      "talk": "minilibros-k631-cuantoshuesostienes"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-cacao-que-fue-moneda",
+     "title": "El cacao que fue moneda",
+     "pictureWords": [
+      "cacao",
+      "aguacate",
+      "olla",
+      "mapa",
+      "leche",
+      "chocolate"
+     ],
+     "newWords": [
+      "cacao"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elcacaoquefuemoneda",
+      "color": null,
+      "talk": "minilibros-k631-elcacaoquefuemoneda"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-paloma-mensajera",
+     "title": "La paloma mensajera",
+     "pictureWords": [
+      "paloma",
+      "plumón",
+      "ventana",
+      "montaña",
+      "lluvia",
+      "abuelo"
+     ],
+     "newWords": [
+      "mensajera"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lapalomamensajera",
+      "color": null,
+      "talk": "minilibros-k631-lapalomamensajera"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "pigeon"
+     }
+    },
+    {
+     "id": "el-huevo-de-oro",
+     "title": "El huevo de oro",
+     "pictureWords": [
+      "gallina",
+      "huevo",
+      "granjero",
+      "reloj",
+      "luna",
+      "cerca"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elhuevodeoro",
+      "color": null,
+      "talk": "minilibros-k631-elhuevodeoro"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-viento-y-el-sol",
+     "title": "El viento y el sol",
+     "pictureWords": [
+      "rehilete",
+      "sol",
+      "camino",
+      "abrigo",
+      "árbol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elvientoyelsol",
+      "color": null,
+      "talk": "minilibros-k631-elvientoyelsol"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "coat"
+     }
+    },
+    {
+     "id": "el-mensaje-secreto",
+     "title": "El mensaje secreto",
+     "pictureWords": [
+      "sobre",
+      "papel",
+      "23",
+      "5",
+      "14",
+      "cuaderno",
+      "b",
+      "lápiz",
+      "v",
+      "n",
+      "oído",
+      "26",
+      "1",
+      "16",
+      "puerta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elmensajesecreto",
+      "color": null,
+      "talk": "minilibros-k631-elmensajesecreto"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "envelope"
+     }
+    },
+    {
+     "id": "la-masa-despierta",
+     "title": "La masa despierta",
+     "pictureWords": [
+      "panadero",
+      "trigo",
+      "masa",
+      "tazón",
+      "reloj",
+      "horno",
+      "pan"
+     ],
+     "newWords": [
+      "levadura"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lamasadespierta",
+      "color": null,
+      "talk": "minilibros-k631-lamasadespierta"
+     },
+     "cover": null
+    },
+    {
+     "id": "las-hojas-de-don-chava",
+     "title": "Las hojas de don Chava",
+     "pictureWords": [
+      "barrendero",
+      "hoja",
+      "escoba",
+      "cubeta",
+      "lombriz",
+      "rosa",
+      "árbol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lashojasdedonchava",
+      "color": null,
+      "talk": "minilibros-k631-lashojasdedonchava"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "sanitation_worker"
+     }
+    },
+    {
+     "id": "la-orquesta-de-latas",
+     "title": "La orquesta de latas",
+     "pictureWords": [
+      "violín",
+      "lata",
+      "botella",
+      "cuchara",
+      "cubeta",
+      "nota"
+     ],
+     "newWords": [
+      "orquesta"
+     ],
+     "pages": {
+      "book": "minilibros-k629-laorquestadelatas",
+      "color": null,
+      "talk": "minilibros-k631-laorquestadelatas"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "can"
+     }
+    },
+    {
+     "id": "la-hoja-que-fue-arbol",
+     "title": "La hoja que fue árbol",
+     "pictureWords": [
+      "pino",
+      "papel",
+      "cuaderno",
+      "avión",
+      "caja",
+      "camión",
+      "libro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lahojaquefuearbol",
+      "color": null,
+      "talk": "minilibros-k631-lahojaquefuearbol"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "pine"
+     }
+    },
+    {
+     "id": "dulce-en-el-hospital",
+     "title": "Dulce en el hospital",
+     "pictureWords": [
+      "cama",
+      "oso",
+      "enfermera",
+      "estetoscopio",
+      "doctor",
+      "mano",
+      "paleta"
+     ],
+     "newWords": [
+      "anginas"
+     ],
+     "pages": {
+      "book": "minilibros-k629-dulceenelhospital",
+      "color": null,
+      "talk": "minilibros-k631-dulceenelhospital"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "doctor"
+     }
+    },
+    {
+     "id": "una-rampa-para-todos",
+     "title": "Una rampa para todos",
+     "pictureWords": [
+      "Romina",
+      "escalones",
+      "lápiz",
+      "regla",
+      "carta",
+      "albañil"
+     ],
+     "newWords": [
+      "rampa"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unarampaparatodos",
+      "color": null,
+      "talk": "minilibros-k631-unarampaparatodos"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-cometa-que-regresa",
+     "title": "El cometa que regresa",
+     "pictureWords": [
+      "abuela",
+      "telescopio",
+      "cometa",
+      "sol",
+      "cuaderno",
+      "estrellas"
+     ],
+     "newWords": [
+      "Halley",
+      "1986",
+      "2061"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elcometaqueregresa",
+      "color": null,
+      "talk": "minilibros-k631-elcometaqueregresa"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "comet"
+     }
+    },
+    {
+     "id": "dos-pueblos-y-un-rio",
+     "title": "Dos pueblos y un río",
+     "pictureWords": [
+      "río",
+      "pelota",
+      "mano",
+      "sol",
+      "cuerda",
+      "albañil",
+      "puente"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-dospueblosyunrio",
+      "color": null,
+      "talk": "minilibros-k631-dospueblosyunrio"
+     },
+     "cover": null
+    },
+    {
+     "id": "los-oficios-de-mi-calle",
+     "title": "Los oficios de mi calle",
+     "pictureWords": [
+      "cartero",
+      "florista",
+      "carpintero",
+      "mecánico",
+      "cocinero",
+      "fotógrafo",
+      "mochila"
+     ],
+     "newWords": [
+      "oficios"
+     ],
+     "pages": {
+      "book": "minilibros-k629-losoficiosdemicalle",
+      "color": null,
+      "talk": "minilibros-k631-losoficiosdemicalle"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "florist"
+     }
+    },
+    {
+     "id": "la-huella-en-la-luna",
+     "title": "La huella en la Luna",
+     "pictureWords": [
+      "cohete",
+      "luna",
+      "televisión",
+      "astronauta",
+      "lluvia",
+      "tierra"
+     ],
+     "newWords": [
+      "1969"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lahuellaenlaluna",
+      "color": null,
+      "talk": "minilibros-k631-lahuellaenlaluna"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "astronaut"
+     }
+    },
+    {
+     "id": "un-camino-de-plata",
+     "title": "Un camino de plata",
+     "pictureWords": [
+      "ventana",
+      "linterna",
+      "hoja",
+      "lechuga",
+      "caracol",
+      "piedra"
+     ],
+     "newWords": [
+      "baba"
+     ],
+     "pages": {
+      "book": "minilibros-k629-uncaminodeplata",
+      "color": null,
+      "talk": "minilibros-k631-uncaminodeplata"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "window"
+     }
+    },
+    {
+     "id": "la-escuela-de-ocho",
+     "title": "La escuela de ocho",
+     "pictureWords": [
+      "montaña",
+      "maestra",
+      "libro",
+      "pelota",
+      "equipos",
+      "campana",
+      "banca"
+     ],
+     "newWords": [
+      "sierra"
+     ],
+     "pages": {
+      "book": "minilibros-k629-laescueladeocho",
+      "color": null,
+      "talk": "minilibros-k631-laescueladeocho"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "teacher"
+     }
+    },
+    {
+     "id": "el-rey-del-disfraz",
+     "title": "El rey del disfraz",
+     "pictureWords": [
+      "pulpo",
+      "tiburón",
+      "coral",
+      "alga",
+      "roca",
+      "cangrejo"
+     ],
+     "newWords": [
+      "disfraz"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elreydeldisfraz",
+      "color": null,
+      "talk": "minilibros-k631-elreydeldisfraz"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "octopus"
+     }
+    },
+    {
+     "id": "una-pelota-que-bota",
+     "title": "Una pelota que bota",
+     "pictureWords": [
+      "pelota",
+      "árbol",
+      "flores",
+      "piedra",
+      "mano",
+      "mapa",
+      "bici"
+     ],
+     "newWords": [
+      "hule"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unapelotaquebota",
+      "color": null,
+      "talk": "minilibros-k631-unapelotaquebota"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    }
+   ]
+  },
+  {
+   "level": "I",
+   "slug": "nivel-i",
+   "hasPage": true,
+   "grades": [
+    2,
+    3
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel I",
+   "metaDescription": "Minilibros con ilustraciones para imprimir, nivel I: siete páginas con textos más largos y más palabras nuevas. Lecturas cortas para segundo y tercer grado.",
+   "books": [
+    {
+     "id": "sor-juana-y-los-libros",
+     "title": "Sor Juana y los libros",
+     "pictureWords": [
+      "libro",
+      "puerta",
+      "libros",
+      "tijeras",
+      "pelo",
+      "olla"
+     ],
+     "newWords": [
+      "sor"
+     ],
+     "pages": {
+      "book": "minilibros-k629-sorjuanayloslibros",
+      "color": null,
+      "talk": "minilibros-k631-sorjuanayloslibros"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "shelf"
+     }
+    },
+    {
+     "id": "el-bano-de-mario",
+     "title": "El baño de Mario",
+     "pictureWords": [
+      "baño",
+      "frasco",
+      "gota",
+      "refrigeradores",
+      "nubes",
+      "tierra",
+      "medalla"
+     ],
+     "newWords": [
+      "ozono"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elbanodemario",
+      "color": null,
+      "talk": "minilibros-k631-elbanodemario"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "bathtub"
+     }
+    },
+    {
+     "id": "matilde-quiere-ser-medica",
+     "title": "Matilde quiere ser médica",
+     "pictureWords": [
+      "estetoscopio",
+      "libro",
+      "puerta",
+      "papel",
+      "esqueleto",
+      "silla"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-matildequieresermedica",
+      "color": null,
+      "talk": "minilibros-k631-matildequieresermedica"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "stethoscope"
+     }
+    },
+    {
+     "id": "guillermo-y-los-colores",
+     "title": "Guillermo y los colores",
+     "pictureWords": [
+      "caja",
+      "radio",
+      "cámara",
+      "televisión",
+      "luz",
+      "arcoíris"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-guillermoyloscolores",
+      "color": null,
+      "talk": "minilibros-k631-guillermoyloscolores"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "television"
+     }
+    },
+    {
+     "id": "tortillas-en-el-espacio",
+     "title": "Tortillas en el espacio",
+     "pictureWords": [
+      "cohete",
+      "astronauta",
+      "pan",
+      "tortillas",
+      "plato",
+      "tierra",
+      "estrellas"
+     ],
+     "newWords": [
+      "1985",
+      "Rodolfo",
+      "Neri"
+     ],
+     "pages": {
+      "book": "minilibros-k629-tortillasenelespacio",
+      "color": null,
+      "talk": "minilibros-k631-tortillasenelespacio"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "astronaut"
+     }
+    },
+    {
+     "id": "la-ciudad-del-lago",
+     "title": "La ciudad del lago",
+     "pictureWords": [
+      "canoa",
+      "lago",
+      "chinampa",
+      "edificios",
+      "metro",
+      "lluvia"
+     ],
+     "newWords": [
+      "canoa"
+     ],
+     "pages": {
+      "book": "minilibros-k629-laciudaddellago",
+      "color": null,
+      "talk": "minilibros-k631-laciudaddellago"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "canoe"
+     }
+    },
+    {
+     "id": "los-dibujos-del-metro",
+     "title": "Los dibujos del metro",
+     "pictureWords": [
+      "metro",
+      "abuelo",
+      "chapulín",
+      "mariposa",
+      "libro"
+     ],
+     "newWords": [
+      "Chapultepec"
+     ],
+     "pages": {
+      "book": "minilibros-k629-losdibujosdelmetro",
+      "color": null,
+      "talk": "minilibros-k631-losdibujosdelmetro"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "subway"
+     }
+    },
+    {
+     "id": "por-que-tiembla",
+     "title": "¿Por qué tiembla?",
+     "pictureWords": [
+      "lámpara",
+      "mochila",
+      "tierra",
+      "rompecabezas",
+      "uñas",
+      "bloques"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-porquetiembla",
+      "color": null,
+      "talk": "minilibros-k631-porquetiembla"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-sol-en-el-foco",
+     "title": "El sol en el foco",
+     "pictureWords": [
+      "foco",
+      "ventana",
+      "paneles",
+      "aspas",
+      "río",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elsolenelfoco",
+      "color": null,
+      "talk": "minilibros-k631-elsolenelfoco"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-jardin-de-piedra-viva",
+     "title": "El jardín de piedra viva",
+     "pictureWords": [
+      "esnórquel",
+      "playera",
+      "coral",
+      "arrecife",
+      "tortuga",
+      "regla",
+      "mano"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-eljardindepiedraviva",
+      "color": null,
+      "talk": "minilibros-k631-eljardindepiedraviva"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "coral"
+     }
+    },
+    {
+     "id": "la-pelicula-de-una-mano",
+     "title": "La película de una mano",
+     "pictureWords": [
+      "muñeca",
+      "cámara",
+      "mano",
+      "lámpara",
+      "reloj",
+      "cuaderno"
+     ],
+     "newWords": [
+      "película"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lapeliculadeunamano",
+      "color": null,
+      "talk": "minilibros-k631-lapeliculadeunamano"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "photography"
+     }
+    },
+    {
+     "id": "que-hora-era-antes",
+     "title": "¿Qué hora era antes?",
+     "pictureWords": [
+      "reloj",
+      "sol",
+      "vela",
+      "arena",
+      "campana",
+      "gallo",
+      "nubes"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-quehoraeraantes",
+      "color": null,
+      "talk": "minilibros-k631-quehoraeraantes"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "watch"
+     }
+    },
+    {
+     "id": "el-salon-vota",
+     "title": "El salón vota",
+     "pictureWords": [
+      "maestra",
+      "hámster",
+      "pez",
+      "tortuga",
+      "caja",
+      "papel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elsalonvota",
+      "color": null,
+      "talk": "minilibros-k631-elsalonvota"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "hamster"
+     }
+    },
+    {
+     "id": "domingo-con-papa",
+     "title": "Domingo con papá",
+     "pictureWords": [
+      "celular",
+      "mapa",
+      "plato",
+      "luna",
+      "avión",
+      "puerta"
+     ],
+     "newWords": [
+      "pantalla"
+     ],
+     "pages": {
+      "book": "minilibros-k629-domingoconpapa",
+      "color": null,
+      "talk": "minilibros-k631-domingoconpapa"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-ultimo-en-llegar",
+     "title": "El último en llegar",
+     "pictureWords": [
+      "medalla",
+      "camino",
+      "silla",
+      "luna",
+      "corredor",
+      "manos",
+      "botella"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elultimoenllegar",
+      "color": null,
+      "talk": "minilibros-k631-elultimoenllegar"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "running"
+     }
+    },
+    {
+     "id": "la-mancha-en-la-receta",
+     "title": "La mancha en la receta",
+     "pictureWords": [
+      "cuaderno",
+      "huevo",
+      "batidor",
+      "leche",
+      "horno",
+      "tía",
+      "pastel"
+     ],
+     "newWords": [
+      "anís",
+      "betún"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lamanchaenlareceta",
+      "color": null,
+      "talk": "minilibros-k631-lamanchaenlareceta"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "notebook"
+     }
+    },
+    {
+     "id": "la-campana-perdida",
+     "title": "La campana perdida",
+     "pictureWords": [
+      "campana",
+      "pelota",
+      "maestra",
+      "detective",
+      "taza",
+      "reloj"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lacampanaperdida",
+      "color": null,
+      "talk": "minilibros-k631-lacampanaperdida"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "detective"
+     }
+    },
+    {
+     "id": "la-pared-que-habla",
+     "title": "La pared que habla",
+     "pictureWords": [
+      "brocha",
+      "perro",
+      "tren",
+      "flor",
+      "colores",
+      "ventana"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-laparedquehabla",
+      "color": null,
+      "talk": "minilibros-k631-laparedquehabla"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "paint_brush"
+     }
+    },
+    {
+     "id": "como-duermen",
+     "title": "¿Cómo duermen?",
+     "pictureWords": [
+      "delfín",
+      "cerebro",
+      "caballo",
+      "murciélago",
+      "jirafa",
+      "gato",
+      "cama"
+     ],
+     "newWords": [
+      "atravesado"
+     ],
+     "pages": {
+      "book": "minilibros-k629-comoduermen",
+      "color": null,
+      "talk": "minilibros-k631-comoduermen"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "dolphin"
+     }
+    },
+    {
+     "id": "antes-del-refrigerador",
+     "title": "Antes del refrigerador",
+     "pictureWords": [
+      "refrigerador",
+      "bisabuelo",
+      "hielo",
+      "sal",
+      "frasco",
+      "leche",
+      "helado"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-antesdelrefrigerador",
+      "color": null,
+      "talk": "minilibros-k631-antesdelrefrigerador"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "ice_cream"
+     }
+    },
+    {
+     "id": "conejo-contra-muneco",
+     "title": "Conejo contra muñeco",
+     "pictureWords": [
+      "calabaza",
+      "muñeco",
+      "conejo",
+      "luna",
+      "granjero"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-conejocontramuneco",
+      "color": null,
+      "talk": "minilibros-k631-conejocontramuneco"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "scarecrow"
+     }
+    },
+    {
+     "id": "el-dragon-lector",
+     "title": "El dragón lector",
+     "pictureWords": [
+      "castillo",
+      "corona",
+      "dragón",
+      "libros",
+      "libro",
+      "vela"
+     ],
+     "newWords": [
+      "lector"
+     ],
+     "pages": {
+      "book": "minilibros-k629-eldragonlector",
+      "color": null,
+      "talk": "minilibros-k631-eldragonlector"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "dragon"
+     }
+    },
+    {
+     "id": "la-maquina-de-calcetines",
+     "title": "La máquina de calcetines",
+     "pictureWords": [
+      "canasta",
+      "lavadora",
+      "cuaderno",
+      "desarmador",
+      "robot",
+      "calcetín"
+     ],
+     "newWords": [
+      "lupa"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lamaquinadecalcetines",
+      "color": null,
+      "talk": "minilibros-k631-lamaquinadecalcetines"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "sock"
+     }
+    },
+    {
+     "id": "semillas-viajeras",
+     "title": "Semillas viajeras",
+     "pictureWords": [
+      "diente",
+      "mar",
+      "pájaro",
+      "perro",
+      "calcetín",
+      "semilla",
+      "flor"
+     ],
+     "newWords": [
+      "viajeras"
+     ],
+     "pages": {
+      "book": "minilibros-k629-semillasviajeras",
+      "color": null,
+      "talk": "minilibros-k631-semillasviajeras"
+     },
+     "cover": null
+    },
+    {
+     "id": "de-que-color-es-el-cielo",
+     "title": "¿De qué color es el cielo?",
+     "pictureWords": [
+      "crayón",
+      "sol",
+      "naranja",
+      "nubes",
+      "estrellas",
+      "Marte",
+      "arcoíris"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-dequecoloreselcielo",
+      "color": null,
+      "talk": "minilibros-k631-dequecoloreselcielo"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainbow"
+     }
+    },
+    {
+     "id": "doctora-de-elefantes",
+     "title": "Doctora de elefantes",
+     "pictureWords": [
+      "veterinaria",
+      "león",
+      "jirafa",
+      "elefante",
+      "zanahoria",
+      "estetoscopio",
+      "loro"
+     ],
+     "newWords": [
+      "paciencia"
+     ],
+     "pages": {
+      "book": "minilibros-k629-doctoradeelefantes",
+      "color": null,
+      "talk": "minilibros-k631-doctoradeelefantes"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "veterinarian"
+     }
+    },
+    {
+     "id": "una-llamada-importante",
+     "title": "Una llamada importante",
+     "pictureWords": [
+      "cocina",
+      "mano",
+      "celular",
+      "puerta",
+      "teléfono",
+      "paramédica",
+      "venda"
+     ],
+     "newWords": [
+      "911",
+      "emergencia"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unallamadaimportante",
+      "color": null,
+      "talk": "minilibros-k631-unallamadaimportante"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "paramedic"
+     }
+    },
+    {
+     "id": "la-noche-de-los-rabanos",
+     "title": "La noche de los rábanos",
+     "pictureWords": [
+      "rábano",
+      "manos",
+      "corona",
+      "guitarra",
+      "iglesia",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lanochedelosrabanos",
+      "color": null,
+      "talk": "minilibros-k631-lanochedelosrabanos"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "radish"
+     }
+    },
+    {
+     "id": "el-diccionario-de-omar",
+     "title": "El diccionario de Omar",
+     "pictureWords": [
+      "cama",
+      "boca",
+      "maestra",
+      "pizarrón",
+      "cuaderno",
+      "lápiz",
+      "diccionario"
+     ],
+     "newWords": [
+      "lunesueño",
+      "heladolor"
+     ],
+     "pages": {
+      "book": "minilibros-k629-eldiccionariodeomar",
+      "color": null,
+      "talk": "minilibros-k631-eldiccionariodeomar"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "pencil"
+     }
+    },
+    {
+     "id": "la-caja-del-tiempo",
+     "title": "La caja del tiempo",
+     "pictureWords": [
+      "carta",
+      "cámara",
+      "árbol",
+      "pala",
+      "caja",
+      "lápiz"
+     ],
+     "newWords": [
+      "1990"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lacajadeltiempo",
+      "color": null,
+      "talk": "minilibros-k631-lacajadeltiempo"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "toolbox"
+     }
+    },
+    {
+     "id": "la-isla-de-uno",
+     "title": "La isla de uno",
+     "pictureWords": [
+      "isla",
+      "palmera",
+      "cangrejo",
+      "botella",
+      "ola",
+      "gaviota"
+     ],
+     "newWords": [
+      "náufrago"
+     ],
+     "pages": {
+      "book": "minilibros-k629-laisladeuno",
+      "color": null,
+      "talk": "minilibros-k631-laisladeuno"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "island"
+     }
+    },
+    {
+     "id": "una-roca-del-cielo",
+     "title": "Una roca del cielo",
+     "pictureWords": [
+      "dinosaurios",
+      "roca",
+      "olas",
+      "nubes",
+      "ratón",
+      "mapa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-unarocadelcielo",
+      "color": null,
+      "talk": "minilibros-k631-unarocadelcielo"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "asteroid"
+     }
     }
    ]
   }

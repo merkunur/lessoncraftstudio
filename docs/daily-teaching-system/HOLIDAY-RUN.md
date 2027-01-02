@@ -11,7 +11,7 @@ complete, Monday 01:00, a used-up limit or a list of open work are stages, never
 
 **Gap in the plans, found 1 January 04:00: `node scripts/daily/plan-breadth.js`: it kindergarten language 5 lessons short of the goal, es 11, pt 7, pt science and social studies classes 1 to 3: 28. To be closed as plan BEFORE Sunday 12:00 by the next free agent (brief `stage-p/briefs/PLAN-GAP.md`).**
 
-**State 2 January, 05:30: DANISH AND ITALIAN ARE COMPLETE** (status.js: every row). Sunday writes Spanish and Portuguese whole; no Italian package is left. 
+**State 2 January, 04:20: DANISH AND ITALIAN ARE COMPLETE** (status.js: every row). Sunday writes Spanish and Portuguese whole; no Italian package is left. 
 
 ## Timetable
 

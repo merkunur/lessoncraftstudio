@@ -88,6 +88,8 @@ Real Danish work, cut into packages exactly as for Sunday. Write down in LOG.md:
 
 **Repaired the same night:** `WSG_MINE=<own batch>` leaves out others' half-written files; new teaching points stay in the package (`POINTS.json`, briefs/PAGES.md); the seven common faults stand in `stage-p/packages/START.md`, ten more each in ES-COMMON and PT-COMMON.
 
+**2 January, 09:45: all reader packages (R1b to R2c) of it, es and pt are DONE before Sunday. A lane whose first package is an R starts at 15:00 with its next package; the hour won goes to the packages marked as spare.**
+
 **Sunday: 22 agents** (18 writers, 4 reviewers who take the next package that is ready), started in two groups 15:00 and 15:20. Pages are written and pass their text gate on Sunday; no page builder renders all its copies: one copy of each type and level is looked at, the rest is built from Monday on. Order: books, then pages, then units whose pages are live.
 
 ## Brakes

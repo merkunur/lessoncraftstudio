@@ -924,6 +924,306 @@
      "copy": 1,
      "unit": "la-patineta",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-buho-estudia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-casa-del-cangrejo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-puesto-de-jugos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-portera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-banca-de-los-amigos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-buho-del-granero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-calaverita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-camisa-del-elefante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "entre-dos-pisos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mapa-del-tesoro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hilo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-perezoso-sale-temprano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cola-de-la-lagartija",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-silbato-de-la-noche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-hamaca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hueso-del-aguacate",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-paleta-de-kenia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "las-luciernagas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-abuelo-en-la-alberca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tadeo-es-un-arbol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-carro-de-don-chuy",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-luna-de-cerca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-vaca-en-la-escuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-cabeza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dia-sin-palabras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cien-borregos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-boton-perdido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-conejo-de-la-luna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-leon-y-el-grillo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-hormiga-y-la-paloma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "las-plumas-prestadas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-burro-y-las-esponjas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-abeja-en-el-camion",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-cazador-de-sonidos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "posada-para-uno-mas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gato-de-tres-casas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-papeleria-de-don-lalo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-nido-en-el-casco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cubetas-para-la-lluvia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pastel-de-tres-pisos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-tortuga-se-muda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caso-de-las-galletas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "carta-a-la-luna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-nube-en-un-frasco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "emiliano-ve-hojas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hipo-del-elefante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mar-para-la-abuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "calabazas-vecinas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-coro-del-charco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-caja-de-mama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hospital-de-juguetes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-ultimo-tamal",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-sombra-de-ximena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-visitante-de-marte",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-dinosaurio-lee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ocho-pelotas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "buenas-noches-camion",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-viaje-de-la-monarca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-historia-del-maiz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ballenas-en-la-laguna",
+     "seedVariant": 1
     }
    ]
   },
@@ -1042,6 +1342,56 @@
     {
      "copy": 1,
      "unit": "mi-hermano-lee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-puesto-de-jugos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-buho-del-granero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hilo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-paleta-de-kenia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-vaca-en-la-escuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-cabeza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dia-sin-palabras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cien-borregos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-boton-perdido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gato-de-tres-casas",
      "seedVariant": 1
     }
    ]
@@ -1946,6 +2296,306 @@
     {
      "copy": 1,
      "unit": "la-patineta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-buho-estudia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-casa-del-cangrejo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-puesto-de-jugos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-portera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-banca-de-los-amigos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-buho-del-granero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-calaverita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-camisa-del-elefante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "entre-dos-pisos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mapa-del-tesoro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hilo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-perezoso-sale-temprano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cola-de-la-lagartija",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-silbato-de-la-noche",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-hamaca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hueso-del-aguacate",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-paleta-de-kenia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "las-luciernagas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-abuelo-en-la-alberca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tadeo-es-un-arbol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-carro-de-don-chuy",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-luna-de-cerca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-vaca-en-la-escuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "de-cabeza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dia-sin-palabras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cien-borregos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-boton-perdido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-conejo-de-la-luna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-leon-y-el-grillo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-hormiga-y-la-paloma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "las-plumas-prestadas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-burro-y-las-esponjas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-abeja-en-el-camion",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-cazador-de-sonidos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "posada-para-uno-mas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gato-de-tres-casas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-papeleria-de-don-lalo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-nido-en-el-casco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cubetas-para-la-lluvia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pastel-de-tres-pisos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-tortuga-se-muda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caso-de-las-galletas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "carta-a-la-luna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-nube-en-un-frasco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "emiliano-ve-hojas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hipo-del-elefante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mar-para-la-abuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "calabazas-vecinas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-coro-del-charco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-caja-de-mama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hospital-de-juguetes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-ultimo-tamal",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-sombra-de-ximena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-visitante-de-marte",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-dinosaurio-lee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ocho-pelotas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "buenas-noches-camion",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-viaje-de-la-monarca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-historia-del-maiz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ballenas-en-la-laguna",
      "seedVariant": 1
     }
    ]

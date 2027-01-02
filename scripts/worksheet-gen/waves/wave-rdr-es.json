@@ -215,6 +215,201 @@
      "copy": 1,
      "unit": "la-cena-de-papa",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mula-mala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-lima",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-loma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-peso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-masa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-paloma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-luna-en-la-tina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tomate",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pato-y-la-moto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-punto-en-el-papel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pan-con-sal",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pastel-alto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-loro-de-rita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pirata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-ramo-de-rosa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-rueda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-diente",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-pie-dormido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-abuela-vuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "beto-y-el-burro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-beso-dos-besos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-coco-toca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-queso-en-la-mesa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-cama-es-un-barco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mago-gus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pego-y-pego",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-amiga-nueva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quien-canta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-foto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-chamarra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dibujo-de-julia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-caja-roja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-gelatina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-llave",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-yoyo-de-papa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-vaso-lleno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hielo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zapatos-nuevos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-coyote-y-el-queso",
+     "seedVariant": 1
     }
    ]
   },
@@ -324,6 +519,111 @@
      "copy": 1,
      "unit": "gol",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-el-rancho",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "con-la-mano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-cama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-pina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "grande-y-chico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-carrito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-suena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-lonchera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-frio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-pastel-para-mama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-camion-de-la-basura",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-lancha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-platano-del-mono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-bici-de-mi-hermana",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "no-son-par",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pincel-de-itzel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muchas-velas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-paraguas-olvidado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-salto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "solo-las-puntas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-cochinito",
+     "seedVariant": 1
     }
    ]
   },
@@ -382,6 +682,31 @@
     {
      "copy": 1,
      "unit": "gol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-el-rancho",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-cama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "grande-y-chico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-frio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-platano-del-mono",
      "seedVariant": 1
     }
    ]
@@ -686,6 +1011,306 @@
     {
      "copy": 1,
      "unit": "gol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mula-mala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-lima",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-loma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-peso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-masa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-paloma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-luna-en-la-tina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-tomate",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pato-y-la-moto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-punto-en-el-papel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pan-con-sal",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pastel-alto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-loro-de-rita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pirata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-ramo-de-rosa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-rueda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-diente",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-pie-dormido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-abuela-vuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "beto-y-el-burro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-beso-dos-besos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-coco-toca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-queso-en-la-mesa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-cama-es-un-barco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mago-gus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pego-y-pego",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-amiga-nueva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quien-canta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-foto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-chamarra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dibujo-de-julia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-caja-roja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-gelatina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-llave",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-yoyo-de-papa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-vaso-lleno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-hielo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "zapatos-nuevos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-coyote-y-el-queso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-el-rancho",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "con-la-mano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-cama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-pina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "grande-y-chico",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-carrito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-suena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-lonchera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-frio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-pastel-para-mama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-camion-de-la-basura",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-lancha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-platano-del-mono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-bici-de-mi-hermana",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "no-son-par",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pincel-de-itzel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muchas-velas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-paraguas-olvidado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-salto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "solo-las-puntas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-cochinito",
      "seedVariant": 1
     }
    ]

@@ -2612,6 +2612,1040 @@
      }
     }
    ]
+  },
+  {
+   "n": 15,
+   "slug": "etapa-15",
+   "hasPage": true,
+   "skill": "sílabas trabadas",
+   "sounds": [
+    {
+     "spelling": "tr",
+     "example": "tren"
+    },
+    {
+     "spelling": "pl",
+     "example": "plato"
+    },
+    {
+     "spelling": "br",
+     "example": "libro"
+    },
+    {
+     "spelling": "fl",
+     "example": "flor"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "foca"
+      },
+      {
+       "spelling": "ch",
+       "example": "chile"
+      },
+      {
+       "spelling": "ñ",
+       "example": "niña"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jugo"
+      },
+      {
+       "spelling": "ge",
+       "example": "gente"
+      },
+      {
+       "spelling": "gi",
+       "example": "girasol"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ll",
+       "example": "llave"
+      },
+      {
+       "spelling": "y",
+       "example": "yoyo"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hilo"
+      },
+      {
+       "spelling": "z",
+       "example": "zapato"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "ci",
+       "example": "cinco"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 15: sílabas trabadas",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 15: sílabas trabadas. Cada minilibro se dobla de una hoja y trae preguntas para platicar.",
+   "books": [
+    {
+     "id": "el-tren-de-las-tres",
+     "title": "El tren de las tres",
+     "line": "Nuevo en la etapa 15: las sílabas trabadas (“tren”, “tres”, “cruzaba”).",
+     "pages": {
+      "book": "minilibros-k628-eltrendelastres",
+      "color": null,
+      "talk": "minilibros-k631-eltrendelastres"
+     }
+    },
+    {
+     "id": "abre-abre",
+     "title": "¡Abre, abre!",
+     "line": "Nuevo en la etapa 15: las sílabas trabadas (“abre”, “tigre”, “Bruno”).",
+     "pages": {
+      "book": "minilibros-k628-abreabre",
+      "color": null,
+      "talk": "minilibros-k631-abreabre"
+     }
+    },
+    {
+     "id": "la-letra-perdida",
+     "title": "La letra perdida",
+     "line": "Nuevo en la etapa 15: las sílabas trabadas (“letra”, “Graciela”, “librero”).",
+     "pages": {
+      "book": "minilibros-k628-laletraperdida",
+      "color": null,
+      "talk": "minilibros-k631-laletraperdida"
+     }
+    },
+    {
+     "id": "tres-tristes-tigres",
+     "title": "Tres tristes tigres",
+     "line": "Nuevo en la etapa 15: las sílabas trabadas (“tres”, “trigo”, “platos”).",
+     "pages": {
+      "book": "minilibros-k628-trestristestigres",
+      "color": null,
+      "talk": "minilibros-k631-trestristestigres"
+     }
+    },
+    {
+     "id": "cuatro-cobijas",
+     "title": "Cuatro cobijas",
+     "line": "Nuevo en la etapa 15: las sílabas trabadas (“cuatro”, “otra”, “Pablo”).",
+     "pages": {
+      "book": "minilibros-k628-cuatrocobijas",
+      "color": null,
+      "talk": "minilibros-k631-cuatrocobijas"
+     }
+    },
+    {
+     "id": "el-globo-se-escapa",
+     "title": "El globo se escapa",
+     "line": "Nuevo en la etapa 15: las sílabas trabadas (“globo”, “Adriana”, “brinca”).",
+     "pages": {
+      "book": "minilibros-k628-elgloboseescapa",
+      "color": null,
+      "talk": "minilibros-k631-elgloboseescapa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "etapa-16",
+   "hasPage": true,
+   "skill": "güe, güi, X, K y W",
+   "sounds": [
+    {
+     "spelling": "güe",
+     "example": "cigüeña"
+    },
+    {
+     "spelling": "güi",
+     "example": "pingüino"
+    },
+    {
+     "spelling": "x",
+     "example": "taxi"
+    },
+    {
+     "spelling": "k",
+     "example": "kilo"
+    },
+    {
+     "spelling": "w",
+     "example": "sándwich"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "foca"
+      },
+      {
+       "spelling": "ch",
+       "example": "chile"
+      },
+      {
+       "spelling": "ñ",
+       "example": "niña"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jugo"
+      },
+      {
+       "spelling": "ge",
+       "example": "gente"
+      },
+      {
+       "spelling": "gi",
+       "example": "girasol"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ll",
+       "example": "llave"
+      },
+      {
+       "spelling": "y",
+       "example": "yoyo"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hilo"
+      },
+      {
+       "spelling": "z",
+       "example": "zapato"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "ci",
+       "example": "cinco"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "tr",
+       "example": "tren"
+      },
+      {
+       "spelling": "pl",
+       "example": "plato"
+      },
+      {
+       "spelling": "br",
+       "example": "libro"
+      },
+      {
+       "spelling": "fl",
+       "example": "flor"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 16: güe, güi, X, K y W",
+   "metaDescription": "Lecturas cortas de primer y segundo grado para imprimir, etapa 16: güe, güi, X, K y W. Cada minilibro se dobla de una hoja y trae preguntas para platicar.",
+   "books": [
+    {
+     "id": "el-pinguino-con-calor",
+     "title": "El pingüino con calor",
+     "line": "Nuevo en la etapa 16: GÜE, GÜI, X, K y W (“pingüino”, “Axel”).",
+     "pages": {
+      "book": "minilibros-k628-elpinguinoconcalor",
+      "color": null,
+      "talk": "minilibros-k631-elpinguinoconcalor"
+     }
+    },
+    {
+     "id": "un-kilo-de-besos",
+     "title": "Un kilo de besos",
+     "line": "Nuevo en la etapa 16: GÜE, GÜI, X, K y W (“kilo”, “kilos”, “Erika”).",
+     "pages": {
+      "book": "minilibros-k628-unkilodebesos",
+      "color": null,
+      "talk": "minilibros-k631-unkilodebesos"
+     }
+    },
+    {
+     "id": "el-saxofon-de-felix",
+     "title": "El saxofón de Félix",
+     "line": "Nuevo en la etapa 16: GÜE, GÜI, X, K y W (“saxofón”, “Félix”).",
+     "pages": {
+      "book": "minilibros-k628-elsaxofondefelix",
+      "color": null,
+      "talk": "minilibros-k631-elsaxofondefelix"
+     }
+    },
+    {
+     "id": "que-verguenza",
+     "title": "¡Qué vergüenza!",
+     "line": "Nuevo en la etapa 16: GÜE, GÜI, X, K y W (“vergüenza”, “Kenia”).",
+     "pages": {
+      "book": "minilibros-k628-queverguenza",
+      "color": null,
+      "talk": "minilibros-k631-queverguenza"
+     }
+    },
+    {
+     "id": "el-examen",
+     "title": "El examen",
+     "line": "Nuevo en la etapa 16: GÜE, GÜI, X, K y W (“examen”, “Iker”, “Ximena”).",
+     "pages": {
+      "book": "minilibros-k628-elexamen",
+      "color": null,
+      "talk": "minilibros-k631-elexamen"
+     }
+    },
+    {
+     "id": "walter-explora",
+     "title": "Walter explora",
+     "line": "Nuevo en la etapa 16: GÜE, GÜI, X, K y W (“Walter”, “explora”).",
+     "pages": {
+      "book": "minilibros-k628-walterexplora",
+      "color": null,
+      "talk": "minilibros-k631-walterexplora"
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "etapa-17",
+   "hasPage": true,
+   "skill": "palabras largas",
+   "sounds": [
+    {
+     "spelling": "palabra larga",
+     "example": "refrigerador"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "foca"
+      },
+      {
+       "spelling": "ch",
+       "example": "chile"
+      },
+      {
+       "spelling": "ñ",
+       "example": "niña"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jugo"
+      },
+      {
+       "spelling": "ge",
+       "example": "gente"
+      },
+      {
+       "spelling": "gi",
+       "example": "girasol"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ll",
+       "example": "llave"
+      },
+      {
+       "spelling": "y",
+       "example": "yoyo"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hilo"
+      },
+      {
+       "spelling": "z",
+       "example": "zapato"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "ci",
+       "example": "cinco"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "tr",
+       "example": "tren"
+      },
+      {
+       "spelling": "pl",
+       "example": "plato"
+      },
+      {
+       "spelling": "br",
+       "example": "libro"
+      },
+      {
+       "spelling": "fl",
+       "example": "flor"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "güe",
+       "example": "cigüeña"
+      },
+      {
+       "spelling": "güi",
+       "example": "pingüino"
+      },
+      {
+       "spelling": "x",
+       "example": "taxi"
+      },
+      {
+       "spelling": "k",
+       "example": "kilo"
+      },
+      {
+       "spelling": "w",
+       "example": "sándwich"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 17: palabras largas",
+   "metaDescription": "Lecturas cortas de segundo grado para imprimir, etapa 17: palabras largas. Cada minilibro se dobla de una hoja y trae preguntas para platicar.",
+   "books": [
+    {
+     "id": "la-resbaladilla",
+     "title": "La resbaladilla",
+     "line": "Nuevo en la etapa 17: las palabras largas (“resbaladilla”).",
+     "pages": {
+      "book": "minilibros-k628-laresbaladilla",
+      "color": null,
+      "talk": "minilibros-k631-laresbaladilla"
+     }
+    },
+    {
+     "id": "la-computadora-lenta",
+     "title": "La computadora lenta",
+     "line": "Nuevo en la etapa 17: las palabras largas (“computadora”).",
+     "pages": {
+      "book": "minilibros-k628-lacomputadoralenta",
+      "color": null,
+      "talk": "minilibros-k631-lacomputadoralenta"
+     }
+    },
+    {
+     "id": "un-rinoceronte-en-clase",
+     "title": "Un rinoceronte en clase",
+     "line": "Nuevo en la etapa 17: las palabras largas (“rinoceronte”).",
+     "pages": {
+      "book": "minilibros-k628-unrinoceronteenclase",
+      "color": null,
+      "talk": "minilibros-k631-unrinoceronteenclase"
+     }
+    },
+    {
+     "id": "el-supermercado",
+     "title": "El supermercado",
+     "line": "Nuevo en la etapa 17: las palabras largas (“supermercado”).",
+     "pages": {
+      "book": "minilibros-k628-elsupermercado",
+      "color": null,
+      "talk": "minilibros-k631-elsupermercado"
+     }
+    },
+    {
+     "id": "adivina-adivinador",
+     "title": "Adivina, adivinador",
+     "line": "Nuevo en la etapa 17: las palabras largas (“adivinador”).",
+     "pages": {
+      "book": "minilibros-k628-adivinaadivinador",
+      "color": null,
+      "talk": "minilibros-k631-adivinaadivinador"
+     }
+    },
+    {
+     "id": "el-refrigerador",
+     "title": "El refrigerador",
+     "line": "Nuevo en la etapa 17: las palabras largas (“refrigerador”).",
+     "pages": {
+      "book": "minilibros-k628-elrefrigerador",
+      "color": null,
+      "talk": "minilibros-k631-elrefrigerador"
+     }
+    }
+   ]
   }
  ],
  "levels": [
@@ -3551,6 +4585,851 @@
      "cover": {
       "theme": "farm animals",
       "noun": "pig"
+     }
+    },
+    {
+     "id": "el-huevo-mas-chico",
+     "title": "El huevo más chico",
+     "pictureWords": [
+      "gallina",
+      "avestruz",
+      "colibrí"
+     ],
+     "newWords": [
+      "huevo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elhuevomaschico",
+      "color": null,
+      "talk": "minilibros-k631-elhuevomaschico"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "hen"
+     }
+    },
+    {
+     "id": "el-gato-en-el-arbol",
+     "title": "El gato en el árbol",
+     "pictureWords": [
+      "árbol",
+      "bombero",
+      "gato"
+     ],
+     "newWords": [
+      "baja"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elgatoenelarbol",
+      "color": null,
+      "talk": "minilibros-k631-elgatoenelarbol"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "firefighter"
+     }
+    },
+    {
+     "id": "la-cubeta-que-suena",
+     "title": "La cubeta que suena",
+     "pictureWords": [
+      "trompeta",
+      "tambor",
+      "cubeta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lacubetaquesuena",
+      "color": "minilibros-k630-lacubetaquesuena",
+      "talk": "minilibros-k631-lacubetaquesuena"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "el-girasol",
+     "title": "El girasol",
+     "pictureWords": [
+      "semillas",
+      "regadera",
+      "girasol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elgirasol",
+      "color": null,
+      "talk": "minilibros-k631-elgirasol"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "la-telarana",
+     "title": "La telaraña",
+     "pictureWords": [
+      "araña",
+      "telaraña",
+      "lluvia"
+     ],
+     "newWords": [
+      "llena"
+     ],
+     "pages": {
+      "book": "minilibros-k629-latelarana",
+      "color": null,
+      "talk": "minilibros-k631-latelarana"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "spider"
+     }
+    },
+    {
+     "id": "que-hora-es",
+     "title": "¿Qué hora es?",
+     "pictureWords": [
+      "reloj",
+      "ventana",
+      "sopa"
+     ],
+     "newWords": [
+      "hora",
+      "panza"
+     ],
+     "pages": {
+      "book": "minilibros-k629-quehoraes",
+      "color": null,
+      "talk": "minilibros-k631-quehoraes"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "clock"
+     }
+    },
+    {
+     "id": "el-tiburon-cuenta",
+     "title": "El tiburón cuenta",
+     "pictureWords": [
+      "tiburón",
+      "pulpo",
+      "pez"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-eltiburoncuenta",
+      "color": "minilibros-k630-eltiburoncuenta",
+      "talk": "minilibros-k631-eltiburoncuenta"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "shark"
+     }
+    },
+    {
+     "id": "el-regalo-de-la-tia",
+     "title": "El regalo de la tía",
+     "pictureWords": [
+      "regalo",
+      "robot",
+      "pijama"
+     ],
+     "newWords": [
+      "robot"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elregalodelatia",
+      "color": null,
+      "talk": "minilibros-k631-elregalodelatia"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "present"
+     }
+    },
+    {
+     "id": "lavamos-el-carro",
+     "title": "Lavamos el carro",
+     "pictureWords": [
+      "carro",
+      "cubeta",
+      "perro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lavamoselcarro",
+      "color": "minilibros-k630-lavamoselcarro",
+      "talk": "minilibros-k631-lavamoselcarro"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "car"
+     }
+    },
+    {
+     "id": "sopa-de-letras",
+     "title": "Sopa de letras",
+     "pictureWords": [
+      "sopa",
+      "cuchara"
+     ],
+     "newWords": [
+      "letras",
+      "hola"
+     ],
+     "pages": {
+      "book": "minilibros-k629-sopadeletras",
+      "color": null,
+      "talk": "minilibros-k631-sopadeletras"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-mochila-de-viaje",
+     "title": "La mochila de viaje",
+     "pictureWords": [
+      "mochila",
+      "oso",
+      "botas"
+     ],
+     "newWords": [
+      "viaje",
+      "libro"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lamochiladeviaje",
+      "color": "minilibros-k630-lamochiladeviaje",
+      "talk": "minilibros-k631-lamochiladeviaje"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "el-yeso-de-dante",
+     "title": "El yeso de Dante",
+     "pictureWords": [
+      "yeso",
+      "plumón",
+      "sol"
+     ],
+     "newWords": [
+      "yeso",
+      "brazo",
+      "pedazo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elyesodedante",
+      "color": null,
+      "talk": "minilibros-k631-elyesodedante"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-grillo-se-calla",
+     "title": "El grillo se calla",
+     "pictureWords": [
+      "grillo",
+      "luna",
+      "cama"
+     ],
+     "newWords": [
+      "grillo",
+      "calla",
+      "pronto"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elgrillosecalla",
+      "color": null,
+      "talk": "minilibros-k631-elgrillosecalla"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "cricket"
+     }
+    },
+    {
+     "id": "el-caracol-cartero",
+     "title": "El caracol cartero",
+     "pictureWords": [
+      "caracol",
+      "carta",
+      "pastel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elcaracolcartero",
+      "color": null,
+      "talk": "minilibros-k631-elcaracolcartero"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "snail"
+     }
+    },
+    {
+     "id": "un-vaso-de-agua",
+     "title": "Un vaso de agua",
+     "pictureWords": [
+      "vaso",
+      "oso",
+      "cama"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-unvasodeagua",
+      "color": "minilibros-k630-unvasodeagua",
+      "talk": "minilibros-k631-unvasodeagua"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "glass"
+     }
+    },
+    {
+     "id": "el-loro-en-el-taxi",
+     "title": "El loro en el taxi",
+     "pictureWords": [
+      "loro",
+      "taxi",
+      "papaya",
+      "papayas"
+     ],
+     "newWords": [
+      "taxi",
+      "llegan"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elloroeneltaxi",
+      "color": null,
+      "talk": "minilibros-k631-elloroeneltaxi"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "parrot"
+     }
+    },
+    {
+     "id": "la-pelota-de-la-foca",
+     "title": "La pelota de la foca",
+     "pictureWords": [
+      "foca",
+      "pelota",
+      "delfín"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lapelotadelafoca",
+      "color": "minilibros-k630-lapelotadelafoca",
+      "talk": "minilibros-k631-lapelotadelafoca"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "seal"
+     }
+    },
+    {
+     "id": "la-catarina",
+     "title": "La catarina",
+     "pictureWords": [
+      "catarina",
+      "mano",
+      "hoja"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lacatarina",
+      "color": null,
+      "talk": "minilibros-k631-lacatarina"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "ladybug"
+     }
+    },
+    {
+     "id": "una-pinata-bonita",
+     "title": "Una piñata bonita",
+     "pictureWords": [
+      "papel",
+      "pegamento",
+      "piñata"
+     ],
+     "newWords": [
+      "hacemos"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unapinatabonita",
+      "color": null,
+      "talk": "minilibros-k631-unapinatabonita"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "E",
+   "slug": "nivel-e",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel E | Primer grado",
+   "metaDescription": "Minilibros con ilustraciones, nivel E: cuentos y textos informativos con dos oraciones y hasta trece palabras por página. Lecturas cortas para primer grado.",
+   "books": [
+    {
+     "id": "las-monarcas",
+     "title": "Las monarcas",
+     "pictureWords": [
+      "mariposa",
+      "árbol",
+      "sol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lasmonarcas",
+      "color": null,
+      "talk": "minilibros-k631-lasmonarcas"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "butterfly"
+     }
+    },
+    {
+     "id": "un-robot-de-cajas",
+     "title": "Un robot de cajas",
+     "pictureWords": [
+      "robot",
+      "caja",
+      "cajas",
+      "lámpara"
+     ],
+     "newWords": [
+      "hacemos",
+      "Itzel",
+      "robot"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unrobotdecajas",
+      "color": null,
+      "talk": "minilibros-k631-unrobotdecajas"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-elote-de-la-abuela",
+     "title": "El elote de la abuela",
+     "pictureWords": [
+      "elote",
+      "abuela",
+      "semilla"
+     ],
+     "newWords": [
+      "cien"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elelotedelaabuela",
+      "color": null,
+      "talk": "minilibros-k631-elelotedelaabuela"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "corn"
+     }
+    },
+    {
+     "id": "un-camion-que-canta",
+     "title": "Un camión que canta",
+     "pictureWords": [
+      "camión",
+      "nota",
+      "niña"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-uncamionquecanta",
+      "color": null,
+      "talk": "minilibros-k631-uncamionquecanta"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "el-mosquito",
+     "title": "El mosquito",
+     "pictureWords": [
+      "mosquito",
+      "mano",
+      "bebé"
+     ],
+     "newWords": [
+      "zzz",
+      "plaf"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elmosquito",
+      "color": null,
+      "talk": "minilibros-k631-elmosquito"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "mosquito"
+     }
+    },
+    {
+     "id": "achu",
+     "title": "¡Achú!",
+     "pictureWords": [
+      "repisa",
+      "libro",
+      "bibliotecaria"
+     ],
+     "newWords": [
+      "biblioteca",
+      "habla"
+     ],
+     "pages": {
+      "book": "minilibros-k629-achu",
+      "color": null,
+      "talk": "minilibros-k631-achu"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "librarian"
+     }
+    },
+    {
+     "id": "un-libro-en-el-metro",
+     "title": "Un libro en el metro",
+     "pictureWords": [
+      "metro",
+      "celular",
+      "libro"
+     ],
+     "newWords": [
+      "libro",
+      "platica"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unlibroenelmetro",
+      "color": null,
+      "talk": "minilibros-k631-unlibroenelmetro"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "subway"
+     }
+    },
+    {
+     "id": "la-pesca-del-dia",
+     "title": "La pesca del día",
+     "pictureWords": [
+      "caña",
+      "botas",
+      "lancha"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lapescadeldia",
+      "color": null,
+      "talk": "minilibros-k631-lapescadeldia"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "fishing_rod"
+     }
+    },
+    {
+     "id": "el-chango-y-la-camara",
+     "title": "El chango y la cámara",
+     "pictureWords": [
+      "chango",
+      "cámara",
+      "plátano"
+     ],
+     "newWords": [
+      "clic",
+      "cien"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elchangoylacamara",
+      "color": null,
+      "talk": "minilibros-k631-elchangoylacamara"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "chimpanzee"
+     }
+    },
+    {
+     "id": "el-oso-se-cayo",
+     "title": "El oso se cayó",
+     "pictureWords": [
+      "oso",
+      "enfermera",
+      "venda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elososecayo",
+      "color": null,
+      "talk": "minilibros-k631-elososecayo"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-nube-rosa",
+     "title": "La nube rosa",
+     "pictureWords": [
+      "nube",
+      "señor",
+      "boca"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lanuberosa",
+      "color": null,
+      "talk": "minilibros-k631-lanuberosa"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "cloud"
+     }
+    },
+    {
+     "id": "el-perro-de-don-beto",
+     "title": "El perro de don Beto",
+     "pictureWords": [
+      "perro",
+      "Beto",
+      "banca"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elperrodedonbeto",
+      "color": null,
+      "talk": "minilibros-k631-elperrodedonbeto"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "el-domino",
+     "title": "El dominó",
+     "pictureWords": [
+      "dominó",
+      "mesa",
+      "gato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-eldomino",
+      "color": null,
+      "talk": "minilibros-k631-eldomino"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "domino"
+     }
+    },
+    {
+     "id": "el-mole-del-cocinero",
+     "title": "El mole del cocinero",
+     "pictureWords": [
+      "cocinero",
+      "chile",
+      "cacao"
+     ],
+     "newWords": [
+      "paciencia"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elmoledelcocinero",
+      "color": null,
+      "talk": "minilibros-k631-elmoledelcocinero"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "chef"
+     }
+    },
+    {
+     "id": "el-avion-de-papel",
+     "title": "El avión de papel",
+     "pictureWords": [
+      "papel",
+      "ventana",
+      "avión"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elaviondepapel",
+      "color": null,
+      "talk": "minilibros-k631-elaviondepapel"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "paper_airplane"
+     }
+    },
+    {
+     "id": "se-fue-la-luz",
+     "title": "Se fue la luz",
+     "pictureWords": [
+      "lámpara",
+      "mano",
+      "apagador"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-sefuelaluz",
+      "color": null,
+      "talk": "minilibros-k631-sefuelaluz"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "la-dona-que-camina",
+     "title": "La dona que camina",
+     "pictureWords": [
+      "hormiga",
+      "dona",
+      "plato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-ladonaquecamina",
+      "color": null,
+      "talk": "minilibros-k631-ladonaquecamina"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "ant"
+     }
+    },
+    {
+     "id": "mi-hermano-lee",
+     "title": "Mi hermano lee",
+     "pictureWords": [
+      "libro",
+      "cama",
+      "oso"
+     ],
+     "newWords": [
+      "libro"
+     ],
+     "pages": {
+      "book": "minilibros-k629-mihermanolee",
+      "color": "minilibros-k630-mihermanolee",
+      "talk": "minilibros-k631-mihermanolee"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "gallo-contra-reloj",
+     "title": "Gallo contra reloj",
+     "pictureWords": [
+      "reloj",
+      "gallo",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-gallocontrareloj",
+      "color": null,
+      "talk": "minilibros-k631-gallocontrareloj"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "alarm_clock"
+     }
+    },
+    {
+     "id": "un-dedo-en-el-globo",
+     "title": "Un dedo en el globo",
+     "pictureWords": [
+      "globo",
+      "dedo",
+      "Tierra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-undedoenelglobo",
+      "color": null,
+      "talk": "minilibros-k631-undedoenelglobo"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "globe"
+     }
+    },
+    {
+     "id": "voy-a-la-tienda",
+     "title": "Voy a la tienda",
+     "pictureWords": [
+      "jabón",
+      "leche",
+      "paleta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-voyalatienda",
+      "color": null,
+      "talk": "minilibros-k631-voyalatienda"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-volcan-del-salon",
+     "title": "El volcán del salón",
+     "pictureWords": [
+      "volcán",
+      "maestra",
+      "zapato"
+     ],
+     "newWords": [
+      "hacemos"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elvolcandelsalon",
+      "color": null,
+      "talk": "minilibros-k631-elvolcandelsalon"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-patineta",
+     "title": "La patineta",
+     "pictureWords": [
+      "patineta",
+      "casco",
+      "árbol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lapatineta",
+      "color": null,
+      "talk": "minilibros-k631-lapatineta"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "skateboard"
      }
     }
    ]

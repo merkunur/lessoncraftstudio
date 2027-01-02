@@ -99,3 +99,4 @@ One line per defect: language · page or picture · what is wrong · the correct
 - it · G1-196 copies 3 and 5 asked about towns that were not on their map (Torino, Roma): corrected and renewed live 1 January. DONE.
 - it · two nearly equal labels in lesson guides: «L’uomo, i viventi e l’ambiente» and «L’uomo i viventi e l’ambiente» (science 2012, traguardi and goals). Found 2 January.
 - it · units of technology (2025) link to the part «Informatica» of the mathematics page, because the first part with that name wins. Found 2 January.
+- all · library picture vehicles/car: the grille carries a small diamond that resembles a real car maker's badge; take it out at the source. Found 2 January (pt reader «Vou à lua»).

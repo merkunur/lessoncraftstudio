@@ -85,6 +85,36 @@
       "color": null,
       "talk": "livrinhos-k631-miau"
      }
+    },
+    {
+     "id": "alo-alo",
+     "title": "Alô, alô!",
+     "line": "Novo na etapa 2: as sílabas com M e L (“alô”, “Léo”, “Mimi”).",
+     "pages": {
+      "book": "livrinhos-k628-aloalo",
+      "color": null,
+      "talk": "livrinhos-k631-aloalo"
+     }
+    },
+    {
+     "id": "oi-oi",
+     "title": "Oi, oi!",
+     "line": "Novo na etapa 2: as sílabas com M e L (“Lila”, “Mimi”, “mia”).",
+     "pages": {
+      "book": "livrinhos-k628-oioi",
+      "color": null,
+      "talk": "livrinhos-k631-oioi"
+     }
+    },
+    {
+     "id": "a-mala-e-a-mula",
+     "title": "A mala e a mula",
+     "line": "Novo na etapa 2: as sílabas com M e L (“mala”, “mula”, “lá”).",
+     "pages": {
+      "book": "livrinhos-k628-amalaeamula",
+      "color": null,
+      "talk": "livrinhos-k631-amalaeamula"
+     }
     }
    ]
   },
@@ -178,6 +208,36 @@
       "book": "livrinhos-k628-pulapula",
       "color": null,
       "talk": "livrinhos-k631-pulapula"
+     }
+    },
+    {
+     "id": "uma-uva-pula",
+     "title": "Uma uva pula",
+     "line": "Novo na etapa 3: as sílabas com P e V (“uva”, “pula”, “vovó”, “ave”).",
+     "pages": {
+      "book": "livrinhos-k628-umauvapula",
+      "color": null,
+      "talk": "livrinhos-k631-umauvapula"
+     }
+    },
+    {
+     "id": "lava-o-pe",
+     "title": "Lava o pé",
+     "line": "Novo na etapa 3: as sílabas com P e V (“pé”, “lava”, “papai”, “Lívia”).",
+     "pages": {
+      "book": "livrinhos-k628-lavaope",
+      "color": null,
+      "talk": "livrinhos-k631-lavaope"
+     }
+    },
+    {
+     "id": "pave-de-lama",
+     "title": "Pavê de lama",
+     "line": "Novo na etapa 3: as sílabas com P e V (“pavê”, “pá”, “vela”, “papai”).",
+     "pages": {
+      "book": "livrinhos-k628-pavedelama",
+      "color": null,
+      "talk": "livrinhos-k631-pavedelama"
      }
     }
    ]
@@ -287,6 +347,36 @@
       "book": "livrinhos-k628-onaviodenoe",
       "color": null,
       "talk": "livrinhos-k631-onaviodenoe"
+     }
+    },
+    {
+     "id": "a-moto-da-tia",
+     "title": "A moto da tia",
+     "line": "Novo na etapa 4: as sílabas com T e N (“tia”, “moto”, “na”).",
+     "pages": {
+      "book": "livrinhos-k628-amotodatia",
+      "color": null,
+      "talk": "livrinhos-k631-amotodatia"
+     }
+    },
+    {
+     "id": "nina-a-piloto",
+     "title": "Nina, a piloto",
+     "line": "Novo na etapa 4: as sílabas com T e N (“Nina”, “piloto”, “tia”, “pato”).",
+     "pages": {
+      "book": "livrinhos-k628-ninaapiloto",
+      "color": null,
+      "talk": "livrinhos-k631-ninaapiloto"
+     }
+    },
+    {
+     "id": "o-mato-tem-pe",
+     "title": "O mato tem pé",
+     "line": "Novo na etapa 4: as sílabas com T e N (“mato”, “Tainá”, “pata”, “tatu”).",
+     "pages": {
+      "book": "livrinhos-k628-omatotempe",
+      "color": null,
+      "talk": "livrinhos-k631-omatotempe"
      }
     }
    ]
@@ -408,6 +498,36 @@
       "book": "livrinhos-k628-aboia",
       "color": null,
       "talk": "livrinhos-k631-aboia"
+     }
+    },
+    {
+     "id": "o-bone-do-vovo",
+     "title": "O boné do vovô",
+     "line": "Novo na etapa 5: as sílabas com B e S (“Bia”, “bota”, “boné”, “sou”).",
+     "pages": {
+      "book": "livrinhos-k628-obonedovovo",
+      "color": null,
+      "talk": "livrinhos-k631-obonedovovo"
+     }
+    },
+    {
+     "id": "o-sino-do-sapo",
+     "title": "O sino do sapo",
+     "line": "Novo na etapa 5: as sílabas com B e S (“sapo”, “sino”, “boi”, “bonita”).",
+     "pages": {
+      "book": "livrinhos-k628-osinodosapo",
+      "color": null,
+      "talk": "livrinhos-k631-osinodosapo"
+     }
+    },
+    {
+     "id": "sim-ou-nao",
+     "title": "Sim ou não?",
+     "line": "Novo na etapa 5: as sílabas com B e S (“sopa”, “Bia”, “boa”).",
+     "pages": {
+      "book": "livrinhos-k628-simounao",
+      "color": null,
+      "talk": "livrinhos-k631-simounao"
      }
     }
    ]
@@ -542,6 +662,36 @@
       "book": "livrinhos-k628-ododoi",
       "color": null,
       "talk": "livrinhos-k631-ododoi"
+     }
+    },
+    {
+     "id": "a-fila",
+     "title": "A fila",
+     "line": "Novo na etapa 6: as sílabas com D e F (“fila”).",
+     "pages": {
+      "book": "livrinhos-k628-afila",
+      "color": null,
+      "talk": "livrinhos-k631-afila"
+     }
+    },
+    {
+     "id": "o-pedido-da-fada",
+     "title": "O pedido da fada",
+     "line": "Novo na etapa 6: as sílabas com D e F (“fada”, “Davi”, “pedido”).",
+     "pages": {
+      "book": "livrinhos-k628-opedidodafada",
+      "color": null,
+      "talk": "livrinhos-k631-opedidodafada"
+     }
+    },
+    {
+     "id": "bolo-de-fuba",
+     "title": "Bolo de fubá",
+     "line": "Novo na etapa 6: as sílabas com D e F (“fubá”, “medo”).",
+     "pages": {
+      "book": "livrinhos-k628-bolodefuba",
+      "color": null,
+      "talk": "livrinhos-k631-bolodefuba"
      }
     }
    ]
@@ -689,6 +839,36 @@
       "book": "livrinhos-k628-narede",
       "color": null,
       "talk": "livrinhos-k631-narede"
+     }
+    },
+    {
+     "id": "rema-rema",
+     "title": "Rema, rema!",
+     "line": "Novo na etapa 7: as sílabas com R, forte no começo e fraco entre vogais (“rema”, “Ravi”, “Rita”, “roda”).",
+     "pages": {
+      "book": "livrinhos-k628-remarema",
+      "color": null,
+      "talk": "livrinhos-k631-remarema"
+     }
+    },
+    {
+     "id": "um-furo-no-muro",
+     "title": "Um furo no muro",
+     "line": "Novo na etapa 7: as sílabas com R, forte no começo e fraco entre vogais (“Rita”, “furo”, “muro”, “Iara”).",
+     "pages": {
+      "book": "livrinhos-k628-umfuronomuro",
+      "color": null,
+      "talk": "livrinhos-k631-umfuronomuro"
+     }
+    },
+    {
+     "id": "o-touro-na-rua",
+     "title": "O touro na rua",
+     "line": "Novo na etapa 7: as sílabas com R, forte no começo e fraco entre vogais (“touro”, “rua”, “Mário”, “rio”).",
+     "pages": {
+      "book": "livrinhos-k628-otouronarua",
+      "color": null,
+      "talk": "livrinhos-k631-otouronarua"
      }
     }
    ]
@@ -864,6 +1044,36 @@
       "book": "livrinhos-k628-obigode",
       "color": null,
       "talk": "livrinhos-k631-obigode"
+     }
+    },
+    {
+     "id": "a-cama-do-macaco",
+     "title": "A cama do macaco",
+     "line": "Novo na etapa 8: o C e o G antes de A, O e U (“macaco”, “cama”, “gato”, “cutia”).",
+     "pages": {
+      "book": "livrinhos-k628-acamadomacaco",
+      "color": null,
+      "talk": "livrinhos-k631-acamadomacaco"
+     }
+    },
+    {
+     "id": "o-cavalo-de-caio",
+     "title": "O cavalo de Caio",
+     "line": "Novo na etapa 8: o C e o G antes de A, O e U (“cavalo”, “Caio”, “Mica”, “fica”).",
+     "pages": {
+      "book": "livrinhos-k628-ocavalodecaio",
+      "color": null,
+      "talk": "livrinhos-k631-ocavalodecaio"
+     }
+    },
+    {
+     "id": "a-boneca-no-lago",
+     "title": "A boneca no lago",
+     "line": "Novo na etapa 8: o C e o G antes de A, O e U (“boneca”, “lago”, “bico”, “Cora”).",
+     "pages": {
+      "book": "livrinhos-k628-abonecanolago",
+      "color": null,
+      "talk": "livrinhos-k631-abonecanolago"
      }
     }
    ]
@@ -1056,6 +1266,36 @@
       "book": "livrinhos-k628-enoite",
       "color": null,
       "talk": "livrinhos-k631-enoite"
+     }
+    },
+    {
+     "id": "o-beijo-do-peixe",
+     "title": "O beijo do peixe",
+     "line": "Novo na etapa 9: as sílabas com J, X e Z (“beijo”, “peixe”).",
+     "pages": {
+      "book": "livrinhos-k628-obeijodopeixe",
+      "color": null,
+      "talk": "livrinhos-k631-obeijodopeixe"
+     }
+    },
+    {
+     "id": "zero-a-zero",
+     "title": "Zero a zero",
+     "line": "Novo na etapa 9: as sílabas com J, X e Z (“zero”, “jogo”).",
+     "pages": {
+      "book": "livrinhos-k628-zeroazero",
+      "color": null,
+      "talk": "livrinhos-k631-zeroazero"
+     }
+    },
+    {
+     "id": "a-jaca",
+     "title": "A jaca",
+     "line": "Novo na etapa 9: as sílabas com J, X e Z (“jaca”, “Zoé”, “puxa”, “caixa”).",
+     "pages": {
+      "book": "livrinhos-k628-ajaca",
+      "color": null,
+      "talk": "livrinhos-k631-ajaca"
      }
     }
    ]
@@ -1270,6 +1510,36 @@
       "book": "livrinhos-k628-quecalor",
       "color": null,
       "talk": "livrinhos-k631-quecalor"
+     }
+    },
+    {
+     "id": "o-farol",
+     "title": "O farol",
+     "line": "Novo na etapa 10: S, L, R e Z no fim da sílaba (“farol”, “mar”).",
+     "pages": {
+      "book": "livrinhos-k628-ofarol",
+      "color": null,
+      "talk": "livrinhos-k631-ofarol"
+     }
+    },
+    {
+     "id": "o-lapis-azul",
+     "title": "O lápis azul",
+     "line": "Novo na etapa 10: S, L, R e Z no fim da sílaba (“lápis”, “azul”, “mar”, “sol”).",
+     "pages": {
+      "book": "livrinhos-k628-olapisazul",
+      "color": null,
+      "talk": "livrinhos-k631-olapisazul"
+     }
+    },
+    {
+     "id": "o-risco",
+     "title": "O risco",
+     "line": "Novo na etapa 10: S, L, R e Z no fim da sílaba (“risco”, “papel”, “curva”, “formigas”).",
+     "pages": {
+      "book": "livrinhos-k628-orisco",
+      "color": null,
+      "talk": "livrinhos-k631-orisco"
      }
     }
    ]
@@ -1505,6 +1775,36 @@
       "book": "livrinhos-k628-ovento",
       "color": null,
       "talk": "livrinhos-k631-ovento"
+     }
+    },
+    {
+     "id": "tum-tum",
+     "title": "Tum, tum!",
+     "line": "Novo na etapa 11: ã, ão, e M e N no fim da sílaba (“tambor”, “portão”, “elefante”, “também”).",
+     "pages": {
+      "book": "livrinhos-k628-tumtum",
+      "color": null,
+      "talk": "livrinhos-k631-tumtum"
+     }
+    },
+    {
+     "id": "dois-na-ponte",
+     "title": "Dois na ponte",
+     "line": "Novo na etapa 11: ã, ão, e M e N no fim da sílaba (“ponte”, “vem”).",
+     "pages": {
+      "book": "livrinhos-k628-doisnaponte",
+      "color": null,
+      "talk": "livrinhos-k631-doisnaponte"
+     }
+    },
+    {
+     "id": "um-pao-dois-irmaos",
+     "title": "Um pão, dois irmãos",
+     "line": "Novo na etapa 11: ã, ão, e M e N no fim da sílaba (“João”, “pão”, “irmãos”, “irmã”).",
+     "pages": {
+      "book": "livrinhos-k628-umpaodoisirmaos",
+      "color": null,
+      "talk": "livrinhos-k631-umpaodoisirmaos"
      }
     }
    ]
@@ -1755,6 +2055,36 @@
       "book": "livrinhos-k628-acorrida",
       "color": null,
       "talk": "livrinhos-k631-acorrida"
+     }
+    },
+    {
+     "id": "empurra-empurra",
+     "title": "Empurra, empurra!",
+     "line": "Novo na etapa 12: RR, SS e o S com som de Z (“empurra”, “passa”, “passou”).",
+     "pages": {
+      "book": "livrinhos-k628-empurraempurra",
+      "color": null,
+      "talk": "livrinhos-k631-empurraempurra"
+     }
+    },
+    {
+     "id": "nao-pode-rir",
+     "title": "Não pode rir!",
+     "line": "Novo na etapa 12: RR, SS e o S com som de Z (“Luísa”, “arroto”, “risada”).",
+     "pages": {
+      "book": "livrinhos-k628-naopoderir",
+      "color": null,
+      "talk": "livrinhos-k631-naopoderir"
+     }
+    },
+    {
+     "id": "a-camisa-rosa",
+     "title": "A camisa rosa",
+     "line": "Novo na etapa 12: RR, SS e o S com som de Z (“camisa”, “rosa”, “usa”).",
+     "pages": {
+      "book": "livrinhos-k628-acamisarosa",
+      "color": null,
+      "talk": "livrinhos-k631-acamisarosa"
      }
     }
    ]
@@ -2026,6 +2356,36 @@
       "book": "livrinhos-k628-afolhaanda",
       "color": null,
       "talk": "livrinhos-k631-afolhaanda"
+     }
+    },
+    {
+     "id": "a-chave",
+     "title": "A chave",
+     "line": "Novo na etapa 13: o H e os pares CH, NH e LH (“chave”, “chão”, “filha”).",
+     "pages": {
+      "book": "livrinhos-k628-achave",
+      "color": null,
+      "talk": "livrinhos-k631-achave"
+     }
+    },
+    {
+     "id": "banho-de-chuva",
+     "title": "Banho de chuva",
+     "line": "Novo na etapa 13: o H e os pares CH, NH e LH (“chove”, “galinha”, “coelho”, “banho”).",
+     "pages": {
+      "book": "livrinhos-k628-banhodechuva",
+      "color": null,
+      "talk": "livrinhos-k631-banhodechuva"
+     }
+    },
+    {
+     "id": "o-milho-da-minhoca",
+     "title": "O milho da minhoca",
+     "line": "Novo na etapa 13: o H e os pares CH, NH e LH (“milho”, “minhoca”, “acha”, “folha”).",
+     "pages": {
+      "book": "livrinhos-k628-omilhodaminhoca",
+      "color": null,
+      "talk": "livrinhos-k631-omilhodaminhoca"
      }
     }
    ]
@@ -2323,6 +2683,1142 @@
       "color": null,
       "talk": "livrinhos-k631-amagicadogelo"
      }
+    },
+    {
+     "id": "cem-sapatos",
+     "title": "Cem sapatos",
+     "line": "Novo na etapa 14: CE, CI, Ç e GE, GI (“cem”, “centopeia”, “calça”).",
+     "pages": {
+      "book": "livrinhos-k628-cemsapatos",
+      "color": null,
+      "talk": "livrinhos-k631-cemsapatos"
+     }
+    },
+    {
+     "id": "a-danca-do-jacare",
+     "title": "A dança do jacaré",
+     "line": "Novo na etapa 14: CE, CI, Ç e GE, GI (“dança”, “Cecília”, “dançar”).",
+     "pages": {
+      "book": "livrinhos-k628-adancadojacare",
+      "color": null,
+      "talk": "livrinhos-k631-adancadojacare"
+     }
+    },
+    {
+     "id": "quem-acorda-cedo",
+     "title": "Quem acorda cedo?",
+     "line": "Novo na etapa 14: CE, CI, Ç e GE, GI (“cedo”, “aparece”).",
+     "pages": {
+      "book": "livrinhos-k628-quemacordacedo",
+      "color": null,
+      "talk": "livrinhos-k631-quemacordacedo"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "etapa-15",
+   "hasPage": true,
+   "skill": "que, qui e gue, gui",
+   "sounds": [
+    {
+     "spelling": "que",
+     "example": "queijo"
+    },
+    {
+     "spelling": "qui",
+     "example": "quilo"
+    },
+    {
+     "spelling": "gue",
+     "example": "foguete"
+    },
+    {
+     "spelling": "gui",
+     "example": "guitarra"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "ão",
+       "example": "pão"
+      },
+      {
+       "spelling": "an",
+       "example": "manga"
+      },
+      {
+       "spelling": "em",
+       "example": "bem"
+      },
+      {
+       "spelling": "en",
+       "example": "dente"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "rr",
+       "example": "carro"
+      },
+      {
+       "spelling": "ss",
+       "example": "osso"
+      },
+      {
+       "spelling": "s",
+       "example": "casa"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hora"
+      },
+      {
+       "spelling": "ch",
+       "example": "chuva"
+      },
+      {
+       "spelling": "nh",
+       "example": "ninho"
+      },
+      {
+       "spelling": "lh",
+       "example": "milho"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "ce",
+       "example": "cedo"
+      },
+      {
+       "spelling": "ci",
+       "example": "cidade"
+      },
+      {
+       "spelling": "ç",
+       "example": "laço"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelo"
+      },
+      {
+       "spelling": "gi",
+       "example": "girafa"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 15: que, qui e gue, gui",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 15: que, qui e gue, gui. Cada livrinho se dobra de uma folha e traz perguntas para conversar.",
+   "books": [
+    {
+     "id": "o-quati-e-o-queijo",
+     "title": "O quati e o queijo",
+     "line": "Novo na etapa 15: QUE, QUI, QUA e GUE, GUI (“queijo”, “quati”, “Raquel”).",
+     "pages": {
+      "book": "livrinhos-k628-oquatieoqueijo",
+      "color": null,
+      "talk": "livrinhos-k631-oquatieoqueijo"
+     }
+    },
+    {
+     "id": "a-guitarra-de-guilherme",
+     "title": "A guitarra de Guilherme",
+     "line": "Novo na etapa 15: QUE, QUI, QUA e GUE, GUI (“guitarra”, “Guilherme”).",
+     "pages": {
+      "book": "livrinhos-k628-aguitarradeguilherme",
+      "color": null,
+      "talk": "livrinhos-k631-aguitarradeguilherme"
+     }
+    },
+    {
+     "id": "ate-quinze",
+     "title": "Até quinze",
+     "line": "Novo na etapa 15: QUE, QUI, QUA e GUE, GUI (“quinze”, “quintal”, “quente”).",
+     "pages": {
+      "book": "livrinhos-k628-atequinze",
+      "color": null,
+      "talk": "livrinhos-k631-atequinze"
+     }
+    },
+    {
+     "id": "o-foguete-nao-sobe",
+     "title": "O foguete não sobe",
+     "line": "Novo na etapa 15: QUE, QUI, QUA e GUE, GUI (“foguete”, “Henrique”, “alguém”).",
+     "pages": {
+      "book": "livrinhos-k628-ofoguetenaosobe",
+      "color": null,
+      "talk": "livrinhos-k631-ofoguetenaosobe"
+     }
+    },
+    {
+     "id": "quem-quer-ser-goleiro",
+     "title": "Quem quer ser goleiro?",
+     "line": "Novo na etapa 15: QUE, QUI, QUA e GUE, GUI (“Joaquim”, “quer”).",
+     "pages": {
+      "book": "livrinhos-k628-quemquersergoleiro",
+      "color": null,
+      "talk": "livrinhos-k631-quemquersergoleiro"
+     }
+    },
+    {
+     "id": "o-jegue-nao-quer",
+     "title": "O jegue não quer",
+     "line": "Novo na etapa 15: QUE, QUI, QUA e GUE, GUI (“jegue”, “Miguel”, “quer”).",
+     "pages": {
+      "book": "livrinhos-k628-ojeguenaoquer",
+      "color": null,
+      "talk": "livrinhos-k631-ojeguenaoquer"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "etapa-16",
+   "hasPage": true,
+   "skill": "sílabas como tra, pla e bre",
+   "sounds": [
+    {
+     "spelling": "tr",
+     "example": "trem"
+    },
+    {
+     "spelling": "br",
+     "example": "zebra"
+    },
+    {
+     "spelling": "pl",
+     "example": "planta"
+    },
+    {
+     "spelling": "fl",
+     "example": "flor"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "ão",
+       "example": "pão"
+      },
+      {
+       "spelling": "an",
+       "example": "manga"
+      },
+      {
+       "spelling": "em",
+       "example": "bem"
+      },
+      {
+       "spelling": "en",
+       "example": "dente"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "rr",
+       "example": "carro"
+      },
+      {
+       "spelling": "ss",
+       "example": "osso"
+      },
+      {
+       "spelling": "s",
+       "example": "casa"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hora"
+      },
+      {
+       "spelling": "ch",
+       "example": "chuva"
+      },
+      {
+       "spelling": "nh",
+       "example": "ninho"
+      },
+      {
+       "spelling": "lh",
+       "example": "milho"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "ce",
+       "example": "cedo"
+      },
+      {
+       "spelling": "ci",
+       "example": "cidade"
+      },
+      {
+       "spelling": "ç",
+       "example": "laço"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelo"
+      },
+      {
+       "spelling": "gi",
+       "example": "girafa"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "que",
+       "example": "queijo"
+      },
+      {
+       "spelling": "qui",
+       "example": "quilo"
+      },
+      {
+       "spelling": "gue",
+       "example": "foguete"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos, etapa 16: sílabas como tra, pla e bre",
+   "metaDescription": "Textos curtos para alfabetização, 1º e 2º ano, etapa 16: sílabas como tra, pla e bre. Cada livrinho se dobra de uma folha e traz perguntas para conversar.",
+   "books": [
+    {
+     "id": "um-prato-a-mais",
+     "title": "Um prato a mais",
+     "line": "Novo na etapa 16: duas consoantes juntas antes da vogal, como PR, BR, TR (“prato”, “Bruno”, “Beatriz”).",
+     "pages": {
+      "book": "livrinhos-k628-umpratoamais",
+      "color": null,
+      "talk": "livrinhos-k631-umpratoamais"
+     }
+    },
+    {
+     "id": "o-grilo-e-a-estrela",
+     "title": "O grilo e a estrela",
+     "line": "Novo na etapa 16: duas consoantes juntas antes da vogal, como GR, TR, BR (“grilo”, “estrela”, “brilha”).",
+     "pages": {
+      "book": "livrinhos-k628-ogriloeaestrela",
+      "color": null,
+      "talk": "livrinhos-k631-ogriloeaestrela"
+     }
+    },
+    {
+     "id": "a-bruxa-sem-vassoura",
+     "title": "A bruxa sem vassoura",
+     "line": "Novo na etapa 16: duas consoantes juntas antes da vogal, como BR, TR, CL (“bruxa”, “trem”, “bicicleta”).",
+     "pages": {
+      "book": "livrinhos-k628-abruxasemvassoura",
+      "color": null,
+      "talk": "livrinhos-k631-abruxasemvassoura"
+     }
+    },
+    {
+     "id": "o-livro-do-dentista",
+     "title": "O livro do dentista",
+     "line": "Novo na etapa 16: duas consoantes juntas antes da vogal, como VR, BR, FL (“livro”).",
+     "pages": {
+      "book": "livrinhos-k628-olivrododentista",
+      "color": null,
+      "talk": "livrinhos-k631-olivrododentista"
+     }
+    },
+    {
+     "id": "o-dragao-resfriado",
+     "title": "O dragão resfriado",
+     "line": "Novo na etapa 16: duas consoantes juntas antes da vogal, como DR, FR, FL (“dragão”, “resfriado”, “flores”, “princesa”).",
+     "pages": {
+      "book": "livrinhos-k628-odragaoresfriado",
+      "color": null,
+      "talk": "livrinhos-k631-odragaoresfriado"
+     }
+    },
+    {
+     "id": "um-lugar-no-trem",
+     "title": "Um lugar no trem",
+     "line": "Novo na etapa 16: duas consoantes juntas antes da vogal, como TR, BR (“trem”, “procura”, “abre”).",
+     "pages": {
+      "book": "livrinhos-k628-umlugarnotrem",
+      "color": null,
+      "talk": "livrinhos-k631-umlugarnotrem"
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "etapa-17",
+   "hasPage": true,
+   "skill": "X de táxi, K, W, Y e palavras longas",
+   "sounds": [
+    {
+     "spelling": "x",
+     "example": "táxi"
+    },
+    {
+     "spelling": "k",
+     "example": "kiwi"
+    },
+    {
+     "spelling": "w",
+     "example": "show"
+    },
+    {
+     "spelling": "y",
+     "example": "Yasmin"
+    },
+    {
+     "spelling": "sc",
+     "example": "piscina"
+    },
+    {
+     "spelling": "palavra longa",
+     "example": "hipopótamo"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "ão",
+       "example": "pão"
+      },
+      {
+       "spelling": "an",
+       "example": "manga"
+      },
+      {
+       "spelling": "em",
+       "example": "bem"
+      },
+      {
+       "spelling": "en",
+       "example": "dente"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "rr",
+       "example": "carro"
+      },
+      {
+       "spelling": "ss",
+       "example": "osso"
+      },
+      {
+       "spelling": "s",
+       "example": "casa"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hora"
+      },
+      {
+       "spelling": "ch",
+       "example": "chuva"
+      },
+      {
+       "spelling": "nh",
+       "example": "ninho"
+      },
+      {
+       "spelling": "lh",
+       "example": "milho"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "ce",
+       "example": "cedo"
+      },
+      {
+       "spelling": "ci",
+       "example": "cidade"
+      },
+      {
+       "spelling": "ç",
+       "example": "laço"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelo"
+      },
+      {
+       "spelling": "gi",
+       "example": "girafa"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "que",
+       "example": "queijo"
+      },
+      {
+       "spelling": "qui",
+       "example": "quilo"
+      },
+      {
+       "spelling": "gue",
+       "example": "foguete"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "tr",
+       "example": "trem"
+      },
+      {
+       "spelling": "br",
+       "example": "zebra"
+      },
+      {
+       "spelling": "pl",
+       "example": "planta"
+      },
+      {
+       "spelling": "fl",
+       "example": "flor"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos, etapa 17: X de táxi, K, W, Y e palavras longas",
+   "metaDescription": "Textos curtos para alfabetização, 2º ano, etapa 17: X de táxi, K, W, Y e palavras longas. Cada livrinho se dobra de uma folha e traz perguntas para conversar.",
+   "books": [
+    {
+     "id": "o-taxi-parou",
+     "title": "O táxi parou",
+     "line": "Novo na etapa 17: o X com som de CS (“táxi”, “Félix”, “taxista”).",
+     "pages": {
+      "book": "livrinhos-k628-otaxiparou",
+      "color": null,
+      "talk": "livrinhos-k631-otaxiparou"
+     }
+    },
+    {
+     "id": "o-codigo-do-vovo",
+     "title": "O código do vovô",
+     "line": "Novo na etapa 17: a letra Y (“Yasmin”).",
+     "pages": {
+      "book": "livrinhos-k628-ocodigodovovo",
+      "color": null,
+      "talk": "livrinhos-k631-ocodigodovovo"
+     }
+    },
+    {
+     "id": "o-exame-do-urso",
+     "title": "O exame do urso",
+     "line": "Novo na etapa 17: o X com som de Z e a letra K (“examina”, “Kátia”).",
+     "pages": {
+      "book": "livrinhos-k628-oexamedourso",
+      "color": null,
+      "talk": "livrinhos-k631-oexamedourso"
+     }
+    },
+    {
+     "id": "o-hipopotamo-bailarino",
+     "title": "O hipopótamo bailarino",
+     "line": "Novo na etapa 17: as palavras de cinco sílabas (“hipopótamo”).",
+     "pages": {
+      "book": "livrinhos-k628-ohipopotamobailarino",
+      "color": null,
+      "talk": "livrinhos-k631-ohipopotamobailarino"
+     }
+    },
+    {
+     "id": "o-quimono-da-vovo",
+     "title": "O quimono da vovó",
+     "line": "Novo na etapa 17: as letras K, W e Y (“Wesley”).",
+     "pages": {
+      "book": "livrinhos-k628-oquimonodavovo",
+      "color": null,
+      "talk": "livrinhos-k631-oquimonodavovo"
+     }
+    },
+    {
+     "id": "dois-feijoes",
+     "title": "Dois feijões",
+     "line": "Novo na etapa 17: o SC de “nascem” e a letra K (“Kenji”, “nascem”, “crescem”).",
+     "pages": {
+      "book": "livrinhos-k628-doisfeijoes",
+      "color": null,
+      "talk": "livrinhos-k631-doisfeijoes"
+     }
     }
    ]
   }
@@ -2481,6 +3977,103 @@
       "theme": "weather",
       "noun": "rainy"
      }
+    },
+    {
+     "id": "vou-de-bota",
+     "title": "Vou de bota?",
+     "pictureWords": [
+      "sapato",
+      "bota",
+      "pé"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-voudebota",
+      "color": null,
+      "talk": "livrinhos-k631-voudebota"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "boots"
+     }
+    },
+    {
+     "id": "quem-come",
+     "title": "Quem come?",
+     "pictureWords": [
+      "vaca",
+      "cavalo",
+      "ovo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-quemcome",
+      "color": null,
+      "talk": "livrinhos-k631-quemcome"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "vou-a-lua",
+     "title": "Vou à lua",
+     "pictureWords": [
+      "carro",
+      "barco",
+      "foguete"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-voualua",
+      "color": "livrinhos-k630-voualua",
+      "talk": "livrinhos-k631-voualua"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "boat"
+     }
+    },
+    {
+     "id": "e-doce",
+     "title": "É doce?",
+     "pictureWords": [
+      "bolo",
+      "banana",
+      "limão"
+     ],
+     "newWords": [
+      "doce"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-edoce",
+      "color": null,
+      "talk": "livrinhos-k631-edoce"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "cake"
+     }
+    },
+    {
+     "id": "sou-grande",
+     "title": "Sou grande?",
+     "pictureWords": [
+      "baleia",
+      "elefante",
+      "formiga"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-sougrande",
+      "color": "livrinhos-k630-sougrande",
+      "talk": "livrinhos-k631-sougrande"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "elephant"
+     }
     }
    ]
   },
@@ -2637,6 +4230,111 @@
      "cover": {
       "theme": "furniture",
       "noun": "bed"
+     }
+    },
+    {
+     "id": "que-peixe",
+     "title": "Que peixe!",
+     "pictureWords": [
+      "vara",
+      "lata",
+      "peixe"
+     ],
+     "newWords": [
+      "peixe"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-quepeixe",
+      "color": null,
+      "talk": "livrinhos-k631-quepeixe"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "fishing_rod"
+     }
+    },
+    {
+     "id": "para-a-mamae",
+     "title": "Para a mamãe",
+     "pictureWords": [
+      "flor",
+      "vaca",
+      "boca"
+     ],
+     "newWords": [
+      "flor",
+      "beijo"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-paraamamae",
+      "color": null,
+      "talk": "livrinhos-k631-paraamamae"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "flower"
+     }
+    },
+    {
+     "id": "o-pato-e-o-lago",
+     "title": "O pato e o lago",
+     "pictureWords": [
+      "pato",
+      "rã",
+      "lago"
+     ],
+     "newWords": [
+      "lago",
+      "nadam"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-opatoeolago",
+      "color": null,
+      "talk": "livrinhos-k631-opatoeolago"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "duck"
+     }
+    },
+    {
+     "id": "este-chapeu",
+     "title": "Este chapéu",
+     "pictureWords": [
+      "chapéu",
+      "coqueiro",
+      "macaco"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-estechapeu",
+      "color": "livrinhos-k630-estechapeu",
+      "talk": "livrinhos-k631-estechapeu"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "hat"
+     }
+    },
+    {
+     "id": "quem-esta-na-porta",
+     "title": "Quem está na porta?",
+     "pictureWords": [
+      "porta",
+      "chuva",
+      "gato"
+     ],
+     "newWords": [
+      "cama"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-quemestanaporta",
+      "color": null,
+      "talk": "livrinhos-k631-quemestanaporta"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "door"
      }
     }
    ]
@@ -2796,6 +4494,1089 @@
       "talk": "livrinhos-k631-ecarnaval"
      },
      "cover": null
+    },
+    {
+     "id": "o-dente-de-rui",
+     "title": "O dente de Rui",
+     "pictureWords": [
+      "dente",
+      "milho"
+     ],
+     "newWords": [
+      "dente"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-odentederui",
+      "color": null,
+      "talk": "livrinhos-k631-odentederui"
+     },
+     "cover": null
+    },
+    {
+     "id": "o-onibus-nao-sai",
+     "title": "O ônibus não sai",
+     "pictureWords": [
+      "ônibus",
+      "relógio",
+      "boné"
+     ],
+     "newWords": [
+      "anda"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oonibusnaosai",
+      "color": "livrinhos-k630-oonibusnaosai",
+      "talk": "livrinhos-k631-oonibusnaosai"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "quem-toca-de-noite",
+     "title": "Quem toca de noite?",
+     "pictureWords": [
+      "violão",
+      "lua",
+      "aranha"
+     ],
+     "newWords": [
+      "sozinho"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-quemtocadenoite",
+      "color": "livrinhos-k630-quemtocadenoite",
+      "talk": "livrinhos-k631-quemtocadenoite"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "guitar"
+     }
+    },
+    {
+     "id": "a-sombra-anda",
+     "title": "A sombra anda",
+     "pictureWords": [
+      "árvore",
+      "vaca",
+      "sol"
+     ],
+     "newWords": [
+      "sombra",
+      "anda"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-asombraanda",
+      "color": "livrinhos-k630-asombraanda",
+      "talk": "livrinhos-k631-asombraanda"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "oak"
+     }
+    },
+    {
+     "id": "tres-ovos",
+     "title": "Três ovos",
+     "pictureWords": [
+      "galinha",
+      "ninho",
+      "pintinho"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-tresovos",
+      "color": null,
+      "talk": "livrinhos-k631-tresovos"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "hen"
+     }
+    }
+   ]
+  },
+  {
+   "level": "D",
+   "slug": "nivel-d",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível D | 1º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível D: histórias e textos informativos com duas frases por página e menos ajuda da figura. Leitura para o 1º ano.",
+   "books": [
+    {
+     "id": "o-bolo-da-vizinha",
+     "title": "O bolo da vizinha",
+     "pictureWords": [
+      "bolo",
+      "prato",
+      "porta"
+     ],
+     "newWords": [
+      "vizinha",
+      "caminho",
+      "prato"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-obolodavizinha",
+      "color": null,
+      "talk": "livrinhos-k631-obolodavizinha"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-minhoca-trabalha",
+     "title": "A minhoca trabalha",
+     "pictureWords": [
+      "minhoca",
+      "semente",
+      "flor"
+     ],
+     "newWords": [
+      "minhoca",
+      "trabalha"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aminhocatrabalha",
+      "color": null,
+      "talk": "livrinhos-k631-aminhocatrabalha"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "worm"
+     }
+    },
+    {
+     "id": "o-elevador-parou",
+     "title": "O elevador parou",
+     "pictureWords": [
+      "elevador",
+      "botão",
+      "cachorro"
+     ],
+     "newWords": [
+      "moça"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oelevadorparou",
+      "color": null,
+      "talk": "livrinhos-k631-oelevadorparou"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-tranca-do-papai",
+     "title": "A trança do papai",
+     "pictureWords": [
+      "pente",
+      "celular",
+      "trança"
+     ],
+     "newWords": [
+      "trança"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-atrancadopapai",
+      "color": null,
+      "talk": "livrinhos-k631-atrancadopapai"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "comb"
+     }
+    },
+    {
+     "id": "o-segredo-de-nina",
+     "title": "O segredo de Nina",
+     "pictureWords": [
+      "peixe",
+      "gato"
+     ],
+     "newWords": [
+      "segredo",
+      "bolhas"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-osegredodenina",
+      "color": "livrinhos-k630-osegredodenina",
+      "talk": "livrinhos-k631-osegredodenina"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "goldfish"
+     }
+    },
+    {
+     "id": "cabe-mais-um",
+     "title": "Cabe mais um?",
+     "pictureWords": [
+      "guarda-chuva",
+      "botas",
+      "chuva"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-cabemaisum",
+      "color": "livrinhos-k630-cabemaisum",
+      "talk": "livrinhos-k631-cabemaisum"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "umbrella"
+     }
+    },
+    {
+     "id": "a-pipa-e-a-arvore",
+     "title": "A pipa e a árvore",
+     "pictureWords": [
+      "pipa",
+      "árvore",
+      "nuvens"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-apipaeaarvore",
+      "color": null,
+      "talk": "livrinhos-k631-apipaeaarvore"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "picole-de-morango",
+     "title": "Picolé de morango",
+     "pictureWords": [
+      "morango",
+      "geladeira",
+      "picolé"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-picoledemorango",
+      "color": null,
+      "talk": "livrinhos-k631-picoledemorango"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "popsicle"
+     }
+    },
+    {
+     "id": "a-blusa-da-ovelha",
+     "title": "A blusa da ovelha",
+     "pictureWords": [
+      "ovelha",
+      "novelo",
+      "blusa"
+     ],
+     "newWords": [
+      "ovelha",
+      "frio",
+      "blusa"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ablusadaovelha",
+      "color": null,
+      "talk": "livrinhos-k631-ablusadaovelha"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "o-galo-ficou-rouco",
+     "title": "O galo ficou rouco",
+     "pictureWords": [
+      "galo",
+      "jumento",
+      "cama"
+     ],
+     "newWords": [
+      "i-ó"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ogaloficourouco",
+      "color": "livrinhos-k630-ogaloficourouco",
+      "talk": "livrinhos-k631-ogaloficourouco"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "rooster"
+     }
+    },
+    {
+     "id": "um-pacote-e-outro",
+     "title": "Um pacote e outro",
+     "pictureWords": [
+      "pacote",
+      "tesoura",
+      "carta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-umpacoteeoutro",
+      "color": null,
+      "talk": "livrinhos-k631-umpacoteeoutro"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "package"
+     }
+    },
+    {
+     "id": "o-abraco-do-polvo",
+     "title": "O abraço do polvo",
+     "pictureWords": [
+      "polvo",
+      "caranguejo",
+      "peixe"
+     ],
+     "newWords": [
+      "abraço",
+      "braço"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oabracodopolvo",
+      "color": "livrinhos-k630-oabracodopolvo",
+      "talk": "livrinhos-k631-oabracodopolvo"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "octopus"
+     }
+    },
+    {
+     "id": "um-pe-de-melancia",
+     "title": "Um pé de melancia",
+     "pictureWords": [
+      "melancia",
+      "semente",
+      "vovô"
+     ],
+     "newWords": [
+      "melancia"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-umpedemelancia",
+      "color": null,
+      "talk": "livrinhos-k631-umpedemelancia"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "watermelon"
+     }
+    },
+    {
+     "id": "o-robo-arruma-tudo",
+     "title": "O robô arruma tudo",
+     "pictureWords": [
+      "robô",
+      "blocos",
+      "pijama"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-oroboarrumatudo",
+      "color": null,
+      "talk": "livrinhos-k631-oroboarrumatudo"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "robot"
+     }
+    },
+    {
+     "id": "quem-tomou-banho",
+     "title": "Quem tomou banho?",
+     "pictureWords": [
+      "cachorro",
+      "banheira"
+     ],
+     "newWords": [
+      "banho"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-quemtomoubanho",
+      "color": "livrinhos-k630-quemtomoubanho",
+      "talk": "livrinhos-k631-quemtomoubanho"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "lais-e-a-piscina",
+     "title": "Laís e a piscina",
+     "pictureWords": [
+      "piscina",
+      "pé",
+      "óculos"
+     ],
+     "newWords": [
+      "entrar"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-laiseapiscina",
+      "color": null,
+      "talk": "livrinhos-k631-laiseapiscina"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "pool"
+     }
+    },
+    {
+     "id": "olha-a-nuvem",
+     "title": "Olha a nuvem!",
+     "pictureWords": [
+      "coelho",
+      "barco",
+      "nuvens",
+      "nuvem"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-olhaanuvem",
+      "color": null,
+      "talk": "livrinhos-k631-olhaanuvem"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "cloudy"
+     }
+    },
+    {
+     "id": "a-bola-do-outro-lado",
+     "title": "A bola do outro lado",
+     "pictureWords": [
+      "bola",
+      "portão",
+      "sapato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-aboladooutrolado",
+      "color": null,
+      "talk": "livrinhos-k631-aboladooutrolado"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    },
+    {
+     "id": "a-preguica-abraca",
+     "title": "A preguiça abraça",
+     "pictureWords": [
+      "preguiça",
+      "macaco"
+     ],
+     "newWords": [
+      "abraça",
+      "árvore"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-apreguicaabraca",
+      "color": "livrinhos-k630-apreguicaabraca",
+      "talk": "livrinhos-k631-apreguicaabraca"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "sloth"
+     }
+    },
+    {
+     "id": "o-mapa-do-tesouro",
+     "title": "O mapa do tesouro",
+     "pictureWords": [
+      "mapa",
+      "pá",
+      "cachorro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-omapadotesouro",
+      "color": null,
+      "talk": "livrinhos-k631-omapadotesouro"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "map"
+     }
+    },
+    {
+     "id": "a-arara-e-o-espelho",
+     "title": "A arara e o espelho",
+     "pictureWords": [
+      "arara",
+      "espelho",
+      "banana"
+     ],
+     "newWords": [
+      "espelho"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aararaeoespelho",
+      "color": null,
+      "talk": "livrinhos-k631-aararaeoespelho"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-barraca-na-sala",
+     "title": "A barraca na sala",
+     "pictureWords": [
+      "barraca",
+      "coruja",
+      "lanterna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-abarracanasala",
+      "color": null,
+      "talk": "livrinhos-k631-abarracanasala"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "tent"
+     }
+    },
+    {
+     "id": "o-cheiro-do-pao",
+     "title": "O cheiro do pão",
+     "pictureWords": [
+      "padeiro",
+      "pão",
+      "galo"
+     ],
+     "newWords": [
+      "cheiro"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ocheirodopao",
+      "color": null,
+      "talk": "livrinhos-k631-ocheirodopao"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "baker"
+     }
+    },
+    {
+     "id": "o-trenzinho",
+     "title": "O trenzinho",
+     "pictureWords": [
+      "escorregador",
+      "mão"
+     ],
+     "newWords": [
+      "trenzinho"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-otrenzinho",
+      "color": null,
+      "talk": "livrinhos-k631-otrenzinho"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "slide"
+     }
+    },
+    {
+     "id": "a-flor-de-plastico",
+     "title": "A flor de plástico",
+     "pictureWords": [
+      "regador",
+      "flor",
+      "grama"
+     ],
+     "newWords": [
+      "molha",
+      "plástico",
+      "flor"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aflordeplastico",
+      "color": null,
+      "talk": "livrinhos-k631-aflordeplastico"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "flower"
+     }
+    }
+   ]
+  },
+  {
+   "level": "E",
+   "slug": "nivel-e",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível E | 1º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível E: histórias e textos informativos com duas frases e até treze palavras por página. Leitura para o 1º ano.",
+   "books": [
+    {
+     "id": "a-caixa-de-bento",
+     "title": "A caixa de Bento",
+     "pictureWords": [
+      "boneca",
+      "carrinho",
+      "caixa"
+     ],
+     "newWords": [
+      "brinquedo"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-acaixadebento",
+      "color": "livrinhos-k630-acaixadebento",
+      "talk": "livrinhos-k631-acaixadebento"
+     },
+     "cover": null
+    },
+    {
+     "id": "gol-da-vovo",
+     "title": "Gol da vovó",
+     "pictureWords": [
+      "futebol",
+      "vovó",
+      "sapato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-goldavovo",
+      "color": null,
+      "talk": "livrinhos-k631-goldavovo"
+     },
+     "cover": null
+    },
+    {
+     "id": "salada-de-frutas",
+     "title": "Salada de frutas",
+     "pictureWords": [
+      "mamão",
+      "abacaxi",
+      "tigela"
+     ],
+     "newWords": [
+      "frutas"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-saladadefrutas",
+      "color": null,
+      "talk": "livrinhos-k631-saladadefrutas"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "papaya"
+     }
+    },
+    {
+     "id": "o-eco",
+     "title": "O eco",
+     "pictureWords": [
+      "montanha",
+      "boca",
+      "caminho"
+     ],
+     "newWords": [
+      "grita"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oeco",
+      "color": null,
+      "talk": "livrinhos-k631-oeco"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "mountain"
+     }
+    },
+    {
+     "id": "dez-minutos",
+     "title": "Dez minutos",
+     "pictureWords": [
+      "relógio",
+      "balanço",
+      "bola"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-dezminutos",
+      "color": null,
+      "talk": "livrinhos-k631-dezminutos"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "clock"
+     }
+    },
+    {
+     "id": "o-livro-mais-velho",
+     "title": "O livro mais velho",
+     "pictureWords": [
+      "livro",
+      "bibliotecária",
+      "estante"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-olivromaisvelho",
+      "color": null,
+      "talk": "livrinhos-k631-olivromaisvelho"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "o-ourico-quer-abraco",
+     "title": "O ouriço quer abraço",
+     "pictureWords": [
+      "ouriço",
+      "coelho",
+      "jabuti"
+     ],
+     "newWords": [
+      "abraço"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oouricoquerabraco",
+      "color": null,
+      "talk": "livrinhos-k631-oouricoquerabraco"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "porcupine"
+     }
+    },
+    {
+     "id": "so-um-pedacinho",
+     "title": "Só um pedacinho",
+     "pictureWords": [
+      "chocolate",
+      "mão",
+      "formiga"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-soumpedacinho",
+      "color": null,
+      "talk": "livrinhos-k631-soumpedacinho"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "chocolate_bar"
+     }
+    },
+    {
+     "id": "a-roupa-voou",
+     "title": "A roupa voou",
+     "pictureWords": [
+      "varal",
+      "meia",
+      "camiseta"
+     ],
+     "newWords": [
+      "troca"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aroupavoou",
+      "color": "livrinhos-k630-aroupavoou",
+      "talk": "livrinhos-k631-aroupavoou"
+     },
+     "cover": null
+    },
+    {
+     "id": "o-trem-de-cadeiras",
+     "title": "O trem de cadeiras",
+     "pictureWords": [
+      "cadeira",
+      "cadeiras",
+      "vovô",
+      "folha"
+     ],
+     "newWords": [
+      "trem"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-otremdecadeiras",
+      "color": null,
+      "talk": "livrinhos-k631-otremdecadeiras"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "chair"
+     }
+    },
+    {
+     "id": "o-corte-do-urso",
+     "title": "O corte do urso",
+     "pictureWords": [
+      "barbeiro",
+      "tesoura",
+      "urso"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-ocortedourso",
+      "color": null,
+      "talk": "livrinhos-k631-ocortedourso"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "barber"
+     }
+    },
+    {
+     "id": "o-pe-trocado",
+     "title": "O pé trocado",
+     "pictureWords": [
+      "sapato",
+      "pé",
+      "pato"
+     ],
+     "newWords": [
+      "trocado"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-opetrocado",
+      "color": null,
+      "talk": "livrinhos-k631-opetrocado"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "shoe"
+     }
+    },
+    {
+     "id": "a-abelha-perdida",
+     "title": "A abelha perdida",
+     "pictureWords": [
+      "abelha",
+      "rosa",
+      "girassol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-aabelhaperdida",
+      "color": "livrinhos-k630-aabelhaperdida",
+      "talk": "livrinhos-k631-aabelhaperdida"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "bee"
+     }
+    },
+    {
+     "id": "a-vitamina-verde",
+     "title": "A vitamina verde",
+     "pictureWords": [
+      "abacate",
+      "leite",
+      "copo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-avitaminaverde",
+      "color": null,
+      "talk": "livrinhos-k631-avitaminaverde"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "avocado"
+     }
+    },
+    {
+     "id": "o-dinossauro-no-quintal",
+     "title": "O dinossauro no quintal",
+     "pictureWords": [
+      "dinossauro",
+      "vovó",
+      "balde"
+     ],
+     "newWords": [
+      "quintal"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-odinossauronoquintal",
+      "color": null,
+      "talk": "livrinhos-k631-odinossauronoquintal"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "dinosaur"
+     }
+    },
+    {
+     "id": "piquenique-na-chuva",
+     "title": "Piquenique na chuva",
+     "pictureWords": [
+      "piquenique",
+      "chuva",
+      "cesta"
+     ],
+     "newWords": [
+      "piquenique"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-piqueniquenachuva",
+      "color": null,
+      "talk": "livrinhos-k631-piqueniquenachuva"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "picnic"
+     }
+    },
+    {
+     "id": "o-sino-nao-toca",
+     "title": "O sino não toca",
+     "pictureWords": [
+      "sino",
+      "relógio",
+      "diretora"
+     ],
+     "newWords": [
+      "recreio",
+      "blém"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-osinonaotoca",
+      "color": "livrinhos-k630-osinonaotoca",
+      "talk": "livrinhos-k631-osinonaotoca"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "bell"
+     }
+    },
+    {
+     "id": "o-sol-do-bebe",
+     "title": "O sol do bebê",
+     "pictureWords": [
+      "tinta",
+      "bebê",
+      "pincel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-osoldobebe",
+      "color": null,
+      "talk": "livrinhos-k631-osoldobebe"
+     },
+     "cover": null
+    },
+    {
+     "id": "um-pinguim-na-praia",
+     "title": "Um pinguim na praia",
+     "pictureWords": [
+      "pinguim",
+      "mão",
+      "onda"
+     ],
+     "newWords": [
+      "praia",
+      "pinguim"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-umpinguimnapraia",
+      "color": null,
+      "talk": "livrinhos-k631-umpinguimnapraia"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "penguin"
+     }
+    },
+    {
+     "id": "a-fila-do-domino",
+     "title": "A fila do dominó",
+     "pictureWords": [
+      "dominó",
+      "gato",
+      "mão"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-afiladodomino",
+      "color": null,
+      "talk": "livrinhos-k631-afiladodomino"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "domino"
+     }
+    },
+    {
+     "id": "as-primas-do-ceu",
+     "title": "As primas do céu",
+     "pictureWords": [
+      "estrela-do-mar",
+      "estrelas"
+     ],
+     "newWords": [
+      "primas",
+      "prima"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-asprimasdoceu",
+      "color": "livrinhos-k630-asprimasdoceu",
+      "talk": "livrinhos-k631-asprimasdoceu"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "starfish"
+     }
+    },
+    {
+     "id": "o-banquinho-bambo",
+     "title": "O banquinho bambo",
+     "pictureWords": [
+      "banquinho",
+      "chave",
+      "gato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-obanquinhobambo",
+      "color": null,
+      "talk": "livrinhos-k631-obanquinhobambo"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "stool"
+     }
+    },
+    {
+     "id": "o-buraco-na-areia",
+     "title": "O buraco na areia",
+     "pictureWords": [
+      "caminhão",
+      "pá",
+      "areia"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-oburaconaareia",
+      "color": null,
+      "talk": "livrinhos-k631-oburaconaareia"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "truck"
+     }
     }
    ]
   }

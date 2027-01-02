@@ -9290,5 +9290,30 @@
     "title": "L’uovo di Pasqua a righe: che colore viene dopo?",
     "instruction": "Che colore viene adesso? Di’ i colori dall’alto in basso e colora le righe bianche.",
     "printTitle": "L’uovo di Pasqua a righe: che colore viene dopo?"
+  },
+  "K-196": {
+    "title": "Perché parliamo? Chiedo, spiego, faccio pace",
+    "instruction": "Ascolta la frase. Perché la dice? Cerchia il segno giusto.",
+    "printTitle": "Perché parliamo? Chiedo, spiego, faccio pace"
+  },
+  "K-194": {
+    "title": "Resto sul mio racconto: che cosa non c’entra?",
+    "instruction": "Ascolta. Quale figura non c’entra con il racconto? Cerchiala."
+  },
+  "K-929": {
+    "title": "E poi? Faccio una domanda e continuo a parlare",
+    "instruction": "Ascolta la domanda. Quale figura può essere la risposta? Cerchiala."
+  },
+  "K-197": {
+    "title": "Mi piace, e a te? Dico che cosa penso di una storia",
+    "instruction": "Ascolta la storia. Ti piace? Colora il tuo cerchio e quello di un compagno."
+  },
+  "K-832": {
+    "title": "Questa storia mi fa venire in mente…",
+    "instruction": "Ascolta la storia. Chi racconta una cosa che le assomiglia? Colora sotto sì o no."
+  },
+  "K-174": {
+    "title": "La notizia della settimana: che cosa succede qui?",
+    "instruction": "Quale figura assomiglia alla vostra notizia? Colora il cerchio, poi disegna."
   }
 }

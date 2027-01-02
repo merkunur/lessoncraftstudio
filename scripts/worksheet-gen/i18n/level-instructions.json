@@ -27131,7 +27131,8 @@
       "fr": "Écoute l’histoire. Ce que dit l’enfant y ressemble-t-il ? Colorie le rond.",
       "no": "Hva handler boka om? Hvilket minne passer? Sett ring.",
       "fi": "Mistä kirja kertoo? Mikä muisto sopii siihen? Ympyröi.",
-      "da": "Hvad handler bogen om? Hvilket minde passer til? Sæt ring om det."
+      "da": "Hvad handler bogen om? Hvilket minde passer til? Sæt ring om det.",
+      "it": "Ascolta la storia. Chi racconta una cosa che le assomiglia? Colora sotto sì o no."
     },
     "2": {
       "en": "Listen to the story. Check two connections. Then draw one of your own.",
@@ -27141,7 +27142,8 @@
       },
       "no": "Hvem har et minne som passer til boka? Sett ring rundt tallet.",
       "fi": "Kenen muisto sopii kirjaan? Ympyröi numero.",
-      "da": "Hvis minde passer til bogen? Sæt ring om tallet."
+      "da": "Hvis minde passer til bogen? Sæt ring om tallet.",
+      "it": "Da dove viene il ricordo: dalla mia vita o da un libro? Colora il cerchio."
     },
     "3": {
       "en": "Check two connections. Then draw and write a word for how the story is like your life.",
@@ -27157,7 +27159,8 @@
       "da": {
         "title": "Det minder mig om: mit eget minde",
         "instruction": "Tegn noget fra bogen. Tegn også noget, du selv har oplevet."
-      }
+      },
+      "it": "Quale ricordo assomiglia alla storia? Colora. Poi disegna il tuo ricordo."
     }
   },
   "K-833": {
@@ -30487,7 +30490,8 @@
       "nl": "Een kind vertelt iets. Welke vraag past erbij? Zet een kring om het cijfer.",
       "no": "Lytt til spørsmålet. Hvilket bilde kan være svaret? Sett ring.",
       "fi": "Kuuntele kysymys. Mikä kuva voi olla vastaus? Ympyröi.",
-      "da": "Lyt til spørgsmålet. Hvilket billede kan være svaret? Sæt ring om det."
+      "da": "Lyt til spørgsmålet. Hvilket billede kan være svaret? Sæt ring om det.",
+      "it": "Ascolta la domanda. Quale figura può essere la risposta? Cerchiala."
     },
     "2": {
       "en": "Listen to what the child tells. Circle the number of the question that fits.",
@@ -30496,7 +30500,8 @@
       "nl": "Wat kun jij nu vragen? Zet een kring om het cijfer.",
       "no": "Hva kan du spørre om nå? Sett ring rundt tallet.",
       "fi": "Mitä voit kysyä nyt? Ympyröi numero.",
-      "da": "Hvad kan du spørge om nu? Sæt ring om tallet."
+      "da": "Hvad kan du spørge om nu? Sæt ring om tallet.",
+      "it": "Un amico racconta. Quale domanda continua il discorso? Cerchia il numero."
     },
     "3": {
       "en": "Circle the number of the question that fits. Draw what you will tell about. Another child asks more.",
@@ -30514,7 +30519,8 @@
       "da": {
         "title": "Spørg videre: min nyhed",
         "instruction": "Tegn en nyhed. En ven spørger: hvem, hvor og hvornår?"
-      }
+      },
+      "it": "Disegna una tua notizia. Un amico ti fa una domanda: chi, dove o quando?"
     }
   },
   "K-930": {
@@ -45749,15 +45755,18 @@
   "K-194": {
     "1": {
       "en": "What does not belong in the story? Circle it.",
-      "nl": "Wat hoort niet bij het verhaal? Zet een kring."
+      "nl": "Wat hoort niet bij het verhaal? Zet een kring.",
+      "it": "Ascolta. Quale figura non c’entra con il racconto? Cerchiala."
     },
     "2": {
       "en": "Circle what belongs in the story. Draw it on the strip and tell it.",
-      "nl": "Zet een kring om wat bij het verhaal hoort. Teken het op de strook en vertel."
+      "nl": "Zet een kring om wat bij het verhaal hoort. Teken het op de strook en vertel.",
+      "it": "Cerchia le quattro figure del racconto. Poi disegnale in piccolo e racconta."
     },
     "3": {
       "en": "Draw three moments of one story. Tell it and stay with it.",
-      "nl": "Teken drie stukjes van één verhaal. Vertel het en blijf erbij."
+      "nl": "Teken drie stukjes van één verhaal. Vertel het en blijf erbij.",
+      "it": "Disegna una cosa che hai fatto a scuola: prima, poi, alla fine. Racconta."
     }
   },
   "K-195": {
@@ -45777,32 +45786,38 @@
   "K-196": {
     "1": {
       "en": "Why does the child say that? Circle the sign.",
-      "nl": "Waarom zegt het kind dat? Zet een kring om het teken."
+      "nl": "Waarom zegt het kind dat? Zet een kring om het teken.",
+      "it": "Ascolta la frase. Perché la dice? Cerchia il segno giusto."
     },
     "2": {
       "en": "To laugh, explain, ask or make up? Color the circle.",
-      "nl": "Is het om te lachen, uit te leggen, te vragen of goed te maken? Kleur het rondje."
+      "nl": "Is het om te lachen, uit te leggen, te vragen of goed te maken? Kleur het rondje.",
+      "it": "Perché lo dice? Colora il cerchio sotto il segno giusto."
     },
     "3": {
       "en": "Which sentence helps in the quarrel? Circle the number.",
       "nl": {
         "title": "Ruzie om de bal: los het op met woorden",
         "instruction": "Welke zin helpt bij de ruzie? Zet een kring om het cijfer."
-      }
+      },
+      "it": "Due bambini litigano. Quale frase aiuta? Cerchia il numero. Poi disegna come fanno pace."
     }
   },
   "K-197": {
     "1": {
       "en": "What do you think of the story? Color the circle. Then ask one child.",
-      "nl": "Wat vind jij van het verhaal? Kleur het rondje. Vraag het ook aan een ander."
+      "nl": "Wat vind jij van het verhaal? Kleur het rondje. Vraag het ook aan een ander.",
+      "it": "Ascolta la storia. Ti piace? Colora il tuo cerchio e quello di un compagno."
     },
     "2": {
       "en": "Ask two children too. Who thinks the same?",
-      "nl": "Vraag het ook aan twee kinderen en kleur de rondjes. Trek een lijn naar wie hetzelfde vindt."
+      "nl": "Vraag het ook aan twee kinderen en kleur de rondjes. Trek een lijn naar wie hetzelfde vindt.",
+      "it": "Ascolta la storia. Che cosa ne pensi? E due compagni? Colora i cerchi."
     },
     "3": {
       "en": "Ask three children. Why does one of them think that? Draw it.",
-      "nl": "Vraag het aan drie kinderen. Waarom vindt een van hen dat? Teken het."
+      "nl": "Vraag het aan drie kinderen. Waarom vindt een van hen dat? Teken het.",
+      "it": "Ascolta la storia. Colora il tuo cerchio e quelli di tre compagni. Poi disegna il perché di uno di loro."
     }
   },
   "K-198": {
@@ -50568,15 +50583,18 @@
   "K-174": {
     "1": {
       "en": "What happened near us? Color one circle and draw the news in the box.",
-      "fi": "Mitä lähellämme on tapahtunut? Väritä yksi ympyrä ja piirrä uutinen ruutuun."
+      "fi": "Mitä lähellämme on tapahtunut? Väritä yksi ympyrä ja piirrä uutinen ruutuun.",
+      "it": "Quale figura assomiglia alla vostra notizia? Colora il cerchio, poi disegna."
     },
     "2": {
       "en": "Color one circle. Draw the news. Tell an adult what happened and where.",
-      "fi": "Väritä yksi ympyrä. Piirrä uutinen. Kerro aikuiselle, mitä tapahtui ja missä."
+      "fi": "Väritä yksi ympyrä. Piirrä uutinen. Kerro aikuiselle, mitä tapahtui ja missä.",
+      "it": "Disegna la notizia. Che cosa è successo? Dove? Racconta a un adulto che scrive."
     },
     "3": {
       "en": "Draw the news. Tell what happened, where, and who was there. Draw your own idea below.",
-      "fi": "Piirrä uutinen. Kerro, mitä tapahtui, missä ja kuka. Piirrä alas ehdotuksesi."
+      "fi": "Piirrä uutinen. Kerro, mitä tapahtui, missä ja kuka. Piirrä alas ehdotuksesi.",
+      "it": "Disegna la notizia: che cosa, dove, chi? Poi disegna una vostra idea."
     }
   },
   "K-175": {

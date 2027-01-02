@@ -1224,6 +1224,306 @@
      "copy": 1,
      "unit": "o-nome-do-cachorro",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-baleia-espera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-noite-do-meio-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-banana-sem-pressa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-mora-na-arvore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-peixe-que-sobe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "trovao-no-segundo-tempo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-detetive-da-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "telefone-de-lata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "as-sementes-viajam",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-lata-que-voltou",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-farol-e-a-neblina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-piano-da-estacao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luzes-na-janela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-maquina-da-cama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-vovo-canta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "as-marcas-na-porta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "palavras-trocadas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "recado-da-garrafa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-rei-sem-sono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-dragao-tira-ferias",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-filhote-na-praia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-mao-do-papai",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "um-peixe-deste-tamanho",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-estatua-espirrou",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-leva-os-lapis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saudade-no-espaco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-ronco-da-montanha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-praca-de-ninguem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "alberto-e-o-14-bis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cora-doces-e-versos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "os-cadernos-de-carolina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "enedina-engenheira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "chiquinha-abre-alas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bertha-e-as-ras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "maria-vai-de-navio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uma-casa-no-gelo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luna-liga-para-o-192",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-cor-que-faltava",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-papagaio-esperto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-jarro-rachado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-preco-do-cheiro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-menina-dos-porques",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-jornal-de-amanha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-ilha-dos-perdidos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-carta-de-belem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "um-dia-sem-mentira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-greve-dos-sapatos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-robo-faz-a-licao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-loja-de-sons",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-cidade-sem-placas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "um-mapa-no-prato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-abobora-gigante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-acende-a-luz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-ponte-das-duas-vilas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-navio-que-virou-casa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "caca-asteroides",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-museu-do-bolso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quatro-anos-novos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-livro-sem-fim",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-cacador-de-palavras",
+     "seedVariant": 1
     }
    ]
   },
@@ -2606,6 +2906,306 @@
     {
      "copy": 1,
      "unit": "o-nome-do-cachorro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-baleia-espera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-noite-do-meio-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-banana-sem-pressa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-mora-na-arvore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-peixe-que-sobe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "trovao-no-segundo-tempo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-detetive-da-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "telefone-de-lata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "as-sementes-viajam",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-lata-que-voltou",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-farol-e-a-neblina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-piano-da-estacao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luzes-na-janela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-maquina-da-cama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-vovo-canta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "as-marcas-na-porta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "palavras-trocadas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "recado-da-garrafa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-rei-sem-sono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-dragao-tira-ferias",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-filhote-na-praia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-mao-do-papai",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "um-peixe-deste-tamanho",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-estatua-espirrou",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-leva-os-lapis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saudade-no-espaco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-ronco-da-montanha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-praca-de-ninguem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "alberto-e-o-14-bis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cora-doces-e-versos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "os-cadernos-de-carolina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "enedina-engenheira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "chiquinha-abre-alas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bertha-e-as-ras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "maria-vai-de-navio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uma-casa-no-gelo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luna-liga-para-o-192",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-cor-que-faltava",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-papagaio-esperto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-jarro-rachado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-preco-do-cheiro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-menina-dos-porques",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-jornal-de-amanha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-ilha-dos-perdidos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-carta-de-belem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "um-dia-sem-mentira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-greve-dos-sapatos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-robo-faz-a-licao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-loja-de-sons",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-cidade-sem-placas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "um-mapa-no-prato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-abobora-gigante",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-acende-a-luz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-ponte-das-duas-vilas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-navio-que-virou-casa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "caca-asteroides",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-museu-do-bolso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quatro-anos-novos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-livro-sem-fim",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-cacador-de-palavras",
      "seedVariant": 1
     }
    ]

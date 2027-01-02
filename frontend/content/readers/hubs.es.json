@@ -85,6 +85,36 @@
       "color": null,
       "talk": "minilibros-k631-laola"
      }
+    },
+    {
+     "id": "la-mula-mala",
+     "title": "La mula mala",
+     "line": "Nuevo en la etapa 2: las sílabas con M y L (“mula”, “mala”, “mima”).",
+     "pages": {
+      "book": "minilibros-k628-lamulamala",
+      "color": null,
+      "talk": "minilibros-k631-lamulamala"
+     }
+    },
+    {
+     "id": "mi-lima",
+     "title": "Mi lima",
+     "line": "Nuevo en la etapa 2: las sílabas con M y L (“lima”, “Lalo”, “mole”).",
+     "pages": {
+      "book": "minilibros-k628-milima",
+      "color": null,
+      "talk": "minilibros-k631-milima"
+     }
+    },
+    {
+     "id": "la-loma",
+     "title": "La loma",
+     "line": "Nuevo en la etapa 2: las sílabas con M y L (“loma”, “mía”, “Lalo”).",
+     "pages": {
+      "book": "minilibros-k628-laloma",
+      "color": null,
+      "talk": "minilibros-k631-laloma"
+     }
     }
    ]
   },
@@ -178,6 +208,36 @@
       "book": "minilibros-k628-pasoapaso",
       "color": null,
       "talk": "minilibros-k631-pasoapaso"
+     }
+    },
+    {
+     "id": "un-peso",
+     "title": "Un peso",
+     "line": "Nuevo en la etapa 3: las sílabas con P y S (“peso”, “sumo”, “sapo”).",
+     "pages": {
+      "book": "minilibros-k628-unpeso",
+      "color": null,
+      "talk": "minilibros-k631-unpeso"
+     }
+    },
+    {
+     "id": "la-masa",
+     "title": "La masa",
+     "line": "Nuevo en la etapa 3: las sílabas con P y S (“masa”, “oso”, “usa”).",
+     "pages": {
+      "book": "minilibros-k628-lamasa",
+      "color": null,
+      "talk": "minilibros-k631-lamasa"
+     }
+    },
+    {
+     "id": "la-paloma",
+     "title": "La paloma",
+     "line": "Nuevo en la etapa 3: las sílabas con P y S (“paloma”, “pisa”, “sopa”).",
+     "pages": {
+      "book": "minilibros-k628-lapaloma",
+      "color": null,
+      "talk": "minilibros-k631-lapaloma"
      }
     }
    ]
@@ -285,6 +345,36 @@
       "book": "minilibros-k628-unanota",
       "color": null,
       "talk": "minilibros-k631-unanota"
+     }
+    },
+    {
+     "id": "la-luna-en-la-tina",
+     "title": "La luna en la tina",
+     "line": "Nuevo en la etapa 4: las sílabas con T y N (“luna”, “tina”, “mano”).",
+     "pages": {
+      "book": "minilibros-k628-lalunaenlatina",
+      "color": null,
+      "talk": "minilibros-k631-lalunaenlatina"
+     }
+    },
+    {
+     "id": "el-tomate",
+     "title": "El tomate",
+     "line": "Nuevo en la etapa 4: las sílabas con T y N (“tomate”, “Tina”, “mono”).",
+     "pages": {
+      "book": "minilibros-k628-eltomate",
+      "color": null,
+      "talk": "minilibros-k631-eltomate"
+     }
+    },
+    {
+     "id": "el-pato-y-la-moto",
+     "title": "El pato y la moto",
+     "line": "Nuevo en la etapa 4: las sílabas con T y N (“pato”, “moto”, “pita”).",
+     "pages": {
+      "book": "minilibros-k628-elpatoylamoto",
+      "color": null,
+      "talk": "minilibros-k631-elpatoylamoto"
      }
     }
    ]
@@ -402,6 +492,36 @@
       "book": "minilibros-k628-elpulpoysustenis",
       "color": null,
       "talk": "minilibros-k631-elpulpoysustenis"
+     }
+    },
+    {
+     "id": "un-punto-en-el-papel",
+     "title": "Un punto en el papel",
+     "line": "Nuevo en la etapa 5: las sílabas que terminan en consonante (“punto”, “papel”, “montón”).",
+     "pages": {
+      "book": "minilibros-k628-unpuntoenelpapel",
+      "color": null,
+      "talk": "minilibros-k631-unpuntoenelpapel"
+     }
+    },
+    {
+     "id": "pan-con-sal",
+     "title": "Pan con sal",
+     "line": "Nuevo en la etapa 5: las sílabas que terminan en consonante (“pan”, “sal”, “limón”).",
+     "pages": {
+      "book": "minilibros-k628-panconsal",
+      "color": null,
+      "talk": "minilibros-k631-panconsal"
+     }
+    },
+    {
+     "id": "el-pastel-alto",
+     "title": "El pastel alto",
+     "line": "Nuevo en la etapa 5: las sílabas que terminan en consonante (“pastel”, “alto”, “melón”).",
+     "pages": {
+      "book": "minilibros-k628-elpastelalto",
+      "color": null,
+      "talk": "minilibros-k631-elpastelalto"
      }
     }
    ]
@@ -532,6 +652,36 @@
       "book": "minilibros-k628-latorre",
       "color": null,
       "talk": "minilibros-k631-latorre"
+     }
+    },
+    {
+     "id": "el-loro-de-rita",
+     "title": "El loro de Rita",
+     "line": "Nuevo en la etapa 6: las sílabas con R y RR (“Rita”, “loro”, “mira”).",
+     "pages": {
+      "book": "minilibros-k628-elloroderita",
+      "color": null,
+      "talk": "minilibros-k631-elloroderita"
+     }
+    },
+    {
+     "id": "el-pirata",
+     "title": "El pirata",
+     "line": "Nuevo en la etapa 6: las sílabas con R y RR (“pirata”, “tesoro”, “arena”).",
+     "pages": {
+      "book": "minilibros-k628-elpirata",
+      "color": null,
+      "talk": "minilibros-k631-elpirata"
+     }
+    },
+    {
+     "id": "el-ramo-de-rosa",
+     "title": "El ramo de Rosa",
+     "line": "Nuevo en la etapa 6: las sílabas con R y RR (“ramo”, “Rosa”, “arma”).",
+     "pages": {
+      "book": "minilibros-k628-elramoderosa",
+      "color": null,
+      "talk": "minilibros-k631-elramoderosa"
      }
     }
    ]
@@ -677,6 +827,36 @@
       "book": "minilibros-k628-elduendeylamiel",
       "color": null,
       "talk": "minilibros-k631-elduendeylamiel"
+     }
+    },
+    {
+     "id": "la-rueda",
+     "title": "La rueda",
+     "line": "Nuevo en la etapa 7: la D y dos vocales en una sílaba (“rueda”, “puente”, “asiento”).",
+     "pages": {
+      "book": "minilibros-k628-larueda",
+      "color": null,
+      "talk": "minilibros-k631-larueda"
+     }
+    },
+    {
+     "id": "el-diente",
+     "title": "El diente",
+     "line": "Nuevo en la etapa 7: la D y dos vocales en una sílaba (“diente”, “Daniel”, “muerde”).",
+     "pages": {
+      "book": "minilibros-k628-eldiente",
+      "color": null,
+      "talk": "minilibros-k631-eldiente"
+     }
+    },
+    {
+     "id": "mi-pie-dormido",
+     "title": "Mi pie dormido",
+     "line": "Nuevo en la etapa 7: la D y dos vocales en una sílaba (“pie”, “dormido”, “siento”).",
+     "pages": {
+      "book": "minilibros-k628-mipiedormido",
+      "color": null,
+      "talk": "minilibros-k631-mipiedormido"
      }
     }
    ]
@@ -836,6 +1016,36 @@
       "book": "minilibros-k628-elloboylaavena",
       "color": null,
       "talk": "minilibros-k631-elloboylaavena"
+     }
+    },
+    {
+     "id": "la-abuela-vuela",
+     "title": "La abuela vuela",
+     "line": "Nuevo en la etapa 8: las sílabas con B y V, que suenan igual (“abuela”, “sube”, “avión”).",
+     "pages": {
+      "book": "minilibros-k628-laabuelavuela",
+      "color": null,
+      "talk": "minilibros-k631-laabuelavuela"
+     }
+    },
+    {
+     "id": "beto-y-el-burro",
+     "title": "Beto y el burro",
+     "line": "Nuevo en la etapa 8: las sílabas con B y V, que suenan igual (“burro”, “Beto”, “avena”).",
+     "pages": {
+      "book": "minilibros-k628-betoyelburro",
+      "color": null,
+      "talk": "minilibros-k631-betoyelburro"
+     }
+    },
+    {
+     "id": "un-beso-dos-besos",
+     "title": "Un beso, dos besos",
+     "line": "Nuevo en la etapa 8: las sílabas con B y V, que suenan igual (“beso”, “bebé”, “abuela”).",
+     "pages": {
+      "book": "minilibros-k628-unbesodosbesos",
+      "color": null,
+      "talk": "minilibros-k631-unbesodosbesos"
      }
     }
    ]
@@ -1019,6 +1229,36 @@
       "book": "minilibros-k628-lavacayelcuento",
       "color": null,
       "talk": "minilibros-k631-lavacayelcuento"
+     }
+    },
+    {
+     "id": "el-coco-toca",
+     "title": "El coco toca",
+     "line": "Nuevo en la etapa 9: ca, co, cu y que, qui (“coco”, “toca”, “aquí”).",
+     "pages": {
+      "book": "minilibros-k628-elcocotoca",
+      "color": null,
+      "talk": "minilibros-k631-elcocotoca"
+     }
+    },
+    {
+     "id": "el-queso-en-la-mesa",
+     "title": "El queso en la mesa",
+     "line": "Nuevo en la etapa 9: ca, co, cu y que, qui (“queso”, “cae”).",
+     "pages": {
+      "book": "minilibros-k628-elquesoenlamesa",
+      "color": null,
+      "talk": "minilibros-k631-elquesoenlamesa"
+     }
+    },
+    {
+     "id": "mi-cama-es-un-barco",
+     "title": "Mi cama es un barco",
+     "line": "Nuevo en la etapa 9: ca, co, cu y que, qui (“cama”, “barco”).",
+     "pages": {
+      "book": "minilibros-k628-micamaesunbarco",
+      "color": null,
+      "talk": "minilibros-k631-micamaesunbarco"
      }
     }
    ]
@@ -1227,6 +1467,36 @@
       "book": "minilibros-k628-elamigodellago",
       "color": null,
       "talk": "minilibros-k631-elamigodellago"
+     }
+    },
+    {
+     "id": "el-mago-gus",
+     "title": "El mago Gus",
+     "line": "Nuevo en la etapa 10: ga, go, gu y gue, gui (“mago”, “gorra”, “gusano”).",
+     "pages": {
+      "book": "minilibros-k628-elmagogus",
+      "color": null,
+      "talk": "minilibros-k631-elmagogus"
+     }
+    },
+    {
+     "id": "pego-y-pego",
+     "title": "Pego y pego",
+     "line": "Nuevo en la etapa 10: ga, go, gu y gue, gui (“pego”, “gato”, “gata”).",
+     "pages": {
+      "book": "minilibros-k628-pegoypego",
+      "color": null,
+      "talk": "minilibros-k631-pegoypego"
+     }
+    },
+    {
+     "id": "la-amiga-nueva",
+     "title": "La amiga nueva",
+     "line": "Nuevo en la etapa 10: ga, go, gu y gue, gui (“amiga”, “Gabi”, “goma”).",
+     "pages": {
+      "book": "minilibros-k628-laamiganueva",
+      "color": null,
+      "talk": "minilibros-k631-laamiganueva"
      }
     }
    ]
@@ -1452,6 +1722,36 @@
       "book": "minilibros-k628-mananavoyalmar",
       "color": null,
       "talk": "minilibros-k631-mananavoyalmar"
+     }
+    },
+    {
+     "id": "quien-canta",
+     "title": "¿Quién canta?",
+     "line": "Nuevo en la etapa 11: las sílabas con F, CH y Ñ (“mochila”, “Sofía”, “chapulín”).",
+     "pages": {
+      "book": "minilibros-k628-quiencanta",
+      "color": null,
+      "talk": "minilibros-k631-quiencanta"
+     }
+    },
+    {
+     "id": "la-foto",
+     "title": "La foto",
+     "line": "Nuevo en la etapa 11: las sílabas con F, CH y Ñ (“foto”, “fea”).",
+     "pages": {
+      "book": "minilibros-k628-lafoto",
+      "color": null,
+      "talk": "minilibros-k631-lafoto"
+     }
+    },
+    {
+     "id": "mi-chamarra",
+     "title": "Mi chamarra",
+     "line": "Nuevo en la etapa 11: las sílabas con F, CH y Ñ (“chamarra”, “sofá”, “mochila”).",
+     "pages": {
+      "book": "minilibros-k628-michamarra",
+      "color": null,
+      "talk": "minilibros-k631-michamarra"
      }
     }
    ]
@@ -1692,6 +1992,36 @@
       "book": "minilibros-k628-eljabonseescapa",
       "color": null,
       "talk": "minilibros-k631-eljabonseescapa"
+     }
+    },
+    {
+     "id": "el-dibujo-de-julia",
+     "title": "El dibujo de Julia",
+     "line": "Nuevo en la etapa 12: la J y ge, gi, que suenan igual (“Julia”, “dibuja”, “conejo”).",
+     "pages": {
+      "book": "minilibros-k628-eldibujodejulia",
+      "color": null,
+      "talk": "minilibros-k631-eldibujodejulia"
+     }
+    },
+    {
+     "id": "la-caja-roja",
+     "title": "La caja roja",
+     "line": "Nuevo en la etapa 12: la J y ge, gi, que suenan igual (“caja”, “roja”, “Gina”).",
+     "pages": {
+      "book": "minilibros-k628-lacajaroja",
+      "color": null,
+      "talk": "minilibros-k631-lacajaroja"
+     }
+    },
+    {
+     "id": "la-gelatina",
+     "title": "La gelatina",
+     "line": "Nuevo en la etapa 12: la J y ge, gi, que suenan igual (“gelatina”, “roja”, “Gina”).",
+     "pages": {
+      "book": "minilibros-k628-lagelatina",
+      "color": null,
+      "talk": "minilibros-k631-lagelatina"
      }
     }
    ]
@@ -1945,6 +2275,36 @@
       "book": "minilibros-k628-elcaballoamarillo",
       "color": null,
       "talk": "minilibros-k631-elcaballoamarillo"
+     }
+    },
+    {
+     "id": "la-llave",
+     "title": "La llave",
+     "line": "Nuevo en la etapa 13: las sílabas con LL y con Y, que suenan igual (“llave”, “silla”).",
+     "pages": {
+      "book": "minilibros-k628-lallave",
+      "color": null,
+      "talk": "minilibros-k631-lallave"
+     }
+    },
+    {
+     "id": "el-yoyo-de-papa",
+     "title": "El yoyo de papá",
+     "line": "Nuevo en la etapa 13: las sílabas con LL y con Y, que suenan igual (“yoyo”, “Yolanda”, “llegó”).",
+     "pages": {
+      "book": "minilibros-k628-elyoyodepapa",
+      "color": null,
+      "talk": "minilibros-k631-elyoyodepapa"
+     }
+    },
+    {
+     "id": "el-vaso-lleno",
+     "title": "El vaso lleno",
+     "line": "Nuevo en la etapa 13: las sílabas con LL y con Y, que suenan igual (“lleno”, “lleva”, “Guillermo”).",
+     "pages": {
+      "book": "minilibros-k628-elvasolleno",
+      "color": null,
+      "talk": "minilibros-k631-elvasolleno"
      }
     }
    ]
@@ -2220,6 +2580,36 @@
       "color": null,
       "talk": "minilibros-k631-lacenadepapa"
      }
+    },
+    {
+     "id": "el-hielo",
+     "title": "El hielo",
+     "line": "Nuevo en la etapa 14: la H, que no suena, la Z y ce, ci (“hielo”, “hoy”, “hace”).",
+     "pages": {
+      "book": "minilibros-k628-elhielo",
+      "color": null,
+      "talk": "minilibros-k631-elhielo"
+     }
+    },
+    {
+     "id": "zapatos-nuevos",
+     "title": "Zapatos nuevos",
+     "line": "Nuevo en la etapa 14: la H, que no suena, la Z y ce, ci (“zapatos”, “Lucía”, “hoy”).",
+     "pages": {
+      "book": "minilibros-k628-zapatosnuevos",
+      "color": null,
+      "talk": "minilibros-k631-zapatosnuevos"
+     }
+    },
+    {
+     "id": "el-coyote-y-el-queso",
+     "title": "El coyote y el queso",
+     "line": "Nuevo en la etapa 14: la H, que no suena, la Z y ce, ci (“dice”, “ahí”, “cielo”).",
+     "pages": {
+      "book": "minilibros-k628-elcoyoteyelqueso",
+      "color": null,
+      "talk": "minilibros-k631-elcoyoteyelqueso"
+     }
     }
    ]
   }
@@ -2374,6 +2764,115 @@
      "cover": {
       "theme": "vehicles",
       "noun": "bus"
+     }
+    },
+    {
+     "id": "en-el-rancho",
+     "title": "En el rancho",
+     "pictureWords": [
+      "vaca",
+      "borrego",
+      "chivo"
+     ],
+     "newWords": [
+      "rancho",
+      "juega",
+      "conmigo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-enelrancho",
+      "color": "minilibros-k630-enelrancho",
+      "talk": "minilibros-k631-enelrancho"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "con-la-mano",
+     "title": "Con la mano",
+     "pictureWords": [
+      "mano",
+      "tambor",
+      "flor"
+     ],
+     "newWords": [
+      "saludo",
+      "toco"
+     ],
+     "pages": {
+      "book": "minilibros-k629-conlamano",
+      "color": null,
+      "talk": "minilibros-k631-conlamano"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "hand"
+     }
+    },
+    {
+     "id": "mi-cama",
+     "title": "Mi cama",
+     "pictureWords": [
+      "lámpara",
+      "cama",
+      "gato"
+     ],
+     "newWords": [
+      "cama"
+     ],
+     "pages": {
+      "book": "minilibros-k629-micama",
+      "color": "minilibros-k630-micama",
+      "talk": "minilibros-k631-micama"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "bed"
+     }
+    },
+    {
+     "id": "una-pina",
+     "title": "¡Una piña!",
+     "pictureWords": [
+      "piña",
+      "durazno",
+      "abeja"
+     ],
+     "newWords": [
+      "adiós"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unapina",
+      "color": null,
+      "talk": "minilibros-k631-unapina"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "pineapple"
+     }
+    },
+    {
+     "id": "grande-y-chico",
+     "title": "Grande y chico",
+     "pictureWords": [
+      "elefante",
+      "ratón",
+      "queso"
+     ],
+     "newWords": [
+      "chico",
+      "ratón"
+     ],
+     "pages": {
+      "book": "minilibros-k629-grandeychico",
+      "color": "minilibros-k630-grandeychico",
+      "talk": "minilibros-k631-grandeychico"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "elephant"
      }
     }
    ]
@@ -2534,6 +3033,114 @@
      "cover": {
       "theme": "accessories",
       "noun": "crown"
+     }
+    },
+    {
+     "id": "mi-carrito",
+     "title": "Mi carrito",
+     "pictureWords": [
+      "carrito",
+      "mesa",
+      "zapato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-micarrito",
+      "color": null,
+      "talk": "minilibros-k631-micarrito"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "car"
+     }
+    },
+    {
+     "id": "que-suena",
+     "title": "¿Qué suena?",
+     "pictureWords": [
+      "puerta",
+      "celular",
+      "perro"
+     ],
+     "newWords": [
+      "toc",
+      "ñam"
+     ],
+     "pages": {
+      "book": "minilibros-k629-quesuena",
+      "color": null,
+      "talk": "minilibros-k631-quesuena"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "door"
+     }
+    },
+    {
+     "id": "mi-lonchera",
+     "title": "Mi lonchera",
+     "pictureWords": [
+      "lonchera",
+      "manzana",
+      "jugo"
+     ],
+     "newWords": [
+      "cabe",
+      "mochila"
+     ],
+     "pages": {
+      "book": "minilibros-k629-milonchera",
+      "color": null,
+      "talk": "minilibros-k631-milonchera"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "lunchbox"
+     }
+    },
+    {
+     "id": "que-frio",
+     "title": "¡Qué frío!",
+     "pictureWords": [
+      "suéter",
+      "bufanda",
+      "sol"
+     ],
+     "newWords": [
+      "frío",
+      "pongo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-quefrio",
+      "color": "minilibros-k630-quefrio",
+      "talk": "minilibros-k631-quefrio"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "sweater"
+     }
+    },
+    {
+     "id": "un-pastel-para-mama",
+     "title": "Un pastel para mamá",
+     "pictureWords": [
+      "huevo",
+      "leche",
+      "pastel",
+      "pedazo"
+     ],
+     "newWords": [
+      "rico",
+      "queda"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unpastelparamama",
+      "color": null,
+      "talk": "minilibros-k631-unpastelparamama"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "cake"
      }
     }
    ]
@@ -2699,6 +3306,251 @@
      "cover": {
       "theme": "toys",
       "noun": "ball"
+     }
+    },
+    {
+     "id": "el-camion-de-la-basura",
+     "title": "El camión de la basura",
+     "pictureWords": [
+      "campana",
+      "camión",
+      "basura",
+      "pantuflas"
+     ],
+     "newWords": [
+      "talán"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elcamiondelabasura",
+      "color": null,
+      "talk": "minilibros-k631-elcamiondelabasura"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "la-lancha",
+     "title": "La lancha",
+     "pictureWords": [
+      "lancha",
+      "ola",
+      "cangrejo"
+     ],
+     "newWords": [
+      "lancha",
+      "fue"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lalancha",
+      "color": null,
+      "talk": "minilibros-k631-lalancha"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "boat"
+     }
+    },
+    {
+     "id": "el-platano-del-mono",
+     "title": "El plátano del mono",
+     "pictureWords": [
+      "mono",
+      "plátano",
+      "tucán"
+     ],
+     "newWords": [
+      "plátano"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elplatanodelmono",
+      "color": "minilibros-k630-elplatanodelmono",
+      "talk": "minilibros-k631-elplatanodelmono"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "monkey"
+     }
+    },
+    {
+     "id": "la-bici-de-mi-hermana",
+     "title": "La bici de mi hermana",
+     "pictureWords": [
+      "bici",
+      "llave",
+      "casco"
+     ],
+     "newWords": [
+      "hermana",
+      "baja",
+      "pongo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-labicidemihermana",
+      "color": null,
+      "talk": "minilibros-k631-labicidemihermana"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "no-son-par",
+     "title": "No son par",
+     "pictureWords": [
+      "calcetín",
+      "abuela",
+      "abuelo"
+     ],
+     "newWords": [
+      "calcetines"
+     ],
+     "pages": {
+      "book": "minilibros-k629-nosonpar",
+      "color": null,
+      "talk": "minilibros-k631-nosonpar"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "sock"
+     }
+    }
+   ]
+  },
+  {
+   "level": "D",
+   "slug": "nivel-d",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel D | Primer grado",
+   "metaDescription": "Minilibros para imprimir, nivel D: cuentos y textos informativos con dos oraciones por página y menos ayuda de la ilustración. Para primer grado.",
+   "books": [
+    {
+     "id": "el-pincel-de-itzel",
+     "title": "El pincel de Itzel",
+     "pictureWords": [
+      "pincel",
+      "pintura",
+      "perro"
+     ],
+     "newWords": [
+      "Itzel",
+      "papel"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elpinceldeitzel",
+      "color": null,
+      "talk": "minilibros-k631-elpinceldeitzel"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "painting"
+     }
+    },
+    {
+     "id": "muchas-velas",
+     "title": "Muchas velas",
+     "pictureWords": [
+      "pastel",
+      "velas",
+      "abuela",
+      "perro"
+     ],
+     "newWords": [
+      "sopla",
+      "soplamos"
+     ],
+     "pages": {
+      "book": "minilibros-k629-muchasvelas",
+      "color": null,
+      "talk": "minilibros-k631-muchasvelas"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-paraguas-olvidado",
+     "title": "El paraguas olvidado",
+     "pictureWords": [
+      "paraguas",
+      "camión",
+      "llueve"
+     ],
+     "newWords": [
+      "olvidado",
+      "mojada"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elparaguasolvidado",
+      "color": null,
+      "talk": "minilibros-k631-elparaguasolvidado"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "umbrella"
+     }
+    },
+    {
+     "id": "que-salto",
+     "title": "¡Qué salto!",
+     "pictureWords": [
+      "rana",
+      "charco",
+      "bota"
+     ],
+     "newWords": [
+      "piedra"
+     ],
+     "pages": {
+      "book": "minilibros-k629-quesalto",
+      "color": null,
+      "talk": "minilibros-k631-quesalto"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "solo-las-puntas",
+     "title": "Solo las puntas",
+     "pictureWords": [
+      "león",
+      "peluquero",
+      "tijeras"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-sololaspuntas",
+      "color": null,
+      "talk": "minilibros-k631-sololaspuntas"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "lion"
+     }
+    },
+    {
+     "id": "que-cochinito",
+     "title": "¡Qué cochinito!",
+     "pictureWords": [
+      "cochinito",
+      "jabón",
+      "charco"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-quecochinito",
+      "color": null,
+      "talk": "minilibros-k631-quecochinito"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "pig"
      }
     }
    ]

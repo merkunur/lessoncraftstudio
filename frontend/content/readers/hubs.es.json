@@ -5431,6 +5431,1281 @@
       "theme": "vehicles",
       "noun": "skateboard"
      }
+    },
+    {
+     "id": "el-buho-estudia",
+     "title": "El búho estudia",
+     "pictureWords": [
+      "búho",
+      "cuaderno",
+      "lápiz"
+     ],
+     "newWords": [
+      "demás",
+      "examen"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elbuhoestudia",
+      "color": null,
+      "talk": "minilibros-k631-elbuhoestudia"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-casa-del-cangrejo",
+     "title": "La casa del cangrejo",
+     "pictureWords": [
+      "arena",
+      "cangrejo",
+      "zapato"
+     ],
+     "newWords": [
+      "hijos",
+      "dicen",
+      "huele"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lacasadelcangrejo",
+      "color": null,
+      "talk": "minilibros-k631-lacasadelcangrejo"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "crab"
+     }
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "nivel-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel F",
+   "metaDescription": "Minilibros con ilustraciones, nivel F: cuentos y textos informativos más largos, hasta tres oraciones por página. Lecturas cortas para primer y segundo grado.",
+   "books": [
+    {
+     "id": "el-puesto-de-jugos",
+     "title": "El puesto de jugos",
+     "pictureWords": [
+      "naranja",
+      "zanahoria",
+      "vaso"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elpuestodejugos",
+      "color": "minilibros-k630-elpuestodejugos",
+      "talk": "minilibros-k631-elpuestodejugos"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "orange"
+     }
+    },
+    {
+     "id": "la-portera",
+     "title": "La portera",
+     "pictureWords": [
+      "silbato",
+      "abuela",
+      "pelota"
+     ],
+     "newWords": [
+      "Axel"
+     ],
+     "pages": {
+      "book": "minilibros-k629-laportera",
+      "color": null,
+      "talk": "minilibros-k631-laportera"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-banca-de-los-amigos",
+     "title": "La banca de los amigos",
+     "pictureWords": [
+      "banca",
+      "campana",
+      "pelota"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-labancadelosamigos",
+      "color": null,
+      "talk": "minilibros-k631-labancadelosamigos"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "bench"
+     }
+    },
+    {
+     "id": "el-buho-del-granero",
+     "title": "El búho del granero",
+     "pictureWords": [
+      "búho",
+      "luna",
+      "ratón"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elbuhodelgranero",
+      "color": "minilibros-k630-elbuhodelgranero",
+      "talk": "minilibros-k631-elbuhodelgranero"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "owl"
+     }
+    },
+    {
+     "id": "una-calaverita",
+     "title": "Una calaverita",
+     "pictureWords": [
+      "cuaderno",
+      "calaca",
+      "maestra"
+     ],
+     "newWords": [
+      "calaverita"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unacalaverita",
+      "color": null,
+      "talk": "minilibros-k631-unacalaverita"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-camisa-del-elefante",
+     "title": "La camisa del elefante",
+     "pictureWords": [
+      "elefante",
+      "costurera",
+      "corbata"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lacamisadelelefante",
+      "color": null,
+      "talk": "minilibros-k631-lacamisadelelefante"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "elephant"
+     }
+    },
+    {
+     "id": "entre-dos-pisos",
+     "title": "Entre dos pisos",
+     "pictureWords": [
+      "elevador",
+      "libro",
+      "edificio"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-entredospisos",
+      "color": null,
+      "talk": "minilibros-k631-entredospisos"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-mapa-del-tesoro",
+     "title": "El mapa del tesoro",
+     "pictureWords": [
+      "mapa",
+      "brújula",
+      "tamal"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elmapadeltesoro",
+      "color": null,
+      "talk": "minilibros-k631-elmapadeltesoro"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "map"
+     }
+    },
+    {
+     "id": "el-hilo",
+     "title": "El hilo",
+     "pictureWords": [
+      "suéter",
+      "puerta",
+      "gato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elhilo",
+      "color": "minilibros-k630-elhilo",
+      "talk": "minilibros-k631-elhilo"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "sweater"
+     }
+    },
+    {
+     "id": "el-perezoso-sale-temprano",
+     "title": "El perezoso sale temprano",
+     "pictureWords": [
+      "perezoso",
+      "globo",
+      "pastel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elperezososaletemprano",
+      "color": null,
+      "talk": "minilibros-k631-elperezososaletemprano"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "sloth"
+     }
+    },
+    {
+     "id": "la-cola-de-la-lagartija",
+     "title": "La cola de la lagartija",
+     "pictureWords": [
+      "lagartija",
+      "gato",
+      "piedra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lacoladelalagartija",
+      "color": null,
+      "talk": "minilibros-k631-lacoladelalagartija"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "lizard"
+     }
+    },
+    {
+     "id": "el-silbato-de-la-noche",
+     "title": "El silbato de la noche",
+     "pictureWords": [
+      "luna",
+      "camotes",
+      "puerta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elsilbatodelanoche",
+      "color": null,
+      "talk": "minilibros-k631-elsilbatodelanoche"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-hamaca",
+     "title": "La hamaca",
+     "pictureWords": [
+      "palmera",
+      "hamaca",
+      "perro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lahamaca",
+      "color": null,
+      "talk": "minilibros-k631-lahamaca"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "hammock"
+     }
+    },
+    {
+     "id": "el-hueso-del-aguacate",
+     "title": "El hueso del aguacate",
+     "pictureWords": [
+      "aguacate",
+      "vaso",
+      "hoja"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elhuesodelaguacate",
+      "color": null,
+      "talk": "minilibros-k631-elhuesodelaguacate"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "avocado"
+     }
+    },
+    {
+     "id": "la-paleta-de-kenia",
+     "title": "La paleta de Kenia",
+     "pictureWords": [
+      "paleta",
+      "sol",
+      "barco"
+     ],
+     "newWords": [
+      "Kenia"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lapaletadekenia",
+      "color": "minilibros-k630-lapaletadekenia",
+      "talk": "minilibros-k631-lapaletadekenia"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "popsicle"
+     }
+    },
+    {
+     "id": "las-luciernagas",
+     "title": "Las luciérnagas",
+     "pictureWords": [
+      "bosque",
+      "lámpara",
+      "luz"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lasluciernagas",
+      "color": null,
+      "talk": "minilibros-k631-lasluciernagas"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-abuelo-en-la-alberca",
+     "title": "El abuelo en la alberca",
+     "pictureWords": [
+      "gogles",
+      "alberca",
+      "nado"
+     ],
+     "newWords": [
+      "Iker"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elabueloenlaalberca",
+      "color": null,
+      "talk": "minilibros-k631-elabueloenlaalberca"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "pool"
+     }
+    },
+    {
+     "id": "tadeo-es-un-arbol",
+     "title": "Tadeo es un árbol",
+     "pictureWords": [
+      "árbol",
+      "escenario",
+      "pájaro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-tadeoesunarbol",
+      "color": null,
+      "talk": "minilibros-k631-tadeoesunarbol"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "oak"
+     }
+    },
+    {
+     "id": "el-carro-de-don-chuy",
+     "title": "El carro de don Chuy",
+     "pictureWords": [
+      "carro",
+      "mecánico",
+      "llave"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elcarrodedonchuy",
+      "color": null,
+      "talk": "minilibros-k631-elcarrodedonchuy"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "car"
+     }
+    },
+    {
+     "id": "la-luna-de-cerca",
+     "title": "La Luna de cerca",
+     "pictureWords": [
+      "telescopio",
+      "Luna",
+      "maestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lalunadecerca",
+      "color": null,
+      "talk": "minilibros-k631-lalunadecerca"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "telescope"
+     }
+    },
+    {
+     "id": "una-vaca-en-la-escuela",
+     "title": "Una vaca en la escuela",
+     "pictureWords": [
+      "vaca",
+      "mesa",
+      "maestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-unavacaenlaescuela",
+      "color": "minilibros-k630-unavacaenlaescuela",
+      "talk": "minilibros-k631-unavacaenlaescuela"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "de-cabeza",
+     "title": "De cabeza",
+     "pictureWords": [
+      "murciélago",
+      "búho",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-decabeza",
+      "color": "minilibros-k630-decabeza",
+      "talk": "minilibros-k631-decabeza"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "el-dia-sin-palabras",
+     "title": "El día sin palabras",
+     "pictureWords": [
+      "lápiz",
+      "pizarrón",
+      "maestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-eldiasinpalabras",
+      "color": "minilibros-k630-eldiasinpalabras",
+      "talk": "minilibros-k631-eldiasinpalabras"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "pencil"
+     }
+    },
+    {
+     "id": "cien-borregos",
+     "title": "Cien borregos",
+     "pictureWords": [
+      "borrego",
+      "luna",
+      "perro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-cienborregos",
+      "color": "minilibros-k630-cienborregos",
+      "talk": "minilibros-k631-cienborregos"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "un-boton-perdido",
+     "title": "Un botón perdido",
+     "pictureWords": [
+      "abrigo",
+      "sillón",
+      "oso"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-unbotonperdido",
+      "color": "minilibros-k630-unbotonperdido",
+      "talk": "minilibros-k631-unbotonperdido"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "coat"
+     }
+    }
+   ]
+  },
+  {
+   "level": "G",
+   "slug": "nivel-g",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel G | Segundo grado",
+   "metaDescription": "Minilibros con ilustraciones para imprimir, nivel G: siete páginas con diálogos, hasta tres oraciones por página. Lecturas cortas para segundo grado.",
+   "books": [
+    {
+     "id": "el-conejo-de-la-luna",
+     "title": "El conejo de la Luna",
+     "pictureWords": [
+      "camina",
+      "Luna",
+      "conejo",
+      "zacate",
+      "montaña"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elconejodelaluna",
+      "color": null,
+      "talk": "minilibros-k631-elconejodelaluna"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "rabbit"
+     }
+    },
+    {
+     "id": "el-leon-y-el-grillo",
+     "title": "El león y el grillo",
+     "pictureWords": [
+      "león",
+      "grillo",
+      "abeja",
+      "avispas",
+      "lago"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elleonyelgrillo",
+      "color": null,
+      "talk": "minilibros-k631-elleonyelgrillo"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "lion"
+     }
+    },
+    {
+     "id": "la-hormiga-y-la-paloma",
+     "title": "La hormiga y la paloma",
+     "pictureWords": [
+      "hormiga",
+      "río",
+      "paloma",
+      "hoja",
+      "red"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lahormigaylapaloma",
+      "color": null,
+      "talk": "minilibros-k631-lahormigaylapaloma"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "ant"
+     }
+    },
+    {
+     "id": "las-plumas-prestadas",
+     "title": "Las plumas prestadas",
+     "pictureWords": [
+      "cuervo",
+      "pavorreal",
+      "lago",
+      "árbol",
+      "nido"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lasplumasprestadas",
+      "color": null,
+      "talk": "minilibros-k631-lasplumasprestadas"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-burro-y-las-esponjas",
+     "title": "El burro y las esponjas",
+     "pictureWords": [
+      "burro",
+      "sal",
+      "río",
+      "camino",
+      "esponjas",
+      "orilla"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elburroylasesponjas",
+      "color": null,
+      "talk": "minilibros-k631-elburroylasesponjas"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "donkey"
+     }
+    },
+    {
+     "id": "una-abeja-en-el-camion",
+     "title": "Una abeja en el camión",
+     "pictureWords": [
+      "camión",
+      "girasol",
+      "abeja",
+      "niña",
+      "rosa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-unaabejaenelcamion",
+      "color": null,
+      "talk": "minilibros-k631-unaabejaenelcamion"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "bee"
+     }
+    },
+    {
+     "id": "el-cazador-de-sonidos",
+     "title": "El cazador de sonidos",
+     "pictureWords": [
+      "celular",
+      "lluvia",
+      "tren",
+      "campana",
+      "perro",
+      "ola",
+      "concha"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elcazadordesonidos",
+      "color": null,
+      "talk": "minilibros-k631-elcazadordesonidos"
+     },
+     "cover": null
+    },
+    {
+     "id": "posada-para-uno-mas",
+     "title": "Posada para uno más",
+     "pictureWords": [
+      "vela",
+      "nota",
+      "ventana",
+      "perro",
+      "puerta",
+      "jarrito"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-posadaparaunomas",
+      "color": null,
+      "talk": "minilibros-k631-posadaparaunomas"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "candle"
+     }
+    },
+    {
+     "id": "el-gato-de-tres-casas",
+     "title": "El gato de tres casas",
+     "pictureWords": [
+      "gato",
+      "puerta",
+      "tazón",
+      "sillón",
+      "pescado",
+      "ventana"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elgatodetrescasas",
+      "color": "minilibros-k630-elgatodetrescasas",
+      "talk": "minilibros-k631-elgatodetrescasas"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "la-papeleria-de-don-lalo",
+     "title": "La papelería de don Lalo",
+     "pictureWords": [
+      "lápiz",
+      "cuaderno",
+      "regla",
+      "puerta",
+      "papel",
+      "crayón",
+      "pegamento"
+     ],
+     "newWords": [
+      "papelería"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lapapeleriadedonlalo",
+      "color": null,
+      "talk": "minilibros-k631-lapapeleriadedonlalo"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "crayon"
+     }
+    },
+    {
+     "id": "el-nido-en-el-casco",
+     "title": "El nido en el casco",
+     "pictureWords": [
+      "albañil",
+      "grúa",
+      "gorrión",
+      "nido"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elnidoenelcasco",
+      "color": null,
+      "talk": "minilibros-k631-elnidoenelcasco"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "construction_worker"
+     }
+    },
+    {
+     "id": "cubetas-para-la-lluvia",
+     "title": "Cubetas para la lluvia",
+     "pictureWords": [
+      "sol",
+      "cubeta",
+      "regadera",
+      "jitomate",
+      "nube",
+      "lluvia",
+      "ollas"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-cubetasparalalluvia",
+      "color": null,
+      "talk": "minilibros-k631-cubetasparalalluvia"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "el-pastel-de-tres-pisos",
+     "title": "El pastel de tres pisos",
+     "pictureWords": [
+      "tazón",
+      "chocolate",
+      "fresa",
+      "aguacate",
+      "horno",
+      "tenedor",
+      "plato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elpasteldetrespisos",
+      "color": null,
+      "talk": "minilibros-k631-elpasteldetrespisos"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "strawberry"
+     }
+    },
+    {
+     "id": "la-tortuga-se-muda",
+     "title": "La tortuga se muda",
+     "pictureWords": [
+      "tortuga",
+      "caja",
+      "bota",
+      "concha",
+      "tienda",
+      "río"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-latortugasemuda",
+      "color": null,
+      "talk": "minilibros-k631-latortugasemuda"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "turtle"
+     }
+    },
+    {
+     "id": "el-caso-de-las-galletas",
+     "title": "El caso de las galletas",
+     "pictureWords": [
+      "galletas",
+      "detective",
+      "plato",
+      "perro",
+      "sillón",
+      "cama",
+      "pijama"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elcasodelasgalletas",
+      "color": null,
+      "talk": "minilibros-k631-elcasodelasgalletas"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "detective"
+     }
+    },
+    {
+     "id": "carta-a-la-luna",
+     "title": "Carta a la Luna",
+     "pictureWords": [
+      "Luna",
+      "carta",
+      "sello",
+      "sobre",
+      "telescopio",
+      "Sol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-cartaalaluna",
+      "color": null,
+      "talk": "minilibros-k631-cartaalaluna"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "letter"
+     }
+    },
+    {
+     "id": "una-nube-en-un-frasco",
+     "title": "Una nube en un frasco",
+     "pictureWords": [
+      "nubes",
+      "libro",
+      "frasco",
+      "jarra",
+      "maestra",
+      "nube",
+      "ventana"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-unanubeenunfrasco",
+      "color": null,
+      "talk": "minilibros-k631-unanubeenunfrasco"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "cloud"
+     }
+    },
+    {
+     "id": "emiliano-ve-hojas",
+     "title": "Emiliano ve hojas",
+     "pictureWords": [
+      "pizarrón",
+      "maestra",
+      "lentes",
+      "árbol",
+      "hojas",
+      "pájaro",
+      "estrellas"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-emilianovehojas",
+      "color": null,
+      "talk": "minilibros-k631-emilianovehojas"
+     },
+     "cover": null
+    },
+    {
+     "id": "el-hipo-del-elefante",
+     "title": "El hipo del elefante",
+     "pictureWords": [
+      "elefante",
+      "mono",
+      "río",
+      "jirafa",
+      "tucán",
+      "ratón"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elhipodelelefante",
+      "color": null,
+      "talk": "minilibros-k631-elhipodelelefante"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "elephant"
+     }
+    },
+    {
+     "id": "el-mar-para-la-abuela",
+     "title": "El mar para la abuela",
+     "pictureWords": [
+      "abuela",
+      "ola",
+      "arena",
+      "frasco",
+      "concha",
+      "oído"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elmarparalaabuela",
+      "color": null,
+      "talk": "minilibros-k631-elmarparalaabuela"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "wave"
+     }
+    },
+    {
+     "id": "calabazas-vecinas",
+     "title": "Calabazas vecinas",
+     "pictureWords": [
+      "calabazas",
+      "regadera",
+      "cerca",
+      "calabaza",
+      "olla",
+      "sopa",
+      "cuchara"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-calabazasvecinas",
+      "color": null,
+      "talk": "minilibros-k631-calabazasvecinas"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "fence"
+     }
+    },
+    {
+     "id": "el-coro-del-charco",
+     "title": "El coro del charco",
+     "pictureWords": [
+      "charco",
+      "rana",
+      "grillo",
+      "patito",
+      "lluvia",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elcorodelcharco",
+      "color": null,
+      "talk": "minilibros-k631-elcorodelcharco"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "la-caja-de-mama",
+     "title": "La caja de mamá",
+     "pictureWords": [
+      "llave",
+      "caja",
+      "lámpara",
+      "pinzas",
+      "desarmador",
+      "cubeta",
+      "nariz"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lacajademama",
+      "color": null,
+      "talk": "minilibros-k631-lacajademama"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "toolbox"
+     }
+    },
+    {
+     "id": "hospital-de-juguetes",
+     "title": "Hospital de juguetes",
+     "pictureWords": [
+      "robot",
+      "desarmador",
+      "oso",
+      "curita",
+      "carrito",
+      "muñeca"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-hospitaldejuguetes",
+      "color": null,
+      "talk": "minilibros-k631-hospitaldejuguetes"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "robot"
+     }
+    },
+    {
+     "id": "el-ultimo-tamal",
+     "title": "El último tamal",
+     "pictureWords": [
+      "olla",
+      "tamal",
+      "mesa",
+      "plato",
+      "tenedor",
+      "puerta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elultimotamal",
+      "color": null,
+      "talk": "minilibros-k631-elultimotamal"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "pot"
+     }
+    },
+    {
+     "id": "la-sombra-de-ximena",
+     "title": "La sombra de Ximena",
+     "pictureWords": [
+      "sol",
+      "pie",
+      "regla",
+      "piedra",
+      "árbol",
+      "nube",
+      "reloj"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lasombradeximena",
+      "color": null,
+      "talk": "minilibros-k631-lasombradeximena"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "oak"
+     }
+    },
+    {
+     "id": "un-visitante-de-marte",
+     "title": "Un visitante de Marte",
+     "pictureWords": [
+      "Marte",
+      "cohete",
+      "campana",
+      "pelota",
+      "banca",
+      "paleta"
+     ],
+     "newWords": [
+      "visitante"
+     ],
+     "pages": {
+      "book": "minilibros-k629-unvisitantedemarte",
+      "color": null,
+      "talk": "minilibros-k631-unvisitantedemarte"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "mars"
+     }
+    },
+    {
+     "id": "un-dinosaurio-lee",
+     "title": "Un dinosaurio lee",
+     "pictureWords": [
+      "dinosaurio",
+      "bibliotecaria",
+      "libros",
+      "libro",
+      "ventana",
+      "pájaro"
+     ],
+     "newWords": [
+      "dinosaurios"
+     ],
+     "pages": {
+      "book": "minilibros-k629-undinosauriolee",
+      "color": null,
+      "talk": "minilibros-k631-undinosauriolee"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
+     }
+    },
+    {
+     "id": "ocho-pelotas",
+     "title": "Ocho pelotas",
+     "pictureWords": [
+      "pulpo",
+      "pelota",
+      "cangrejo",
+      "estrella",
+      "caballito",
+      "pez"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-ochopelotas",
+      "color": null,
+      "talk": "minilibros-k631-ochopelotas"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "octopus"
+     }
+    },
+    {
+     "id": "buenas-noches-camion",
+     "title": "Buenas noches, camión",
+     "pictureWords": [
+      "camión",
+      "suéter",
+      "guante",
+      "libro",
+      "oso",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-buenasnochescamion",
+      "color": null,
+      "talk": "minilibros-k631-buenasnochescamion"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "nivel-h",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel H | Segundo grado",
+   "metaDescription": "Minilibros con ilustraciones para imprimir, nivel H: siete páginas, cuentos y textos informativos más largos. Lecturas cortas para segundo grado.",
+   "books": [
+    {
+     "id": "el-viaje-de-la-monarca",
+     "title": "El viaje de la monarca",
+     "pictureWords": [
+      "mariposa",
+      "oruga",
+      "flor",
+      "mapa",
+      "montañas",
+      "árboles"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-elviajedelamonarca",
+      "color": null,
+      "talk": "minilibros-k631-elviajedelamonarca"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "butterfly"
+     }
+    },
+    {
+     "id": "la-historia-del-maiz",
+     "title": "La historia del maíz",
+     "pictureWords": [
+      "pasto",
+      "manos",
+      "semilla",
+      "soles",
+      "elote",
+      "palomitas"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-lahistoriadelmaiz",
+      "color": null,
+      "talk": "minilibros-k631-lahistoriadelmaiz"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "corn"
+     }
+    },
+    {
+     "id": "ballenas-en-la-laguna",
+     "title": "Ballenas en la laguna",
+     "pictureWords": [
+      "hielo",
+      "mapa",
+      "ballena",
+      "olas",
+      "lancha",
+      "sol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-ballenasenlalaguna",
+      "color": null,
+      "talk": "minilibros-k631-ballenasenlalaguna"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "whale"
+     }
     }
    ]
   }

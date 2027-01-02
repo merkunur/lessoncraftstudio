@@ -5577,6 +5577,1305 @@
       "theme": "toys",
       "noun": "truck"
      }
+    },
+    {
+     "id": "meias-para-todos",
+     "title": "Meias para todos",
+     "pictureWords": [
+      "pé",
+      "pés",
+      "meia",
+      "meias",
+      "cachorro"
+     ],
+     "newWords": [
+      "frio"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-meiasparatodos",
+      "color": null,
+      "talk": "livrinhos-k631-meiasparatodos"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "sock"
+     }
+    },
+    {
+     "id": "a-noticia-do-dia",
+     "title": "A notícia do dia",
+     "pictureWords": [
+      "lápis",
+      "janela",
+      "gato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-anoticiadodia",
+      "color": "livrinhos-k630-anoticiadodia",
+      "talk": "livrinhos-k631-anoticiadodia"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "pencil"
+     }
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "nivel-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível F | 1º e 2º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível F: histórias e textos informativos mais longos, até três frases por página. Leitura para o 1º e o 2º ano.",
+   "books": [
+    {
+     "id": "a-feira-de-trocas",
+     "title": "A feira de trocas",
+     "pictureWords": [
+      "bola",
+      "livro",
+      "quebra-cabeça"
+     ],
+     "newWords": [
+      "trocas",
+      "troca"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-afeiradetrocas",
+      "color": null,
+      "talk": "livrinhos-k631-afeiradetrocas"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    },
+    {
+     "id": "o-dia-sem-picole",
+     "title": "O dia sem picolé",
+     "pictureWords": [
+      "picolé",
+      "chuva",
+      "caneca"
+     ],
+     "newWords": [
+      "frio"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-odiasempicole",
+      "color": null,
+      "talk": "livrinhos-k631-odiasempicole"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "popsicle"
+     }
+    },
+    {
+     "id": "a-licao-da-vovo",
+     "title": "A lição da vovó",
+     "pictureWords": [
+      "vovó",
+      "lápis",
+      "livro"
+     ],
+     "newWords": [
+      "aprende"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-alicaodavovo",
+      "color": null,
+      "talk": "livrinhos-k631-alicaodavovo"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-rua-sem-luz",
+     "title": "A rua sem luz",
+     "pictureWords": [
+      "lâmpada",
+      "janela",
+      "céu"
+     ],
+     "newWords": [
+      "estrelas"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aruasemluz",
+      "color": "livrinhos-k630-aruasemluz",
+      "talk": "livrinhos-k631-aruasemluz"
+     },
+     "cover": null
+    },
+    {
+     "id": "abobora-nao",
+     "title": "Abóbora, não!",
+     "pictureWords": [
+      "abóbora",
+      "concha",
+      "prato"
+     ],
+     "newWords": [
+      "Theo"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aboboranao",
+      "color": "livrinhos-k630-aboboranao",
+      "talk": "livrinhos-k631-aboboranao"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "pumpkin"
+     }
+    },
+    {
+     "id": "o-time-que-perde",
+     "title": "O time que perde",
+     "pictureWords": [
+      "quadra",
+      "suco",
+      "medalha"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-otimequeperde",
+      "color": null,
+      "talk": "livrinhos-k631-otimequeperde"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "medal"
+     }
+    },
+    {
+     "id": "de-quem-e-a-manga",
+     "title": "De quem é a manga?",
+     "pictureWords": [
+      "manga",
+      "cerca",
+      "copo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-dequemeamanga",
+      "color": null,
+      "talk": "livrinhos-k631-dequemeamanga"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "mango"
+     }
+    },
+    {
+     "id": "maos-que-falam",
+     "title": "Mãos que falam",
+     "pictureWords": [
+      "mão",
+      "mãos",
+      "orelha",
+      "professora"
+     ],
+     "newWords": [
+      "aprende"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-maosquefalam",
+      "color": null,
+      "talk": "livrinhos-k631-maosquefalam"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "hand"
+     }
+    },
+    {
+     "id": "manu-passa-todos",
+     "title": "Manu passa todos",
+     "pictureWords": [
+      "Manu",
+      "corrida",
+      "apito"
+     ],
+     "newWords": [
+      "segredo",
+      "treino"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-manupassatodos",
+      "color": null,
+      "talk": "livrinhos-k631-manupassatodos"
+     },
+     "cover": null
+    },
+    {
+     "id": "presente-de-professor",
+     "title": "Presente de professor",
+     "pictureWords": [
+      "presente",
+      "caneca",
+      "flor"
+     ],
+     "newWords": [
+      "aprendeu"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-presentedeprofessor",
+      "color": null,
+      "talk": "livrinhos-k631-presentedeprofessor"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "present"
+     }
+    },
+    {
+     "id": "o-gari-e-o-urso",
+     "title": "O gari e o urso",
+     "pictureWords": [
+      "caminhão",
+      "gari",
+      "urso"
+     ],
+     "newWords": [
+      "tchau"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ogarieourso",
+      "color": null,
+      "talk": "livrinhos-k631-ogarieourso"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "o-bolo-murchou",
+     "title": "O bolo murchou",
+     "pictureWords": [
+      "forno",
+      "tigela",
+      "morango"
+     ],
+     "newWords": [
+      "creme"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-obolomurchou",
+      "color": "livrinhos-k630-obolomurchou",
+      "talk": "livrinhos-k631-obolomurchou"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "oven"
+     }
+    },
+    {
+     "id": "um-minuto-quietos",
+     "title": "Um minuto quietos",
+     "pictureWords": [
+      "orelha",
+      "ventilador",
+      "passarinho"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-umminutoquietos",
+      "color": null,
+      "talk": "livrinhos-k631-umminutoquietos"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "ear"
+     }
+    },
+    {
+     "id": "o-maracuja-da-turma",
+     "title": "O maracujá da turma",
+     "pictureWords": [
+      "folha",
+      "folhas",
+      "lagarta",
+      "borboleta"
+     ],
+     "newWords": [
+      "planta"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-omaracujadaturma",
+      "color": "livrinhos-k630-omaracujadaturma",
+      "talk": "livrinhos-k631-omaracujadaturma"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "leaf"
+     }
+    },
+    {
+     "id": "mergulho-na-banheira",
+     "title": "Mergulho na banheira",
+     "pictureWords": [
+      "snorkel",
+      "esponja",
+      "banheira"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-mergulhonabanheira",
+      "color": null,
+      "talk": "livrinhos-k631-mergulhonabanheira"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "snorkel"
+     }
+    },
+    {
+     "id": "o-caderno-novo",
+     "title": "O caderno novo",
+     "pictureWords": [
+      "caderno",
+      "lápis",
+      "borracha"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-ocadernonovo",
+      "color": "livrinhos-k630-ocadernonovo",
+      "talk": "livrinhos-k631-ocadernonovo"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "notebook"
+     }
+    },
+    {
+     "id": "visita-na-sala",
+     "title": "Visita na sala",
+     "pictureWords": [
+      "rã",
+      "cadeira",
+      "porta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-visitanasala",
+      "color": "livrinhos-k630-visitanasala",
+      "talk": "livrinhos-k631-visitanasala"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "sem-vento",
+     "title": "Sem vento",
+     "pictureWords": [
+      "cata-vento",
+      "nuvem",
+      "pé"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-semvento",
+      "color": null,
+      "talk": "livrinhos-k631-semvento"
+     },
+     "cover": null
+    },
+    {
+     "id": "o-musico-da-praca",
+     "title": "O músico da praça",
+     "pictureWords": [
+      "violino",
+      "cachorro",
+      "praça"
+     ],
+     "newWords": [
+      "praça"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-omusicodapraca",
+      "color": "livrinhos-k630-omusicodapraca",
+      "talk": "livrinhos-k631-omusicodapraca"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "violin"
+     }
+    },
+    {
+     "id": "de-lado-e-melhor",
+     "title": "De lado é melhor",
+     "pictureWords": [
+      "caranguejo",
+      "pedra",
+      "onda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-deladoemelhor",
+      "color": null,
+      "talk": "livrinhos-k631-deladoemelhor"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "crab"
+     }
+    },
+    {
+     "id": "a-capa-de-heroi",
+     "title": "A capa de herói",
+     "pictureWords": [
+      "capa",
+      "gato",
+      "cama"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-acapadeheroi",
+      "color": null,
+      "talk": "livrinhos-k631-acapadeheroi"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "cape"
+     }
+    },
+    {
+     "id": "quem-conta-os-erros",
+     "title": "Quem conta os erros?",
+     "pictureWords": [
+      "martim-pescador",
+      "rio",
+      "peixe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-quemcontaoserros",
+      "color": null,
+      "talk": "livrinhos-k631-quemcontaoserros"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "kingfisher"
+     }
+    },
+    {
+     "id": "o-no-do-neto",
+     "title": "O nó do neto",
+     "pictureWords": [
+      "rede",
+      "corda",
+      "peixe"
+     ],
+     "newWords": [
+      "aprende"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-onodoneto",
+      "color": null,
+      "talk": "livrinhos-k631-onodoneto"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "net"
+     }
+    },
+    {
+     "id": "carta-para-a-vovo",
+     "title": "Carta para a vovó",
+     "pictureWords": [
+      "carta",
+      "carteiro",
+      "bolo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-cartaparaavovo",
+      "color": null,
+      "talk": "livrinhos-k631-cartaparaavovo"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "envelope"
+     }
+    },
+    {
+     "id": "os-oculos-de-bernardo",
+     "title": "Os óculos de Bernardo",
+     "pictureWords": [
+      "óculos",
+      "árvore",
+      "nariz"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-osoculosdebernardo",
+      "color": null,
+      "talk": "livrinhos-k631-osoculosdebernardo"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "G",
+   "slug": "nivel-g",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível G | 2º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível G: sete páginas com diálogos, até três frases por página. Leitura para o 2º ano.",
+   "books": [
+    {
+     "id": "sopa-de-pedra",
+     "title": "Sopa de pedra",
+     "pictureWords": [
+      "pedra",
+      "panela",
+      "cenoura",
+      "batata",
+      "repolho",
+      "sopa",
+      "casaco"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-sopadepedra",
+      "color": null,
+      "talk": "livrinhos-k631-sopadepedra"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-festa-no-ceu",
+     "title": "A festa no céu",
+     "pictureWords": [
+      "urubu",
+      "arara",
+      "jabuti",
+      "violão",
+      "céu",
+      "pedra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-afestanoceu",
+      "color": null,
+      "talk": "livrinhos-k631-afestanoceu"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-raposa-volta-atras",
+     "title": "A raposa volta atrás",
+     "pictureWords": [
+      "raposa",
+      "caminho",
+      "uvas",
+      "sol",
+      "nuvens"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-araposavoltaatras",
+      "color": null,
+      "talk": "livrinhos-k631-araposavoltaatras"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "fox"
+     }
+    },
+    {
+     "id": "o-sol-e-o-vento",
+     "title": "O sol e o vento",
+     "pictureWords": [
+      "sol",
+      "nuvens",
+      "caminho",
+      "casaco",
+      "chapéu"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-osoleovento",
+      "color": null,
+      "talk": "livrinhos-k631-osoleovento"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "o-sino-no-novelo",
+     "title": "O sino no novelo",
+     "pictureWords": [
+      "rato",
+      "gato",
+      "sino",
+      "mesa",
+      "novelo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-osinononovelo",
+      "color": null,
+      "talk": "livrinhos-k631-osinononovelo"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "mouse"
+     }
+    },
+    {
+     "id": "a-lua-emagreceu",
+     "title": "A Lua emagreceu",
+     "pictureWords": [
+      "Lua",
+      "caderno",
+      "Sol",
+      "Terra",
+      "lápis"
+     ],
+     "newWords": [
+      "crescer"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-aluaemagreceu",
+      "color": "livrinhos-k630-aluaemagreceu",
+      "talk": "livrinhos-k631-aluaemagreceu"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-gota-viajante",
+     "title": "A gota viajante",
+     "pictureWords": [
+      "onda",
+      "nuvens",
+      "chuva",
+      "árvore",
+      "folha",
+      "horta",
+      "copo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-agotaviajante",
+      "color": null,
+      "talk": "livrinhos-k631-agotaviajante"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "cloudy"
+     }
+    },
+    {
+     "id": "a-geladeira-de-livros",
+     "title": "A geladeira de livros",
+     "pictureWords": [
+      "geladeira",
+      "pincel",
+      "livro",
+      "banco",
+      "mochila",
+      "estante"
+     ],
+     "newWords": [
+      "biblioteca"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ageladeiradelivros",
+      "color": null,
+      "talk": "livrinhos-k631-ageladeiradelivros"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "refrigerator"
+     }
+    },
+    {
+     "id": "o-onibus-de-cida",
+     "title": "O ônibus de Cida",
+     "pictureWords": [
+      "ônibus",
+      "mochila",
+      "relógio",
+      "boné",
+      "ponto",
+      "mão"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-oonibusdecida",
+      "color": null,
+      "talk": "livrinhos-k631-oonibusdecida"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "o-segredo-da-receita",
+     "title": "O segredo da receita",
+     "pictureWords": [
+      "pão",
+      "lápis",
+      "queijo",
+      "ovo",
+      "ovos",
+      "leite",
+      "massa",
+      "vovó"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-osegredodareceita",
+      "color": null,
+      "talk": "livrinhos-k631-osegredodareceita"
+     },
+     "cover": null
+    },
+    {
+     "id": "barulho-no-telhado",
+     "title": "Barulho no telhado",
+     "pictureWords": [
+      "lua",
+      "orelha",
+      "lanterna",
+      "morcego",
+      "mamão",
+      "semente",
+      "vovô"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-barulhonotelhado",
+      "color": null,
+      "talk": "livrinhos-k631-barulhonotelhado"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "o-skate-de-naomi",
+     "title": "O skate de Naomi",
+     "pictureWords": [
+      "skate",
+      "joelho",
+      "mão",
+      "pé",
+      "sol",
+      "praça"
+     ],
+     "newWords": [
+      "skate",
+      "desce"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oskatedenaomi",
+      "color": null,
+      "talk": "livrinhos-k631-oskatedenaomi"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "skateboard"
+     }
+    },
+    {
+     "id": "silencio-na-lagoa",
+     "title": "Silêncio na lagoa",
+     "pictureWords": [
+      "coruja",
+      "lagoa",
+      "rã",
+      "grilo",
+      "pato",
+      "sol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-silencionalagoa",
+      "color": null,
+      "talk": "livrinhos-k631-silencionalagoa"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "lake"
+     }
+    },
+    {
+     "id": "o-lobo-e-o-livro",
+     "title": "O lobo e o livro",
+     "pictureWords": [
+      "porta",
+      "chave",
+      "lobo",
+      "porquinho",
+      "livro",
+      "poltrona",
+      "caneca"
+     ],
+     "newWords": [
+      "toc"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-oloboeolivro",
+      "color": null,
+      "talk": "livrinhos-k631-oloboeolivro"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "wolf"
+     }
+    },
+    {
+     "id": "a-crina-do-cavalo",
+     "title": "A crina do cavalo",
+     "pictureWords": [
+      "cavalo",
+      "sol",
+      "pente",
+      "vovô",
+      "cerca",
+      "lua",
+      "laço"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-acrinadocavalo",
+      "color": null,
+      "talk": "livrinhos-k631-acrinadocavalo"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "horse"
+     }
+    },
+    {
+     "id": "tchau-trem",
+     "title": "Tchau, trem!",
+     "pictureWords": [
+      "trem",
+      "mão",
+      "relógio",
+      "mochila",
+      "rio",
+      "cerca"
+     ],
+     "newWords": [
+      "tchau"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-tchautrem",
+      "color": null,
+      "talk": "livrinhos-k631-tchautrem"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-segunda-corrida",
+     "title": "A segunda corrida",
+     "pictureWords": [
+      "coelho",
+      "jabuti",
+      "caminho",
+      "corda",
+      "pato"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-asegundacorrida",
+      "color": null,
+      "talk": "livrinhos-k631-asegundacorrida"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "rabbit"
+     }
+    },
+    {
+     "id": "que-horas-sao",
+     "title": "Que horas são?",
+     "pictureWords": [
+      "relógio",
+      "relógios",
+      "despertador",
+      "chave",
+      "caneca",
+      "orelha",
+      "pão"
+     ],
+     "newWords": [
+      "ronc"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-quehorassao",
+      "color": null,
+      "talk": "livrinhos-k631-quehorassao"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "clock"
+     }
+    },
+    {
+     "id": "dois-olhos-no-rio",
+     "title": "Dois olhos no rio",
+     "pictureWords": [
+      "canoa",
+      "colete",
+      "rio",
+      "jacaré",
+      "binóculo",
+      "sol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-doisolhosnorio",
+      "color": null,
+      "talk": "livrinhos-k631-doisolhosnorio"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "canoe"
+     }
+    },
+    {
+     "id": "a-torneira-pinga",
+     "title": "A torneira pinga",
+     "pictureWords": [
+      "torneira",
+      "cama",
+      "balde",
+      "caixa",
+      "chave",
+      "regador",
+      "horta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-atorneirapinga",
+      "color": null,
+      "talk": "livrinhos-k631-atorneirapinga"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "faucet"
+     }
+    },
+    {
+     "id": "a-menina-da-foto",
+     "title": "A menina da foto",
+     "pictureWords": [
+      "foto",
+      "caixa",
+      "espelho",
+      "vovó",
+      "mão",
+      "estante",
+      "urso"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-ameninadafoto",
+      "color": null,
+      "talk": "livrinhos-k631-ameninadafoto"
+     },
+     "cover": null
+    },
+    {
+     "id": "metade-para-cada-um",
+     "title": "Metade para cada um",
+     "pictureWords": [
+      "fita",
+      "cama",
+      "porta",
+      "interruptor",
+      "abajur",
+      "mão",
+      "lixeira"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-metadeparacadaum",
+      "color": null,
+      "talk": "livrinhos-k631-metadeparacadaum"
+     },
+     "cover": null
+    },
+    {
+     "id": "o-bilhete-no-bolso",
+     "title": "O bilhete no bolso",
+     "pictureWords": [
+      "espelho",
+      "casaco",
+      "papel",
+      "caixa",
+      "chuva",
+      "ônibus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-obilhetenobolso",
+      "color": null,
+      "talk": "livrinhos-k631-obilhetenobolso"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "coat"
+     }
+    },
+    {
+     "id": "barulho-de-casa",
+     "title": "Barulho de casa",
+     "pictureWords": [
+      "rato",
+      "prédio",
+      "carro",
+      "milho",
+      "grilo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-barulhodecasa",
+      "color": null,
+      "talk": "livrinhos-k631-barulhodecasa"
+     },
+     "cover": null
+    },
+    {
+     "id": "dormir-fora-de-casa",
+     "title": "Dormir fora de casa",
+     "pictureWords": [
+      "pijama",
+      "cachorro",
+      "cama",
+      "relógio",
+      "travesseiro",
+      "lua",
+      "pão"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-dormirforadecasa",
+      "color": null,
+      "talk": "livrinhos-k631-dormirforadecasa"
+     },
+     "cover": {
+      "theme": "clothing",
+      "noun": "pajamas"
+     }
+    },
+    {
+     "id": "boa-noite-dinossauro",
+     "title": "Boa noite, dinossauro",
+     "pictureWords": [
+      "chave",
+      "tiranossauro",
+      "tricerátope",
+      "lanterna",
+      "interruptor",
+      "lua"
+     ],
+     "newWords": [
+      "crec"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-boanoitedinossauro",
+      "color": null,
+      "talk": "livrinhos-k631-boanoitedinossauro"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
+     }
+    },
+    {
+     "id": "a-melhor-desculpa",
+     "title": "A melhor desculpa",
+     "pictureWords": [
+      "caderno",
+      "nuvem",
+      "professora",
+      "cachorro",
+      "carteira",
+      "lápis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-amelhordesculpa",
+      "color": null,
+      "talk": "livrinhos-k631-amelhordesculpa"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "notebook"
+     }
+    },
+    {
+     "id": "atras-do-arco-iris",
+     "title": "Atrás do arco-íris",
+     "pictureWords": [
+      "arco-íris",
+      "capacete",
+      "bicicleta",
+      "caminho",
+      "chuva",
+      "sol",
+      "poça"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-atrasdoarcoiris",
+      "color": null,
+      "talk": "livrinhos-k631-atrasdoarcoiris"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainbow"
+     }
+    },
+    {
+     "id": "chuva-ou-sol",
+     "title": "Chuva ou sol?",
+     "pictureWords": [
+      "guarda-chuva",
+      "sorvete",
+      "sol",
+      "chuva",
+      "mão",
+      "vovó",
+      "arco-íris"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-chuvaousol",
+      "color": null,
+      "talk": "livrinhos-k631-chuvaousol"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "umbrella"
+     }
+    },
+    {
+     "id": "a-pedra-da-rua",
+     "title": "A pedra da rua",
+     "pictureWords": [
+      "pedra",
+      "bicicleta",
+      "tinta",
+      "pincel",
+      "mão",
+      "praça",
+      "girassol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-apedradarua",
+      "color": null,
+      "talk": "livrinhos-k631-apedradarua"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "rock"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "nivel-h",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível H | 2º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível H: sete páginas, histórias e textos informativos mais longos. Leitura para o 2º ano.",
+   "books": [
+    {
+     "id": "xadrez-na-praca",
+     "title": "Xadrez na praça",
+     "pictureWords": [
+      "banco",
+      "chapéu",
+      "xadrez",
+      "relógio",
+      "mão",
+      "pipoca"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-xadreznapraca",
+      "color": null,
+      "talk": "livrinhos-k631-xadreznapraca"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "chess"
+     }
+    },
+    {
+     "id": "a-internet-caiu",
+     "title": "A internet caiu",
+     "pictureWords": [
+      "televisão",
+      "controle",
+      "pipoca",
+      "baralho",
+      "sofá",
+      "luz"
+     ],
+     "newWords": [
+      "internet"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ainternetcaiu",
+      "color": null,
+      "talk": "livrinhos-k631-ainternetcaiu"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "cards"
+     }
+    },
+    {
+     "id": "o-nome-do-cachorro",
+     "title": "O nome do cachorro",
+     "pictureWords": [
+      "cachorro",
+      "papel",
+      "quadro",
+      "bola",
+      "tigela",
+      "porta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-onomedocachorro",
+      "color": null,
+      "talk": "livrinhos-k631-onomedocachorro"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "dog"
+     }
     }
    ]
   }

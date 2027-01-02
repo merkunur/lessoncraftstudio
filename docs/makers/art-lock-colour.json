@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1873,
+ "count": 1874,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -1875,6 +1875,7 @@
   "zoo animals/moose": "31375a09e4d9e0199b72e99f5fd4a67379b42891",
   "zoo animals/otter": "de454597fed5c66dce2d7e4eadd15f9dce4320c7",
   "zoo animals/reindeer": "83425ed05a9c0b9adfbafcab74fdafa61893a7e7",
+  "zoo animals/sloth": "9d1fd1471b051f6298ad287236e1ccaaa9605d0e",
   "zoo animals/snake": "bce793d05114f252276eec1cd96319801ac1a9b7"
  },
  "meta": {
@@ -14672,6 +14673,12 @@
    "vocabKey": "reindeer",
    "row": "#341 drawings-needed-10b.json, #341 new-drawings-10b.json",
    "accepted": "2026-12-06"
+  },
+  "zoo animals/sloth": {
+   "kind": "redraw",
+   "vocabKey": "sloth",
+   "row": "#art-sloth (2027-01-02: orange, sitting, long tail: no sloth) drawings-needed-10b.json",
+   "accepted": "2027-01-02"
   },
   "zoo animals/snake": {
    "kind": "new",

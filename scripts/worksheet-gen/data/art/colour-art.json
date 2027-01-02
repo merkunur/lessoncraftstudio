@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1894,
+ "count": 1895,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -77550,6 +77550,45 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "zoo animals/sloth": {
+   "kind": "redraw",
+   "vocabKey": "sloth",
+   "set": "colour",
+   "file": "sloth@3x.webp",
+   "svgSha1": "9d1fd1471b051f6298ad287236e1ccaaa9605d0e",
+   "render": {
+    "512": "473ae481b95061413522c4cfb788de81a5cd17d0",
+    "3x": "e03187d102e7cb7b6dfa6dc5a111dd0508b6cb8f"
+   },
+   "frame": {
+    "long": 0.958984375,
+    "cx": 0.498046875,
+    "cy": 0.5065104166666666,
+    "n": 20,
+    "scope": "theme"
+   },
+   "derived": {
+    "extent": [
+     0.9583333333333334,
+     0.018880208333333332,
+     0.8587239583333334,
+     0.07747395833333333
+    ],
+    "masks": {
+     "a": "00000000000030000c339ffeffffffffffcc039ddc03bdfe07bdfe07bdfe0ffdfe1ffdfe3ffffe3ffffe3ffffe3ffffe3ffffe1fffff1ffffe07fffc007ff0001fe0000100000000",
+     "i": "300000631cee7ffffffffffffffcce039cee07bdee07bdee07bdfe07bdfe1ffdff1ffdff3fffff3fffff7fffff7fffff3fffff3fffff3fffff1ffffe07fffc007ff8001ff00007c0"
+    },
+    "ink": {
+     "l": 0.019,
+     "t": 0.077,
+     "w": 0.958,
+     "h": 0.859,
+     "foot": 0.623
+    }
+   },
+   "review": {},
+   "since": "2027-01-02"
   },
   "zoo animals/snake": {
    "kind": "new",

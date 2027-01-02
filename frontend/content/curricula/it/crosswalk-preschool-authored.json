@@ -2162,14 +2162,18 @@
    "rows": [
     {
      "id": "INF25.F14",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "INF25.4.O1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
     }
    ],
-   "why": "What a talk is for: to ask, explain or settle a quarrel."
+   "why": "In «A che cosa serve parlare? Chiedo, spiego, faccio pace» (ultimo anno della scuola dell’infanzia) the child works at this goal: «utilizzare il linguaggio orale per esprimersi, interagire con gli altri, raccontare e inventare storie, anche …» and «Saper utilizzare la lingua italiana in maniera appropriata, per comprendere parole e discorsi» and «Avvalersi della lingua italiana per produrre e comprendere semplici enunciati a partire dalle occasioni …»."
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -2483,9 +2487,13 @@
     {
      "id": "INF25.1.C2",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
     }
    ],
-   "why": "A story tied to one's own life."
+   "why": "In «Questa storia mi fa venire in mente…» (ultimo anno della scuola dell’infanzia) the child works at this goal: «utilizzare il linguaggio orale per esprimersi, interagire con gli altri, raccontare e inventare storie, anche …»."
   },
   "K:naming-and-action-words": {
    "rows": [

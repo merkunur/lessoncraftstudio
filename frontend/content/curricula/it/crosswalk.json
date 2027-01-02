@@ -9908,12 +9908,17 @@
     },
     {
      "id": "INF25.F14",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
      "id": "INF25.4.O1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -10458,6 +10463,11 @@
      "id": "INF25.1.C2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "teaches",
+     "grade": "K"
     },
     {
      "id": "ITA25.C4",

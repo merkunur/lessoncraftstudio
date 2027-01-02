@@ -2556,19 +2556,6 @@
    ],
    "why": "Ways of helping oneself when a text is not understood."
   },
-  "K:new-word-in-a-story": {
-   "rows": [
-    {
-     "id": "EF35LP05",
-     "rel": "prepares"
-    },
-    {
-     "id": "EI03EF01",
-     "rel": "prepares"
-    }
-   ],
-   "why": "A new word understood from the story and the picture."
-  },
   "K:author-illustrator-story": {
    "rows": [
     {
@@ -2854,19 +2841,6 @@
    ],
    "why": "New words of the reading found in pictures and used."
   },
-  "K:speak-clearly": {
-   "rows": [
-    {
-     "id": "EF15LP09",
-     "rel": "teaches"
-    },
-    {
-     "id": "EI03EO04",
-     "rel": "teaches"
-    }
-   ],
-   "why": "Loud enough, looking at the listeners, one idea at a time."
-  },
   "K:pictures-and-words": {
    "rows": [
     {
@@ -2883,19 +2857,6 @@
     }
    ],
    "why": "A part of the story matched to its picture."
-  },
-  "K:compare-two-stories": {
-   "rows": [
-    {
-     "id": "EF01LP26",
-     "rel": "prepares"
-    },
-    {
-     "id": "EI03EF04",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The same and the different in two stories; comparing two texts is no objective by itself here."
   },
   "K:types-of-texts": {
    "rows": [
@@ -2922,23 +2883,6 @@
     }
    ],
    "why": "Letters, signs, packages and what each is for."
-  },
-  "K:fairy-tale-fable-rhyme": {
-   "rows": [
-    {
-     "id": "EI03EF07",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF15LP15",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF12LP19",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Conto, fábula and parlenda known by their beginnings."
   },
   "K:rhyme-and-beat-in-poems": {
    "rows": [
@@ -10196,23 +10140,6 @@
    ],
    "why": "Features of the body and the place where a living thing lives; European animals."
   },
-  "2:body-parts-food-water-air": {
-   "rows": [
-    {
-     "id": "EF03CI04",
-     "rel": "teaches"
-    },
-    {
-     "id": "EF02CI04",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF03CI06",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Parts of the body and how an animal eats, drinks and breathes."
-  },
   "2:schoolyard-survey": {
    "rows": [
     {
@@ -10489,15 +10416,6 @@
    ],
    "why": "Acts that make the air dirty, transport among them."
   },
-  "2:rolling-vehicles": {
-   "rows": [
-    {
-     "id": "EF02CI02",
-     "rel": "prepares"
-    }
-   ],
-   "why": "A cart built and tried; only one thing changed at a time."
-  },
   "2:forest-species-hunt": {
    "rows": [
     {
@@ -10519,15 +10437,6 @@
     }
    ],
    "why": "Small animals looked at closely and set free."
-  },
-  "2:stable-tower": {
-   "rows": [
-    {
-     "id": "EF02CI02",
-     "rel": "prepares"
-    }
-   ],
-   "why": "What helps a tower to stand."
   },
   "2:food-chains": {
    "rows": [
@@ -10580,19 +10489,6 @@
     }
    ],
    "why": "Water that goes into the air, noted day by day; the ciclo da água stands in the 5º ano."
-  },
-  "2:filter-water": {
-   "rows": [
-    {
-     "id": "EF04CI01",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF03GE09",
-     "rel": "prepares"
-    }
-   ],
-   "why": "A filter of gravel and sand; in Brazil the clay filtro de barro is known at home."
   },
   "2:safe-material-tests": {
    "rows": [
@@ -10775,28 +10671,6 @@
     }
    ],
    "why": "Small water animals named and set free; with regard to dengue no standing water is touched."
-  },
-  "3:life-in-a-lake": {
-   "rows": [
-    {
-     "id": "EF04CI04",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF03CI04",
-     "rel": "prepares"
-    }
-   ],
-   "why": "A Swedish lake; the food chain in the water serves, the animals do not."
-  },
-  "3:life-by-the-sea": {
-   "rows": [
-    {
-     "id": "EF03CI04",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Animals of a Swedish shore; Brazil has its own coast with other animals."
   },
   "3:the-eye": {
    "rows": [
@@ -12731,19 +12605,6 @@
    ],
    "why": "A vote read from tally marks."
   },
-  "2:two-accounts": {
-   "rows": [
-    {
-     "id": "EF03HI03",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF02HI08",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Two reports of one day compared."
-  },
   "2:why-town-changed": {
    "rows": [
     {
@@ -13153,32 +13014,6 @@
     }
    ],
    "why": "People of the town and what they do for it."
-  },
-  "2:service-to-community": {
-   "rows": [
-    {
-     "id": "EF02HI02",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF01HI03",
-     "rel": "prepares"
-    }
-   ],
-   "why": "A campaign for the community planned: mutirão."
-  },
-  "2:money-then-now": {
-   "rows": [
-    {
-     "id": "EF05HI06",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF02HI04",
-     "rel": "prepares"
-    }
-   ],
-   "why": "From barter to Pix: ways of paying in order."
   },
   "3:compass-and-sun": {
    "rows": [
@@ -14871,19 +14706,6 @@
    ],
    "why": "A campaign that helps and an advertisement that sells."
   },
-  "1:common-food-allergies": {
-   "rows": [
-    {
-     "id": "EF05CI08",
-     "rel": "prepares"
-    },
-    {
-     "id": "EF01CI03",
-     "rel": "prepares"
-    }
-   ],
-   "why": "A friend who must not eat something and how to keep the friend safe."
-  },
   "2:safe-by-bus": {
    "rows": [
     {
@@ -16418,7 +16240,6 @@
   "P:be-seen": "Reflectors for dark winter mornings: not a matter of Brazilian schools; trânsito is taught with crossing, seat belt and lights.",
   "1:conifers": "Spruce, pine and fir of northern forests; the Brazilian conifer is the araucária, a page of its own.",
   "1:spring-flowers": "Flowers that come out after a northern winter; they do not grow in most of Brazil.",
-  "1:animal-tracks": "Tracks in snow of northern animals; the idea would need Brazilian animals in mud and sand.",
   "1:winter-birds": "Birds at a feeder in a northern winter.",
   "1:scientists-sky-and-life": "Three U.S. scientists; no habilidade asks for persons of science in these years.",
   "2:scientists-who-help": "Scientists of other countries; no habilidade of these years asks for persons of science.",

@@ -1740,19 +1740,6 @@
    ],
    "why": "Hand and eye together, more and more exactly."
   },
-  "K:book-parts": {
-   "rows": [
-    {
-     "id": "F3.LEN.22.G2.1",
-     "rel": "prepares"
-    },
-    {
-     "id": "F2.LEN.5.GP3.2",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Cover, title and author found; the programme asks for it in 2nd grade."
-  },
   "K:books-screens-sounds": {
    "rows": [
     {
@@ -2152,19 +2139,6 @@
    ],
    "why": "A story told again in its order. A story told with its pictures in a logical order."
   },
-  "K:problem-and-solution": {
-   "rows": [
-    {
-     "id": "F2.LEN.2.GP1.3",
-     "rel": "teaches"
-    },
-    {
-     "id": "F3.LEN.25.G1.2",
-     "rel": "prepares"
-    }
-   ],
-   "why": "What happened in the story and how it ended."
-  },
   "K:story-questions": {
    "rows": [
     {
@@ -2286,15 +2260,6 @@
    ],
    "why": "Spoken steps carried out, with words of place."
   },
-  "K:listen-to-an-explanation": {
-   "rows": [
-    {
-     "id": "F3.LEN.15.G1.2",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Listening to somebody, before telling it again."
-  },
   "K:talk-rules": {
    "rows": [
     {
@@ -2383,19 +2348,6 @@
     }
    ],
    "why": "Greeting, asking a name and asking for what one needs. Words of another language used; the indigenous ones are still to come."
-  },
-  "K:follow-steps-in-order": {
-   "rows": [
-    {
-     "id": "F3.LEN.9.G1.1",
-     "rel": "prepares"
-    },
-    {
-     "id": "F3.LEN.9.G1.2",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Steps heard, said again and done in order."
   },
   "K:teach-a-game": {
    "rows": [

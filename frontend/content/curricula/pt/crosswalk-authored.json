@@ -5532,9 +5532,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:compare-two-stories": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English reading of Kindergarten (Part 12.3: comparing the adventures of the characters in two read-aloud stories); the skill is not bound to English, but the stories are. Read it against the wording when the story units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "EF01LP26",
+     "rel": "prepares"
+    },
+    {
+     "id": "EI03EF04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Duas histórias com um lobo: igual ou diferente?” (último ano da educação infantil) the child works at this goal: «Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:first-middle-last-sound": {
    "none": "not yet read against this curriculum",
@@ -6550,9 +6559,18 @@
    "review": "batch-s2 2026-11-25"
   },
   "2:two-accounts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "rows": [
+    {
+     "id": "EF03HI03",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF02HI08",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Um passeio, dois jeitos de contar” (2º ano) the child works at this goal: «Compilar histórias da família e/ou da comunidade registradas em diferentes fontes».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
@@ -7551,14 +7569,36 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "2:stable-tower": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "EF02CI02",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Uma torre que não cai” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:rolling-vehicles": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "EF02CI02",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “O carrinho de sucata vai longe?” (1º ano) the child works at this goal: «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …» and «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:build-to-plan": {
    "none": "not yet read against this curriculum",
@@ -8163,9 +8203,14 @@
    "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "1:animal-tracks": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Quem passou por aqui? Pistas e pegadas” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
@@ -8209,9 +8254,18 @@
    ]
   },
   "2:filter-water": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "rows": [
+    {
+     "id": "EF04CI01",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF03GE09",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Filtro de areia: a água turva fica clara?” (3º ano) the child works at this goal: «Investigar os usos dos recursos naturais, com destaque para os usos da água em atividades cotidianas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
@@ -8264,9 +8318,26 @@
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "2:money-then-now": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "rows": [
+    {
+     "id": "EF05HI06",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF02HI04",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF02HI09",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02HI05",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Da troca ao Pix: a história do dinheiro” (2º ano) the child works at this goal: «Identificar objetos e documentos pessoais que remetam à própria experiência no âmbito da família e/ou da …» and «Selecionar objetos e documentos pessoais e de grupos próximos ao seu convívio e compreender sua função, seu …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:ice-age-traces": {
    "none": "not yet read against this curriculum",
@@ -8471,8 +8542,22 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "K:new-word-in-a-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "EF35LP05",
+     "rel": "prepares"
+    },
+    {
+     "id": "EI03EF01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03EF03",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Que palavra é essa? Descubro pela história” (último ano da educação infantil) the child works at this goal: «Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita …» and «Escolher e folhear livros, procurando orientar-se por temas e ilustrações e tentando identificar palavras …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:new-word-in-a-fact-text": {
    "none": "not yet read against this curriculum",
@@ -8532,8 +8617,22 @@
    "review": "pt-adapt-lit"
   },
   "K:speak-clearly": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "EF15LP09",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03EO04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03EF01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Eu me sinto… porque…: falo a ideia inteira” (último ano da educação infantil) the child works at this goal: «Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:author-study": {
    "none": "not yet read against this curriculum",
@@ -8963,8 +9062,22 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "1:common-food-allergies": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "EF05CI08",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF01CI03",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF01CI04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Meu colega tem alergia” (1º ano) the child works at this goal: «Comparar características físicas entre os colegas, reconhecendo a diversidade e a importância da valorização …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:big-feelings-and-stress": {
    "none": "not yet read against this curriculum",
@@ -9295,8 +9408,22 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "2:service-to-community": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "EF02HI02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01HI03",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF02HI01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Mutirão da turma: um plano para o jardim” (2º ano) the child works at this goal: «Identificar e descrever práticas e papéis sociais que as pessoas exercem em diferentes comunidades» and «Reconhecer espaços de sociabilidade e identificar os motivos que aproximam e separam as pessoas em diferentes …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
@@ -9628,8 +9755,22 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "2:body-parts-food-water-air": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "EF03CI04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02CI04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03CI06",
+     "rel": "prepares"
+    }
+   ],
+   "why": "In “Bicos, dentes e trombas: como os bichos comem” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:pushes-change-shape-motion": {
    "none": "not yet read against this curriculum",
@@ -9758,8 +9899,26 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:fairy-tale-fable-rhyme": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "EI03EF07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF15LP15",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF12LP19",
+     "rel": "prepares"
+    },
+    {
+     "id": "EI03EF08",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Conto de fadas, fábula ou parlenda?” (último ano da educação infantil) the child works at this goal: «Levantar hipóteses sobre gêneros textuais veiculados em portadores conhecidos, recorrendo a estratégias de …» and «Selecionar livros e textos de gêneros conhecidos para a leitura de um adulto e/ou para sua própria leitura …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:rhyme-and-beat-in-poems": {
    "none": "not yet read against this curriculum",
@@ -12159,14 +12318,32 @@
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   },
   "3:life-in-a-lake": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "rows": [
+    {
+     "id": "EF04CI04",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF03CI04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Quem vive na lagoa?” (3º ano) the child works at this goal: «Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos …».",
+   "review": "plan-gap 2026-12-31"
   },
   "3:life-by-the-sea": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "rows": [
+    {
+     "id": "EF03CI04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03CI06",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Costão rochoso: viver entre as ondas” (3º ano) the child works at this goal: «Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos …» and «Comparar alguns animais e organizar grupos com base em características externas comuns (presença de penas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "3:pond-dipping-field-sheet": {
    "none": "not yet read against this curriculum",
@@ -12906,20 +13083,32 @@
     {
      "id": "EF03LP11",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches"
     }
    ],
-   "why": "The child follows a drawing step by step, builds a card with a lever and a paper fastener, marks the turning point, moves the fastener and writes what changed.",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "why": "In “O cartão que se mexe: tira e colchete” (1º ano) the child works at this goal: «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:joining-materials": {
    "rows": [
     {
      "id": "EF02CI02",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches"
     }
    ],
-   "why": "The child chooses glue, thread, nails, string or a fastener for joining two materials, joins two pieces, pulls to test the joint and says what can be taken apart again.",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "why": "In “Colar, costurar, amarrar: como eu junto?” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …» and «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:what-rots": {
    "rows": [
@@ -12982,10 +13171,18 @@
     {
      "id": "EF04CI04",
      "rel": "prepares"
+    },
+    {
+     "id": "EF03CI04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03HI10",
+     "rel": "teaches"
     }
    ],
-   "why": "The child orders how poisons in the water reached the sea eagle and the otter through the fish, and how the ban and people helped the animals back.",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "why": "In “Eles voltaram: a jubarte e o mico-leão-dourado” (3º ano) the child works at this goal: «Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos …» and «Identificar as diferenças entre o espaço doméstico, os espaços públicos e as áreas de conservação ambiental …».",
+   "review": "plan-gap 2026-12-31"
   },
   "3:improve-the-school-bag": {
    "none": "no goal of this curriculum for these grades asks for the improvement of an everyday object",
@@ -13194,10 +13391,14 @@
     {
      "id": "EF02GE06",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01CI06",
+     "rel": "teaches"
     }
    ],
-   "why": "The child colours the hours it has slept every night for a week, compares the nights and learns what the body and the brain do while we sleep.",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "why": "In “Por que a gente dorme?” (1º ano) the child works at this goal: «Selecionar exemplos de como a sucessão de dias e noites orienta o ritmo de atividades diárias de seres …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:playground-games": {
    "rows": [
@@ -13496,15 +13697,15 @@
    "rows": [
     {
      "id": "EI03EF04",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF01LP26",
      "rel": "prepares"
     }
    ],
-   "why": "The child follows a cumulative tale, joins in with its refrain and tells who comes next.",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "why": "In “A história que cresce: quem chega depois?” (último ano da educação infantil) the child works at this goal: «Recontar histórias ouvidas e planejar coletivamente roteiros de vídeos e de encenações, definindo os …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:character-feelings": {
    "rows": [
@@ -14745,10 +14946,18 @@
     {
      "id": "EF02CI04",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02CI05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02CI06",
+     "rel": "teaches"
     }
    ],
-   "why": "The child looks at a snail through a lens, draws only what is seen, labels the parts and corrects a drawing. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Desenho de observação: o feijão na luz e no armário” (2º ano) the child works at this goal: «Investigar a importância da água e da luz para a manutenção da vida de plantas em geral» and «Identificar as principais partes de uma planta (raiz, caule, folhas, flores e frutos) e a função desempenhada …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:living-things-on-a-plan": {
    "rows": [
@@ -15283,11 +15492,15 @@
    "rows": [
     {
      "id": "EI03EO03",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03CO02",
+     "rel": "teaches"
     }
    ],
-   "why": "The child hears the explanation of a task, circles the things needed and says or numbers what to do first and next. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Do que a gente precisa? Escuto e preparo” (último ano da educação infantil) the child works at this goal: «Ampliar as relações interpessoais, desenvolvendo atitudes de participação e cooperação» and «Expressar as etapas para a realização de uma tarefa de forma clara e ordenada».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:make-the-sounds": {
    "rows": [
@@ -15408,10 +15621,14 @@
     {
      "id": "EI03EO07",
      "rel": "teaches"
+    },
+    {
+     "id": "EI03EF01",
+     "rel": "teaches"
     }
    ],
-   "why": "The child says why someone speaks: to make laugh, to explain, to ask or to make up, and picks the sentence that ends a quarrel.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Para que a gente fala? Peço, explico, faço as pazes” (último ano da educação infantil) the child works at this goal: «Expressar ideias, desejos e sentimentos sobre suas vivências, por meio da linguagem oral e escrita (escrita …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:opinions-i-hear": {
    "rows": [
@@ -15505,11 +15722,15 @@
    "rows": [
     {
      "id": "EF01CI02",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01HI01",
+     "rel": "teaches"
     }
    ],
-   "why": "The child counts milk teeth and permanent teeth, names the kinds and matches each to its job. A goal marked as extended is already passed: the page goes further.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Dente de leite, dente permanente” (1º ano) the child works at this goal: «Identificar aspectos do seu crescimento por meio do registro das lembranças particulares ou de lembranças dos …» and «Localizar, nomear e representar graficamente (por meio de desenhos) partes do corpo humano e explicar suas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:inside-a-tooth": {
    "rows": [
@@ -15525,25 +15746,25 @@
    "rows": [
     {
      "id": "EF02CI04",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child predicts and counts on which side woodlice stay, concludes and tells which one thing was changed. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Tatuzinho-de-jardim: seco ou úmido?” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:animal-senses": {
    "rows": [
     {
      "id": "EF02CI04",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF03CI04",
      "rel": "prepares"
     }
    ],
-   "why": "The child matches the organ of an animal to a sense and compares it with its own senses. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Faro, bigodes, ouvidos: os sentidos dos bichos” (2º ano) the child works at this goal: «Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:relations-between-living-things": {
    "rows": [
@@ -15554,10 +15775,14 @@
     {
      "id": "EF04CI04",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02CI06",
+     "rel": "teaches"
     }
    ],
-   "why": "The child sorts what one living thing finds with another: food, shelter, protection, transport. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In “Quem precisa de quem? Comida, abrigo, carona” (2º ano) the child works at this goal: «Identificar as principais partes de uma planta (raiz, caule, folhas, flores e frutos) e a função desempenhada …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:freeze-and-weigh": {
    "rows": [
@@ -16317,21 +16542,29 @@
    "rows": [
     {
      "id": "EF01CI03",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child puts the steps before cooking in order, tells clean from not clean and writes two things to do before cooking. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-6, 2026-12-23"
+   "why": "In “Cozinha limpa: antes do lanche da turma” (1º ano) the child works at this goal: «Discutir as razões pelas quais os hábitos de higiene do corpo (lavar as mãos antes de comer, escovar os …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:my-invention": {
    "rows": [
     {
      "id": "EF02CI02",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches"
     }
    ],
-   "why": "The child matches a problem to a thing that helps, draws and names an invention of its own, tells what it does and makes it better. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-6, 2026-12-23"
+   "why": "In “Minha invenção: um problema, uma ideia” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …» and «Descrever e comparar diferentes tipos de moradia ou objetos de uso cotidiano (brinquedos, roupas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:why-17-may": {
    "none": "no skill of the BNCC registered here asks for the national day of Norway and its reason",
@@ -16370,10 +16603,14 @@
     {
      "id": "EF04CI08",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01CI03",
+     "rel": "teaches"
     }
    ],
-   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-6, 2026-12-23"
+   "why": "In “Resfriado, catapora, piolho: o que passa de um a outro?” (1º ano) the child works at this goal: «Discutir as razões pelas quais os hábitos de higiene do corpo (lavar as mãos antes de comer, escovar os …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:vegetable-soup": {
    "rows": [
@@ -16436,10 +16673,18 @@
     {
      "id": "EF03HI08",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02HI03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02HI05",
+     "rel": "teaches"
     }
    ],
-   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-6, 2026-12-23"
+   "why": "In “A casa de 1970: o que já existia?” (2º ano) the child works at this goal: «Selecionar situações cotidianas que remetam à percepção de mudança, pertencimento e memória» and «Selecionar objetos e documentos pessoais e de grupos próximos ao seu convívio e compreender sua função, seu …».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:goods-on-a-journey": {
    "rows": [
@@ -16847,11 +17092,11 @@
     },
     {
      "id": "EF03GE10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child puts the way of water from the rain to the tap in order, reckons litres, tells the water company from the water board and explains why paint in the ditch is bad. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-7, 2026-12-23"
+   "why": "In “Da represa à torneira: a estação de tratamento” (3º ano) the child works at this goal: «Identificar os cuidados necessários para utilização da água na agricultura e na geração de energia de modo a …».",
+   "review": "plan-gap 2026-12-31"
   },
   "3:dutch-provinces": {
    "rows": [
@@ -17751,8 +17996,18 @@
    "review": "fi-crosswalk 2026-12-25"
   },
   "2:feasts-of-life": {
-   "none": "no skill of the BNCC registered here asks for the feasts of a human life in the second class",
-   "review": "fi-crosswalk 2026-12-25"
+   "rows": [
+    {
+     "id": "EF02ER03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02ER02",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Grandes dias: o álbum de uma família” (2º ano) the child works at this goal: «Identificar as diferentes formas de registro das memórias pessoais, familiares e escolares (fotos, músicas …» and «Identificar costumes, crenças e formas diversas de viver em variados ambientes de convivência».",
+   "review": "plan-gap 2026-12-31"
   },
   "3:finnish-rock-paintings": {
    "none": "no skill of the BNCC registered here asks for finds from prehistory",
@@ -18011,8 +18266,18 @@
    "review": "lead, 2026-12-30"
   },
   "2:interview-a-worker": {
-   "none": "an interview with an adult about the work, for the Danish lessons on money and jobs; goals here about jobs are carried by the points on tools and skills and on earning money",
-   "review": "lead, 2026-12-30"
+   "rows": [
+    {
+     "id": "EF02HI10",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02HI02",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Entrevista: qual é o seu trabalho?” (2º ano) the child works at this goal: «Identificar diferentes formas de trabalho existentes na comunidade em que vive, seus significados, suas …» and «Identificar e descrever práticas e papéis sociais que as pessoas exercem em diferentes comunidades».",
+   "review": "plan-gap 2026-12-31"
   },
   "2:pentecost": {
    "none": "the story and the feast of Pentecost in Denmark; goals here about the feasts of the year are carried by the points on the feasts of life and on the holidays of this country",
@@ -18139,12 +18404,24 @@
    "review": "lead, 2026-12-31"
   },
   "1:signals-of-my-body": {
-   "none": "the other 68 types already stand under their points",
-   "review": "lead, 2026-12-31"
+   "rows": [
+    {
+     "id": "EF01CI02",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Fome, sede, sono: o corpo avisa” (1º ano) the child works at this goal: «Localizar, nomear e representar graficamente (por meio de desenhos) partes do corpo humano e explicar suas …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:repair-school-things": {
-   "none": "the other 68 types already stand under their points",
-   "review": "lead, 2026-12-31"
+   "rows": [
+    {
+     "id": "EF01CI01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “O hospital das coisas: conserto antes de jogar fora” (1º ano) the child works at this goal: «Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua …».",
+   "review": "plan-gap 2026-12-31"
   },
   "1:cause-and-effect-in-time": {
    "none": "the other 68 types already stand under their points",

@@ -5011,9 +5011,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:book-parts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F3.LEN.22.G2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.5.GP3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «La portada, el título, quién lo escribió» (3.º de preescolar) the child works at this goal: «Expresa sus preferencias hacia ciertos textos e identifica algunas de sus funciones, como obtener información …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:left-to-right": {
    "none": "not yet read against this curriculum",
@@ -9242,8 +9251,22 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:follow-steps-in-order": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F3.LEN.9.G1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.9.G1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Primero esto, luego aquello: escucho y lo hago» (3.º de preescolar) the child works at this goal: «Comprende, al interactuar con las demás personas, que existen diversas formas de comunicarse».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:why-read-why-write": {
    "none": "not yet read against this curriculum",
@@ -9762,8 +9785,22 @@
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "K:problem-and-solution": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.25.G1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «¿Cuál es el problema? ¿Cómo se resuelve?» (3.º de preescolar) the child works at this goal: «Narra historias que inventa considerando los momentos de inicio, desarrollo y final, de manera individual o …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:choose-a-book-and-read": {
    "none": "not yet read against this curriculum",
@@ -12803,10 +12840,14 @@
     {
      "id": "F3.LEN.3.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The child follows a cumulative tale, joins in with its refrain and tells who comes next.",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "why": "In «El cuento que crece: ¿quién llega después?» (3.º de preescolar) the child works at this goal: «Narra historias que inventa considerando los momentos de inicio, desarrollo y final, de manera individual o …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:character-feelings": {
    "rows": [
@@ -12859,10 +12900,14 @@
     {
      "id": "F3.LEN.22.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.2.GP3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The child knows the wolf, the ogre, the witch, the fox and other characters of tales by what they do and own.",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "why": "In «¿Quién soy? Personajes de los cuentos» (3.º de preescolar) the child works at this goal: «Describe detalles de personajes y lugares, los comparte con sus pares para evocarlos y enriquecerlos, e …».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:same-tale-two-languages": {
    "rows": [
@@ -14624,10 +14669,18 @@
     {
      "id": "F3.LEN.9.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.15.G1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The child hears the explanation of a task, circles the things needed and says or numbers what to do first and next. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In «¿Qué necesitamos? Escucho y preparo» (3.º de preescolar) the child works at this goal: «Comprende, al interactuar con las demás personas, que existen diversas formas de comunicarse».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:make-the-sounds": {
    "rows": [
@@ -14768,10 +14821,18 @@
     {
      "id": "F2.HC.4.GP3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches"
     }
    ],
-   "why": "The child says why someone speaks: to make laugh, to explain, to ask or to make up, and picks the sentence that ends a quarrel.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In «¿Para qué hablamos? Pido, explico, hago las paces» (3.º de preescolar) the child works at this goal: «Comprende, al interactuar con las demás personas, que existen diversas formas de comunicarse» and «Conversa y opina sobre diferentes temas y con varias personas interlocutoras».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:opinions-i-hear": {
    "rows": [
@@ -14795,11 +14856,11 @@
     },
     {
      "id": "F2.LEN.1.GP3.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "After a circle talk the child says: I listened, I waited, I told something, and chooses what to try next time. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In «¿Cómo me fue en la asamblea?» (3.º de preescolar) the child works at this goal: «Conversa y opina sobre diferentes temas y con varias personas interlocutoras».",
+   "review": "plan-gap 2026-12-31"
   },
   "K:finish-the-rhyme": {
    "rows": [

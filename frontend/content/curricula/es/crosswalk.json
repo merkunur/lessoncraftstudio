@@ -5709,7 +5709,7 @@
     },
     {
      "id": "F2.LEN.5.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -6524,6 +6524,11 @@
      "id": "F3.LEN.3.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -6594,6 +6599,11 @@
      "id": "F3.LEN.25.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -6629,6 +6639,11 @@
      "id": "F3.LEN.22.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F2.LEN.2.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -6799,6 +6814,11 @@
      "id": "F3.LEN.15.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -6872,7 +6892,7 @@
     },
     {
      "id": "F2.LEN.1.GP3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -6924,6 +6944,16 @@
      "id": "F2.HC.4.GP3.3",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -6964,6 +6994,11 @@
      "id": "F3.LEN.9.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"

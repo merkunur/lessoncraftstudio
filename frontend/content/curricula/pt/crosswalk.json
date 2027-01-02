@@ -6859,7 +6859,7 @@
    "rows": [
     {
      "id": "EI03EF04",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -7049,7 +7049,12 @@
     },
     {
      "id": "EI03EF01",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03EF03",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -7154,7 +7159,12 @@
    "rows": [
     {
      "id": "EI03EO03",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03CO02",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -7289,6 +7299,11 @@
    "rows": [
     {
      "id": "EI03EO07",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03EF01",
      "rel": "teaches",
      "grade": "P"
     }
@@ -7584,6 +7599,11 @@
      "id": "EI03EO04",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "EI03EF01",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -7627,7 +7647,7 @@
     },
     {
      "id": "EI03EF04",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -7687,7 +7707,7 @@
    "rows": [
     {
      "id": "EI03EF07",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -7699,6 +7719,11 @@
      "id": "EF12LP19",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "EI03EF08",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -19225,7 +19250,13 @@
    "by": "authored"
   },
   "1:signals-of-my-body": {
-   "none": "the other 68 types already stand under their points",
+   "rows": [
+    {
+     "id": "EF01CI02",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:taste-tests": {
@@ -19550,6 +19581,16 @@
     {
      "id": "EF02CI04",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "EF02CI05",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02CI06",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -19931,7 +19972,13 @@
    "by": "authored"
   },
   "1:animal-tracks": {
-   "none": "Tracks in snow of northern animals; the idea would need Brazilian animals in mud and sand.",
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "1:winter-birds": {
@@ -19969,6 +20016,16 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -20069,7 +20126,13 @@
    "by": "authored"
   },
   "1:repair-school-things": {
-   "none": "the other 68 types already stand under their points",
+   "rows": [
+    {
+     "id": "EF01CI01",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:soil-detectives": {
@@ -20404,7 +20467,7 @@
     },
     {
      "id": "EF02CI04",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -20419,7 +20482,7 @@
    "rows": [
     {
      "id": "EF02CI04",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -20454,7 +20517,12 @@
    "rows": [
     {
      "id": "EF01CI02",
-     "rel": "extends",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF01HI01",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -20931,6 +20999,16 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -21004,7 +21082,7 @@
    "rows": [
     {
      "id": "EF02CI04",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -21030,6 +21108,11 @@
      "id": "EF03LP11",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -21040,6 +21123,11 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -21050,6 +21138,16 @@
      "id": "EF02CI02",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "EF01CI01",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF01GE06",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -21080,6 +21178,11 @@
      "id": "EF04CI04",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "EF02CI06",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -21167,7 +21270,7 @@
     },
     {
      "id": "EF03GE09",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -21547,7 +21650,7 @@
     },
     {
      "id": "EF03CI04",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -21557,7 +21660,12 @@
    "rows": [
     {
      "id": "EF03CI04",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "EF03CI06",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -21706,7 +21814,7 @@
     },
     {
      "id": "EF03GE10",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -22176,6 +22284,16 @@
      "id": "EF04CI04",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "EF03CI04",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "EF03HI10",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -25426,7 +25544,7 @@
     },
     {
      "id": "EF02HI08",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -25579,6 +25697,16 @@
      "id": "EF03HI08",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "EF02HI03",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02HI05",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -26118,7 +26246,18 @@
    "by": "authored"
   },
   "2:feasts-of-life": {
-   "none": "no skill of the BNCC registered here asks for the feasts of a human life in the second class",
+   "rows": [
+    {
+     "id": "EF02ER03",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02ER02",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:when-someone-has-died": {
@@ -26180,20 +26319,36 @@
    "by": "authored"
   },
   "2:interview-a-worker": {
-   "none": "an interview with an adult about the work, for the Danish lessons on money and jobs; goals here about jobs are carried by the points on tools and skills and on earning money",
+   "rows": [
+    {
+     "id": "EF02HI10",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02HI02",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:service-to-community": {
    "rows": [
     {
      "id": "EF02HI02",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
      "id": "EF01HI03",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "EF02HI01",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -26208,6 +26363,16 @@
     {
      "id": "EF02HI04",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "EF02HI09",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02HI05",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -29483,6 +29648,11 @@
      "id": "EF01CI03",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "EF01CI04",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -29491,7 +29661,7 @@
    "rows": [
     {
      "id": "EF01CI03",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -29651,6 +29821,11 @@
      "id": "EF02GE06",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "EF01CI06",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -29681,6 +29856,11 @@
      "id": "EF04CI08",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "EF01CI03",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
